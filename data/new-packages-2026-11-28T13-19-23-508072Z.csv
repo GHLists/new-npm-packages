@@ -1,0 +1,150 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-11-28T12:16:24.437Z,@ohos-ports/module-from-string,3.3.1-beta.0,nodejs_mgr,MIT,53222,Load module from string using require or import.
+2026-11-28T12:16:55.108Z,@ohos-ports/import-string,0.1.2-beta.0,nodejs_mgr,MIT,5747,"This package allow us to import code from simple string, with support to:"
+2026-11-28T12:17:25.483Z,@ohos-ports/vue-email-compiler,0.8.14-beta.0,nodejs_mgr,MIT,3617316,Compile vue-email templates
+2026-11-28T12:17:56.305Z,@ohos-ports/vue-email-cli,0.0.14-beta.0,nodejs_mgr,MIT,589375,⚡️ Vue Email Generation CLI Experience
+2026-11-28T12:19:35.653Z,@dynamics365ninja/d365fo-cli-win32-x64,0.3.1,dynamics365ninja,MIT,176007630,The win32-x64 binaries of d365fo-cli. Install d365fo-cli instead.
+2026-11-28T12:20:08.912Z,@dynamics365ninja/d365fo-cli-linux-x64,0.3.1,dynamics365ninja,MIT,172630651,The linux-x64 binaries of d365fo-cli. Install d365fo-cli instead.
+2026-11-28T12:20:40.294Z,@dynamics365ninja/d365fo-cli-darwin-x64,0.3.1,dynamics365ninja,MIT,169858550,The darwin-x64 binaries of d365fo-cli. Install d365fo-cli instead.
+2026-11-28T12:21:12.522Z,@reeve-iot/workload-client,1.0.0,grzonu,MIT,223001,"TypeScript session client for the Reeve workload gateway: lets a Node.js sidecar connect to the Reeve host over WebSocket, keep the session alive and exchange data messages."
+2026-11-28T12:21:15.816Z,@deepseek-ai/dsh-speech-to-text-deepseek,0.2.3-alpha.3,imccyu,MIT,72390,"DeepSeek speech recognition through the /v1/tools/asr API, authenticated by the DeepSeek account or API key"
+2026-11-28T12:21:20.137Z,@dynamics365ninja/d365fo-cli-darwin-arm64,0.3.1,dynamics365ninja,MIT,178885134,The darwin-arm64 binaries of d365fo-cli. Install d365fo-cli instead.
+2026-11-28T12:21:26.367Z,d365fo-cli,0.3.1,dynamics365ninja,MIT,16417,AI-native CLI and MCP server for Dynamics 365 Finance & Operations X++ development
+2026-11-28T12:21:28.402Z,@deepseek-ai/dsh-client-ui-office-frame-forwarding,0.2.3-alpha.3,imccyu,MIT,1439198,Experimental Desktop Office native read-only preview
+2026-11-28T12:21:33.271Z,@deepseek-ai/dsh-frame-forwarding,0.2.3-alpha.3,imccyu,MIT,545526,Experimental native frame forwarding: transferable channels whose producer processes present frames through Desktop shared textures
+2026-11-28T12:21:37.826Z,@deepseek-ai/dsh-office-frame-forwarding-bundle,0.2.3-alpha.3,imccyu,MIT,13316,"Experimental native read-only Office preview; disabled by default, renders only in Desktop"
+2026-11-28T12:21:47.118Z,@deepseek-ai/dsh-client-ui-read-aloud,0.2.3-alpha.3,imccyu,MIT,355156,Read assistant replies aloud from the message action row
+2026-11-28T12:21:51.764Z,@deepseek-ai/dsh-text-to-speech,0.2.3-alpha.3,imccyu,MIT,68547,Experimental speech synthesis with independently registered providers
+2026-11-28T12:21:56.571Z,@deepseek-ai/dsh-read-aloud,0.2.3-alpha.3,imccyu,MIT,504675,Experimental paced read-aloud of assistant replies for browser clients
+2026-11-28T12:22:01.008Z,@deepseek-ai/dsh-text-to-speech-deepseek,0.2.3-alpha.3,imccyu,MIT,67114,"DeepSeek speech synthesis through the /v1/tools/tts API, authenticated by the DeepSeek account or API key"
+2026-11-28T12:22:05.44Z,@deepseek-ai/dsh-read-aloud-bundle,0.2.3-alpha.3,imccyu,MIT,102576,Experimental read-aloud of assistant replies with DeepSeek cloud speech synthesis
+2026-11-28T12:22:33.223Z,@sahilgupta09/flagsmith,0.1.0,sahilgupta09,,64671,Declarative GitOps and bi-directional synchronization CLI for Flagsmith
+2026-11-28T12:22:50.108Z,@repometry/language-hcl,0.0.0-dev.0,antongolub,MIT,626,Reserved for Repometry: HCL and Terraform language support. Not usable yet.
+2026-11-28T12:22:58.868Z,@david18284/dsh-btw,1.0.1,david18284,MIT,32775,"A /btw side-question command for DeepSeek Harness: forks the current conversation into a read-only side thread in DSH-better-sidebar's Side Chat, without interrupting the main agent."
+2026-11-28T12:23:06.083Z,dsh-session-path-export,1.1.0,kmotata,MIT,29001,Session export folder: one row in both the conversation header “…” menu and the sidebar Session row “…” menu writes the transcript plus its images to a folder and copies the absolute path.
+2026-11-28T12:23:09.693Z,dsh-compact-panel,0.5.0,kmotata,MIT,93927,上下文压缩：轮末判定占用、真正空闲时自动压缩（goal 继续时抢在下一轮之前），并给对话页加上阈值滑条、「立即压缩」与累计压缩次数；阈值按对话预设分别保存、随上次调整生效（边车文件，不重启插件）；后端复用官方 dsh-compaction-basic 与 /compact；bili 接管时自动让位，只认它的 compress 工具。
+2026-11-28T12:23:14.237Z,dsh-coding-next-preset,0.7.0,kmotata,MIT,73318,"native-next coding mode over the host's native file and PowerShell tools, plus its prompt settings page."
+2026-11-28T12:23:18.775Z,dsh-composite-preset,1.3.2,kmotata,MIT,338737,复合子个体: the Codex operating model as a DeepSeek Harness agent preset (PTC tool surface) with an editable system prompt and live Chinese reference translation.
+2026-11-28T12:23:25.812Z,dsh-freecad-draft,0.7.0,kmotata,MIT,2143319,"FreeCAD-style draft board: describe a part in one line and it grows a real outline, previewed live in the right sidebar."
+2026-11-28T12:23:31.062Z,dsh-eplan,0.14.0,kmotata,MIT,865363,"EPLAN Electric P8 drawing automation for DeepSeek Harness: an eplan preset whose only direct tool is run_code, 12 mcp__eplan__* tools that create pages, place symbols, draw and validate schematics, p…"
+2026-11-28T12:23:38.765Z,@evup/payments,0.1.1,tamnt1707,MIT,60688,"SDK for EvUp apps that take payments through EvUp Payments: create payments, send the user to checkout, handle the return and verify webhooks."
+2026-11-28T12:23:39.082Z,@deepseek-ai/dsh-tool-document,0.2.3-alpha.3,imccyu,MIT,152654,"Model-facing Office tools for rendering, converting, and recalculating documents"
+2026-11-28T12:24:56.337Z,@freshgemui/monoplinth,0.1.0,dgaguinaldo,MIT,221979,"A numbers-driven React design system by FreshGemUI. An Obsidian to Alabaster 12-step monochrome base carries 90% of the interface, with one brand hue on top."
+2026-11-28T12:25:55.042Z,zvcdni,0.0.0-stage,vexcited,,328,Temporary package placeholder for staged publishing
+2026-11-28T12:26:46.593Z,magpie-multi-usage,0.1.1,haoyuqi,MIT,232412,Multi-device token usage dashboard plugin for Magpie using a dedicated private GitHub repository relay (no decryption passphrase required).
+2026-11-28T12:27:05.263Z,@aigentrica/mcp,0.0.0,flgisimone,MIT,530,Placeholder to set up trusted publishing. Use @aigentrica/mcp@1.0.0 or later.
+2026-11-28T12:27:52.318Z,@deepseek-ai/dsh-client-ui-responsive,0.2.3-alpha.3,imccyu,MIT,28517,Window media-query answers and mobile-device detection for every Web Client Slot component
+2026-11-28T12:28:23.542Z,@hypsunk/katip,0.6.4,hypsunk,MIT,3273786,Türkçe arayüzlü açık kaynak yapay zekâ araştırma ajanı.
+2026-11-28T12:30:50.618Z,@ui_adiii__/create-express-backend,1.0.1,ui_adiii__,MIT,32521,Interactive CLI to scaffold a production-ready Express.js backend.
+2026-11-28T12:30:55.297Z,@deepseek-ai/dsh-shared-texture,0.2.3-alpha.3,imccyu,MIT,40063,Host and Client shared-texture Cordis services (ctx.sharedTexture) and renderer bridge types
+2026-11-28T12:31:04.576Z,@searsuite/sear-assembly-doc-kernel,0.0.0-stage,searsuite,,357,Temporary package placeholder for staged publishing
+2026-11-28T12:31:51.845Z,@deepseek-ai/dsh-client-ui-sidechat,0.2.3-alpha.3,imccyu,MIT,169822,Branch the conversation at its current point into a side conversation that opens in the right Sidebar
+2026-11-28T12:32:07.113Z,@deepseek-ai/dsh-environment-local,0.2.3-alpha.3,imccyu,MIT,28031,Local execution environment provider using a managed Node process
+2026-11-28T12:32:11.534Z,@deepseek-ai/dsh-environment-ssh,0.2.3-alpha.3,imccyu,MIT,123388,"OpenSSH transport for the execution environment, with strict host-key checking"
+2026-11-28T12:32:15.979Z,@deepseek-ai/dsh-environment-ssh-config,0.2.3-alpha.3,imccyu,MIT,73897,Execution environments contributed from OpenSSH configuration aliases
+2026-11-28T12:32:22.694Z,@baseos-net/connect-node,1.0.0,baseos-net,MIT,23358,BaseOS Connect for Node.js / Next.js — one-command CLI + HMAC receiver
+2026-11-28T12:33:08.956Z,coc-okc,0.1.3,danilanosikov,MIT,6720,coc.nvim integration for okc: clangd with space/:: namespace rewriting
+2026-11-28T12:33:24.279Z,@ntzckofficial/baileys,2.1.0,ntzckofficial,MIT,21662846,Baileys Whatsapp Bot From ntzckofficial
+2026-11-28T12:33:27.809Z,@wrksz/docs,0.1.1,wrksz,MIT,1142446,"A documentation engine for Next.js: MDX, page tree, table of contents, search and llms.txt"
+2026-11-28T12:33:41.89Z,@deepseek-ai/dsh-im,0.2.3-alpha.3,imccyu,MIT,1053881,"Platform-neutral IM host: intake, message store, im/message waterfall, hosted sessions, send funnel and output renderers"
+2026-11-28T12:33:43.996Z,@potion.run/pi-alchemy,0.0.1,nfs__21,MIT,1967934,"pi-durable for the alchemy stack: durable agents as Effect-native platform layers, deployed and tested with alchemy."
+2026-11-28T12:33:46.249Z,@deepseek-ai/dsh-im-session-commands,0.2.3-alpha.3,imccyu,MIT,102245,Slash-command handling at the head of the dsh-im message waterfall
+2026-11-28T12:33:50.6Z,@deepseek-ai/dsh-im-bundle,0.2.3-alpha.3,imccyu,MIT,25146,Connect Feishu/Lark chats to one shared agent session.
+2026-11-28T12:33:59.317Z,@deepseek-ai/dsh-llm-mock,0.2.3-alpha.3,imccyu,MIT,17532,Keyless mock model route that answers every call with fixed text
+2026-11-28T12:34:07.062Z,@specimo/cli,0.1.2,saidmurvatov,MIT,15247,Specimo CLI: pull design tokens and screen code straight into your repo; pairs with the Specimo MCP server.
+2026-11-28T12:34:50.04Z,dengon,0.0.1,realiti4,MIT,753,"Messages and handoffs between coding-agent chats (Claude Code and Codex), with the human in the loop. The first release is on its way; this version holds the name."
+2026-11-28T12:36:16.636Z,5router,0.1.2,keyzakyy,MIT,14067237,5Router CLI - Start and manage the 5Router server
+2026-11-28T12:37:09.923Z,dsh-sub2api-quota,0.1.0,brianling,MIT,229684,"Sub2API subscription quota monitor for DeepSeek Harness: a frame-wide liquid quota ball, a hover card, and a settings page."
+2026-11-28T12:37:50.077Z,@caelrik/ui,0.7.4,ibmussa,MIT,4917730,"The JavaScript and CSS bundle of Caelrik UI, the accessible Bootstrap-based PHP component suite."
+2026-11-28T12:38:09.411Z,@kerpetensh/harness-kit,0.1.0,libir,MIT,249960,"A small IoC framework for LLM harnesses on Bun: capabilities, tools, harnesses, workflows and a CLI as decorator-marked components."
+2026-11-28T12:38:22.399Z,@paramira/repo-docs,0.1.0,labsrelay,MIT,21069,"A repository's Markdown files fetched from Codeberg by your server, safely (a fixed host and API path, an owner allow-list, checked names, no redirects, size and time limits) and cached on SQLite (st…"
+2026-11-28T12:38:56.444Z,@satee/openfeature-provider,0.1.0,satee-owner,MIT,30594,OpenFeature provider for reading Satee feature flags in Node
+2026-11-28T12:39:51.589Z,@lietuva-mcp/vmi,0.1.0,selan-ai,MIT,30060,"Lithuania's State Tax Inspectorate (VMI) open data for Claude and any MCP client: one company's taxpayer-register entry, current tax arrears and taxes paid per year, by its code. Zero dependencies."
+2026-11-28T12:40:56.201Z,dsh-dhdm,0.1.1,thdd,MIT,128079,DHDM · DSH 桌面端管理：把重启、DevTools、缓存体积与清理、重启日志收进一个面板。
+2026-11-28T12:41:00.984Z,@webpqc/mldsa,0.0.1,dajiaji,MIT,97531,An ML-DSA (NIST FIPS 204) implementation written in TypeScript for various JavaScript runtimes
+2026-11-28T12:41:26.405Z,agent-lean-cli,0.1.0,prof-bilal,MIT,28372,One command to make your coding agents start MCP servers only when needed.
+2026-11-28T12:41:51.023Z,@parlajs/release-probe,0.1.1,marcalexiei,MIT,1696,Test package for Parla's release flow. Do not depend on it.
+2026-11-28T12:41:57.266Z,@ohos-ports/discover-path,1.0.0-beta.1,louzen,MIT,15186,"Check for the existence of a path in a case-sensitive manner and, if not found, suggest where it might be at (HarmonyOS port)"
+2026-11-28T12:41:58.739Z,@littlepress/ui-foundation-contracts,1.0.0,2bab,Apache-2.0,4732713,
+2026-11-28T12:42:05.261Z,turkiye-mcp,0.2.0,omerp14,MIT,59489,"Türkiye'ye özel resmî ve canlı verileri (TCMB döviz kurları, AFAD/Kandilli depremleri, Diyanet namaz vakitleri, hava durumu) AI asistanlarına sunan MCP sunucusu"
+2026-11-28T12:42:13.582Z,@lovebowls/api,0.1.0,lovebowls,MIT,77997,"JavaScript SDK for the lovebowls Public API: club, competitions, fixtures, results and league tables. Zero dependencies; browsers and Node 18+."
+2026-11-28T12:43:06.879Z,@black-peach-cake/design-system,0.1.0,ahnrian,MIT,78352,"Night-lights themed React design system: glass surfaces, accessible form controls, ambient effects."
+2026-11-28T12:43:36.122Z,typescale-mcp,0.1.1,ahmedsaeed1,MIT,22660,Fluid typography and spacing tokens for accessible interfaces.
+2026-11-28T12:43:44.511Z,@littlepress/ui-foundation-aegis,1.0.0,2bab,Apache-2.0,11858820,`@littlepress/ui-foundation-aegis` mounts admitted Aegis programs in a sandboxed iframe. It loads verified runtime files and runs program source in QuickJS. The Host supplies input state and decides…
+2026-11-28T12:43:46.106Z,ahmedsaeed-web-quality-mcp,0.1.0,ahmedsaeed1,MIT,30614,Local-only responsive layout and accessibility QA for coding agents.
+2026-11-28T12:43:47.569Z,@littlepress/renderer-web,1.0.0,2bab,Apache-2.0,8902940,`@littlepress/renderer-web` turns a validated `SurfaceArtifact` or a sequence of A2UI messages into React components. Its normal entries include every component the LittlePress v1 catalog can return:…
+2026-11-28T12:43:49.299Z,devflow-workbench,0.1.0,ahmedsaeed1,MIT,64592,"Local-first development workspace for project review, task planning, and release notes."
+2026-11-28T12:43:50.023Z,@littlepress/harness-integrations,1.0.0,2bab,Apache-2.0,91729,
+2026-11-28T12:43:52.305Z,mobileblueprint-mcp,0.1.0,ahmedsaeed1,MIT,39379,Deterministic accessible mobile UI specifications and static Flutter / React Native starter components.
+2026-11-28T12:43:55.202Z,palettecraft-mcp,0.1.0,ahmedsaeed1,MIT,40756,Deterministic accessible design token palettes for frontend and mobile coding agents.
+2026-11-28T12:45:04.238Z,recallic,0.3.0,ayishik,Apache-2.0,28469,"TypeScript client for Recallic, an LLM-free memory layer for AI agents"
+2026-11-28T12:45:21.933Z,@omniharness/kernel-contracts,0.1.0-alpha.54,mylong228,Apache-2.0,876574,OmniKernel 契约层独立包（R15 第一轮）：端口 / 类型 / 错误 / schema / 版本常量——依赖图的叶子，零实现、零 node: 内建、零第三方包。
+2026-11-28T12:45:38.539Z,@david18284/dsh-provider-quota,0.1.1,david18284,MIT,51242,"Provider subscription quota for DeepSeek Harness: a composer pill that follows the selected model provider, a popover with the reported windows, and a provider_quota agent tool. Ships with an OpenCod…"
+2026-11-28T12:45:51.775Z,@xeplr/setup,0.1.1,xeppie,MIT,59041,"Settings that never fail a deploy: a settings schema, an env file filled in once, and a setup page served by the app when something core is missing"
+2026-11-28T12:46:02.011Z,alinea-cli,2.2.0,addongo,BSL-1.1,1544,"Short name for @addongo/alinea-cli: set up next-intl, extract the texts of your Next.js app and translate them with Addongo, OpenAI or DeepL."
+2026-11-28T12:47:02.861Z,@unconfirmed/effect-bcs,0.1.0,bwhli,Apache-2.0,137679,"BCS (Binary Canonical Serialization) declared as Effect Schemas: one declaration is the type, the validator and the codec."
+2026-11-28T12:47:32.361Z,@devup-cli/devup,0.3.0,vishalnain10,MIT,171952,Polyglot project script discovery and multi-service parallel runner with colored logs and clean Ctrl+C shutdown.
+2026-11-28T12:47:43.963Z,@unconfirmed/effect-quorum,0.1.0,bwhli,Apache-2.0,93177,Weighted first-threshold-of-n for Effect: run a call over many members and stop once enough weight succeeded or agrees on one answer.
+2026-11-28T12:47:44.447Z,@unconfirmed/effect-seal,0.1.0,bwhli,Apache-2.0,607021,"Seal for Effect: threshold identity-based encryption to key servers registered on Sui, session keys, approvals, verified key fetching and decryption."
+2026-11-28T12:47:44.476Z,@unconfirmed/effect-sui-codegen,0.1.0,bwhli,Apache-2.0,310688,"Move codegen for @unconfirmed/effect-sui: typed BCS schemas and call builders from `sui move summary` output or an on-chain package, with a config file and a CLI."
+2026-11-28T12:47:44.925Z,@unconfirmed/effect-walrus,0.1.0,bwhli,Apache-2.0,2304785,"Walrus for Effect: verified blob reads from the storage nodes, certified writes, the upload relay, aggregator and publisher gateways, quilts; erasure coding and BLS in a bundled SIMD WebAssembly buil…"
+2026-11-28T12:47:44.94Z,@unconfirmed/effect-sui,0.1.0,bwhli,Apache-2.0,4228563,"A ground-up Effect SDK for Sui: transactions, signers and signature schemes (Ed25519, Secp256k1/r1, ML-DSA-65, multisig, passkeys, zkLogin), mnemonics, gRPC and GraphQL clients, crash-safe submission…"
+2026-11-28T12:48:14.336Z,payrail,0.1.0,brit-tech,MIT,12586,"Accept Pi payments in a few lines. Pi login, U2A payments and verifiable receipts through PTP PayRail."
+2026-11-28T12:48:52.494Z,dsh-session-manager-plus,1.1.2,femio,MIT,152734,"DSH Web session manager: restore or permanently delete archived sessions, and fork a session from any user turn. | DSH 会话管理：已归档会话的恢复与永久删除，按任意轮次分叉。"
+2026-11-28T12:48:55.232Z,@continuumdao/quantlib,0.1.0,selqui,BSD-3-Clause,58632,"Option pricing and snapshot replay for Derive and Rysk. Black-76, binomial trees, and smile-gated Heston."
+2026-11-28T12:49:10.621Z,dsh-stat-show-float,0.1.0,femio,MIT,149119,"Draggable floating card with per-turn and whole-session token usage and CNY cost, replacing the built-in usage rows. | 可拖拽的用量与费用浮窗，替代本轮用量行与输入框统计。"
+2026-11-28T12:49:40.072Z,@joai/warps-cache-redis,0.2.0,michavie,MIT,25485,Redis cache adapter for Warps SDK
+2026-11-28T12:50:11.574Z,@gitmyabi/coinu,1.0.0,gitmyabi-bot,Apache-2.0,103320,"Auto-generated TypeScript type bindings for COINU (build etherscan-coinu-1a4fab4a-1795870195522, commit 63dcee2, branch etherscan)"
+2026-11-28T12:50:40.594Z,jugalagents,0.0.0,hivats1,UNLICENSED,310,Name reserved for an upcoming project.
+2026-11-28T12:50:46.262Z,koishi-plugin-xinz,0.0.0-stage,sevenxinz,,340,Temporary package placeholder for staged publishing
+2026-11-28T12:50:55.741Z,mediatv-tizenportal-fullscreen,1.0.0,dm_pukhovoy,MIT,576520,TizenPortal with fullscreen pointer and media seeking
+2026-11-28T12:51:20.17Z,@itrocks/storage-event,0.0.1,baptistepillot,LGPL-3.0-or-later,25161,Runs class-specific events around storage operations
+2026-11-28T12:52:49.536Z,recallic-ai-sdk,0.2.0,ayishik,Apache-2.0,23747,"Recallic memory for the Vercel AI SDK: self-hosted, no LLM calls for memory, says when it has no record"
+2026-11-28T12:53:10.148Z,tokpress-darwin-arm64,1.0.0,foisal,Apache-2.0,4687124,"Compress LLM tool output and logs — fewer tokens, every error kept."
+2026-11-28T12:53:13.207Z,tokpress-darwin-x64,1.0.0,foisal,Apache-2.0,4877864,"Compress LLM tool output and logs — fewer tokens, every error kept."
+2026-11-28T12:53:16.338Z,tokpress-linux-arm64,1.0.0,foisal,Apache-2.0,5253266,"Compress LLM tool output and logs — fewer tokens, every error kept."
+2026-11-28T12:53:16.603Z,magpie-ccode,0.1.0,rina49,MIT,25453,"OpenCode provider plugin: CCode (ccode.si) aggregated gateway for magpie — free/Starter/Pro plans, 6 open models with live catalog and dollar-denominated quota windows"
+2026-11-28T12:53:19.309Z,tokpress-linux-x64,1.0.0,foisal,Apache-2.0,5504870,"Compress LLM tool output and logs — fewer tokens, every error kept."
+2026-11-28T12:53:52.393Z,tokpress,1.0.0,foisal,Apache-2.0,18045,"Compress LLM tool output and logs — fewer tokens, every error kept."
+2026-11-28T12:54:34.857Z,@lifeforms/cli,0.1.0,lifeforms,MIT,46821,"Lifeforms in your terminal: watch the AI traders, the perps board and the lounge, and connect Claude, Cursor or VS Code. Read only."
+2026-11-28T12:55:42.751Z,dsh-skill-repo-update,0.1.1,ramwin,MIT,51436,"DSH skill bundle: batch-maintain a git super-repo and its submodules — fetch, fast-forward or rebase every submodule, bump the pointer commit, push, resume after interruption. 主仓 + 子模块批量维护技能：常态一行 ok，…"
+2026-11-28T12:58:05.778Z,@pet-adopt/plugin-sdk,0.1.0,muhammadarifftaha,MIT,49118,"Types and helpers for writing Pet Adopt plugins: definePlugin, defineConfig, screens, widgets, email."
+2026-11-28T12:58:07.622Z,looble,1.0.1,tabach,MIT,8892,Looble JavaScript runtime launcher and npm-compatible project toolchain
+2026-11-28T12:58:20.659Z,@pet-adopt/plugin-form-builder,0.1.0,muhammadarifftaha,MIT,243967,Build forms for the site and read the responses.
+2026-11-28T12:58:34.821Z,@pet-adopt/plugin-instagram-feed,0.1.0,muhammadarifftaha,MIT,227711,Show an Instagram profile and its latest posts as a block in the page builder.
+2026-11-28T12:59:09.836Z,pi-subflow,0.1.0,ohmrabit,MIT,1676256,"Dynamic multi-subagent workflows and delegation for pi: typed asks, named phases, holes, replayable runs, and a terminal monitor"
+2026-11-28T12:59:26.02Z,@bosslabs-ai/cloud,0.1.0,eabquina,Apache-2.0,26371,BossLabs Cloud TypeScript SDK for File Storage.
+2026-11-28T12:59:41.324Z,hookprobe,0.1.0,kaankaya,MIT,74482,"Check what a repository makes your AI coding agent do before you open it: hooks that run downloaded code, allow-all permissions, redirected API traffic, unpinned MCP servers, hidden instructions and…"
+2026-11-28T13:00:08.549Z,citetools-mcp,1.0.0,minasyans,MIT,7267,"Format a citation, check references against published records and find a DOI."
+2026-11-28T13:00:09.96Z,dsh-exec-ledger,0.1.0,a13685205264,MIT,38995,执行纪律记账：监听 tools/pre-execute，把没有先过开工自检的执行类工具调用记一行到 ~/.dsh/coo-guard/exec-log.jsonl（2 MB 轮转），只记账、从不拦截；用 coo_guard_stats 查看最近 N 天的未自检比例。 Record-only pre-work-check ledger for DeepSeek Harness: a tools/p…
+2026-11-28T13:00:27.107Z,n8n-nodes-cotlet,0.1.0,cotlet.dev,MIT,141971,n8n node for Cotlet: call your own Custom API endpoints. Cotlet is a cloud browser for AI agents and a Custom API creator.
+2026-11-28T13:00:48.16Z,@aidyagent/app,0.4.0,imzodev,UNLICENSED,4550225,Aidy — self-hosted AI agent platform (prebuilt).
+2026-11-28T13:00:56.843Z,dsh-plugin-inventory,0.1.0,a13685205264,MIT,39185,"插件一览：一页列出 profile 里装了哪些 DSH 插件、来源（官方 npm / npm / 本地 link / 本地 file）、版本与文件层状态，并标出本地 link、带 config 的挂载点和「该看一眼」；只读、零依赖，用 coo_plugins 工具触发。 One-page read-only inventory of installed DSH plugins: source,…"
+2026-11-28T13:01:28.288Z,glyphatar,0.2.0,jdlunger,MIT,60343,"Deterministic, mirror-symmetric SVG identicons built from simple shapes"
+2026-11-28T13:02:37.208Z,@three.ez/stats,1.0.0-beta.1,luigidev,MIT,449491,"Statistics overlay for three.js, WebGL and WebGPU: frame rate, CPU and GPU time, renderer counters and memory, in three levels of detail."
+2026-11-28T13:02:54.243Z,@akasecurity/ai-tc-cursor,0.0.0-placeholder.0,suhailsalim,Apache-2.0,293,Placeholder; real releases are published from github.com/akasecurity/ai-tc
+2026-11-28T13:03:37.86Z,@ohos-ports/wdio-lighthouse-service,10.2.0-beta.0,nodejs_mgr,MIT,86585,A WebdriverIO service that allows you to run Chrome DevTools commands in your tests
+2026-11-28T13:04:24.619Z,@anser-mail/node,0.2.0,ruoyu-lab-dev,MIT,76214,The SDK for 鸿雁 / Anser Mail: send and receive email through its HTTP API
+2026-11-28T13:04:51.132Z,@buildcanvas/editor,0.1.0,noruwa,MIT,350441,"An embeddable editor for Vue 3 and any other framework: plan and 3D views of buildings (multi-storey, roofs, electrics, plumbing, pool, landscape), mechanical parts and oil and gas well sites, with c…"
+2026-11-28T13:04:53.867Z,@rpgjs/battle-kit,5.2.1,webcreative5,MIT,318417,"Shared foundation of the RPGJS battle systems: battle sessions, hooks, controls, sound cues and presentation pieces (effects, screen impacts, floating numbers, presentation clock)"
+2026-11-28T13:05:02.899Z,literaryworm,1.1.0,zuleikarose,UNLICENSED,31156,"LiteraryWorm from the command line: search the catalog, read your own library, highlights and reading time, and, if you allow it, add books and change their status."
+2026-11-28T13:05:37.41Z,@rpgjs/turn-battle,5.2.1,webcreative5,MIT,470468,"Turn-based battle system for RPGJS: battle rules, server, and a CanvasEngine battle scene"
+2026-11-28T13:05:49.657Z,@rpgjs/tactical-rpg,5.2.1,webcreative5,MIT,354995,"Grid-based tactical RPG battles for RPGJS: rules, AI, objectives, skills, HUD and battlefield, independent of the turn-based battle"
+2026-11-28T13:06:21.535Z,literarywormai,1.0.0,zuleikarose,UNLICENSED,59135,"LiteraryWorm AI from the command line: read your books, chapters, story bible, research notes and readiness, and save drafts when you say so, through the same connector your AI apps use."
+2026-11-28T13:08:19.849Z,@gitmyabi/bberryplatform,1.0.0,gitmyabi-bot,Apache-2.0,266927,"Auto-generated TypeScript type bindings for BBERRYPLATFORM (build etherscan-bberryplatform-1f3667de-1795871281465, commit e9206ff, branch etherscan)"
+2026-11-28T13:09:00.641Z,@nabrila/mcp,0.1.0,admin_nabrila,MIT,76232,"Local MCP server that opens Nabrila bug reports on your machine, so coding agents can read them while the server never sees the key."
+2026-11-28T13:09:38.496Z,@webship.co/workspace-grafana,1.0.0,natshah,ISC,129014,"Grafana for Webship Workspace: the builder (`cmd-grafana-project.sh`) in every sites folder, which runs Grafana, the open-source observability platform, from its official image pinned by digest (13.3…"
+2026-11-28T13:10:06.543Z,dsh-analytics-pspp,0.122.1,qzhengpyuan,MIT,84402960,"dsh-analytics: AI-assisted statistics workbench for DeepSeek Harness, built on a bundled GNU PSPP engine with an SPSS-style interface — data editor, syntax editor, output viewer, charts, agent tools,…"
+2026-11-28T13:11:38.681Z,@fansai-admin/macdev-publish-smoke-20261128,0.0.1,fansai-admin,MIT,1703,Minimal npm publishing smoke test from a local Mac.
+2026-11-28T13:12:11.513Z,@comobytes/agent-crew-sdk,0.1.0,bytesbylaura,Apache-2.0,59757,SDK for writing Agent Crew plugins
+2026-11-28T13:13:39.08Z,@velocelab/chat-timeline,0.1.2,fireguo,,109796,
+2026-11-28T13:13:51.477Z,@velocelab/desktop,0.1.0,fireguo,,12665,Server-side contract for the Veloce Lab desktop shell
+2026-11-28T13:13:55.112Z,@velocelab/sandbox,0.1.0,fireguo,,83403,Kernel-enforced workspace sandbox for connector commands
+2026-11-28T13:14:09.496Z,@velocelab/external-plugin,0.1.2,fireguo,,287415,
+2026-11-28T13:14:13.318Z,@aldinokemal2104/gowa-sdk-node,0.0.0-stage,aldinokemal2104,,352,Temporary package placeholder for staged publishing
+2026-11-28T13:14:16.396Z,@aldinokemal2104/gowa-sdk-php,0.0.0-stage,aldinokemal2104,,351,Temporary package placeholder for staged publishing
+2026-11-28T13:14:18.363Z,@velocelab/image,0.1.0,fireguo,,112219,Image generation studio
+2026-11-28T13:14:30.316Z,@velocelab/runtype,0.1.0,fireguo,,87195,Session goals and plan mode
+2026-11-28T13:14:51.725Z,@reseeko/mcp,0.1.0,reseeko,,46045,Reseeko claim verification and verdict records over stdio
+2026-11-28T13:16:28.311Z,@ohos-ports/wordpress-lazy-import,2.57.0-beta.0,nodejs_mgr,GPL-2.0-or-later,135453,"Lazily import a module, installing it automatically if missing."
+2026-11-28T13:16:54.578Z,@angelscript-tools/mcp,0.1.0,gaftherman,MIT,72019,"MCP server that gives AI agents diagnostics, symbol search and host API lookup for AngelScript through the angel_lsp language server."
