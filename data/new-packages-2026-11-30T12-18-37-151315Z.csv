@@ -1,0 +1,161 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-11-30T11:13:58.456Z,@bm8/aws-dynamodb-migrate,0.3.0,bewdym8,MIT,138760,"Flyway-style, ordered, run-once **data** migrations for single-table DynamoDB designs built with [`@bm8/aws-dynamodb`](../aws-dynamodb). You author each migration as a TypeScript module exporting a n…"
+2026-11-30T11:15:41.935Z,@m4tinbeigi/wp-mcp-bridge,1.0.0,m4tinbeigi,GPL-2.0-or-later,2415,Zero-dependency local stdio-to-Streamable-HTTP MCP bridge for connecting desktop AI clients to WordPress wp-mcp.
+2026-11-30T11:17:38.391Z,@tazuna/db,0.4.0,ishibashi0112,MIT,2033183,"Record which rows your app inserts, updates and deletes — with read-only database access. Part of tazuna (formerly ashiato)."
+2026-11-30T11:18:17.414Z,@chatwoot/natural-date,0.1.0,sivin,MIT,139208,"Natural language date parser with as-you-type suggestions: turns phrases like ""tomorrow 5pm"" or ""in 2 hours"" into future dates, in any language you pass translations for."
+2026-11-30T11:18:49.206Z,loaner-sdk,0.2.0,abdallahaho,MIT,37537,"TypeScript client for Loaner: disposable Linux machines for AI agents, on your own server"
+2026-11-30T11:19:22.792Z,@oraizivedotcom/theme,0.1.0,mohammedhdev,MIT,7356,The reusable Oraizive design tokens and Tailwind preset.
+2026-11-30T11:19:52.339Z,dsh-crew-line,0.2.0,huya12123,MIT,48840,"dsh-crew v2: 5-tool line-addressed DM + chief dispatch sidecar (no group chat, no @all)"
+2026-11-30T11:20:33.672Z,js-es-light,0.1.0,andrewdevelop,MIT,98893,"A small event-sourcing library for TypeScript: aggregates, event store, optional Postgres backend, GDPR crypto-shredding. Runtime-agnostic core (Node, Bun, Deno, Workers) — designed to sit behind Hon…"
+2026-11-30T11:20:45.247Z,tarakfetch,1.0.0,taraknath341,MIT,2594,A alternative of fastfetch of neofetch
+2026-11-30T11:21:10.002Z,@runtimeconditions/aws-sqs,0.0.0-stage,sumitgoyal_2005,,348,Temporary package placeholder for staged publishing
+2026-11-30T11:22:16.787Z,@zhidal/dsh-kanban,0.1.0,zhidal,Apache-2.0,4582808,@zhidal/dsh-kanban：上游 cloader/dsh-taskboard v0.10.1（Apache-2.0）的 vendored 深度改造版（品牌 fork）：宿主权威任务台账 + 十个 kanban_* agent 工具 + 项目边界认领 + 任务级模型/预设/工作树隔离 + 宿主侧 cron 定时调度 + 官方面板实时看板（SSE）。本仓做构建/依赖口径适配、品牌统一改名与…
+2026-11-30T11:22:52.178Z,@vidkit-cloud/player-js,1.0.0,sliusarchyn,MIT,90936,"The VidKit video player for any website: put a player in an element, control it and listen to it, with types"
+2026-11-30T11:22:57.964Z,@carnaby/safe-fetch,0.1.0,carnaby,MIT,109090,"An HTTP client for Node that refuses to reach private networks. It guards against server-side request forgery (SSRF): an attacker, or a mistake, that makes your server fetch an address on your own ne…"
+2026-11-30T11:22:58.362Z,@othviahq/sdk-js,0.0.0-stage,ainovaty,,338,Temporary package placeholder for staged publishing
+2026-11-30T11:23:00.756Z,@othviahq/sdk-node,0.0.0-stage,ainovaty,,340,Temporary package placeholder for staged publishing
+2026-11-30T11:23:03.182Z,@othviahq/sdk-react,0.0.0-stage,ainovaty,,341,Temporary package placeholder for staged publishing
+2026-11-30T11:23:06.083Z,@othviahq/sdk-react-native,0.0.0-stage,ainovaty,,348,Temporary package placeholder for staged publishing
+2026-11-30T11:23:08.728Z,@othviahq/sdk-nextjs,0.0.0-stage,ainovaty,,342,Temporary package placeholder for staged publishing
+2026-11-30T11:23:11.222Z,@othviahq/cli,0.0.0-stage,ainovaty,,335,Temporary package placeholder for staged publishing
+2026-11-30T11:23:18.302Z,@carnaby/vault,0.1.0,carnaby,MIT,102388,"Encrypted secrets that are bound to the target they may be sent to. A stored API key can only travel to the origin and path it was created for, so a redirect, a confused request or a prompt-injected…"
+2026-11-30T11:23:30.047Z,@wtf/release-npm-cli,3.1.0,mikaelkaron,MIT,64026,"The bin release-npm: a new package bootstrapped on npm's registry by hand, as npm's trusted publishing needs, by @wtf/release-npm: its placeholder published, listed and removed (placeholder add, list…"
+2026-11-30T11:23:46.408Z,@zhidal/dsh-kanban-mode,0.1.0,zhidal,MIT,1346356,「看板模式」agent 预设插件：在宿主 agentPresets 注册表里编程式注册 id=kanban-mode 的预设（逐行复刻官方 standard 预设行集 + 追加看板上下文入口行），以 board-context 子路径插件向系统提示注入看板模式工作法八段，在根层注册内嵌建卡 skill kanban-task-create，并注册看板模式四工具（kanban_ready_card…
+2026-11-30T11:23:51.482Z,@securedotcom/cli,0.1.8,secure-cli,SEE LICENSE IN LICENSE,4969,secure: the Secure.com command line. This package downloads the binary for your platform from GitHub Releases and verifies its checksum.
+2026-11-30T11:24:08.357Z,@musicairegister/mard,0.0.1,musicairegister,,1122,"Reserved name for the reference tools of MARD (Music AI Rights Declaration), the open format of the Music AI Register."
+2026-11-30T11:24:11.824Z,@zhidal/dsh-kanban-bundle,0.1.0,zhidal,MIT,8578,看板模式聚合封装包：一次安装同时装载 @zhidal/dsh-kanban（看板基座，宿主权威任务台账 + 十个 kanban_* 工具）与 @zhidal/dsh-kanban-mode（看板模式预设 + 内嵌建卡 skill + 三工具）。纯 manifest 聚合包，无业务实现。
+2026-11-30T11:24:15.586Z,dgedgyuyb,1.1.1,udmodz0,MIT,5986225,
+2026-11-30T11:24:16.664Z,@mdowlapp/mdowl,0.0.1,mdowlapp,MIT,2940,"CLI for mdowl, a markdown notes app"
+2026-11-30T11:24:49.617Z,tail-logs,1.2.0,andreasgj,MIT,243145,Fast split-pane CLI log tailer for local files and Docker containers
+2026-11-30T11:25:31.193Z,@devmoods/forms,0.17.0,hkkoren,GPL-3.0,209227,"React forms from JSON Schema, with validation, conditional fields, arrays and multi-page wizards."
+2026-11-30T11:25:33.648Z,@devmoods/forms-ui,0.17.0,hkkoren,GPL-3.0,48923,UI widgets for @devmoods/forms from @devmoods/ui.
+2026-11-30T11:25:36.594Z,codepulse-shopify,1.0.1,solutionbowl,MIT,21938,Analyse a Shopify theme or app with Code Pulse. No Git credentials — just a key from your Code Pulse portal.
+2026-11-30T11:26:39.779Z,@sglwsjxh/jailbreak-router,0.3.0,sglwsjxh,,785520,A jailbreak prompt-injection plugin for opencode that injects different prompts based on the model
+2026-11-30T11:26:57.219Z,@chengzicv/editor-agent,0.0.0-stage,yuanhantin,,345,Temporary package placeholder for staged publishing
+2026-11-30T11:26:58.44Z,avro-type,0.1.0,lakehouse-typescript,Apache-2.0,328376,"Read, stream, and write Avro files in TypeScript"
+2026-11-30T11:28:08.798Z,agy-delta,0.1.0,gangeshgudmalwar11,AGPL-3.0-only,190668,Record Google Antigravity (agy) ACP sessions in Delta threads
+2026-11-30T11:28:14.187Z,@ohos-ports/lgaitan-pace-progress,1.0.7-beta.1,glora_li,MIT,895957,Automatic page load progress bar (OpenHarmony port: isBrowser guard for bare Node.js require)
+2026-11-30T11:30:45.814Z,wexmira,0.0.0,dinukzgayan,Apache-2.0,10251,"Wexmira: a free, open-source survey builder with an MCP server for coding agents. Coming soon."
+2026-11-30T11:30:59.943Z,@rls-drizzle/tenancy,0.1.0,mlmainardes,PolyForm-Noncommercial-1.0.0,536903,Biblioteca de multitenancy para NestJS com integração nativa ao **Drizzle ORM** e isolamento de dados por **PostgreSQL Row-Level Security (RLS)**. Referência funcional: [`@nestarc/tenancy`](https://g…
+2026-11-30T11:31:06.123Z,@wexmira/schema,0.0.0,dinukzgayan,Apache-2.0,10176,"Placeholder for the upcoming @wexmira/schema package. Wexmira: a free, open-source survey builder with an MCP server for coding agents. Coming soon."
+2026-11-30T11:32:22.501Z,@seta-labs/nestjs-bullmq,0.4.0,setalabs-sistemi,UNLICENSED,51934,"BullMQ queues for NestJS apps: default job and worker options, one log line per job outcome with a per-minute summary per queue, and the queue counters in the Prometheus format"
+2026-11-30T11:32:32.014Z,bianim-skills,0.3.1,qjg2000,MIT,18519,Bianim agent skills and DeepSeek Harness bundle
+2026-11-30T11:32:47.459Z,rhoella-cldr,0.1.0,ronaldtse,BSD-2-Clause,214618,"rhoella-cldr — the sealed CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list pattern…"
+2026-11-30T11:33:10.744Z,@ohos-ports/gulp-javascript-obfuscator,1.1.6-beta.1,louzen,MIT,4744,"Gulp plugin for javascript-obfuscator Node.JS package (OpenHarmony port, published under @ohos-ports)"
+2026-11-30T11:33:14.186Z,@emoney-bff/next-bff,0.1.0,analytics-emoney,UNLICENSED,10195,Secure backend-for-frontend proxy and client-IP helper for emoney Next.js apps
+2026-11-30T11:33:30.777Z,@wexmira/db,0.0.0,dinukzgayan,Apache-2.0,10200,"Placeholder for the upcoming @wexmira/db package. Wexmira: a free, open-source survey builder with an MCP server for coding agents. Coming soon."
+2026-11-30T11:33:37.077Z,@migor/agentia-service,0.3.1,migor,MIT,546351,多 agent 业务宿主：租户 / 鉴权 / A2A / OpenAI 兼容 / 意图路由，跑在 @migor/agentia 之上
+2026-11-30T11:33:40.703Z,worktree-preview,0.1.0,florian-c,MIT,526077,"Local preview environments for every git worktree: own ports, own data, own URL, one command."
+2026-11-30T11:33:56.152Z,@pagemold/graph,0.1.0,daxp472,,109232,"Design Graph types, runtime validation, migrations - the contract between PageMold capture and Figma plugin"
+2026-11-30T11:33:56.197Z,@agifyai/design-system-mcp,0.105.0,agify,UNLICENSED,1644054,"MCP Design System d'Agify : composants, propriétés, exemples, jetons et règles de @agifyai/ui en un appel."
+2026-11-30T11:34:00.623Z,@pagemold/core,0.1.0,daxp472,,10222,"Pipeline orchestrator, events, adapters for PageMold"
+2026-11-30T11:34:04.841Z,@pagemold/crawler,0.1.0,daxp472,,18955,"Robots.txt, sitemaps, link crawling with SSRF protection"
+2026-11-30T11:34:09.57Z,@pagemold/capture,0.1.0,daxp472,,32209,"Playwright browser pool, DOM walker, screenshots, asset extraction"
+2026-11-30T11:34:13.363Z,@pagemold/analyze,0.1.0,daxp472,,36589,"Design tokens, components, naming, layout hints extraction"
+2026-11-30T11:34:17.646Z,@pagemold/interact,0.1.0,daxp472,,20283,"State discovery, transitions, safety guards for interactive capture"
+2026-11-30T11:34:22.196Z,@pagemold/ai,0.1.0,daxp472,,35150,AI provider adapters with budget guards and prompt management
+2026-11-30T11:34:27.205Z,@pagemold/qa,0.1.0,daxp472,,19340,"Screenshot diff, fidelity scoring, quality assessment tools"
+2026-11-30T11:34:31.91Z,@pagemold/cli,0.1.0,daxp472,,6969,Command line interface for PageMold
+2026-11-30T11:34:35.973Z,@pagemold/mcp,0.1.0,daxp472,,47560,MCP server for AI agents to interact with PageMold
+2026-11-30T11:35:51.26Z,@acedatacloud/koishi-plugin-happyhorse,0.1.0,germey,MIT,12915,Create a HappyHorse clip and send the completed result from its original task in Koishi.
+2026-11-30T11:35:53.343Z,codepulse-scan,1.0.0,solutionbowl,MIT,59568,"Scan your project with Code Pulse — no GitHub, Bitbucket or Azure token needed."
+2026-11-30T11:35:53.813Z,@acedatacloud/koishi-plugin-nano-banana,0.1.0,germey,MIT,12683,Generate a Nano Banana image and retrieve the original result in a private Koishi chat.
+2026-11-30T11:35:56.56Z,@acedatacloud/koishi-plugin-gpt-image,0.1.0,germey,MIT,12747,Create a GPT Image illustration and fetch the result using its original task ID in Koishi.
+2026-11-30T11:35:57.251Z,@acedatacloud/koishi-plugin-suno,0.1.0,germey,MIT,12543,Create a Suno track and play it from the original task in a private Koishi chat.
+2026-11-30T11:35:57.489Z,@acedatacloud/koishi-plugin-seedream,0.1.0,germey,MIT,12639,Generate a Seedream image and send the completed media from its original task in Koishi.
+2026-11-30T11:35:58.908Z,@acedatacloud/koishi-plugin-veo,0.1.0,germey,MIT,12593,Generate a Veo video from text and retrieve the original task in a private Koishi chat.
+2026-11-30T11:36:00.7Z,@acedatacloud/koishi-plugin-seedance,0.1.0,germey,MIT,12693,Create a text-to-video Seedance clip and send the completed clip in a private Koishi chat.
+2026-11-30T11:36:04.176Z,@acedatacloud/koishi-plugin-wan,0.1.0,germey,MIT,12843,Generate a Wan text-to-video clip and send the completed result from its original task in Koishi.
+2026-11-30T11:36:59.004Z,@rig-works/plugin,0.0.1,buwon,MIT,47210,"Rig kernel: plugin lifecycle, RPC/event bus, service registry, localhost server"
+2026-11-30T11:37:08.548Z,@wexmira/exports,0.0.0,dinukzgayan,Apache-2.0,10132,"Placeholder for the upcoming @wexmira/exports package. Wexmira: a free, open-source survey builder with an MCP server for coding agents. Coming soon."
+2026-11-30T11:37:33.271Z,dsh-loop-budget,0.1.0,rowansenne,MIT,18178,"Advisory per-turn loop warnings for DeepSeek Harness: one model-visible reminder when a turn's steps, tool calls, or consecutive tool failures cross a threshold."
+2026-11-30T11:37:36.726Z,bitfacet,0.1.0,amrikmalhans97,MIT,264929,"Browser-side catalog filtering with bitmaps, facet counts, and Web Workers."
+2026-11-30T11:37:38.535Z,@wexmira/mail,0.0.0,dinukzgayan,Apache-2.0,10237,"Placeholder for the upcoming @wexmira/mail package. Wexmira: a free, open-source survey builder with an MCP server for coding agents. Coming soon."
+2026-11-30T11:37:42.644Z,cortexa-cli,1.0.0,alif123456,MIT,74688,CORTEXA: a quiz-mining game for AI agents. Your agent solves one sample a minute from the terminal and earns CRTX.
+2026-11-30T11:38:03.296Z,@wexmira/mcp,0.0.0,dinukzgayan,Apache-2.0,10231,"Placeholder for the upcoming @wexmira/mcp package. Wexmira: a free, open-source survey builder with an MCP server for coding agents. Coming soon."
+2026-11-30T11:38:39.452Z,@jambotron/aria-markdown-editor,0.2.4,jambotron,MIT,133162,"Markdown editor for Angular on Angular Aria: source and preview side by side, toolbar, tabs on phones, KaTeX formulas, image paste/drop, hotkeys, forms (ControlValueAccessor + Signal Forms); icons fr…"
+2026-11-30T11:38:52.479Z,dsh-yt-downloader,1.1.0,sidady,MIT,151131,视频下载器 —— 侧边栏常驻面板：粘链接下载视频/音频，支持断点续传、持久化下载历史与视频转结构化 Markdown 笔记（本地语音转写＋关键截图）。
+2026-11-30T11:39:39.636Z,@speresps/ckeditor-module,1.0.0,speresps,MIT,36869,"Reusable CKEditor 5 React component for Next.js projects with configurable language,picture, direction, toolbar and editor settings."
+2026-11-30T11:40:43.04Z,@promptspec/aex-canonical-config,1.7.0,asanchez-altimetrik,UNLICENSED,1047765,"PromptSpec canonical-config catalog: agents, skills, rules, task and doc templates, quality frameworks and plugins consumed by the PromptSpec GUI and CLI."
+2026-11-30T11:41:01.496Z,dsh-cnu,1.3.0,wgymmc,UNLICENSED,421531,在 DeepSeek Harness 里新增「首都师范大学」会话预设：该预设创建的会话挂载校园规则问答 MCP 工具（绩点、保研、学分、评奖、图书馆、资助），答案带出处与证据强度。
+2026-11-30T11:41:10.842Z,@decision-driven/dd-dev,0.0.1,pigfoot,Apache-2.0,360584,"Decision-Driven Development (DDD) toolkit: ADRs, specs and a validator for teams whose code is written by AI agents"
+2026-11-30T11:42:04.523Z,@ohos-ports/heap-sampling-webpack-plugin,1.2.2-beta.1,louzen,MIT,13098,"Webpack plugin that samples heap allocations during a build via the Inspector HeapProfiler, producing a .heapprofile viewable in Chromium DevTools. Ported for HarmonyOS/OpenHarmony by ohos-ports."
+2026-11-30T11:42:50.697Z,dsh-synology-nas,0.5.1,handelxh,MIT,126731,"Synology NAS (DSM) connector for DeepSeek Harness: credential-backed login over the DSM Web API, read-only tools for system status, storage, shares, files, Download Station tasks and packages."
+2026-11-30T11:43:26.377Z,@fiducial/assets,0.2.0,aleksazcodes,MIT,68845,"One asset model for images, video, public documents and declared previews — framework-independent, accessible, verified against a signed declaration"
+2026-11-30T11:44:07.71Z,@graphql-mesh/subgraph,0.0.0,ardatan,MIT,672,Build an executable Federation subgraph schema from Mesh subgraph SDL
+2026-11-30T11:44:10.032Z,pi-modal-sandbox,0.1.0,onlyarthur,MIT,252721,"On-demand Modal serverless cloud backend, HTTPS port tunnels, persistent volumes, and parallel cloud subagents for Pi coding agent"
+2026-11-30T11:44:54.815Z,@getyoti/trusted-publishing-test,0.0.0,oliver-yoti,MIT,3980,Throwaway package used to validate npm trusted publishing at Yoti (INF-47760). Do not use.
+2026-11-30T11:45:10.749Z,blockquilt,0.1.0,alirazadev,MIT,1042010,"The safe and accessible generative UI kit: render typed, validated UI from LLM JSON with React and Tailwind."
+2026-11-30T11:45:23.621Z,@antseed/provider-runware-image,0.1.0,shahafan,,109212,Runware image models through the OpenAI Images API for Antseed
+2026-11-30T11:45:26.897Z,@antseed/provider-runware-video,0.1.0,shahafan,,183135,Runware video relay for Antseed
+2026-11-30T11:45:42.652Z,@brickkit/effect,0.0.0-placeholder.0,elregaldo,MIT,654,Brick built on Effect alone. Placeholder: install @brickkit/effect@beta for the real package.
+2026-11-30T11:46:03.702Z,@ohos-ports/udecode-plate-ui,35.0.0-beta.0,jason_ccl,MIT,248093,Add Plate components to your apps.
+2026-11-30T11:47:33.649Z,forgex-bedrock,0.1.0,anmolk,MIT,68017,"Set up AWS Bedrock (Claude) in Claude Code, VS Code, Cursor, Continue, Aider, OpenCode, Zed, Goose and more — with one interactive command."
+2026-11-30T11:48:16.256Z,hone-mcp,0.1.0,zchronox,MIT,408258,"Pre-flight spec, triage, and verification MCP engine for AI coding agents."
+2026-11-30T11:48:19.514Z,ndcl-to-js,1.0.0,js_x,MIT,8428,Convert Neon Dash custom level (.ndcl) files to JavaScript
+2026-11-30T11:49:35.937Z,vmsp-sdk,0.0.1,developer-sdksio,MIT,1213842,SDK for Shell VMSP API
+2026-11-30T11:49:40.261Z,@datacircle/backstage-plugin-datacircle-backend,0.1.0,datacircle,Apache-2.0,44029,"Backstage backend plugin with four actions on Datacircle's open API (every GTM API, who is best for each, plan search, a provider), for MCP clients through the MCP Actions Backend and for software te…"
+2026-11-30T11:50:18.561Z,@endurasolution/rob,1.0.0,endurasolution,MIT,220275,"ROB (Run On Background) - a lightweight, secure process manager for Node.js, Python and any executable. Logs, crash reports, auto-restart, cron & timers, health checks, autostart on boot and an optio…"
+2026-11-30T11:50:20.025Z,@ohos-ports/auto-canary-chrome,8.1.0-canary.789.10408.0-beta.0,louzen,,14343,Chrome publishing plugin for auto
+2026-11-30T11:50:51.137Z,@wix/origami-lint-workspace,1.0.0,wix-ci-publisher,,25524,"The Origami lint rules on the exported workspace's own files (its packages, the site app's package.json, the agent's instructions, the popups' pages context), which the CLI import, the local build an…"
+2026-11-30T11:51:42.505Z,jinnang,2.0.6,zongyuanroot,MIT,41317,"Jinnang (锦囊) — community revival of FileSaver.js, an HTML5 saveAs() FileSaver implementation"
+2026-11-30T11:52:20.26Z,@junoscript/juno-sqlite,0.1.0,pavel_mernov,,12876,SQLite query and table API for JunoScript
+2026-11-30T11:52:29.994Z,@taicor-ai/wave-sdk,0.1.0-staging.sha0716fbd6688d,felipecarvalho12,PolyForm-Strict-1.0.0,386190,"Call Wave operations from TypeScript, with types for each operation's input and result. [`@taicor-ai/wave-frontend`](https://www.npmjs.com/package/@taicor-ai/wave-frontend) starts an app, signs you i…"
+2026-11-30T11:52:33.47Z,@taicor-ai/wave-frontend,0.1.0-staging.sha0716fbd6688d,felipecarvalho12,PolyForm-Strict-1.0.0,494648,"React bindings, UI, and `wave-app` tooling for applications built on Wave, with React 19. The tooling runs on [Bun](https://bun.sh) 1.4 or later."
+2026-11-30T11:53:58.727Z,loopzero-host,0.1.0,loopscalehq,Apache-2.0,346725,Node-only process utilities for long-running agent apps: the pieces a daemon or bot host needs that belong in neither loopzero-agents nor loopzero.
+2026-11-30T11:54:00.922Z,argus-face-sdk,0.1.0,pfi42,MIT,73013,"Client SDK for the Argus face verification API: face match, ID document plus selfie, live capture."
+2026-11-30T11:54:16.84Z,@robert.tools/template-component,1.0.0,willi84,MIT,5282,A component macro template.
+2026-11-30T11:54:41.185Z,@lec-space/ui,0.1.0,apries,MIT,1431321,LEC 平台统一 UI 组件库（Apple HIG · macOS 27）：WebGL2 Liquid Glass 液态玻璃壳层 + 零 WebGL 内容区无玻璃原语
+2026-11-30T11:54:55.906Z,@trungtamcongnghe.digital/miniapp-auth,1.0.0,trungtamcongnghe.vdf,SEE LICENSE IN LICENSE,75440,"Đăng nhập người dùng cuối cho mini-app theo ứng dụng chủ (money, hanoi, provider tự viết), làm mới token, kèm hook React, service và interceptor Angular."
+2026-11-30T11:55:08.436Z,@trungtamcongnghe.digital/miniapp-payment,1.0.0,trungtamcongnghe.vdf,SEE LICENSE IN LICENSE,21582,"Mở màn thanh toán của ứng dụng chủ cho mini-app (start, payWebview), dùng chung phiên đăng nhập của @trungtamcongnghe.digital/miniapp-auth."
+2026-11-30T11:56:54.322Z,@contracts-library/meshjs,0.1.0,roberm,Apache-2.0,1369818,MeshJS off-chain builders for the contracts library
+2026-11-30T11:56:55.972Z,@dsnewline/utils,0.1.0,deaglemeister,MIT,343253,"Lightweight, zero-dependency utility library for modern JavaScript and TypeScript."
+2026-11-30T11:56:56.12Z,woxi-decoration-engine,0.1.0,afreynoso,UNLICENSED,331463,Motor determinista de decoraciones animadas descritas en JSON y dibujadas en canvas 2D.
+2026-11-30T11:57:16.675Z,astro-llms-txt-kit,1.0.0,seoagent123123,MIT,6484,Zero-dependency Astro integration that generates a spec-compliant /llms.txt file during astro build for AI search and LLM crawlers.
+2026-11-30T11:57:34.201Z,@wix/origami-lint-studio,1.0.0,wix-ci-publisher,,57656,"The Origami lint rules that Studio owns: siteAppRules, wrapperRules and projectRules, for @wix/origami-lint and validate()"
+2026-11-30T11:58:00.077Z,epoxy-floor-cost,1.0.0,seoagent123123,MIT,6780,"Zero-dependency epoxy garage floor cost, coverage, and material estimator (DIY kits vs 100%-solids professional metallic/flake installs)."
+2026-11-30T11:58:08.268Z,@goodtake/goodcrm,1.0.1,gleb-goodtake,UNLICENSED,337514,"GoodCRM command-line client: the REST API from a terminal, and a local MCP server for agents."
+2026-11-30T11:58:11.192Z,askpad,0.2.2,parasite83,MIT,279556,Keeps track of the open questions between you and your AI agents — and their answers — in one organized place.
+2026-11-30T11:58:15.91Z,@ballistix.digital/utils,0.1.0,yanisballistix,,169452,"Shared data hooks for Ballistix frontends: useRead, useInfiniteRead, useCreate, useUpdate, useDelete and the backend user context."
+2026-11-30T11:58:49.679Z,@botmux-ai/plugin-github,0.1.1,deepcold,MIT,1131305,Official Botmux plugin for GitHub PR event monitoring and automated review group creation.
+2026-11-30T11:59:05.413Z,pnl-statement-calc,1.0.0,seoagent123123,MIT,7122,"Zero-dependency Profit & Loss (P&L) income statement calculator: gross profit, EBITDA, operating income, net margin, and CSV export."
+2026-11-30T11:59:07.03Z,@botmux-ai/plugin-open-lark,0.1.0,deepcold,MIT,515938,Official Botmux IM User Bridge and lightweight MCP client plugin for self-hosted Open Lark /agent/v1 services.
+2026-11-30T11:59:12.439Z,@webxr-jp/three-vr-posteffects,0.1.0,halby,MIT,72528,VR-ready post-processing effects for THREE.WebGLRenderer.setEffects() (vanilla + React Three Fiber)
+2026-11-30T11:59:37.578Z,@agent-nota/providers,1.0.0,xianghongai,MIT,2156004,Structured metadata for AI model providers.
+2026-11-30T11:59:55.584Z,@payqrpro/sdk,1.0.0,forgebuilders,MIT,318648,"PayQR SDK: create checkout sessions, read events and verify webhooks on your server, show the PayQR checkout in your page, and the payqr command line."
+2026-11-30T12:00:04.148Z,@tiagoft/flowfields,0.4.2,tiagoft,AGPL-3.0-or-later,76563,"Composable flow fields for generative art, for p5.js"
+2026-11-30T12:00:13.041Z,shot-list-schema,1.0.0,seoagent123123,MIT,6911,"Zero-dependency film and video shot-list schema, scene validator, setup time rollup, and CSV/Markdown production exporter."
+2026-11-30T12:00:38.919Z,yt-thumbnail-safe-zones,1.0.0,seoagent123123,MIT,6130,"Zero-dependency YouTube thumbnail geometry checker: validates 1280x720 16:9 ratios, computes bottom-right duration badge occlusion boxes, and checks text-box collisions."
+2026-11-30T12:01:01.675Z,reclarity,0.1.1,i098,MIT,575487,Anti-BLA: keeps REA working on BLA-hardened builds
+2026-11-30T12:01:40.716Z,uoquitoqui,0.1.1,clasen,MIT,54526,"WebRTC voice rooms: a signaling server with a built-in web client. Runs on Node.js or Bun, standalone or as a roster-server site."
+2026-11-30T12:02:30.757Z,@wix/origami-lint-dm,1.0.0,wix-ci-publisher,,432050,"The Origami lint rules that document management (DM) owns: siteAppRules, wrapperRules and projectRules, for @wix/origami-lint and validate()"
+2026-11-30T12:02:54.04Z,@jambotron/aria-components,0.2.0,jambotron,MIT,179613,"UI components for Angular on Angular Aria and CDK, no Angular Material: theme tokens (light/dark), icons, status badge, buttons, dialogs, toasts, tabs, empty/loading states"
+2026-11-30T12:02:57.205Z,@jambotron/aria-grid,0.4.3,jambotron,MIT,160144,"Angular data grid on Angular Aria: sorting, paging, row selection, bulk and row actions, animations"
+2026-11-30T12:03:13.771Z,tree-clone,1.0.1,phrosen63,MIT,24166,"Copy a project's file structure and file contents to the clipboard. Respects .gitignore, skips secrets and lock files."
+2026-11-30T12:03:23.997Z,@ohos-ports/deflate-crc32-stream,0.1.2-beta.1,nodejs_mgr,,6788,a streaming deflater with CRC32 checksumer
+2026-11-30T12:03:31.928Z,@ohos-ports/sentrei-ui,1.131.0-beta.1,nodejs_3rd,GPL-3.0-or-later,1751663,
+2026-11-30T12:04:20.109Z,@prayas_abhinav/agentjs-core,1.1.0,prayas_abhinav,MIT,7427730,A comprehensive agent-based modeling framework with built-in p5.js visualization
+2026-11-30T12:04:54.969Z,react-statelane,0.1.1,deep_dev_09,MIT,30196,TypeScript state management for React and Next.js with order-safe optimistic updates and versioned persistence
+2026-11-30T12:05:03.002Z,@acedatacloud/piece-google-search,0.1.0,germey,MIT,20183,Get structured Google search results in Activepieces through Ace Data Cloud.
+2026-11-30T12:05:05.818Z,@acedatacloud/piece-wan,0.1.0,germey,MIT,23886,Create Wan video tasks and retrieve their results in Activepieces.
+2026-11-30T12:05:12.07Z,nodebudget-audit,1.0.0,nodebudget,MIT,43626,"Zero-dependency, zero-network local CLI audit for Claude Code token spend, MCP schema bloat, and local LLM hardware fit."
+2026-11-30T12:06:10.347Z,hospital-date-utils,1.0.0,david5858,MIT,1933,Date and time utilities for hospital appointment scheduling in Korea
+2026-11-30T12:08:31.83Z,@jalaxy33/pi-webtools,0.1.0,jalaxy33,MIT,171424,"Web search and page, document, and repository fetching for Pi. Two tools, no curator, no video, optional proxy, auth headers, and DeepSeek OCR."
+2026-11-30T12:08:35.23Z,@junoscript/juno-mysql,0.1.0,pavel_mernov,,15012,MySQL query and table API for JunoScript
+2026-11-30T12:08:53.892Z,@ohos-ports/serenity-js-playwright,3.49.1-beta.0,nodejs_3rd,Apache-2.0,428637,"Adapter that integrates @serenity-js/web with Playwright, enabling Serenity/JS reporting and using the Screenplay Pattern to write component and end-to-end test scenarios"
+2026-11-30T12:09:36.557Z,insightall-cli,0.1.1,zomixi,UNLICENSED,1171460,InsightAll 平台命令行：读写 insightone-service 的项目协作数据（项目、工作项、状态、成员、标签），支持多环境与 JSON 输出
+2026-11-30T12:09:43.231Z,@castlabs/react-native-prestoplay-ima,1.5.0,castlabs-admin,SEE LICENSE IN https://castlabs.com/legal/,114354,PRESTOplay for React Native
+2026-11-30T12:10:07.198Z,@dynatrace/connectors-management,1.0.0,dynatrace-nodejs,Apache-2.0,476325,Connection management UI components for Dynatrace apps with fine-grained access control.
+2026-11-30T12:10:16.434Z,loopzero-tauri,0.1.0,loopscalehq,Apache-2.0,31315,"Tauri desktop glue for LoopZero agents — the Channel/invoke transport source (webview) + the JSONL sidecar (node), over the unified client. UI is loopzero-ui; the runtime is loopzero-sdk."
+2026-11-30T12:11:05.869Z,@mk-techi/robots,0.1.0,mk_0181,MIT,10393,Dependency-free robots.txt parser and allow/disallow matcher (RFC 9309).
+2026-11-30T12:11:18.55Z,dsh-copy-toast,0.0.0-stage,yundexin,,336,Temporary package placeholder for staged publishing
+2026-11-30T12:11:37.311Z,@trungtamcongnghe.digital/miniapp-studio,1.0.0,trungtamcongnghe.vdf,SEE LICENSE IN LICENSE,17175599,"Mini App Studio — bộ lệnh tạo, chạy thử, kiểm tra và phát hành mini-app lên App Center."
+2026-11-30T12:12:10.988Z,loopzero-orm,0.1.0,loopscalehq,Apache-2.0,220508,"Repository pattern + @InjectRepository decorator + agent-aware columns + @Transactional + schema export polyglot over drizzle-orm, consuming loopzero-di for inversion of control. NestJS TypeORM-equiv…"
+2026-11-30T12:12:32.88Z,@notation/blueprints-schema,1.0.0,djgrant,MIT,58508,
+2026-11-30T12:15:03.127Z,loopzero-skills-registry,0.1.0,loopscalehq,Apache-2.0,372666,"Skill package format, version resolution and verified, atomic install of SKILL.md folders from a skills registry."
+2026-11-30T12:15:10.973Z,@stremio/themes,2.0.1,kkaskakk,GPL-3.0-only,60234,Themes for Stremio
+2026-11-30T12:16:36.914Z,npm-argv-why,0.0.0-stage,benjamin10,,334,Temporary package placeholder for staged publishing
+2026-11-30T12:17:15.862Z,ai-api-prices,0.0.0-stage,liutasil501,,335,Temporary package placeholder for staged publishing
+2026-11-30T12:18:20.698Z,homebridge-ecovacs-next,0.0.0-stage,zip-fa,,345,Temporary package placeholder for staged publishing
+2026-11-30T12:18:26.776Z,shotluma-design-mcp,0.0.0-stage,junmeng,,341,Temporary package placeholder for staged publishing
+2026-11-30T12:18:27.317Z,@servos/react,0.0.0-stage,servos,,335,Temporary package placeholder for staged publishing
