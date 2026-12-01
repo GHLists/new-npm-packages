@@ -1,0 +1,166 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-01T20:15:12.922Z,@trustbot/ishuman,1.0.0,ckgiri,MIT,54251,"Is that visitor human? A likely-human score (0–100) with reasons, from bot verification (trustbot), automation tell-tales in request headers, optional browser signals and a proof-of-work challenge. N…"
+2026-12-01T20:17:22.882Z,@trustbot/sign,1.0.0,ckgiri,MIT,45499,"Prove your bot or AI agent is really yours: sign its HTTP requests with Web Bot Auth (HTTP Message Signatures, RFC 9421, Ed25519) and serve its key directory. Signed fetch in one line. Zero dependenc…"
+2026-12-01T20:17:30.757Z,@trustbot/lists,1.0.0,ckgiri,MIT,504270,"The data behind trustbot: 41 known bots (GPTBot, ClaudeBot, Googlebot, bingbot…) with their operators and how to verify them, plus every operator's official IP ranges, refreshed weekly. JSON, plain-t…"
+2026-12-01T20:20:15.8Z,@acedatacloud/koishi-plugin-kling,0.1.0,germey,MIT,12961,Generate a five-second Kling V3 Turbo video and retrieve the original task in a private Koishi chat.
+2026-12-01T20:20:21.323Z,@acedatacloud/koishi-plugin-flux,0.1.0,germey,MIT,12978,Generate a FLUX image at 1024×1024 with flux-dev and retrieve the original result in a private Koishi chat.
+2026-12-01T20:20:40.513Z,orrery-app-kit,1.0.0,pathakvikash,MIT,37155,"Starter kit for apps that plug into Orrery: manifest, token and SSO verification, result builders, MCP handler."
+2026-12-01T20:21:00.117Z,@ohos-ports/ndb,1.1.5-beta.0,nodejs_mgr,Apache-2.0,4308992,Chrome DevTools for Node.js
+2026-12-01T20:21:38.795Z,@zoobzio/utils,0.1.14,zoobzio,MIT,11780,"The transforms between the shapes of @zoobzio/schema: a row of the database into what the API answers with, what a request carries into the arguments of a query, and a record into what a form holds a…"
+2026-12-01T20:21:54.892Z,@zoobzio/schema,0.1.14,zoobzio,MIT,277068,"The validators the foundation's apps share, as zod schemas: the wire shapes the API presets accept and produce, the rows and arguments of the database presets as their contracts say them, and what a…"
+2026-12-01T20:22:02.652Z,@zoobzio/database,0.1.14,zoobzio,MIT,83183,"The database preset the foundation's apps share: the users of a site with their identities, roles and scopes, and the saved views of its lists, authored as SQL and built by @bezoar/kit into a build a…"
+2026-12-01T20:22:16.3Z,@zoobzio/operations,0.1.14,zoobzio,MIT,209720,"The API preset the foundation's apps share: the endpoints over the users of a site, their roles and scopes, and over the saved views of its lists, built by @open-apiary/kit into a build an app's own…"
+2026-12-01T20:22:31.946Z,@zoobzio/blocks,0.1.14,zoobzio,MIT,34107,"Headless blocks service: a list of block configs, each a query its adapter answers with what a renderer draws, with the fetch of them all, per-block status, draw overrides, and the edits a builder ma…"
+2026-12-01T20:22:51.431Z,@zoobzio/explorer,0.1.14,zoobzio,MIT,51913,"Headless explorer service: a folder tree a branch at a time, expand and collapse, file sort, selection, action joins, and a query over the columns. No framework dependency."
+2026-12-01T20:23:59.398Z,glass-everywhere,0.1.0,aryanpatil5,MIT,132217,"Apple-style liquid glass for every browser and every stack, plus an audit that checks people can still read it."
+2026-12-01T20:24:01.007Z,loop-ai-data,2026.12.1,crislynn063,(MIT AND CC-BY-4.0),873092,"Official LLM API prices and AI subscription plans as data, with a few lookup and cost helpers."
+2026-12-01T20:24:02.793Z,fmf-x402,0.1.0,fmf-tools,Apache-2.0,24045,Official FMF Tools client and MCP server for x402-paid routes that have outside paid calls and meet the CLIENT-1 speed floor (410.6 ms). Sends ref=client. Uses the caller's own key from env; the pack…
+2026-12-01T20:24:03.154Z,@softtor/bunnest-graphql,1.0.0-rc.1,joao-oliveira-softtor,MIT,21192,GraphQL drivers (Apollo Server and GraphQL Yoga) for @nestjs/graphql on @softtor/bunnest-platform
+2026-12-01T20:24:04.111Z,@ramstack/sass-utility-generator,1.0.0,rameel,MIT,24618,A Sass utility class generator with support for options and variants.
+2026-12-01T20:24:43.185Z,dsh-mindwrite,0.8.14,haoloom,MIT,5315891,导图写作是 DSH 的长文本写作插件，适合论文、研究报告、方案等结构化长文，支持在全文里审阅 AI 改写并导出 Word。
+2026-12-01T20:26:57.572Z,@bella-observability/protocol,0.1.0,zer0rx,MIT,102464,Contrato de dados (payload de ingestão) compartilhado entre a Bella-Observability e o Bella Viewer
+2026-12-01T20:27:00.495Z,@bella-observability/core,0.1.0,zer0rx,MIT,462010,"Núcleo da Bella-Observability, biblioteca de observabilidade para TypeScript"
+2026-12-01T20:27:02.804Z,@leve-ui/listbox,0.0.0,i-tkyk,MIT,50107,"Headless, WAI-ARIA compliant Listbox component for Qwik. Bring your own styles."
+2026-12-01T20:27:27.974Z,@leve-ui/select,0.0.0,i-tkyk,MIT,63884,"Headless, WAI-ARIA compliant Select component for Qwik. Bring your own styles."
+2026-12-01T20:27:52.515Z,@leve-ui/steps,0.0.0,i-tkyk,MIT,33100,"Headless, WAI-ARIA compliant Steps component for Qwik. Bring your own styles."
+2026-12-01T20:28:01.986Z,@elephant-wiki/cli,0.1.1,paalaleks,,232005,Local Folder Sync for Elephant Wiki
+2026-12-01T20:28:13.534Z,@leve-ui/tree-view,0.0.0,i-tkyk,MIT,61258,"Headless, WAI-ARIA compliant TreeView component for Qwik. Bring your own styles."
+2026-12-01T20:29:04.885Z,@thinkless/argo,0.42.1-fork.1,lordrip,MIT,1588535,Turn Playwright demo scripts into polished product demo videos with AI voiceover
+2026-12-01T20:30:41.465Z,datapad,0.0.0,matteo_gabriele,MIT,1257,Privacy-friendly analytics for the web
+2026-12-01T20:31:11.019Z,@fossil-octane/nexus-ia-widget,0.1.0,iquiroz,,7609619,
+2026-12-01T20:32:52.414Z,@wthek/next-error-handler,1.0.0,skillnter,MIT,33049,Production-safe Next.js App Router & Server Actions error handler for http-error-kit. Maps KitHttpError and KitGeneralError instances to Web Standard JSON/Problem Details Responses and structured Ser…
+2026-12-01T20:33:24.911Z,@arvyx/mcp,0.4.1,alexanderarvyx,UNLICENSED,77732,"Arvyx — security scanning for the apps you build with AI, inside Claude Code / Codex and CI."
+2026-12-01T20:33:35.415Z,basalt-config,1.0.0,jkrumm,Apache-2.0,20962,"Oxlint base, format keys, tsconfig base and the tool versions they were tested with."
+2026-12-01T20:34:18.867Z,dsh-bazi-report,0.1.0,jingluo617,MIT,2483506,八字命盘报告：排盘、白话报告、PDF 导出、逐年追问（DeepSeek Harness 插件）
+2026-12-01T20:34:50.692Z,pinokionet,0.1.0,cocktailpeanut,,374,
+2026-12-01T20:36:13.884Z,@ohos-ports/node-etcd,7.0.0-beta.0,nodejs_mgr,,72513,etcd library for node.js (etcd v2 api)
+2026-12-01T20:36:22.318Z,@remcp/dsh-plugin,0.1.3,antonbaider,MIT,25183,Connect ReMCP to DeepSeek Harness and operate the computers you explicitly pair.
+2026-12-01T20:36:28.199Z,@remcp/dsh-docsy,0.1.4,antonbaider,MIT,12719,"Version-aware developer documentation with source links, straight from Docsy in DeepSeek Harness."
+2026-12-01T20:36:40.285Z,iobroker.refcheck,0.0.1,voodoo2man,MIT,5707673,Find missing ioBroker references in stored configurations
+2026-12-01T20:37:56.384Z,spyglass-mc,0.2.0,qclid,MIT,237839,"Local visual verification and automated showcase studio for AI agents building Minecraft Paper plugins, Fabric mods, and NeoForge mods."
+2026-12-01T20:38:35.113Z,passports-cards,0.1.0,teonbrooks,MIT,722403,Passport card components for passports.social and a data-driven card fan
+2026-12-01T20:39:17.322Z,@kruschdev/pascal-plugin-catalog,0.2.0,kruschdev,MIT,1763515,"Real-World Manufacturer & Parametric 3D B-Rep CAD Ingester + SKU Catalog plugin for Pascal Editor: 733+ verified GLB building products across 9 trades, 118 parametric B-rep recipes (102 manufactured…"
+2026-12-01T20:40:21.512Z,@gamingprofi5000/configs,1.0.0,gamingprofi5000,UNLICENSED,10326,Centralized development configurations for consistent formatting and repository management across projects.
+2026-12-01T20:40:36.738Z,@acedatacloud/koishi-plugin-qwen-image,0.1.0,germey,MIT,13120,Generate one Qwen Image illustration and retrieve the original task in a private Koishi chat.
+2026-12-01T20:40:39.42Z,@openrobops/iso21423,0.1.1,herchu,Apache-2.0,2000127,TypeScript SDK implementing ISO 21423 — Industrial mobile robots: communications and interoperability (MQTT + JSON)
+2026-12-01T20:40:39.469Z,@acedatacloud/koishi-plugin-fish-audio,0.1.0,germey,MIT,12197,Synthesize speech with Fish Audio and play it from the original task in a private Koishi chat.
+2026-12-01T20:40:40.875Z,@acedatacloud/koishi-plugin-shorturl,0.1.0,germey,MIT,6000,Create a confirmed Ace Data Cloud short link in a private Koishi chat.
+2026-12-01T20:41:03.874Z,@eukapay/node-sdk,1.0.0-beta.0,tomo_eukapay,MIT,142312,Official Node.js SDK for the EukaPay API
+2026-12-01T20:41:53.659Z,@ln80/crypto-convoy,1.0.0,redalaanait,AGPL-3.0-or-later,1341477,"End-to-end encrypted team storage: account keys, team keys shared through an untrusted server, encrypted items, link shares and inboxes."
+2026-12-01T20:43:57.462Z,pullubdt101,1.0.1,davvid,ISC,850,projekt testowy Politechnika Lubelska
+2026-12-01T20:44:08.781Z,@datacircle/vue,0.1.0,datacircle,MIT,98552,"A Vue 3 plugin, composables and components for Datacircle's open API. Find the best GTM APIs. List every API and see which provider ranks first on each one. Search every provider's pricing plans. See…"
+2026-12-01T20:44:10.719Z,ammo-ts,1.4.0,benoit-hirbec,MIT,1386427,"TypeScript bindings for Ammo.js, the WASM build of Bullet Physics, with a ready-to-use single-namespace ESM entry"
+2026-12-01T20:44:51.798Z,bambu-studio-mcp,0.1.0,alexnodeland,MIT,127890,"Drive Bambu Studio on macOS from a CLI or an MCP client: open, slice, preview and send a plate, and read the printer's status. Unofficial."
+2026-12-01T20:46:18.228Z,@ssandir/trypatch,0.6.1,ssandir,Apache-2.0,575001,Production error investigation and automatic resolution with AI-powered diagnostics
+2026-12-01T20:46:40.214Z,@zsherman/pdf,0.4.0,zsherman,MPL-2.0,149133,"PDFs for @zsherman/kit: a renderer that shows PDFs in the kit's FileViewer (pages, zoom, search, thumbnails, print) and a Solid binding for EmbedPDF's headless viewer (PDFium in a worker), themed wit…"
+2026-12-01T20:46:49.008Z,@clearlookhq/react-native,0.0.1,clearlook,MIT,222558,"Privacy-first app analytics, crashes and contact taps for React Native and Expo. No advertising IDs, no device IDs."
+2026-12-01T20:46:59.398Z,@marclefrancois/pi-jev-guard,0.1.0,marclefrancois,MIT,46098,Fail-closed Jev danger confirmation guard for Pi tool calls
+2026-12-01T20:47:10.63Z,the-av,0.1.0,ivanoff,MIT,6063,A simple token-based antivirus API client
+2026-12-01T20:47:36.472Z,@kometolabs/mcp-analytics,0.1.0,kkomelin,Apache-2.0,231606,"Metadata-only usage analytics for MCP servers, stored in your PostgreSQL and shown in your Grafana: one observe() call, no content collected"
+2026-12-01T20:47:40.363Z,@kometolabs/mcp-analytics-receiver,0.1.0,kkomelin,Apache-2.0,234746,"Self-hosted MCP analytics backend: OTLP HTTP receiver, PostgreSQL storage and schema, admin CLI, and deployment setup"
+2026-12-01T20:48:57.728Z,@boldare/askdare-s3,0.0.0-placeholder,sebastian.musial,MIT,34361,"A file store for @boldare/askdare: visitors' attachments in your own bucket on AWS S3, Cloudflare R2 or MinIO."
+2026-12-01T20:49:13.285Z,@boldare/askdare-mcp,0.0.0-placeholder,sebastian.musial,MIT,37329,"Tools from a remote MCP server for @boldare/askdare bots, with askdare as the MCP client: an allowlist, timeouts, an output cap and the visitor's approval."
+2026-12-01T20:49:51.24Z,ahadi-ai,0.9.0,ahadimentalhealthltd,BSD-3-Clause,199376,"Put your AHADI AI mental health helpline inside your app: AI chat, live voice calls, voice notes, check-ins and crisis support."
+2026-12-01T20:51:25.367Z,@themazex/gemma-3-27b-it-ud-q4-k-xl-part-0025,1.0.0,themazex,SEE LICENSE IN GEMMA-TERMS-OF-USE.md,134232502,"Part 0025/126 of gemma-3-27b-it-UD-Q4_K_XL.gguf (gemma-3-27b-it-ud-q4-k-xl) - Gemma weights, see the assembler package"
+2026-12-01T20:51:49.593Z,homebridge-tuya-easy,0.1.0-beta.1,abdulaziz_n,MIT,158763,"No Tuya developer account, no keys typed by hand. Tuya and Smart Life plugs, switches and dimmers in Apple Home, controlled locally over your home network. Link your account once by scanning a code i…"
+2026-12-01T20:52:00.326Z,n8n-nodes-dropspace,0.1.1,joshchoi4881,MIT,143461,"n8n community node for dropspace: create, publish, and track social media launches across platforms"
+2026-12-01T20:52:00.867Z,stellar-specguard,1.0.0,devgoestobar,MIT,54546,Interface compatibility checker for Soroban contracts. Runs as `specguard` or `stellar specguard`.
+2026-12-01T20:52:16.55Z,json-ai-stage-blocking,1.0.0,voxsystems003,MIT,8709,A JSON schema for AI stage blocking (who/whom/how).
+2026-12-01T20:52:22.182Z,@themazex/gemma-3-27b-it-ud-q4-k-xl-part-0026,1.0.0,themazex,SEE LICENSE IN GEMMA-TERMS-OF-USE.md,134232502,"Part 0026/126 of gemma-3-27b-it-UD-Q4_K_XL.gguf (gemma-3-27b-it-ud-q4-k-xl) - Gemma weights, see the assembler package"
+2026-12-01T20:52:47.484Z,@rive-app/webgpu,0.0.1,rive-engineering,MIT,517,Rive web runtime with the WebGPU renderer. Placeholder until the first release.
+2026-12-01T20:53:08.795Z,afield,0.1.0,elidickinson,ISC,349283,Access full TUI apps like Pi from your phone or browser
+2026-12-01T20:53:17.428Z,calorie-api,0.1.0,busybody1,MIT,31041,"Calorie API client for Node.js. Nutrition API for food search, barcode lookup, nutrient data, macro targets, portions and recipe nutrition across 6.8M+ foods."
+2026-12-01T20:53:17.92Z,@themazex/gemma-3-27b-it-ud-q4-k-xl-part-0027,1.0.0,themazex,SEE LICENSE IN GEMMA-TERMS-OF-USE.md,134232502,"Part 0027/126 of gemma-3-27b-it-UD-Q4_K_XL.gguf (gemma-3-27b-it-ud-q4-k-xl) - Gemma weights, see the assembler package"
+2026-12-01T20:53:39.496Z,findort,1.0.1,ukramer,MIT,25680,Geocoding and address autocomplete on OpenStreetMap. Tiny client plus <findort-search> Web Component.
+2026-12-01T20:54:11.786Z,@ttpt-ai/ttpt,0.1.0,indigofenix,MIT,72941,"Store, fetch and cite text documents by the SHA-256 of their content."
+2026-12-01T20:54:12.412Z,@themazex/gemma-3-27b-it-ud-q4-k-xl-part-0028,1.0.0,themazex,SEE LICENSE IN GEMMA-TERMS-OF-USE.md,134232502,"Part 0028/126 of gemma-3-27b-it-UD-Q4_K_XL.gguf (gemma-3-27b-it-ud-q4-k-xl) - Gemma weights, see the assembler package"
+2026-12-01T20:54:34.189Z,@jahed/sparqljs,4.1.0,jahed,MIT,198404,A parser for the SPARQL query language
+2026-12-01T20:55:08.322Z,@themazex/gemma-3-27b-it-ud-q4-k-xl-part-0029,1.0.0,themazex,SEE LICENSE IN GEMMA-TERMS-OF-USE.md,134232502,"Part 0029/126 of gemma-3-27b-it-UD-Q4_K_XL.gguf (gemma-3-27b-it-ud-q4-k-xl) - Gemma weights, see the assembler package"
+2026-12-01T20:56:02.572Z,@themazex/gemma-3-27b-it-ud-q4-k-xl-part-0030,1.0.0,themazex,SEE LICENSE IN GEMMA-TERMS-OF-USE.md,134232502,"Part 0030/126 of gemma-3-27b-it-UD-Q4_K_XL.gguf (gemma-3-27b-it-ud-q4-k-xl) - Gemma weights, see the assembler package"
+2026-12-01T20:56:47.701Z,@ksojecki/purpose-ui-docs,0.4.0-next.20261201205624,ksojecki,MIT,6335212,"Pre-rendered documentation site for @ksojecki/purpose-ui, built for one base path (see version.json)."
+2026-12-01T20:57:11.727Z,@enclavid/cli-darwin-arm64,0.1.0,ashitikov,Apache-2.0,14745111,The enclavid CLI built for macOS on Apple silicon; @enclavid/cli runs it.
+2026-12-01T20:57:17.511Z,@enclavid/cli-darwin-x64,0.1.0,ashitikov,Apache-2.0,16205003,The enclavid CLI built for macOS on Intel; @enclavid/cli runs it.
+2026-12-01T20:57:24.097Z,@enclavid/cli-linux-arm64,0.1.0,ashitikov,Apache-2.0,16307312,"The enclavid CLI built for Linux on arm64, linked statically; @enclavid/cli runs it."
+2026-12-01T20:57:30.561Z,@enclavid/cli-linux-x64,0.1.0,ashitikov,Apache-2.0,18000266,"The enclavid CLI built for Linux on x64, linked statically; @enclavid/cli runs it."
+2026-12-01T20:57:34.663Z,@enclavid/cli,0.1.0,ashitikov,Apache-2.0,10346,"The enclavid CLI: embed, validate and push policies and plugins, and run them as sessions."
+2026-12-01T20:57:45.093Z,@enclavid/policy,0.1.0,ashitikov,Apache-2.0,7975,Write an enclavid policy in TypeScript with a state of the policy's own type.
+2026-12-01T20:57:51.492Z,@enclavid/policy-quickjs,0.1.0,ashitikov,Apache-2.0,4753,"What an enclavid policy built on QuickJS needs of the runtime and QuickJS lacks: TextEncoder and TextDecoder, crypto.getRandomValues, and a Math.random drawn afresh every round."
+2026-12-01T20:57:54.982Z,@wthek/trpc-transformer,1.0.0,skillnter,MIT,32251,Bidirectional tRPC & http-error-kit transformer. Maps between tRPC error codes and KitHttpError instances with structured JSON / RFC 9457 Problem Details support.
+2026-12-01T20:58:26.648Z,oiko-scheduler,0.2.0,oikonomia,MIT,541343,"Componente de agenda (scheduler) para React: mês, semana, quinzena e lista. Responsivo, com i18n e independente de backend."
+2026-12-01T20:58:31.536Z,imzokit,0.2.1,ulugbek-erkinov,ISC,29051,"ImzoKit CLI: check E-IMZO on this computer (doctor), snapshot its apidoc, check e-imzo-server health, migrate from imzo-agnost."
+2026-12-01T20:58:34.705Z,@imzokit/angular,0.2.1,ulugbek-erkinov,ISC,17256,Angular providers and signals for E-IMZO: provideImzo() and injectImzo() with no decorators or zone.js required.
+2026-12-01T20:58:37.539Z,@imzokit/compat,0.2.1,ulugbek-erkinov,ISC,24101,"Drop-in replacement for the imzo-agnost 1.x API (CAPIWS, EIMZOClient, plugin objects) running on the ImzoKit engine."
+2026-12-01T20:58:40.575Z,@imzokit/core,0.2.1,ulugbek-erkinov,ISC,40152,"ImzoKit core: one createImzo() store that picks desktop E-IMZO or the mobile ID-card flow and exposes keys, signing and state to any UI framework."
+2026-12-01T20:58:43.71Z,@imzokit/desktop,0.2.1,ulugbek-erkinov,ISC,53466,"E-IMZO desktop client for the browser and Electron: typed calls generated from apidoc, one key list for PFX, YTKS, ID card, BAIK, UZGUARD and CKC, signing with in-memory key handles."
+2026-12-01T20:58:46.991Z,@imzokit/elements,0.2.1,ulugbek-erkinov,ISC,244277,"Framework-free Web Components for E-IMZO: <imzo-status>, <imzo-key-picker>, <imzo-sign-button>, <imzo-mobile-qr>. Works with plain HTML, PHP, Laravel and Django pages."
+2026-12-01T20:58:50.778Z,@imzokit/gost,0.2.1,ulugbek-erkinov,ISC,54706,"OzDSt 1106:2009 (GOST R 34.11-94) hash, CRC32, hex and Base64 helpers for E-IMZO mobile ID-card signing. Zero dependencies."
+2026-12-01T20:58:54Z,@imzokit/mobile,0.2.1,ulugbek-erkinov,ISC,60286,"E-IMZO ID-CARD mobile signing for web and React Native: QR code on desktop, eimzo:// deeplink on phones, status polling, OzDSt 1106 hashing. Zero dependencies."
+2026-12-01T20:58:57.244Z,@imzokit/protocol,0.2.1,ulugbek-erkinov,ISC,80438,"Types, generated E-IMZO plugin manifest (v6.3.7), e-imzo-server status codes and errors for ImzoKit. Zero dependencies."
+2026-12-01T20:59:00.268Z,@imzokit/react,0.2.1,ulugbek-erkinov,ISC,18151,"React 19 hooks for E-IMZO: ImzoProvider, useImzo, useKeys, useSign, useMobileSign. Desktop E-IMZO and mobile ID-card signing for React and Next.js."
+2026-12-01T20:59:03.771Z,@imzokit/react-native,0.2.1,ulugbek-erkinov,ISC,13883,"React Native and Expo hook for E-IMZO ID-CARD signing: opens the eimzo:// deeplink, falls back to the Play Store, polls for the result."
+2026-12-01T20:59:06.772Z,@imzokit/server,0.2.1,ulugbek-erkinov,ISC,73695,"Typed e-imzo-server client for Node, Bun and Deno: challenge, auth, timestamp, PKCS#7 verify, multi-signature join, mobile ID-card endpoints, health checks, plus a proxy for /frontend routes. Zero de…"
+2026-12-01T20:59:09.968Z,@imzokit/svelte,0.2.1,ulugbek-erkinov,ISC,15763,"Svelte store for E-IMZO (works with Svelte 5 and SvelteKit): reactive state, keys, signing and mobile ID-card flow."
+2026-12-01T20:59:13.276Z,@imzokit/testing,0.2.1,ulugbek-erkinov,ISC,35804,"Test doubles for ImzoKit: an in-memory E-IMZO (all 11 plugins of v6.3.7) and a fake e-imzo-server fetch. Use in Vitest, Jest or Playwright."
+2026-12-01T20:59:19.44Z,@imzokit/transport,0.2.1,ulugbek-erkinov,ISC,26078,"WebSocket transport for the local E-IMZO app (CAPIWS replacement): promises, timeouts, AbortSignal, Chrome Local Network Access handling. Zero dependencies."
+2026-12-01T20:59:22.891Z,@imzokit/vue,0.2.1,ulugbek-erkinov,ISC,18057,"Vue 3 plugin and composables for E-IMZO: useImzo with reactive state, keys, signing and mobile ID-card flow. Works with Nuxt."
+2026-12-01T20:59:41.644Z,@open-metric-fonts/aerie-black,1.2.0-rc.0,janderson12345,OFL-1.1,291081,"Open-source (OFL) font Aerie: metric-compatible with Arial Black. Same character widths, line breaks and page breaks."
+2026-12-01T21:00:44.735Z,@d3synthesis/core,0.1.1,d3synthesis,(PolyForm-Noncommercial-1.0.0 AND MIT),58446,"Renderer-agnostic TypeScript contracts, interaction, formatting and CSV/JSON export for custom visualizations."
+2026-12-01T21:01:16.228Z,@bbtest-bleucpu-one/pkg-one,0.0.0-stage,cookiipupdragon,,349,Temporary package placeholder for staged publishing
+2026-12-01T21:01:18.055Z,@bbtest-bleucpu-two/pkg-two,0.0.0-stage,cookiipupdragon,,349,Temporary package placeholder for staged publishing
+2026-12-01T21:01:29.92Z,pulpweaver4-epub,0.0.7,cco3,CC0-1.0,73356,"pulpweaver4's EPUB 3 output: the package document, navigation with a page list from a print edition, and accessibility metadata."
+2026-12-01T21:01:34.303Z,pulpweaver4-rst,0.0.5,cco3,CC0-1.0,144289,pulpweaver4's reStructuredText output: a book as a Sphinx-ready project.
+2026-12-01T21:01:38.668Z,pulpweaver4-scripture,0.0.2,cco3,CC0-1.0,107346,"pulpweaver4's scripture references: parsing, linking, the scripture index, and hyphenation exceptions for biblical names."
+2026-12-01T21:03:36.014Z,@wavestead/scoring,0.1.0,jessica-mulein,MIT,22257,Configurable TypeScript scoring and quality-decision utilities for multi-axis reviews.
+2026-12-01T21:03:38.801Z,@duopag/node,0.1.0,guipamplona,MIT,496783,Biblioteca oficial da API DuoPag para Node.js e runtimes com fetch.
+2026-12-01T21:03:43.115Z,@puls3_org/cli,0.1.0,puls3_ai,Apache-2.0,200065,"The puls3 command line: the catalog, your hires, local agent runs and the Agent Studio. It signs only `studio deploy`, with PULS3_SECRET_KEY."
+2026-12-01T21:03:43.249Z,@bbtest-bleucpu-two/pkg-by-a,0.0.0-stage,superstrongfish,,350,Temporary package placeholder for staged publishing
+2026-12-01T21:04:19.479Z,bui-theme,0.1.0,brucexu.eth,UNLICENSED,106339,"Mantine 9 theme, design tokens, UI components, charts and deterministic marks."
+2026-12-01T21:04:38.201Z,@turf/orthogonalize,7.5.1,mdfedderly,MIT,106712,Squares up building footprints so their corners meet at right angles.
+2026-12-01T21:04:45.303Z,asondy,0.0.1,jagmarques,,62,asondy CLI
+2026-12-01T21:06:07.6Z,iobroker.evcc-battery-control,0.1.0,schimi,MIT,558116,"Zero feed-in for home batteries at the grid meter, controlled by evcc's battery modes and optimizer (also works without evcc)"
+2026-12-01T21:06:35.778Z,@yaakaito/agflo-ship,0.0.0-init,yaakaito,,64,
+2026-12-01T21:07:34.971Z,syne-cli,0.1.0,wyme212,MIT,926536,"Fast, local-first CLI for extracting codebase architecture, detecting drift, and building token-efficient AI snapshots."
+2026-12-01T21:08:37.778Z,@el4cteo/greenci-win32-x64,0.0.0-stage,el4cteo,,348,Temporary package placeholder for staged publishing
+2026-12-01T21:08:41.687Z,@el4cteo/greenci-linux-x64,0.0.0-stage,el4cteo,,348,Temporary package placeholder for staged publishing
+2026-12-01T21:08:46.461Z,@el4cteo/greenci-linux-arm64,0.0.0-stage,el4cteo,,350,Temporary package placeholder for staged publishing
+2026-12-01T21:08:49.828Z,@streamline-pulse/viewkrafter-react,0.2.0,datagnikan,MIT,10749,React bindings for ViewKrafter web components
+2026-12-01T21:08:49.895Z,@streamline-pulse/viewkrafter-vue,0.2.0,datagnikan,MIT,7456,Vue bindings for ViewKrafter web components
+2026-12-01T21:08:49.97Z,@streamline-pulse/viewkrafter-core,0.2.0,datagnikan,MIT,100068,"Framework-agnostic core for ViewKrafter: view specs, their validation, data queries, form composition with FormKrafter, RFC 6902 ops with undo/redo"
+2026-12-01T21:08:50.306Z,@el4cteo/greenci-darwin-arm64,0.0.0-stage,el4cteo,,351,Temporary package placeholder for staged publishing
+2026-12-01T21:08:51.767Z,@streamline-pulse/viewkrafter-wc,0.2.0,datagnikan,MIT,246915,"ViewKrafter web components (Stencil): lists, kanbans, dashboards, forms and portal pages from JSON view specs"
+2026-12-01T21:08:54.352Z,@el4cteo/greenci-darwin-x64,0.0.0-stage,el4cteo,,349,Temporary package placeholder for staged publishing
+2026-12-01T21:08:57.658Z,@el4cteo/greenci,0.0.0-stage,el4cteo,,338,Temporary package placeholder for staged publishing
+2026-12-01T21:08:59.372Z,@open-metric-fonts/balm-mono,1.2.0-rc.0,janderson12345,OFL-1.1,1997084,"Open-source (OFL) font Balm Mono: metric-compatible with Consolas. Same character widths, line breaks and page breaks."
+2026-12-01T21:09:53.713Z,@open-metric-fonts/casement,1.2.0-rc.0,janderson12345,OFL-1.1,11088515,"Open-source (OFL) fonts Casement, Casement Semilight: metric-compatible with Segoe UI, Segoe UI Black, Segoe UI Light, Segoe UI Semibold, Segoe UI Semilight. Same character widths, line breaks and pa…"
+2026-12-01T21:10:29.396Z,@open-metric-fonts/casement-signs,1.2.0-rc.0,janderson12345,OFL-1.1,2425577,"Open-source (OFL) font Casement Signs: metric-compatible with Segoe UI Symbol. Same character widths, line breaks and page breaks."
+2026-12-01T21:10:54.925Z,@wthek/workers-middleware,1.0.0,skillnter,MIT,22442,"Zero-Node-dependency Cloudflare Workers, Pages Functions, and Web Fetch API error-handling middleware for http-error-kit."
+2026-12-01T21:11:03.899Z,@open-metric-fonts/countersign,1.2.0-rc.0,janderson12345,OFL-1.1,58935,"Open-source (OFL) font Countersign: metric-compatible with Symbol. Same character widths, line breaks and page breaks."
+2026-12-01T21:11:38.394Z,@open-metric-fonts/shearwater,1.2.0-rc.0,janderson12345,OFL-1.1,102735,"Open-source (OFL) font Shearwater: metric-compatible with Wingdings. Same character widths, line breaks and page breaks."
+2026-12-01T21:11:38.606Z,@felfhenor/editor,0.3.0,seiyria,UNLICENSED,4336829,The felfhenor content editor: a web app `fel edit` serves for a game folder.
+2026-12-01T21:12:07.214Z,@orivon/shim,0.1.0,sp3rick_hj,MIT,3653904,"Node's net, fs, http, tls, dns and the core modules rebuilt on orivon.*, so ordinary Node libraries run unmodified in the Orivon browser"
+2026-12-01T21:12:13.287Z,@open-metric-fonts/shearwater-2,1.2.0-rc.0,janderson12345,OFL-1.1,75241,"Open-source (OFL) font Shearwater 2: metric-compatible with Wingdings 2. Same character widths, line breaks and page breaks."
+2026-12-01T21:12:17.98Z,globster,0.0.0,webpro,ISC,68026,Globbing with .gitignore support and reusable directory listings
+2026-12-01T21:12:39.496Z,acpi.js,0.1.1,catflare,MIT,363467,"An ACPI Machine Language (AML) interpreter in TypeScript, for kernels that run JavaScript: no dependencies, no BigInt, the hardware through a host interface"
+2026-12-01T21:12:47.476Z,@open-metric-fonts/shearwater-3,1.2.0-rc.0,janderson12345,OFL-1.1,29135,"Open-source (OFL) font Shearwater 3: metric-compatible with Wingdings 3. Same character widths, line breaks and page breaks."
+2026-12-01T21:12:56.237Z,@uppercut-labs/desktop-premium-bar,1.0.0,uppercut-labs,MIT,31752,"Judge @uppercut-labs/electron-qa-measurements results against a premium bar for desktop apps (typing p95 and max, palette open time, focus and recovery checks), plus the shared Linux, macOS and Windo…"
+2026-12-01T21:13:06.004Z,@acedatacloud/koishi-plugin-localization,0.1.0,germey,MIT,8937,"Translate a short JSON locale file in a private Koishi chat and check its keys, types and placeholders."
+2026-12-01T21:13:22.612Z,@open-metric-fonts/skein,1.2.0-rc.0,janderson12345,OFL-1.1,184425,"Open-source (OFL) font Skein: metric-compatible with Webdings. Same character widths, line breaks and page breaks."
+2026-12-01T21:13:28.255Z,@yaakaito/agflo-prompt-audit,0.0.0-init,yaakaito,,72,
+2026-12-01T21:13:33.601Z,@pluginfinity/hooks,0.7.0,spencerbeggs,MIT,282154,"pluginfinity's hook contract and an Effect-based builder for hooks bundled into a plugin: typed event inputs, per-event decisions and each host's wire format."
+2026-12-01T21:13:58.232Z,@open-metric-fonts/vernier,1.2.0-rc.0,janderson12345,OFL-1.1,2503426,"Open-source (OFL) font Vernier: metric-compatible with Calibri Light. Same character widths, line breaks and page breaks."
+2026-12-01T21:14:12.123Z,create-enclavid,0.1.0,ashitikov,Apache-2.0,70050,Start an enclavid policy from one of its templates: npm create enclavid.
+2026-12-01T21:15:14.627Z,@txyyxb/trailerkit,0.1.1,txyyxb,MIT,125297,"Drop into any project and get a launch video: an agent skill writes it, a deterministic renderer turns it into an MP4."
+2026-12-01T21:16:49.885Z,@steamfield/foreman-win32-x64,0.5.1,rileyhilliard,MIT,87600524,foreman native binary for win32-x64
+2026-12-01T21:16:54.854Z,@pug-sh/react-native,0.1.0,pug-sh,MIT,490415,"Open-source product analytics SDK for React Native, on Pug's native Android and iOS SDKs: app opens, installs and screen views, identity, sessions and a consent gate."
+2026-12-01T21:17:38.208Z,@niekes/brief,0.1.0,niekes,MIT,896220,"Write business letters as PDFs that follow a letter standard (DIN 5008, US #10 Window), in Node and the browser."
+2026-12-01T21:17:42.47Z,arabic-toolkit,0.1.0,mralharazin95,MIT,10844,"Zero-dependency helpers for Arabic text: normalize, strip diacritics, digits, slugs, transliteration, number to words."
+2026-12-01T21:18:09.135Z,@aithorized/cli,0.1.0,jmbargueno,MIT,498084,"Admin CLI for aithorized (`aithorized install --system`, `aithorized doctor`, `aithorized uninstall --system`)."
+2026-12-01T21:18:21.017Z,@ecospec/defjs-cli,0.0.0-bootstrap.0,danni6,MIT,259,Placeholder for configuring Defjs trusted publishing.
+2026-12-01T21:18:33.011Z,@ecospec/defjs-otel-server,0.0.0-bootstrap.0,danni6,MIT,267,Placeholder for configuring Defjs trusted publishing.
+2026-12-01T21:19:18.651Z,algochat-ai,0.0.1-security,npm,,428,security holding package
+2026-12-01T21:19:23.547Z,pi-tiber,0.0.0-stage,jwilger,,330,Temporary package placeholder for staged publishing
+2026-12-01T21:20:04.298Z,theuscode,0.0.1,theuspe,UNLICENSED,470,Nombre reservado por Theus. El CLI oficial es theus-cli: npm install -g theus-cli
+2026-12-01T21:20:14.583Z,theus-ai,0.0.0-stage,theuspe,,330,Temporary package placeholder for staged publishing
+2026-12-01T21:21:57.987Z,@ecospec/defjs,0.0.0-stage,danni6,,336,Temporary package placeholder for staged publishing
+2026-12-01T21:22:01.58Z,@ecospec/defjs-react,0.0.0-stage,danni6,,342,Temporary package placeholder for staged publishing
+2026-12-01T21:22:06.853Z,@ecospec/defjs-vue,0.0.0-stage,danni6,,340,Temporary package placeholder for staged publishing
