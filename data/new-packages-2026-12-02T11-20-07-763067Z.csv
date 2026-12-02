@@ -1,0 +1,282 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-02T10:14:08.14Z,@cpfium/native-harmony,0.4.0,liu_wentao,MIT,67673,HarmonyOS ohosTest native driver (NativeTestDriver.ets) executed on-device for CPTF native driver mode
+2026-12-02T10:14:29.862Z,@sabationok/nestjs-bot,0.1.0-dev.20261202101410,sabationok,UNLICENSED,252421,Chat bot wrapper for NestJS: apps send to targets and read replies through its own MCP namespace. Telegram first; adapters per platform. Hybrid: a forRootAsync module or a standalone host.
+2026-12-02T10:14:43.204Z,@cpfium/plugin-rn,0.4.0,liu_wentao,MIT,5380,React Native app probes (JS thread / network / bridge) feeding CPTF performance collection
+2026-12-02T10:16:14.961Z,@sidddev7/upi-gateway,0.1.0,sidddev7,MIT,290772,Self-hosted UPI payment gateway SDK for Node.js and a React checkout.
+2026-12-02T10:19:25.642Z,@berrybell-kit/core,0.1.0-rc.1,berrybellai,MIT,231831,"Core of berrybell-kit: context, modules, migrations, signed requests and the service interfaces. Imports no framework and runs on Cloudflare Workers."
+2026-12-02T10:19:27.77Z,binary-ico-favicon,1.0.0,sergiu1989,MIT,56571,"Specification-compliant binary .ico container packer (ICONDIR + PNG blobs), parser, WCAG/ITU-R BT.709 dark/light mode icon visibility auditor, and W3C PWA manifest generator."
+2026-12-02T10:19:54.866Z,@berrybell-kit/assistant,0.1.0-rc.1,berrybellai,MIT,165276,"An in-app AI chat assistant for signed-in users as an installable module: the project owner's model and key, the installed modules' tools run with the caller's own permissions, approval before any ch…"
+2026-12-02T10:19:58.772Z,multilingual-word-metrics,1.0.0,sergiu1989,MIT,65011,"Zero-dependency TypeScript computational linguistics & SEO text metrics engine using Intl.Segmenter, acoustic speaking-time pause math, and multilingual N-gram keyword density."
+2026-12-02T10:19:59.616Z,@berrybell-kit/auth,0.1.0-rc.1,berrybellai,MIT,68429,"Sign-in for berrybell-kit apps over Better Auth: sessions, owner and customer roles, verification and password-reset email. Runs on Cloudflare Workers."
+2026-12-02T10:20:03.331Z,@berrybell-kit/berrybell,0.1.0-rc.1,berrybellai,MIT,64437,"BerryBell host adapter for berrybell-kit: the platform's database, storage, app email, payment relay and scheduler as kit services."
+2026-12-02T10:20:06.82Z,@berrybell-kit/payments,0.1.0-rc.1,berrybellai,MIT,109011,"Stripe Checkout as an installable module: create a checkout, receive the webhook, and tell other modules about a payment once. Runs on Cloudflare Workers."
+2026-12-02T10:20:12.053Z,@berrybell-kit/bookings,0.1.0-rc.1,berrybellai,MIT,264359,"Appointments as an installable module: services, staff or rooms, opening hours in the business's time zone, public availability, booking without an account, a manage link to move or cancel, an owner'…"
+2026-12-02T10:20:15.513Z,@berrybell-kit/cli,0.1.0-rc.1,berrybellai,MIT,72334,The berrybell-kit command: installs feature modules into a project and applies its migrations. Node only.
+2026-12-02T10:20:19.352Z,@berrybell-kit/commerce,0.1.0-rc.1,berrybellai,MIT,226839,"A shop as an installable module: catalogue, variants, stock, a cart check, a checkout hold that never sells one unit twice, orders and their emails. Runs on Cloudflare Workers."
+2026-12-02T10:20:23.396Z,@berrybell-kit/contacts,0.1.0-rc.1,berrybellai,MIT,311264,"A light CRM as an installable module: contacts and companies, custom fields, an append-only timeline, a pipeline of deals, follow-up tasks with a daily digest, search, duplicates and merge, CSV impor…"
+2026-12-02T10:20:27.183Z,@berrybell-kit/content,0.1.0-rc.1,berrybellai,MIT,250384,"A site's written content as an installable module: pages and posts in collections defined in code, Markdown rendered to safe HTML on the server, drafts, scheduling decided at read time, revisions, co…"
+2026-12-02T10:20:30.865Z,@berrybell-kit/files,0.1.0-rc.1,berrybellai,MIT,218888,"Uploads, private files and image sizes as an installable module: collections defined in code, the file type read from its bytes, a streamed byte cap, image dimensions and a pixel limit checked before…"
+2026-12-02T10:20:34.639Z,@berrybell-kit/drafting,0.1.0-rc.1,berrybellai,MIT,91468,"Writing help for a site's owner as an installable module: recipes in code (a product description, an SEO title and description, a rewrite, a translation, alt text for a stored image) drafted by one m…"
+2026-12-02T10:20:37.386Z,niral-di,0.1.1,zyoralabs,MIT,559645,"Niral DI — a terminal coding agent with your own model. Reads, edits and verifies your project, with approval on every change."
+2026-12-02T10:20:38.727Z,@berrybell-kit/forms,0.1.0-rc.1,berrybellai,MIT,159173,"Contact, enquiry and sign-up-interest forms as an installable module: forms defined in code, validated on the server, stored in Postgres, the owner told by email, with layered spam defences (rate lim…"
+2026-12-02T10:20:40.067Z,dsh-cache-monitor,0.1.1,chuangliu1995,MIT,37147,A session cache expiry reminder for DeepSeek Harness.
+2026-12-02T10:20:43.563Z,@berrybell-kit/invoices,0.1.0-rc.1,berrybellai,MIT,379496,"Quotes, invoices and credit notes with PDFs as an installable module: tax rates as rows, integer arithmetic an accountant can check, gapless numbers enforced by Postgres, a customer link to view, acc…"
+2026-12-02T10:20:47.216Z,@berrybell-kit/jobs,0.1.0-rc.1,berrybellai,MIT,86756,"Background jobs as an installable module, stored as rows in Postgres: run right after the request through waitUntil, retried with backoff from one scheduled drain, with leases, dedupe keys and owner…"
+2026-12-02T10:20:52.798Z,@berrybell-kit/mcp,0.1.0-rc.1,berrybellai,MIT,103394,"An MCP (Model Context Protocol) server inside the app, as an installable module: AI assistants call the modules' own server functions as tools, with owner-issued access tokens, the app's roles, rate…"
+2026-12-02T10:20:56.098Z,@berrybell-kit/next,0.1.0-rc.1,berrybellai,MIT,48876,"Mounts berrybell-kit modules in a Next.js App Router app: route handlers, a server-side helper, and the install adapter the CLI uses."
+2026-12-02T10:21:01.254Z,@berrybell-kit/notifications,0.1.0-rc.1,berrybellai,MIT,180922,"Notifications for signed-in users as an installable module: types in code, an in-app inbox, per-type and per-channel preferences, email with a signed one-click unsubscribe, and Web Push (RFC 8291 enc…"
+2026-12-02T10:21:05.275Z,@berrybell-kit/rate-limit,0.1.0-rc.1,berrybellai,MIT,71356,"Rate limits as an installable module: caps on sign-ups, form posts, checkout attempts and AI calls, counted in Postgres with one statement per check so every Worker isolate agrees. Runs on Cloudflare…"
+2026-12-02T10:21:09.516Z,@berrybell-kit/records,0.1.0-rc.1,berrybellai,MIT,178083,"Data tables a project declares in code, managed by the owner: the server side of an admin panel. Typed fields, unique values the database enforces, filtering, typed sorting, keyset pages, conflict-ch…"
+2026-12-02T10:21:13.066Z,@ohos-ports/agoric-create-dapp,0.2.0-beta.1,nodejs_3rd,Apache-2.0,13441,Create an Agoric Javascript smart contract application
+2026-12-02T10:21:14.116Z,@berrybell-kit/reviews,0.1.0-rc.1,berrybellai,MIT,159121,"Star ratings and written reviews as an installable module: signed-in customers review the subjects a project names (a shop's products), verified buyers decided on the server, the owner's moderation a…"
+2026-12-02T10:21:17.78Z,@berrybell-kit/search,0.1.0-rc.1,berrybellai,MIT,114364,"Visitor-facing site search as an installable module: an index of the site's public documents fed by sources (the content module's pages and posts, or your own data), Postgres full-text search with no…"
+2026-12-02T10:21:27.85Z,@berrybell-kit/subscriptions,0.1.0-rc.1,berrybellai,MIT,196011,"Recurring plans for signed-in users as an installable module: plans in code, Stripe Checkout and the customer portal, a subscription row kept right whatever order the webhooks arrive in, one live sub…"
+2026-12-02T10:21:31.632Z,@berrybell-kit/tanstack-start,0.1.0-rc.1,berrybellai,MIT,28208,"Mounts berrybell-kit modules in a TanStack Start app: route handlers, a server-function helper, and the install adapter the CLI uses."
+2026-12-02T10:22:05.59Z,@nbn23-dev/gc-logger,4.0.0,nbn23_npm,ISC,28904,Google Cloud logger library
+2026-12-02T10:22:29.129Z,@ohos-ports/scribe-js-canvas-openharmony-arm64,0.1.97-scribe.8-beta.0,nodejs_mgr,MIT,50887585,"Prebuilt openharmony-arm64 skia (napi-rs) binary for @ohos-ports/scribe-js-canvas. Source-compiled, self-signed."
+2026-12-02T10:22:39.306Z,@ohos-ports/scribe-js-canvas,0.1.97-scribe.8-beta.0,nodejs_mgr,MIT,127468,Canvas for Node.js with skia backend (HarmonyOS port)
+2026-12-02T10:22:53.57Z,lodash-project-cli,1.0.0,elijahhyson,ISC,858,
+2026-12-02T10:22:57.075Z,@sitech_npm/service-point-location-view,0.2.2,roaa98,SEE LICENSE IN LICENSE,166786,Read-only map view of a Sekaya service point location (Vue 2 component + Web Component).
+2026-12-02T10:23:03.443Z,@panelume/sdk,2.0.0,kefyusuf,,79121,TypeScript SDK for Panelume headless API
+2026-12-02T10:23:08.072Z,@car-cutter/angular-webplayer,3.3.0,car-cutter,Apache-2.0,88995,Use CarCutter WebPlayer in your Angular app
+2026-12-02T10:23:17.243Z,@codenhub/crypto,0.1.0,gustavohrm,Apache-2.0,316544,"Argon2id password hashing that gives the same bytes on Node.js, Bun, Deno, Cloudflare Workers and browsers."
+2026-12-02T10:23:42.889Z,@panelume/ui,4.0.0,kefyusuf,,5209430,Panelume UI components - Lit-based Web Components for Laravel admin panels
+2026-12-02T10:24:07.213Z,@ohos-ports/sockx,0.2.3-beta.0,nodejs_mgr,,56598,SOCKS protocol version 5 server and client implementations for node.js
+2026-12-02T10:24:39.561Z,vcecomponent,2.0.103,saradhi1508,Cleanearth,4817027,A React component library for building modern UIs for Cleanearth
+2026-12-02T10:24:44.631Z,@ohos-ports/scribe-js-ocr,0.18.3-beta.0,nodejs_mgr,AGPL-3.0,47481756,High-quality OCR and text extraction for images and PDFs.
+2026-12-02T10:25:07.446Z,@gdrjs/core,0.1.0,shibisty,MIT,189751,"gdr: core (bit/byte readers, protobuf, snappy, replay model, engine registry)"
+2026-12-02T10:25:07.974Z,groot-mcp,0.3.0,apyrkh,MIT,250708,A low-token LSP-over-MCP server for CLI coding agents.
+2026-12-02T10:25:16.138Z,@gdrjs/goldsrc,0.1.0,shibisty,MIT,131776,"gdr: GoldSrc demos (HLDEMO): Half-Life, Counter-Strike 1.6"
+2026-12-02T10:25:21.149Z,gravmate,0.1.0,zanezang,MIT,6573198,"GravMate — Multilingual localization, themes, interactive pet companion, and usage analytics for Antigravity 2.0"
+2026-12-02T10:25:22.179Z,@gdrjs/source1,0.1.0,shibisty,MIT,218515,"gdr: Source 1 demos (HL2DEMO): CS:GO, CS:S, TF2, HL2"
+2026-12-02T10:25:27.012Z,@gdrjs/source2,0.1.0,shibisty,MIT,159802,gdr: Source 2 demos (PBDEMS2): Counter-Strike 2
+2026-12-02T10:25:32.364Z,@gdrjs/all,0.1.0,shibisty,MIT,6256,gdr: all engines in one import
+2026-12-02T10:26:07.656Z,@nones/agentflow-core,0.1.0,zeizel,,209545,"AgentFlow contracts, durable store, scheduler, quotas and local JSON RPC"
+2026-12-02T10:26:23.155Z,faifosuite,0.0.0,ketvietlab,MIT,462,FaifoSuite – business modules built on KetJS and Faifo Design. Placeholder; first release coming soon.
+2026-12-02T10:26:49.869Z,@nones/agentflow-opencode,0.1.0,zeizel,,87101,Local OpenCode V2 HTTP provider adapter for AgentFlow
+2026-12-02T10:26:58.471Z,@nones/agentflow-beads,0.1.0,zeizel,,46783,Narrow local Beads board integration and optional AgentFlow server module
+2026-12-02T10:27:07.094Z,@nones/agentflow-strategy-agent,0.1.0,zeizel,,9155,Single-agent AgentFlow strategy and agent builder
+2026-12-02T10:27:15.77Z,@nones/agentflow-strategy-workflow,0.1.0,zeizel,,10210,Wave-based AgentFlow workflow strategy
+2026-12-02T10:27:18.839Z,@nones/agentflow-strategy-goal,0.1.0,zeizel,,25313,Same-session goal AgentFlow strategy
+2026-12-02T10:27:22.112Z,@nones/agentflow,0.1.0,zeizel,,124771,Local multi-agent control plane CLI
+2026-12-02T10:27:55.016Z,@bytecodealliance/preview1-shim,0.0.0,vados,(Apache-2.0 WITH LLVM-exception),1174,WASI Preview1 shim for JS environments
+2026-12-02T10:28:12Z,@amsom-habitat/fifoy,0.1.0,oselow,,54558,"Foyer d'un contrat et fiche individuelle, composants métier réutilisables par les outils AMSOM Habitat"
+2026-12-02T10:28:14.406Z,@twobirds/dbmcui,0.1.1,twobirds,MIT,2973345,DB UX Design System – Generation 3 components for Micro Components: light-DOM elements that render the design system's markup contract.
+2026-12-02T10:28:23.469Z,@charisol/payments,0.1.0,charisoladmin,SEE LICENSE IN LICENSE,59976,"Take payments through Charisol: one hosted API for Paystack and Stripe, with the right gateway chosen for you. Server client, webhook helpers and a tiny browser helper."
+2026-12-02T10:28:25.053Z,health-plus-mcp-dev,0.0.2,epicoun,MIT,4349,Internal development build of health-plus-mcp. Not for public use.
+2026-12-02T10:28:28.183Z,@charisol/wallet,0.1.0,charisoladmin,SEE LICENSE IN LICENSE,49345,"One Charisol wallet per person for every Charisol product: Available Earnings from sales, spend-only Credits, and verified payouts (Request Payout)."
+2026-12-02T10:28:34.314Z,@charisol/auth,0.1.0,charisoladmin,SEE LICENSE IN LICENSE,89093,"Sign in with Charisol: one login for every Charisol product. Browser PKCE client, dependency-free server verification of the ID token, and the server-side code flow."
+2026-12-02T10:28:39.413Z,@charisol/one,0.1.0,charisoladmin,SEE LICENSE IN LICENSE,27366,"Charisol One: sign in, payments and the shared wallet for every Charisol product. A thin entry that loads only the module you use."
+2026-12-02T10:28:43.984Z,@amsom-habitat/fimod,0.1.1,oselow,,62586,"Fiche d'un module (logement, parking, commerce…) réutilisable par les outils AMSOM Habitat"
+2026-12-02T10:28:57.963Z,@ohos-ports/parse-multipart,1.0.4-beta.0,louzen,MIT,8895,"A javascript/nodejs multipart/form-data parser which operates on raw data. (HarmonyOS port by @ohos-ports, with round1/round2 fixes: non-file form fields, missing Content-Type parts, Buffer.from mode…"
+2026-12-02T10:29:04.325Z,agent-co-space,0.2.3-rc.1,hanfang5057,MIT,3069614,Local CoSpace MCP server and document review web app
+2026-12-02T10:29:09.659Z,health-plus-mcp,0.0.2,epicoun,MIT,5482,MCP server of the Health Plus project
+2026-12-02T10:29:11.541Z,@ohos-ports/passport-keycloak-bearer,2.4.1-beta.0,louzen,MIT,17366,HTTP Bearer authentication strategy for Passport and Keycloak
+2026-12-02T10:29:23.637Z,@chenshu2026/qianchuan-auto,1.0.1,chenshu2026,MIT,71302,巨量千川自动化投放：接入 Ocean Engine 千川 Marketing API，内置规则引擎（加预算/调价/异常暂停/每日建量/账本）。
+2026-12-02T10:30:55.495Z,dsh-hand-note,0.8.2,amd47802574,MIT,892344,随手笔记 for DeepSeek Harness (dsh)：每篇一个 Markdown 文件的本地笔记插件。卡片式界面、回收站（删除可恢复，保留 30 天）、自定义标签管理（可提前建标签、一处删除全局生效、按标签筛选时新建笔记自动带上该标签）、全文搜索、自动保存、Markdown 渲染预览、附件与 Office 零依赖文本抽取、对话一键回写、写作热力图（一年字数格子 + 连续天数统计）、只读…
+2026-12-02T10:31:00.676Z,@matterandmotion/emdash-engagement,0.1.0,farhanmasud,MIT,27836,"Likes, view counts and top lists for EmDash CMS entries, counted from the browser so pages stay cacheable, with no cookies."
+2026-12-02T10:31:01.124Z,@matterandmotion/emdash-notify,0.1.0,farhanmasud,MIT,48939,"Email subscribers when new entries are published, per series or collection, with double opt-in, one-click unsubscribe and Resend delivery."
+2026-12-02T10:31:01.384Z,@matterandmotion/emdash-plugin-toolkit,0.1.0,farhanmasud,MIT,114657,"Helpers for writing EmDash CMS plugins: schema contract checks, idempotency and counters, portable crypto, plugin IDs and schema migration planning."
+2026-12-02T10:31:01.432Z,dsh-session-fulltext-search,0.2.2,amd47802574,MIT,24261,DSH plugin: turn on full-text search over session history (session-query-sqlite FTS5) and add a substring fallback so CJK queries match inside continuous Chinese text.
+2026-12-02T10:31:01.443Z,@matterandmotion/emdash-feeds,0.1.0,farhanmasud,MIT,60464,"RSS 2.0, Atom and JSON Feed builders for EmDash CMS site endpoints, with images, enclosures and autodiscovery links."
+2026-12-02T10:31:01.987Z,@matterandmotion/emdash-series,0.1.0,farhanmasud,MIT,43608,"Series and chapters for any EmDash collection: automatic numbering, previous/next navigation and structured data."
+2026-12-02T10:31:06.428Z,dsh-turn-hider,0.1.5,amd47802574,MIT,42389,隐藏会话中的任意一轮（用户消息 + AI 回复 + 工具过程）：仅前端展示层，会话日志一概不动，随时可恢复 / Hide any chat turn from the transcript view only - session logs stay untouched
+2026-12-02T10:31:15.828Z,dsh-agents-editor,1.0.1,amd47802574,MIT,41991,全局规则编辑器 — 在设置里直接查看和编辑宿主全局规则文件 ~/.dsh/AGENTS.md，带自动备份、外部修改冲突检测与一键恢复。
+2026-12-02T10:31:21.128Z,@amd47802574/dsh-artifacts,1.5.2,amd47802574,MIT,182535,DSH 产物管家：在左侧栏新增入口，浏览、管理 DSH 生成的产物文件，支持彩色卡片 / 列表两种视图切换
+2026-12-02T10:31:25.343Z,@amd47802574/dsh-skill-hub,1.6.1,amd47802574,MIT,133589,"Manage and discover agent skills: a sidebar hub that browses, searches, imports (folder or GitHub), inspects, deletes into a recycle bin and restores every skill registered in DeepSeek Harness"
+2026-12-02T10:31:28.06Z,n8n-nodes-intelliacore,1.1.0,intelliacore,MIT,54186,"Worldwide fraud intelligence: check any website, link, crypto wallet, brand or supplier before you trust it. 8 n8n operations + AI Agent tool for Threat Check API, Brand Watch, and zero-storage Suppl…"
+2026-12-02T10:32:04.035Z,@cyanheads/italy-parliament-mcp-server,0.1.1,cyanheads,Apache-2.0,906021,"Trace bills, votes, members, questions, and debates in both chambers of Italy’s Parliament via MCP. STDIO or Streamable HTTP."
+2026-12-02T10:32:19.566Z,pontive,1.19.0,msoltany,MIT,163325,"The Pontive CLI: add Pontive sign-in to an app, with or without an account."
+2026-12-02T10:32:37.814Z,@pherwerz/design,0.4.0,pherwerzz,UNLICENSED,301476,"The pherwerz design system: tokens, Chakra UI theme, components, fonts and logos."
+2026-12-02T10:33:16.505Z,opc-ulmt,1.1.0,sofyanekafebriyanto,GPL-3.0-or-later,416032,"See OpenCode's real free-message meter, watch the log for the limit, and rotate your device identity and network exit."
+2026-12-02T10:33:16.978Z,click2edit-react,0.3.0,tybuszesdev,MIT,9215,"React components for click2edit: <Editable>, <EditableList> and <EditableProvider>."
+2026-12-02T10:34:48.87Z,@yernur-operator/schema,1.7.0,yernur_dev,MIT,660066,"JSON Schema validation without eval: drafts 2020-12 and 7, compiled into plain closures"
+2026-12-02T10:34:54.031Z,@yernur-operator/env,1.7.0,yernur_dev,MIT,360001,Remote execution environments for Pi Durable: a small daemon deployed over SSH and its ExecutionEnv client
+2026-12-02T10:35:08.015Z,@yernur-operator/chord,1.7.0,yernur_dev,MIT,15081519,"Object runtime for apps across processes: contracts, documents, a store, links, plugins with hot reload, HTTP, workers, web and terminal clients"
+2026-12-02T10:35:09.632Z,miishka-dsh-metrika,1.0.1,miishka,MIT,31015,Yandex Metrika view and metrika_report tool for DeepSeek Harness.
+2026-12-02T10:35:16.11Z,miishka-dsh-observer,1.0.1,miishka,MIT,85024,Observer panel for DeepSeek Harness: project traffic lights and deterministic findings.
+2026-12-02T10:35:16.187Z,@secureful/cli,0.0.0-stage,liably,,336,Temporary package placeholder for staged publishing
+2026-12-02T10:35:24.914Z,@yernur-operator/ai,1.7.0,yernur_dev,MIT,4708616,Unified LLM API with automatic model discovery and provider configuration
+2026-12-02T10:35:49.587Z,miishka-dsh-publisher,0.1.2,miishka,MIT,63349,"Publication pipeline for Telegram and VK: drafts, approval, schedule, publish, stats."
+2026-12-02T10:35:51.01Z,@psbdx/pext-builder,1.0.0,mfhamim,GPL-3.0-only,50240,"Build and sign .pext extension packages for PSBDx Forum, and generate the library YAML to submit them."
+2026-12-02T10:36:09.507Z,@latcher/ses,0.0.0-stage,pyepye,,334,Temporary package placeholder for staged publishing
+2026-12-02T10:36:21.458Z,frp-manage-mcp,0.1.1,chansanya,MIT,23798,MCP server for managing frp tunnels without restarting frpc
+2026-12-02T10:36:46.512Z,@latcher/sns,0.0.0-stage,pyepye,,334,Temporary package placeholder for staged publishing
+2026-12-02T10:37:28.7Z,@latcher/sqs,0.0.0-stage,pyepye,,334,Temporary package placeholder for staged publishing
+2026-12-02T10:38:05.925Z,@latcher/stepfunctions,0.0.0-stage,pyepye,,344,Temporary package placeholder for staged publishing
+2026-12-02T10:38:06.579Z,@lupeno/mcp,1.0.0,lupeno,MIT,158957,"An MCP server over the Lupeno public API: events, orders, tickets, attendees, discount codes and check-ins as tools for AI agents — test keys first, live writes off unless asked for."
+2026-12-02T10:38:42.711Z,@latcher/testing,0.0.0-stage,pyepye,,338,Temporary package placeholder for staged publishing
+2026-12-02T10:39:13.853Z,merodi,0.5.2,pi66,MIT,13637367,A markdown-based static site generator
+2026-12-02T10:39:20.008Z,@latcher/vpclattice,0.0.0-stage,pyepye,,341,Temporary package placeholder for staged publishing
+2026-12-02T10:41:15.32Z,@artesian/tides-mcp,0.1.0,zyetta,,1600977,Tides for your AI assistant: decrypts your ledger on this computer.
+2026-12-02T10:42:08.989Z,@triadlabs/connectors-hubspot,0.1.0,ferran-tl,MIT,49458,Read-only HubSpot CRM plumbing for consumer-owned stores
+2026-12-02T10:42:17.583Z,nitro-hermes-windows64,0.0.0-stage,hannojg,,344,Temporary package placeholder for staged publishing
+2026-12-02T10:42:34.467Z,@lumyne/tuda-cli,0.1.4,petercjl,MIT,1013119,"CLI for Tuda: images, videos, and creative workflows on one canvas. Generate, edit, organize, and export with your configured models."
+2026-12-02T10:42:43.481Z,@nabasolution/core,0.1.0,nabatech,MIT,292887,"Registry, configuration, money, events, logging and country primitives."
+2026-12-02T10:42:50.764Z,@nabasolution/auth-oidc,0.1.0,nabatech,MIT,58574,OIDC/JWKS SSO verifier and runtime authorizer for NABA.
+2026-12-02T10:42:53.749Z,@nabasolution/cli,0.1.0,nabatech,MIT,1003992,"NABA command-line interface: create, add, ask, generate and inspect projects."
+2026-12-02T10:42:55.718Z,@nabasolution/country-ae,0.1.0,nabatech,MIT,7246,"United Arab Emirates country pack: AED, ar-AE, VAT 5%."
+2026-12-02T10:43:01.654Z,@nabasolution/country-bd,0.1.0,nabatech,MIT,7265,"Bangladesh country pack: BDT, bn-BD, VAT 15%, local providers."
+2026-12-02T10:43:04.366Z,@nabasolution/country-ca,0.1.0,nabatech,MIT,7236,"Canada country pack: CAD, en-CA, GST 5%."
+2026-12-02T10:43:06.432Z,@nabasolution/country-gb,0.1.0,nabatech,MIT,7257,"United Kingdom country pack: GBP, en-GB, VAT 20%."
+2026-12-02T10:43:10.702Z,@nabasolution/country-in,0.1.0,nabatech,MIT,7199,"India country pack: INR, en-IN, GST 18%."
+2026-12-02T10:43:14.519Z,@nabasolution/country-sa,0.1.0,nabatech,MIT,7193,"Saudi Arabia country pack: SAR, ar-SA, VAT 15%."
+2026-12-02T10:43:16.841Z,@nabasolution/country-sg,0.1.0,nabatech,MIT,7197,"Singapore country pack: SGD, en-SG, GST 9%."
+2026-12-02T10:43:20.598Z,@nabasolution/country-us,0.1.0,nabatech,MIT,7335,"United States country pack: USD, en-US, state sales tax, US carriers."
+2026-12-02T10:43:22.936Z,@nabasolution/email-resend,0.1.0,nabatech,MIT,23978,Resend sandbox transactional email adapter.
+2026-12-02T10:43:25.698Z,@nabasolution/payment-bkash,0.1.0,nabatech,MIT,50653,bKash sandbox payment adapter for Bangladesh.
+2026-12-02T10:43:30.415Z,@nabasolution/payment-googlepay,0.1.0,nabatech,MIT,32446,Google Pay sandbox payment adapter.
+2026-12-02T10:43:33.025Z,@nabasolution/payment-nagad,0.1.0,nabatech,MIT,42575,Nagad sandbox payment adapter for Bangladesh.
+2026-12-02T10:43:35.213Z,@nabasolution/payment-paypal,0.1.0,nabatech,MIT,51280,PayPal sandbox payment adapter.
+2026-12-02T10:43:37.631Z,@nabasolution/payment-sslcommerz,0.1.0,nabatech,MIT,49871,SSLCommerz sandbox payment adapter for Bangladesh.
+2026-12-02T10:43:39.905Z,@nabasolution/payment-stripe,0.1.0,nabatech,MIT,49161,Stripe sandbox payment adapter.
+2026-12-02T10:43:41.982Z,@nabasolution/shipping-fedex,0.1.0,nabatech,MIT,45823,FedEx sandbox shipping adapter.
+2026-12-02T10:43:42.67Z,nitro-motion,0.1.0,mazurdorian,MIT,150753,"Declarative, physics-driven animations and MotionValues for NitroUI"
+2026-12-02T10:43:44.164Z,@nabasolution/shipping-pathao,0.1.0,nabatech,MIT,39908,Pathao sandbox shipping adapter for Bangladesh.
+2026-12-02T10:43:45.875Z,@ainess/config-center-client,1.0.0,evio,,32053,通过 Cordis 注入一份由远端 Watch 驱动的只读配置视图。省略配置中心地址时，客户端使用 Micro 装配提供的 Registry 控制连接发现 `config-center`。 [Server 启动](../config-center-server/README.md)
+2026-12-02T10:43:47.747Z,@gtelmaps/sdk-js,1.0.0,homanhcuong,SEE LICENSE IN LICENSE,3256260,GTELMAPS web SDK: show a GTELMAPS base map in any web page.
+2026-12-02T10:43:48.783Z,@nabasolution/shipping-steadfast,0.1.0,nabatech,MIT,32453,Steadfast sandbox shipping adapter for Bangladesh.
+2026-12-02T10:43:49.784Z,@ainess/config-center-server,1.0.0,evio,,25755,运行一个向 Registry 登记为 `config-center` 的只读 TCP 配置服务。管理方编辑 YAML，Server 读取有效配置并向内部订阅流推送选中的变量。 [Client 接入](../config-center-client/README.md)
+2026-12-02T10:43:50.579Z,@gtelmaps/sdk-react,1.0.0,homanhcuong,SEE LICENSE IN LICENSE,62174,React bindings for the GTELMAPS web SDK.
+2026-12-02T10:43:51.373Z,@nabasolution/shipping-ups,0.1.0,nabatech,MIT,45089,UPS sandbox shipping adapter.
+2026-12-02T10:43:54.082Z,pr-review-desk,0.1.1,cp-nishad,MIT,986312,Claude Code reviews your GitHub pull requests; you approve every comment before it's posted.
+2026-12-02T10:43:54.465Z,@nabasolution/shipping-usps,0.1.0,nabatech,MIT,39937,USPS sandbox shipping adapter.
+2026-12-02T10:43:56.612Z,@nabasolution/sms-bulksms,0.1.0,nabatech,MIT,26254,BulkSMS sandbox adapter for Bangladesh.
+2026-12-02T10:43:58.929Z,@nabasolution/sms-twilio,0.1.0,nabatech,MIT,26226,Twilio sandbox SMS adapter.
+2026-12-02T10:44:05.068Z,@pzero-operator/schema,1.7.1,yernur_dev,MIT,660059,"JSON Schema validation without eval: drafts 2020-12 and 7, compiled into plain closures"
+2026-12-02T10:44:10.383Z,@pzero-operator/env,1.7.1,yernur_dev,MIT,359975,Remote execution environments for Pi Durable: a small daemon deployed over SSH and its ExecutionEnv client
+2026-12-02T10:44:23.991Z,@pzero-operator/chord,1.7.1,yernur_dev,MIT,15081253,"Object runtime for apps across processes: contracts, documents, a store, links, plugins with hot reload, HTTP, workers, web and terminal clients"
+2026-12-02T10:44:39.425Z,@pzero-operator/ai,1.7.1,yernur_dev,MIT,4708400,Unified LLM API with automatic model discovery and provider configuration
+2026-12-02T10:44:46.143Z,@pzero-operator/tui,1.7.1,yernur_dev,MIT,2521855,Terminal User Interface library with differential rendering for efficient text-based applications
+2026-12-02T10:44:51.218Z,@pzero-operator/codemode,1.7.1,yernur_dev,MIT,377422,Sandboxed JavaScript execution where the only capability is calling injected tools
+2026-12-02T10:44:56.432Z,vibe-roulette,0.0.0-stage,strikker,,335,Temporary package placeholder for staged publishing
+2026-12-02T10:44:59.172Z,@pzero-operator/durable,1.7.1,yernur_dev,MIT,4838915,"Durable conversation, task, and document runtime for Pi"
+2026-12-02T10:45:04.414Z,@pzero-operator/mcp,1.7.1,yernur_dev,MIT,752029,Standalone Model Context Protocol client for pi and other applications
+2026-12-02T10:47:35.99Z,ziwei-iztro-mcp,0.1.0,czerror,MIT,596818,紫微斗数 MCP 服务器 - 星盘生成与查询
+2026-12-02T10:47:49.351Z,bazhuayu-datahub-cli-linux-x64,0.1.0,bazhuayu_datahub,MIT AND MPL-2.0 AND BSD-3-Clause AND PSF-2.0 AND Python-2.0 AND CNRI-Python AND bzip2-1.0.6 AND X11…,88986891,Bazhuayu Data Hub developer CLI: linux-x64 build
+2026-12-02T10:47:52.808Z,stackemails,0.2.0,stackemails,MIT,30345,Official TypeScript SDK for the Stack Emails email API.
+2026-12-02T10:48:00.967Z,@broberg/mail-connect,0.1.0,cbroberg,MIT,101958,"A user connects their OWN Google Workspace or Microsoft 365 mailbox from inside your app: OAuth 2.0 + PKCE, the scopes and address the provider ANSWERED, the refresh token stored only sealed (@brober…"
+2026-12-02T10:48:20.464Z,bazhuayu-datahub-cli-linux-arm64,0.1.0,bazhuayu_datahub,MIT AND MPL-2.0 AND BSD-3-Clause AND PSF-2.0 AND Python-2.0 AND CNRI-Python AND bzip2-1.0.6 AND X11…,71669193,Bazhuayu Data Hub developer CLI: linux-arm64 build
+2026-12-02T10:48:38.458Z,@miracommercehq/radar,0.1.0,alejandro.prieto,SEE LICENSE IN LICENSE,36902,"Radar for headless BigCommerce storefronts on Next.js: observes server-side BigCommerce Requests and Server Errors, and loads the browser client."
+2026-12-02T10:48:48.756Z,@broberg/mailbox,0.1.0,cbroberg,MIT,188344,"The one interface every mail SOURCE implements — Gmail, Microsoft Graph, IMAP, Mail Edge — so everything above it reads, syncs and labels mail without knowing which provider it talks to. MailProvider…"
+2026-12-02T10:48:51.916Z,bazhuayu-datahub-cli-darwin-x64,0.1.0,bazhuayu_datahub,MIT AND MPL-2.0 AND BSD-3-Clause AND PSF-2.0 AND Python-2.0 AND CNRI-Python AND bzip2-1.0.6 AND BSD…,62237527,Bazhuayu Data Hub developer CLI: darwin-x64 build
+2026-12-02T10:49:04.45Z,@norsktest/yredis,0.1.2,thebjorn,MIT,74454,TypeScript interface to Redis (port of dkredis) built on node-redis and redis-om
+2026-12-02T10:49:07.018Z,@pzero-operator/telemetry,1.7.0,yernur_dev,MIT,226317,Vendor-neutral telemetry contracts and typed schema utilities for pi
+2026-12-02T10:49:09.158Z,@vishnua-dev/rich-text-editor,1.0.0-alpha.0,vishnua-dev,MIT,6707943,A customizable rich text editor for React applications that makes creating and displaying rich content simple and intuitive.
+2026-12-02T10:49:16.58Z,maplibre-vfx-jump,0.0.2,yutannihilation,MIT,74755,MapLibre GL JS plugin that adds map.vfxJumpTo() with WebGL shader transitions powered by VFX-JS
+2026-12-02T10:49:22.357Z,bazhuayu-datahub-cli-darwin-arm64,0.1.0,bazhuayu_datahub,MIT AND MPL-2.0 AND BSD-3-Clause AND PSF-2.0 AND Python-2.0 AND CNRI-Python AND bzip2-1.0.6 AND BSD…,61517028,Bazhuayu Data Hub developer CLI: darwin-arm64 build
+2026-12-02T10:49:35.644Z,blender-forge,0.1.0,k423charotte,MIT,88819,Blender 锻造台：批处理编排、配方库、资产台账。底层通道由 dsh-blender-plugin 提供，本插件只补它没有的那部分。
+2026-12-02T10:49:44.991Z,bazhuayu-datahub-cli-win32-x64,0.1.0,bazhuayu_datahub,MIT AND MPL-2.0 AND BSD-3-Clause AND PSF-2.0 AND Python-2.0 AND CNRI-Python AND bzip2-1.0.6 AND BSD…,47000126,Bazhuayu Data Hub developer CLI: win32-x64 build
+2026-12-02T10:49:49.064Z,bazhuayu-datahub-cli,0.1.0,bazhuayu_datahub,MIT,6003,"Bazhuayu Data Hub developer CLI: build, debug, publish, run and maintain Data Apps"
+2026-12-02T10:49:55.181Z,dsh-kb-local,0.1.0,k423charotte,MIT,69527,把本地 Markdown 知识库挂进会话：列目录、中文检索、受控写入，不搬动任何文件。
+2026-12-02T10:50:18.483Z,douyin-duty,0.1.0,k423charotte,MIT,63814,刷抖音值班表：定时唤醒某个会话去刷抖音、按关键词找值得看的视频、读数据与热评写一份日报、维护判重表 —— 判断留给会话里的 AI，插件只做调度、配置与记录
+2026-12-02T10:50:43.563Z,@acedatacloud/piece-mimo,0.1.0,germey,MIT,16699,Run one Ace Data Cloud MiMo 2.6 text completion in Activepieces.
+2026-12-02T10:51:16.926Z,@askdialog/tracker,0.0.0-beta-20261202105047,carton,MIT,39158,Dialog storefront tracker
+2026-12-02T10:51:32.348Z,@hungvv/qc-blayable,1.5.0,hungvv,UNLICENSED,2745915,"Agent skills for HTML5 playable ads (every major ad network). One npx command installs skills + shared tools into Claude Code, Cursor, Codex and Antigravity."
+2026-12-02T10:51:47.128Z,n8n-nodes-alalvera,0.1.0,alalvera,MIT,158793,"Send your AI chatbot's conversations to Alalvera, which checks what the bot told customers against your store's rules."
+2026-12-02T10:51:59.885Z,@redturtle/volto-external-listing-block,0.1.0,mamico,MIT,52024,EXPERIMENTAL: Volto listing block that runs its query against a remote Plone site
+2026-12-02T10:52:11.854Z,linq-to-signal,1.0.0,lofewilter,MIT,276593,"LINQ-style, chainable, lazy query operators for Angular signals."
+2026-12-02T10:52:23.351Z,magpie-plugin-retry,2.1.0,chenwei116057,MIT,23312,Generic Magpie provider plugin that pins any requested model to a configured real target model by checking the upstream's streaming response.
+2026-12-02T10:52:54.957Z,@sun-protocol/sun-sdk-sunswap-v1,0.0.0-next.1796208697326.gf6a65bf7,caleb_tron,,69407,"SunSwap V1.0 liquidity math, contract reads, and transaction action builders."
+2026-12-02T10:52:56.011Z,@ohos-ports/amplication-opentelemetry-nestjs,7.0.0-beta.1,nodejs_3rd,MIT,619644,OpenTelemetry module for Nestjs with auto instrumentation and resource detection. Initially forked from https://github.com/overbit/opentelemetry-nestjs.git
+2026-12-02T10:53:26.946Z,@pzero-operator/agent-core,1.7.1,yernur_dev,MIT,274294,"General-purpose agent with transport abstraction, state management, and attachment support"
+2026-12-02T10:53:52.05Z,@pzero-operator/core,1.7.1,yernur_dev,MIT,25195199,"Coding agent CLI with read, bash, edit, write tools and session management"
+2026-12-02T10:54:01.272Z,@speresps/modal-module,1.0.0,speresps,MIT,68008,"A reusable, accessible, customizable and responsive React modal component with portal rendering, animations, focus management and multiple presentation modes."
+2026-12-02T10:54:25.714Z,@brud/workspace,0.0.1,rahatarch,Apache-2.0,15652,Brud workspace service
+2026-12-02T10:55:21.326Z,@ozgeahras/andac,0.1.0,ozgeahras,MIT,38943,"andaç: tests that remember why they exist. A lint rule that keeps the incident's date and story at the top of a guard test, helpers for ratchet and quiet guards, and a count of how many of your tests…"
+2026-12-02T10:56:34.4Z,qwenwork-enterprise-managed-agent-sdk,0.1.2,houzhanfeng,Apache-2.0,7664223,TypeScript clients for QwenWork Enterprise Admin and App APIs
+2026-12-02T10:57:20.274Z,@joshua-zyy/pi-claude-memory,1.0.0-beta.1,joshua-zyy,MIT,218017,Two-level Markdown memory for Pi with exact topic edits and local session search.
+2026-12-02T10:57:46.225Z,krew-app,0.1.2,prettiflow-inc,UNLICENSED,5078,Krew in your browser: team chat for your AI agents. Run `npx krew-app`.
+2026-12-02T10:57:53.216Z,miraforge,0.2.0,destroy123,MIT,26557,MiraForge CLI — 从命令行或 CI 发布作品、版本与网页试玩
+2026-12-02T10:57:54.509Z,@schlieren-terminal/web,0.1.0,dippin,MIT,599566,Terminal Web SDK: analytics events and user profiles for websites (zero dependencies).
+2026-12-02T10:57:59.986Z,miraforge-mcp,0.2.0,destroy123,MIT,34997,MiraForge MCP server — 让 agent 直接发布作品、版本与网页试玩
+2026-12-02T10:58:21.801Z,@x12i/docifier,1.0.1,x12i,exellix-license,80556,"Write Docify knowledge into the hybrid-db center, install it like npm -g, and serve it over MCP."
+2026-12-02T10:58:29.985Z,@x12i/docifier-reader,1.0.1,x12i,exellix-license,74038,Read Docify knowledge packages from the hybrid-db center. Multi-package SDK over createDocifySdk.
+2026-12-02T10:58:37.227Z,@iknos/sdk,2.0.0-beta.1,foot-jaume-perez,MIT,110666,"TypeScript SDK for the Foot Analytics API v2: occupancy, predictions, wellness and capacity limits."
+2026-12-02T10:58:44.078Z,@57block/bazaar-mcp,0.1.0,bonnieqing,,193066,"Bazaar MCP server: search the x402 catalog, validate endpoints, and proxy paid tool calls with automatic x402 payment."
+2026-12-02T10:59:04.893Z,@ionaryu/lightweight-charts,5.3.0,ionaryu,Apache-2.0,3199221,Performant financial charts built with HTML5 canvas
+2026-12-02T10:59:08.329Z,@rewireholding/rh-security-react-native,1.0.0,leonrh,MIT,48442,React Native bridge for the RHSecurity SDK - Identity verification and security flows
+2026-12-02T10:59:48.707Z,@audital/sdk,1.0.0,abibismail12,MIT,13340,Audital JavaScript SDK: verify agent actions with observe/warn/block and per-workflow fail_open/fail_closed. Zero dependencies.
+2026-12-02T10:59:58.102Z,@audital/mcp-server,1.0.0,abibismail12,MIT,11109,"Minimal MCP stdio server exposing audital_check for Claude Code, Cursor and other MCP agents. Zero third-party dependencies."
+2026-12-02T11:00:35.344Z,@x12i/magit-sdk-usecase-docs,1.0.1,x12i,exellix-license,22495,Magit SDK use-case knowledge pack — Memorix as the reference Magit embedder. Install as a devDependency only.
+2026-12-02T11:00:42.553Z,@cssints/machine-inspector,0.48.0,alexei.accio,MIT,14374,"A @cssints/machine definition as an inspector sees it: states and transitions as a graph laid out by @cssints/graph-layout, the live state, the step log and the events a state accepts"
+2026-12-02T11:01:18.198Z,yurrouter,1.2.1,yurxz,MIT,69722176,YurRouter CLI - Start and manage YurRouter server
+2026-12-02T11:02:15.279Z,@tupik/core,1.0.0,carlosstenzel,MIT,184209,"Zero-dependency core of the Tupik TypeScript framework: Radix Tree router, typed modules, middleware pipeline and app engine on Web Standards."
+2026-12-02T11:02:19.11Z,create-tupik,1.0.0,carlosstenzel,MIT,72873,Scaffold a new Tupik app: pnpm create tupik.
+2026-12-02T11:02:22.057Z,@tupik/env,1.0.0,carlosstenzel,MIT,30620,"Environment validated at startup for Tupik: typed variables, secrets that never reach logs and Cloudflare bindings checked by shape. Zero dependencies."
+2026-12-02T11:02:25.737Z,@tupik/infra,1.0.0,carlosstenzel,MIT,34631,"Universal production building blocks for Tupik: pluggable storage, structured JSON logger and duck-typed OpenTelemetry tracing."
+2026-12-02T11:02:28.836Z,@tupik/lint,1.0.0,carlosstenzel,MIT,50416,"Static analysis for Tupik handlers (Oxc parser): BOLA lookups, raw database rows in responses, request data in logs and hardcoded secrets. CLI with text, JSON and SARIF output."
+2026-12-02T11:02:31.77Z,@tupik/password,1.0.0,carlosstenzel,MIT,61096,"Argon2id password hashing for Tupik, compiled from Rust to WebAssembly: PHC strings, constant-time verify and needsRehash on Workers, Node.js and Bun."
+2026-12-02T11:02:35.214Z,@tupik/bun,1.0.0,carlosstenzel,MIT,8541,Bun adapter for Tupik: serve a Tupik app with Bun.serve.
+2026-12-02T11:02:38.184Z,@tupik/client,1.0.0,carlosstenzel,MIT,52527,"Type-safe RPC client for Tupik apps with SSE and WebSocket helpers, inferred from typeof app."
+2026-12-02T11:02:40.402Z,@chumenta/weddingring-sdk,0.1.0,chumenta,MIT,36020,Zero-dependency isomorphic ESM SDK (Node.js >= 18 & Browser) for WeddingRing × Synaptica Native Stateful HTTP/SSE API
+2026-12-02T11:02:41.247Z,@tupik/edge,1.0.0,carlosstenzel,MIT,6602,"Edge adapter for Tupik: Cloudflare Workers, Fastly and any fetch-handler runtime."
+2026-12-02T11:02:44.667Z,@tupik/hono,1.0.0,carlosstenzel,MIT,12078,Mount a Tupik app inside a Hono app and migrate one route at a time.
+2026-12-02T11:02:47.943Z,@tupik/middleware,1.0.0,carlosstenzel,MIT,245662,"Official universal middlewares for Tupik: cors, rateLimit, jwt, logger, compress, helmet, requestId, cookies, timing, csrf, plus SaaS middlewares (session, tenant, clientIp, bodyLimit, timeout, webho…"
+2026-12-02T11:02:51.33Z,@tupik/node,1.0.0,carlosstenzel,MIT,40540,Node.js HTTP driver for Tupik with a fast path that skips the native Request for body-less requests.
+2026-12-02T11:02:54.951Z,@tupik/openapi,1.0.0,carlosstenzel,MIT,105891,"OpenAPI 3.1 from Tupik route metadata, plus the tupik CLI: security audit (text/JSON/SARIF), personal data map (LGPD/GDPR) and contract snapshot/breaking-change check."
+2026-12-02T11:02:58.05Z,@tupik/schema,1.0.0,carlosstenzel,MIT,23450,"Standard Schema v1 validation for Tupik: route input validation, RFC 9457 problem details and a compiled JSON serializer."
+2026-12-02T11:03:01.158Z,@tupik/mcp,1.0.0,carlosstenzel,MIT,24177,"MCP server (Streamable HTTP, JSON-RPC 2.0) generated from a Tupik app: opt-in routes become tools that run through the app's own access rules, with pii/health fields removed before they reach the mod…"
+2026-12-02T11:03:04.819Z,@tupik/testing,1.0.0,carlosstenzel,MIT,65387,"In-process TestKit for Tupik apps: app.inject() without sockets, contract assertions, generated authorization tests and a seeded security fuzzer (tupik-fuzz)."
+2026-12-02T11:03:18.128Z,@aionixone/client-core,0.3.0-beta.3,aionixone,Apache-2.0,193763,
+2026-12-02T11:03:53.017Z,nitroui-app-state,0.1.1,catalinmiron,MIT,20223,"AppState for NitroUI apps: whether the app is in front, and a call each time that changes."
+2026-12-02T11:03:58.763Z,@gitmyabi/icbc,1.0.0,gitmyabi-bot,Apache-2.0,77192,"Auto-generated TypeScript type bindings for ICBC (build etherscan-icbc-f3994971-1796209424113, commit 7895c59, branch etherscan)"
+2026-12-02T11:04:56.493Z,@x12i/mongo-patcher,0.1.1,x12i,MIT,70018,"One-time MongoDB patch: delete, update, and insert documents from a bounded document, with a journal and a whole-patch undo."
+2026-12-02T11:05:02.812Z,@aionixone/client-types,0.3.0-beta.3,aionixone,Apache-2.0,943090,
+2026-12-02T11:05:06.934Z,@aionixone/client-agent,0.3.0-beta.3,aionixone,Apache-2.0,544863,Generated agent service SDK package.
+2026-12-02T11:05:10.495Z,@aionixone/client-aionixfn,0.3.0-beta.3,aionixone,Apache-2.0,258492,
+2026-12-02T11:05:13.343Z,@aionixone/client-aionixhub,0.3.0-beta.3,aionixone,Apache-2.0,302828,
+2026-12-02T11:05:16.22Z,@aionixone/client-credvault,0.3.0-beta.3,aionixone,Apache-2.0,261572,
+2026-12-02T11:05:19.009Z,@aionixone/client-iam,0.3.0-beta.3,aionixone,Apache-2.0,536017,
+2026-12-02T11:05:21.906Z,@aionixone/client-igniter,0.3.0-beta.3,aionixone,Apache-2.0,198365,
+2026-12-02T11:05:25.114Z,@aionixone/client-license,0.3.0-beta.3,aionixone,Apache-2.0,52721,
+2026-12-02T11:05:28.615Z,@aionixone/client-objectstore,0.3.0-beta.3,aionixone,Apache-2.0,254882,
+2026-12-02T11:05:28.788Z,@gild-ui/react-native-markdown,0.0.0,soroush_co,MIT,395,Temporary package placeholder for staged publishing
+2026-12-02T11:05:29.663Z,couldyou,0.0.1,pasteless,UNLICENSED,281,Placeholder. No release yet.
+2026-12-02T11:05:31.648Z,@aionixone/client-observability,0.3.0-beta.3,aionixone,Apache-2.0,56467,
+2026-12-02T11:05:34.309Z,@aionixone/client-openact,0.3.0-beta.3,aionixone,Apache-2.0,318446,
+2026-12-02T11:05:37.108Z,@aionixone/client-paramstore,0.3.0-beta.3,aionixone,Apache-2.0,110313,
+2026-12-02T11:05:37.675Z,@x12i/process-observatory,0.1.4,x12i,,356054,"Organization-scoped process diagrams, record visibility and contract checks for the Memorix skill API."
+2026-12-02T11:05:42.254Z,@gild-ui/vue,0.0.0,soroush_co,MIT,341,Temporary package placeholder for staged publishing
+2026-12-02T11:05:48.492Z,@x12i/process-studio,1.3.2,x12i,,637592,"A human workspace for visualizing and editing process packages, prompts, code actions, content types, and knowledge."
+2026-12-02T11:05:51.214Z,@gild-ui/vue-markdown,0.0.0,soroush_co,MIT,368,Temporary package placeholder for staged publishing
+2026-12-02T11:05:57.002Z,@x12i/process-viewer,0.1.1,x12i,,121211,"Process-pack viewer: the sequence, phases, gates, skill files, and maps inside an agent folder — the process itself, not the records it writes."
+2026-12-02T11:06:09.348Z,@pasteless.dev/pasteless,0.0.1,pasteless,UNLICENSED,298,Placeholder. No release yet.
+2026-12-02T11:06:14.291Z,@x12i/record-viewer,0.1.1,x12i,,78118,"Record renderer for Memorix process packs. One card per stored row: header, reading, transcript, audit."
+2026-12-02T11:06:54.734Z,ng-mtcaptcha-workspace,0.6.0,batou-mtcaptcha,,49902,This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.0.
+2026-12-02T11:06:56.712Z,@kitionstage/board-darwin-arm64,0.1.0,allentatakai,Apache-2.0,21001125,"Kition Board: an infinite whiteboard for diagrams, mind maps and sketches, for people and AI agents (darwin-arm64 executable)"
+2026-12-02T11:07:01.896Z,@kitionstage/board-linux-x64,0.1.0,allentatakai,Apache-2.0,19662000,"Kition Board: an infinite whiteboard for diagrams, mind maps and sketches, for people and AI agents (linux-x64 executable)"
+2026-12-02T11:07:02.434Z,aiwatch-mcp-by-narihito,0.1.0,narihito,MIT,424872,An MCP server that lets any agent watch videos with ffmpeg and its own vision model
+2026-12-02T11:07:06.211Z,@aionixone/client-platform-identity,0.3.0-beta.3,aionixone,Apache-2.0,320928,
+2026-12-02T11:07:07.706Z,@kitionstage/board,0.1.0,allentatakai,Apache-2.0,15605699,"Kition Board: an infinite whiteboard for diagrams, mind maps and sketches, for people and AI agents"
+2026-12-02T11:07:09.298Z,@aionixone/client-platform-ops,0.3.0-beta.3,aionixone,Apache-2.0,200134,
+2026-12-02T11:07:12.236Z,@aionixone/client-providerhub,0.3.0-beta.3,aionixone,Apache-2.0,78664,
+2026-12-02T11:07:15.368Z,@aionixone/client-stepflow,0.3.0-beta.3,aionixone,Apache-2.0,332256,
+2026-12-02T11:07:18.157Z,@aionixone/client-worker,0.3.0-beta.3,aionixone,Apache-2.0,230675,
+2026-12-02T11:07:26.907Z,@kitionstage/vector-darwin-arm64,0.1.0,allentatakai,Apache-2.0,53569302,"Kition Vector: a vector graphics editor, for people and AI agents (darwin-arm64 executable)"
+2026-12-02T11:07:35.062Z,@kitionstage/vector-linux-x64,0.1.0,allentatakai,Apache-2.0,55173073,"Kition Vector: a vector graphics editor, for people and AI agents (linux-x64 executable)"
+2026-12-02T11:07:36.046Z,dsh-ocs-bridge,1.4.0,marcus83043,MIT,75339,Local HTTP bridge that lets OCS 网课助手 ask questions to the DSH LLM service.
+2026-12-02T11:07:42.484Z,@kitionstage/vector,0.1.0,allentatakai,Apache-2.0,56207709,"Kition Vector: a vector graphics editor, for people and AI agents"
+2026-12-02T11:08:22.154Z,@zendesk/zen-npmjs-test-pkg-ip-test,0.0.0,zd-svc-npmjs,Apache-2.0,716,Testing release process
+2026-12-02T11:09:26.431Z,claude-actio,0.1.0,ldiaz,BSD-3-Clause,56292,"Claude Code channel that makes an established Claude Code session an Actio agent (prompt service: prompt, retrieve, cancel)"
+2026-12-02T11:10:17.166Z,@smoke-trees/scheduler,1.0.0,adarshsingh87,ISC,9987,A simple scheduler
+2026-12-02T11:10:18.178Z,@sar333/gmail-mcp-server,2.0.0,sar333,MIT,75809,"Open-source Gmail MCP server (22 tools) for AI agents — search, read, send, draft, and organize Gmail via Claude Desktop, Claude Code, Cursor, Codex, and Windsurf, plus the Agensi.io Gmail Command Ce…"
+2026-12-02T11:10:45.683Z,@wagyu-swap/sdk,1.0.0,wagyu-swap,MIT,724998,"Monero (XMR) swap API SDK for TypeScript: quote, create and track cross-chain swaps (BTC, ETH, SOL, USDT, USDC and more to and from XMR), the native Monero bridge (XMR ⇄ HXMR on Hyperliquid), and the…"
+2026-12-02T11:10:52.239Z,@phronia/dsh,2612.2.1,magicdian,AGPL-3.0-only,251832,"Phronia host bridge for DeepSeek Harness (dsh): profile-scoped context injection, shell identity, and runtime evidence"
+2026-12-02T11:11:06.461Z,@aionixone/client,0.3.0-beta.3,aionixone,Apache-2.0,32768,
+2026-12-02T11:12:15.678Z,@kitionstage/design-darwin-arm64,0.1.0,allentatakai,Apache-2.0,76758862,"Kition Design: an interface design editor, for people and AI agents (darwin-arm64 executable)"
+2026-12-02T11:12:23.955Z,@kitionstage/design-linux-x64,0.1.0,allentatakai,Apache-2.0,73253225,"Kition Design: an interface design editor, for people and AI agents (linux-x64 executable)"
+2026-12-02T11:12:30.431Z,@kitionstage/design,0.1.0,allentatakai,Apache-2.0,38597070,"Kition Design: an interface design editor, for people and AI agents"
+2026-12-02T11:13:09.982Z,universal-video-trim,1.0.0,akvasanthakumar,MIT,572425,"Zero-dependency, frame-accurate video trimmer & joiner for React Native (Android, iOS) and Web. Trim editor UI with native preview player, headless trim by timings, video URLs, merge many clips into…"
+2026-12-02T11:13:15.097Z,@koa/is-json,1.0.0,yowainwright,MIT,9901,Check if a koa body should be interpreted as JSON
+2026-12-02T11:13:15.684Z,kaleidoswap,0.17.0,kaleidorg,MIT,6866229,KaleidoSwap swap SDK — Boltz-protocol atomic swaps (submarine/reverse/chain) for the browser over WebAssembly
+2026-12-02T11:13:20.032Z,kaleidoswap-react-native,0.17.0,kaleidorg,MIT,3996770,KaleidoSwap swap SDK for React Native — Boltz-protocol atomic swaps (submarine/reverse/chain) over a native UniFFI module
+2026-12-02T11:13:26.617Z,leaflet-zone-fence,1.0.0,kavindu_chathuranga,MIT,16583,"Draw a zone fence (polygon), pickup radius and start/end points on a Leaflet map."
+2026-12-02T11:13:27.219Z,@bill-and-go/rich-text,0.1.0,vandetho,MIT,202099,"A small rich text format for people who write: paragraphs, bold, italic, lists and links, read safely to HTML, plain text or React, with a Markdown-style editor. Runs in Node, browsers and React Nati…"
+2026-12-02T11:14:43.745Z,toolring-mcp,0.8.0,sudohackin,MIT,554353,Expose CLI commands and Node.js handlers as MCP tools and control their use in Bash pipelines with YAML policies.
+2026-12-02T11:15:15.231Z,@seorilabs/app-core,0.1.0,seorilabs,MIT,28024,"SDK-free Clean Architecture ports, ad frequency policy, review policy, 15-locale i18n, and backup envelope for Seorilabs apps."
+2026-12-02T11:15:17.975Z,@seorilabs/app-mobile-kit,0.1.0,seorilabs,MIT,74704,"Headless React Native (Expo) foundation kit for Seorilabs apps: Splash lifecycle, AdMob + UMP consent, SQLite local backup, In-App Review, Zero-Firebase analytics hook, and 15-locale common shell key…"
+2026-12-02T11:17:03.219Z,@obosbbl/grunnmuren-forms,0.0.0-stage,aulonm,,347,Temporary package placeholder for staged publishing
+2026-12-02T11:17:52.094Z,easy-remote,0.0.0-stage,unionschool,,333,Temporary package placeholder for staged publishing
+2026-12-02T11:18:39.462Z,cropr-plugin,0.0.0-stage,utkarsh_webmob,,334,Temporary package placeholder for staged publishing
+2026-12-02T11:18:58.444Z,dsh-tencent-meeting-market,0.0.0-stage,ikevss,,348,Temporary package placeholder for staged publishing
