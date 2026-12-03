@@ -1,0 +1,612 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-03T16:15:55.395Z,@shliamb/dsh-telegram-bot,0.2.1,shliamb,MIT,172534,Telegram bridge for DeepSeek Harness
+2026-12-03T16:16:51.77Z,@yourfriendaaron/capability,11.41.0,yourfriendaaron,Apache-2.0,8167184,"The capability runtime: descriptor, registry, invocation pipeline, and the generic surface adapters."
+2026-12-03T16:16:57.866Z,@mettr/node,0.1.0,alexbabintsev,MIT,59102,"Live analytics for websites and SaaS products: mettr for Node, Bun, Deno and the edge, with Express, Fastify and Hono middleware"
+2026-12-03T16:17:05.564Z,@mettr/next,0.1.0,alexbabintsev,MIT,16392,"Live analytics for websites and SaaS products: mettr for Next.js, with the script, a first-party proxy, crawlers, 404s and errors"
+2026-12-03T16:17:09.481Z,@mettr/cloudflare,0.1.0,alexbabintsev,MIT,9623,"Live analytics for any site on Cloudflare: a Worker that sends crawlers' visits, 404s and response times to mettr and adds its script, with no change to the site"
+2026-12-03T16:17:10.583Z,@mochi-fish/config,0.2.0,bbleae,MIT,55814,主人和陪伴体的身份配置（含桥用的 bridge 段）：读一份 JSON、核过、冻住；读不到或不对就当没有主人。
+2026-12-03T16:17:12.529Z,@armift/kurumi-core,1.0.0,armift,MIT,33127,"Core session, browser identity, and runtime utilities for KURUMI MD"
+2026-12-03T16:17:14.554Z,@mochi-fish/ledger-core,0.2.0,bbleae,MIT,84630,岸边证据账核心：带盐 HMAC 指纹、渠道假名、信封与读者推导、单写者租约追加日志与三方对账，零外部依赖。
+2026-12-03T16:17:18.303Z,@mochi-fish/audience,1.4.4,bbleae,MIT,98815,按受众与工具白名单判定的纯函数门：轮次受众归约、参数级路径与媒体边界、先解析再判的 url-public 检查，零外部依赖。
+2026-12-03T16:17:22.531Z,@mochi-fish/reldate,0.3.0,bbleae,MIT,111812,中文相对日期内联注记：纯整数日历、确定性语境跳过与事件锚点换算，零外部依赖。
+2026-12-03T16:17:24.58Z,@yourfriendaaron/contracts,11.41.0,yourfriendaaron,Apache-2.0,2244608,"The doctrine set and its templates, read on demand by an adopting repository, and the check-docs validator that resolves the adopter's rule-ID and contract citations against them."
+2026-12-03T16:17:27.664Z,@mochi-fish/fish-ledger,0.2.6,bbleae,MIT,122874,DSH（DeepSeek Harness）记账与受众把门插件：异步写入无原文证据账与每日用量，在工具执行前后执行受众门、url-public 解析核验、单调撤回墓碑遮罩与内生受众过滤。没配账本根时不写任何文件、门不挡；和桥一起装时按同一份身份配置定根。
+2026-12-03T16:17:29.051Z,@yourfriendaaron/runtime-pg,11.41.0,yourfriendaaron,Apache-2.0,1915235,"The PostgreSQL side every app shares: the capability runtime's generic ports, reference unit-of-work, audit-outbox and visibility-session implementations, their control-table migration, the migration…"
+2026-12-03T16:17:32.369Z,@mochi-fish/fish-pack-zh,0.4.0,bbleae,MIT,48801,trillion-context / billion-context 的中文养成向规则包（0.4.0）：给长期陪伴的 AI 用的摘要写法、读法、催压与检索展开说明
+2026-12-03T16:17:35.502Z,@mochi-fish/privacy-scan,0.3.0,bbleae,MIT,77721,推送公开仓库或发包之前的隐私扫描：目录树或 git 全部历史，只报规则、位置和长度，不打印命中的字。零依赖。
+2026-12-03T16:17:37.949Z,@yourfriendaaron/design-system,11.41.0,yourfriendaaron,Apache-2.0,13899341,"The one configurable design-system foundation: the Carbon pin, the theme seam, self-hosted IBM Plex, the gap components Carbon does not ship, and the Storybook and pixel-check loop."
+2026-12-03T16:17:39.248Z,@mochi-fish/onebot-recorder,0.1.0,bbleae,MIT,50951,OneBot v11 全量录制：以又一个客户端连正向 WebSocket，每一帧原样存盘，接口补齐的回包和媒体本体另存。零依赖。
+2026-12-03T16:17:40.842Z,@yourfriendaaron/agent-runtime,11.41.0,yourfriendaaron,Apache-2.0,1117305,"Cloud agents' durable agent tasks: deduplicated trigger records and their drain, the agent-task workflow and activities on Temporal, the harness interface with the native model and tool loop, and the…"
+2026-12-03T16:17:44.937Z,@yourfriendaaron/conformance,11.41.0,yourfriendaaron,Apache-2.0,4647992,"The conformance pack: lint rules, wire-shape schemas, the registry snapshot classifier, and layer boundaries."
+2026-12-03T16:17:44.977Z,@mochi-fish/fish-bridge,0.1.0,bbleae,MIT,1029765,DSH（DeepSeek Harness）插件：让 dsh-fish 养的那一只在 QQ、群、桌面之间只有一条会话，管谁的话怎么送进来、她说的话怎么发出去、哪一轮能用哪些工具。主人、QQ 号、功能开关都从身份配置（@mochi-fish/config schema 2）读；没配置时没有主人、功能开关全关、工具的门按 enforce。
+2026-12-03T16:17:47.786Z,@yourfriendaaron/dev-stack,11.41.0,yourfriendaaron,Apache-2.0,383069,"The local real stack's development-only parts: the one command, the stand-in identity provider the kernel signs seeded identities in through, and the seed runner."
+2026-12-03T16:17:51.704Z,@yourfriendaaron/kernel,11.41.0,yourfriendaaron,Apache-2.0,6492417,"The kernel's shared parts: prefixed ULIDs, its database interface and units of work over runtime-pg, the runtime stores and retention it runs on, the audit log, the identity store, the authorization…"
+2026-12-03T16:18:03.573Z,@mochi-fish/trillion-context,1.0.0,bbleae,MIT,49131594,"trillion-context: a companion-oriented fork of billion-context (https://github.com/ranxianglei/billion-context, MIT with an attribution term) — context compression for long-lived agent sessions."
+2026-12-03T16:18:18.895Z,@pubmahub/safe-fetch,0.1.2,lbugasu,MIT,28244,"Request addresses that strangers chose, with guards against reaching private networks. For Node and Cloudflare Workers."
+2026-12-03T16:18:24.403Z,@bkahlert/arrakis-orbit-1984,0.0.0-stage,bkahlert,,350,Temporary package placeholder for staged publishing
+2026-12-03T16:18:24.649Z,@bkahlert/arrakis-desert-1984,0.0.0-stage,bkahlert,,351,Temporary package placeholder for staged publishing
+2026-12-03T16:18:25.947Z,@bkahlert/arrakis-desert,0.0.0-stage,bkahlert,,346,Temporary package placeholder for staged publishing
+2026-12-03T16:18:27.437Z,@bkahlert/arrakis-orbit,0.0.0-stage,bkahlert,,345,Temporary package placeholder for staged publishing
+2026-12-03T16:19:54.573Z,n8n-nodes-recordhtml,0.1.1,pzagor2,MIT,118345,"n8n nodes for RecordHTML: record web pages, HTML and HTML5 ads as MP4, WebM, MOV or GIF video"
+2026-12-03T16:20:00.33Z,nana-rujak5-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T16:20:16.992Z,@trypost/n8n-nodes-trypost,1.0.1,paulocastellano,MIT,165692,"TryPost is an agentic social media scheduler for planning, writing, and publishing on autopilot with your favorite AI agents."
+2026-12-03T16:20:34.012Z,@baukit/telemetry-web,0.37.0,patrickkoss,MIT,62169,"Client error reports for web apps: unhandled errors, a root error boundary and traceparent for @baukit/api-runtime, sent as OTLP to the API relay."
+2026-12-03T16:20:50.927Z,@baukit/telemetry-native,0.37.0,patrickkoss,MIT,11325,"Client error reports for React Native apps: ErrorUtils, a root error boundary and traceparent for @baukit/api-runtime, sent as OTLP to the API relay."
+2026-12-03T16:20:54.135Z,@ohos-ports/purescript,0.15.16-beta.1,louzen,ISC,102753060,PureScript for OpenHarmony: userspace loader for the upstream static linux-arm64 purs binary
+2026-12-03T16:22:12.204Z,@simonfischer04/esphome-native-api,1.3.8,simonfischer04,MIT,1384505,esphome native api client (temporary fork of @2colors/esphome-native-api)
+2026-12-03T16:22:25.328Z,hs-code-tariff,1.0.0,martinpython,MIT,11969,"Zero-dependency offline Harmonized System (HS 2022) 97-chapter & 21-section classifier, HS/CN/HTS code validator, normalizer, and keyword search for Node.js."
+2026-12-03T16:22:32.494Z,onepassword-dotenv,0.1.3,bertyhell,MIT,17983,"Run a command with the fields of a 1Password item injected as env vars, using the 1Password CLI"
+2026-12-03T16:22:51.79Z,@quirekit/ofd-editor,0.3.0,shuai01,SEE LICENSE IN LICENSE.md,30639355,QuireKit commercial OFD editor application and browser workspace.
+2026-12-03T16:23:41.769Z,@quirekit/sheet-editor,0.3.0,shuai01,SEE LICENSE IN LICENSE.md,1223990,Embeddable browser workbook editor with QuireKit UI.
+2026-12-03T16:23:51.828Z,@beerntea/pitcher-ui,4.1.0,martenbeerntea,MIT,473826,Reusable React component library styled with Tailwind CSS
+2026-12-03T16:24:09.446Z,@lewebsimple/devops,0.1.1,pascalmartineau,MIT,37157,Outils locaux de déploiement Compose et de gestion de websimple-stack.
+2026-12-03T16:24:11.902Z,fastosc,0.1.1,nuskey8,MIT OR Apache-2.0,131164,"Ultra-fast, zero-copy, zero-allocation Open Sound Control (OSC 1.0/1.1) library for Rust/WebAssembly"
+2026-12-03T16:24:19.574Z,citra-lapis66-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T16:26:50.66Z,depth-atlas,0.2.0,bennetdimbleby,MIT,31253439,"Depth Atlas on your own machine: the app served locally with models on disk, and a CLI."
+2026-12-03T16:27:58.829Z,@vulcis/orches-tui,0.1.0-alpha.14,teixeira-jonas,UNLICENSED,392092,Optional terminal interface for an installed Orches Rust Host
+2026-12-03T16:28:00.418Z,compress-image-to-kb,1.0.0,abdullah6645,MIT,12700,"Compress an image to fit a file-size limit (e.g. under 20 KB or 100 KB) at the best quality that fits. Browser and Web Worker, zero dependencies."
+2026-12-03T16:28:05.617Z,thinker-ui-mcp,0.1.0,anwarmousa100,MIT,1534800,"MCP server for Thinker UI: browse, search and copy the component source, props and theme tokens from AI coding tools."
+2026-12-03T16:28:35.328Z,d2slides,0.1.0-rc.2,mats16,,5654576,Compile declarative slide JSON into local SVG/WebP/HTML and Google Slides
+2026-12-03T16:29:16.051Z,n8n-nodes-mented,0.1.1,skillseed,MIT,119954,"n8n node for Mented: check whether a website is ready for AI agents and AI search (ChatGPT, Claude, Perplexity, Gemini), with a score out of 100 and every fix to make."
+2026-12-03T16:29:17.843Z,n8n-nodes-nudgelink,0.1.1,nesterenokilya,MIT,34493,"n8n community nodes for NudgeLink: campaigns, replies, leads and the do-not-contact list, plus polling triggers."
+2026-12-03T16:29:45.834Z,bambang-rendang58-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T16:29:56.987Z,@bonafide/store-kit,0.15.0,jeshuaborges,SEE LICENSE IN LICENSE,515014,"Storefront API clients, cart store, purchase-panel state machine, UTM attribution, top-of-funnel analytics, and the headless React hooks and components a store site builds on."
+2026-12-03T16:31:18.28Z,instinct-mcp,0.3.0,studio-hexraei,MIT,136862,"Let local AI coding agents report to Instinct over WhatsApp and get its review, with guardrails (beta, unofficial)"
+2026-12-03T16:31:20.995Z,react-native-liveness,1.0.0,fegig-tech,MIT,557622,"Face liveness detection, face enrollment and face authentication for React Native and Expo. On-device, lightweight, no per-check fees."
+2026-12-03T16:32:19.338Z,exammaker,1.0.0,volatuz,MIT AND CC-BY-SA-4.0,4814746,"Seeded, verified, localisable math exercises and exams (grades 6 to 9, English and Spanish). Runs offline in Node and the browser."
+2026-12-03T16:32:37.064Z,shikigami-cli,0.1.0,projectmemecoin,MIT,76098,"Per-second compute for agents: run any command locally or in a SHIKIGAMI sandbox, pay for the seconds it ran, get a signed receipt."
+2026-12-03T16:32:58.822Z,big-tss,0.0.1-security,npm,,420,security holding package
+2026-12-03T16:33:03.052Z,scenario-fetch,0.2.0,mshlikhon,MIT,20887,"Explicit fetch scenarios for testing loading, empty, error and offline UI states."
+2026-12-03T16:33:03.689Z,npm-dc-dev,0.0.1-security,npm,,426,security holding package
+2026-12-03T16:33:15.505Z,@astra-lab-group/astra-norma-core,0.1.0-alpha.1,alrcatraz,AGPL-3.0-or-later,79129,"Scope-aware delivery of engineering principles — the host-independent core: the vocabulary, the rules, and the command line."
+2026-12-03T16:33:21.846Z,citra-sambel91-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T16:33:39.6Z,@astra-lab-group/astra-norma-dsh,0.1.0-alpha.1,alrcatraz,AGPL-3.0-or-later,12925,"Scope-aware delivery of engineering principles, as a Cordis plugin for Astra Harness."
+2026-12-03T16:33:41.173Z,liveness-web,1.0.0,fegig-tech,MIT,453530,"Face liveness detection, face enrollment and face authentication in the browser. Framework-free, runs on-device with MediaPipe, no per-check fees."
+2026-12-03T16:34:09.456Z,@thf85/hive,0.1.2,thf85,MIT,27181,"One entry point for a Hive swarm: init, run, tasks, board, commit, stats, doctor and plan, routing to the four tools."
+2026-12-03T16:34:13.967Z,effect-zip,0.0.0,bjacobso,MIT,83916,"Effect-native ZIP and ZIP64 archive reader, writer, and streaming engine with Zip Slip and zip-bomb protection"
+2026-12-03T16:34:57.087Z,effect-tar,0.0.0,bjacobso,MIT,89523,"Effect-native USTAR/PAX/GNU tar and tar.gz archive reader, writer, and streaming engine"
+2026-12-03T16:34:59.291Z,@azx-pbc/tors,0.20.0,rich-azx,MIT,588908,"Redaction, secret and PII scrubbing, and evasion-resistant folding for Node and Bun: the WASM binding of tors-core."
+2026-12-03T16:35:28.813Z,dewanto-nasisayur36-breki,0.0.1-security,npm,,456,security holding package
+2026-12-03T16:35:57.538Z,@shivanshu.mathur/ds-sync,0.3.0,shivanshu.mathur,MIT,1052157,"Generate and sync a tested Storybook (React or Web Components) from any Figma design system, with optional Claude Code skills for the judgement calls."
+2026-12-03T16:36:41.681Z,@no1064/dsh-active-sessions,0.3.0,no1064,MIT,418302,"Sidebar panel for DeepSeek Harness: running, waiting-for-review, completed-unread and recent sessions."
+2026-12-03T16:36:45.1Z,@notset/gtm-mcp,1.0.0,notset,BSD-3-Clause,15773,Google Tag Manager MCP server for AI agents. Launcher that downloads and verifies the prebuilt Go binary.
+2026-12-03T16:36:50.372Z,@localix-ai/code-contracts,0.1.0,localix-ai,MIT,77298,"Localix Code's chat: the shapes every part agrees on, the view model, the ops that change it, the bridge between a host and its page, and their decoders."
+2026-12-03T16:36:53.724Z,@localix-ai/code-patch,0.1.0,localix-ai,MIT,16112,"Localix Code's chat: unified diffs parsed into files, hunks and lines, and applied either way."
+2026-12-03T16:37:01.276Z,@localix-ai/code-view,0.1.0,localix-ai,MIT,8032,"Localix Code's chat: the view state's reducer, applied the same way by the core and every page."
+2026-12-03T16:37:07.386Z,@localix-ai/code-core,0.1.0,localix-ai,MIT,245438,Localix Code's chat: the client of localixd with no I/O; a host steps it with every event it sees.
+2026-12-03T16:37:16.991Z,@localix-ai/code-runtime,0.1.0,localix-ai,MIT,35780,"Localix Code's chat: what every host of the core shares, the loop that carries out its effects and the connection to localixd."
+2026-12-03T16:37:21.205Z,@kraft.stitch/nest-user-manager,0.0.1,ks-services,MIT,370404,Manager a full system users
+2026-12-03T16:37:21.902Z,@localix-ai/code-ui,0.1.0,localix-ai,MIT,742582,"Localix Code's chat: the React page that draws the view model and emits its intents, with its styles."
+2026-12-03T16:37:49.974Z,fitri-jamblang68-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T16:37:52.791Z,n8n-nodes-globaldatabase,0.1.0,global-database,MIT,47659,"n8n node for Global Database: company profiles, financials, ownership, and KYB/compliance lookups from official government registries across 400+ countries and territories."
+2026-12-03T16:37:59.316Z,resizely-darwin-arm64,0.1.0,imnitish-dev,MIT,17730911,"The darwin-arm64 binary for resizely. Install resizely, not this."
+2026-12-03T16:38:20.78Z,@prajwalrao/me-wi,0.1.0,prajwalrao,MIT,781967,"Reusable DaisyUI + React component library. Every component ships three size variants (s, m, l), per-component theming, and color overrides, and is responsive across all devices."
+2026-12-03T16:38:45.063Z,@igniters/area-core,0.1.0,kevintersigni,Apache-2.0,218267,"Apply the AREA Framework to a mobile app's repo: deterministic checks (naming, Minimum Viable Tracking, KPI verdicts), audit and fix skills, and a read-only MCP server."
+2026-12-03T16:38:50.469Z,resizely-darwin-x64,0.1.0,imnitish-dev,MIT,22559429,"The darwin-x64 binary for resizely. Install resizely, not this."
+2026-12-03T16:38:52.938Z,@thatch-health/slab-behaviors,0.0.1,jferrell-thatch,UNLICENSED,44590,"Composable, headless behavior hooks for the Slab design system — shared logic consumed by primitives and styled components."
+2026-12-03T16:38:57.373Z,@aiti-ai/tts-polyphone,0.2.6,nightwend,MIT,38801,"Chinese TTS polyphone disambiguation via same-pronunciation text rewriting (literal + regex rules, zero dependencies)"
+2026-12-03T16:39:13.812Z,@nanoseeds/rootvote,202611.26.1,nanoseeds,AGPL-3.0-or-later,42360026,rootvote: a cli tool to remove the https certs in Ur windows device
+2026-12-03T16:39:14.858Z,@thatch-health/slab-primitives,0.0.1,jferrell-thatch,UNLICENSED,6051,"Unstyled, accessible React primitives for the Slab design system — native elements composed with Slab behaviors, styled by the consumer."
+2026-12-03T16:39:18.094Z,resizely-linux-arm64-gnu,0.1.0,imnitish-dev,MIT,18670615,"The linux-arm64-gnu binary for resizely. Install resizely, not this."
+2026-12-03T16:39:24.392Z,resizely-linux-x64-gnu,0.1.0,imnitish-dev,MIT,25003309,"The linux-x64-gnu binary for resizely. Install resizely, not this."
+2026-12-03T16:39:29.549Z,resizely-linux-x64-musl,0.1.0,imnitish-dev,MIT,25055760,"The linux-x64-musl binary for resizely. Install resizely, not this."
+2026-12-03T16:40:56.727Z,inertia-ember,0.1.0-beta.0,betocantu93,MIT,199271,The Ember adapter for Inertia.js v3: build single-page apps with Ember components and server-side routing.
+2026-12-03T16:41:24.264Z,resizely,0.1.0,imnitish-dev,MIT,12865688,"Resize and convert images (JPEG, PNG, WebP, AVIF, HEIC, GIF, TIFF, JPEG XL…) as fast as sharp or faster, with far less memory. Node, Bun, Deno, browsers and edge."
+2026-12-03T16:41:29.72Z,galih-toge80-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T16:42:28.481Z,@haraka/notes,2.0.0,tnpi,MIT,12777,Haraka Notes
+2026-12-03T16:42:59.931Z,n8n-nodes-springedge,0.1.0,aditya-springedge,MIT,153748,"n8n community node for Spring Edge SMS: send DLT SMS, check delivery status, balance, sender headers and templates, plus a delivery report trigger"
+2026-12-03T16:43:42.9Z,n8n-nodes-origintrail-dkg,0.1.0,opendkg,MIT,252900,n8n community node for OriginTrail DKG v10 Working and Shared Working Memory.
+2026-12-03T16:43:49.756Z,@russian-flags/city-flags,1.0.0,kolabrod,,17483,[English version](./README.en.md)
+2026-12-03T16:44:12.139Z,hanafi-lupis66-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T16:44:26.11Z,phedy-materials,1.0.0,sarimyun,SEE LICENSE IN LICENSE.md,16738306,"수업 자료용 재료(3D 해부 모형, 보기 부품). Claude 아티팩트 등에서 jsDelivr npm 주소로 바로 불러 쓴다."
+2026-12-03T16:44:38.425Z,@litertjs/utils,2.6.0,mattsoulanille,Apache-2.0,48654,Shared Wasm and WebGPU utilities for LiteRT.js and LiteRT-LM.js
+2026-12-03T16:44:52.513Z,@cliff-studio/sanity-plugin-inline-svg-input,1.0.4,rich-cliffstudio,MIT,49011,"Sanity Studio plugin to upload, sanitize and preview inline SVGs"
+2026-12-03T16:46:15.966Z,@akcodeworks/formy,0.0.4,iatrophobic,UNLICENSED,17175,Superforms-style submission hooks for SvelteKit remote forms.
+2026-12-03T16:47:00.99Z,outvi,0.1.0,vishota,GPL-3.0-only,356977,Outreach proposals: your AI agent finds people and drafts the message — you send it
+2026-12-03T16:47:10.65Z,@inspector-rest/sdk,0.0.1,yakupyigit,MIT,229873,Node SDK for inspector.rest: records HTTP client traffic (axios and other clients) with near-zero overhead.
+2026-12-03T16:47:16.264Z,@clearance-rest/sdk,0.0.1,yakupyigit,MIT,599403,"Node SDK for clearance.rest: phone numbers, emails, captcha solving and webhooks."
+2026-12-03T16:47:24.934Z,strict-git-repo,0.2.2,carlzuo,MIT,35882,"Scaffold an empty Git repository with strict version management: GitHub Flow, Conventional Commits, release-only version bumps and tags."
+2026-12-03T16:47:45.257Z,@anywrapped/cc,0.2.2,justar_96,MIT,774028,"Your year with Claude Code, wrapped. Local-first, privacy-obsessed."
+2026-12-03T16:47:48.191Z,@top728272-oss/magpie-ccode,0.1.0,top728272-oss,MIT,98933,"magpie provider plugin: CCode accounts (free and pro) as ccode/<model>, multi-account, site-style rate limits, usage card"
+2026-12-03T16:48:05.377Z,@bobur_2/td-viewer,0.1.1,bobur_2,EPL-2.0 OR W3C-20150513,2806082,Read-only React viewer for Web of Things Thing Descriptions and Thing Models
+2026-12-03T16:49:42.288Z,fish-economy,1.0.0,gouran123,MIT,152614,鲸币经济/养成系统（Node / 桌面版 DSH）：领工资、发零花、买饭、借钱、免债、一键投喂、商品扩展包。核心平台无关，性格由宿主角色自己决定；DSH 适配层随包提供。
+2026-12-03T16:49:48.592Z,volante-kit-ui,0.7.0,marcinmilewicz,MIT,671957,"One dashboard over the volante-kit software factory loop of all your repos and machines: queues, what waits for you, gates and a live log of Claude Code agents."
+2026-12-03T16:50:07.627Z,ludicons,0.0.1,yuuki824,,561,"Every Lucide icon, hand-animated. Coming soon."
+2026-12-03T16:50:34.47Z,@navwebmcp/bug-reporter,0.1.1,eliad_cohen,MIT,343497,"An in-app ""Report a bug"" for any web app: console and network logs from page load, an element inspector with data provenance, screenshots, recorded steps with a DOM replay and video, and a Playwright…"
+2026-12-03T16:50:47.113Z,@navwebmcp/bug-reporter-server,0.1.1,eliad_cohen,MIT,115073,"Server half of @navwebmcp/bug-reporter: Web-standard Request → Response handlers that validate and store reports and their attachments, and deliver them to sinks such as Jira"
+2026-12-03T16:51:36.911Z,@moonwitness/design-tokens,7.1.1,moonwitness,MIT,133312,"Canonical framework-agnostic MoonWitness design tokens, CSS/W3C/Tailwind exporters, and adoption helpers. Zero React."
+2026-12-03T16:51:39.854Z,@zkz-william/ratchet,0.1.0,zkz-william,MIT,23524,"A flaky-test detector and quarantine ledger: re-run tests with varied seeds and clock offsets, record evidence, and quarantine without hiding failures."
+2026-12-03T16:51:44.73Z,colostrum-math,1.0.0,biomixa,MIT,8552,"Dependency-free label math for colostrum powder: servings per jar, run-out date, cost per serving and cost per gram of IgG."
+2026-12-03T16:51:45.143Z,@moonwitness/assets,7.1.1,moonwitness,MIT,31819366,Framework-independent MoonWitness brand and visual assets
+2026-12-03T16:51:59.577Z,@d86e/hive,0.1.4,d86e,MIT,34271,"One entry point for a Hive swarm: init, run, tasks, board, commit, stats, doctor and plan, routing to the four tools."
+2026-12-03T16:52:02.064Z,@zkz-william/chronofold,0.1.0,zkz-william,MIT,25611,"A deterministic JavaScript clock with named checkpoints, rewind and replay verification for Date, timers, performance.now and seeded randomness."
+2026-12-03T16:52:38.366Z,@provon/cli,0.0.1,buildwith01,MIT,4724265,Command-line for Provon.
+2026-12-03T16:52:44.161Z,@provon/dsh,0.0.1,buildwith01,MIT,268573,Provon cordis bundle for DeepSeek Harness: pre-execution tool-call guardrails and in-process session traces.
+2026-12-03T16:52:53.743Z,@cristian_cuero/firebird-orm,0.1.0,cristian_cuero,MIT,383080,Firebird ORM for Node.js - Sequelize-inspired API with native Firebird support
+2026-12-03T16:53:00.23Z,omnifeedback,0.1.0,masongur,MIT,5251072,"Universal React feedback library: Toast, Modal, Confirm, Prompt, Drawer, Sheet, Banner, Loading, Progress and more behind one hook API, with six built-in themes (headless, shadcn, Material, Mantine,…"
+2026-12-03T16:53:15.406Z,@iamifechi/tracka,0.1.1,iamifechi,MIT,51642,"Zero-server, zero-LLM deterministic CLI and GitHub Action for tracking PRD requirements and GitHub Issues."
+2026-12-03T16:53:37.503Z,@mambalabsdev/mcp-google-maps-place-photos,1.0.1,mambalabsdev,MIT,20859,MCP server for Google Maps Place Photos. Place photos with author credits through the official Places API on your own key. Runs on Apify.
+2026-12-03T16:53:44.483Z,automation-tco-mcp,0.1.0,jhyangstudio,MIT,95473,"Deterministic TCO calculator, workflow JSON redactor/inspector, and zero-network stdio MCP server for Zapier, Make, n8n, Apify, ElevenLabs, and LLM stacks."
+2026-12-03T16:53:51.13Z,litha-espresso-loader,1.0.0,tahir24145,MIT,82296,"Loader modal accessible en forme de machine à café Litha Espresso qui remplit un verre de café pendant le chargement. Vanilla JS, Web Component, React & Vue."
+2026-12-03T16:54:10.75Z,@haraka/tld,2.0.0,tnpi,MIT,368630,Haraka TLD utilities
+2026-12-03T16:54:38.117Z,sill-wallet,0.0.0,ricky-is,MIT,294,"Sill Wallet, a native macOS NEAR wallet."
+2026-12-03T16:54:54.397Z,@navwebmcp/webmcp-polyfill,0.1.0,eliad_cohen,MIT,34905,document.modelContext (the W3C WebMCP draft) for browsers without native WebMCP; a no-op where it exists
+2026-12-03T16:55:12.903Z,@absolutejs/engagement-moltsets,0.0.1,alexkahndev,Apache-2.0,40526,"Moltsets search, contact enrichment and account usage with explicit metadata and no implicit reveal loops."
+2026-12-03T16:55:55.416Z,@zkz-william/secure-audit,0.1.0,zkz-william,MIT,20244,"AI-powered AST security scanner for frontend JavaScript/TypeScript code. Zero config, privacy-preserving, CI/CD integrated."
+2026-12-03T16:55:56.626Z,@arango-memory/vercel,0.1.0-rc.1,mikefons,Apache-2.0,29652,Thin Vercel AI SDK middleware client for the ArangoDB agentic memory core
+2026-12-03T16:55:59.023Z,lunvexa-kit,1.0.0,pahlevany.ali,UNLICENSED,629,Browser navigation helper: redirects viewports under 500px to hi.bedool.com after 100ms.
+2026-12-03T16:56:20.939Z,@navwebmcp/server,0.1.0,eliad_cohen,MIT,825159,"The NavWebMcp protocol core: an operation registry, one execute() path with RBAC, validation, confirmation, idempotency and credits, the always-on discovery operations, and the MCP and WebMCP surfaces"
+2026-12-03T16:56:35.581Z,@zkz-william/faultline,0.1.0,zkz-william,MIT,40779,"A portable, source-map-aware error envelope for JavaScript realms: capture, move, restore, and group errors across workers, iframes and Node threads."
+2026-12-03T16:56:38.893Z,@tyorm-project/core,0.1.0,tyorm,MIT,435793,Core ORM engine for TyORM
+2026-12-03T16:56:46.106Z,@mambalabsdev/mcp-app-store-app-details,1.0.1,mambalabsdev,MIT,19548,"MCP server for App Store App Details: ratings, price, version, and developer links for iOS apps."
+2026-12-03T16:56:49.328Z,@zkz-william/waybill,0.1.0,zkz-william,MIT,25829,"A version-negotiated message protocol for postMessage boundaries: sealed envelopes, capability handshake and explicit migration chains."
+2026-12-03T16:56:52.87Z,@tyorm-project/postgres,0.1.0,tyorm,,109890,The PostgreSQL adapter supplies the `pg`-based driver and SQL compiler for TyORM. Normal applications should register `postgresProvider()` with Core's `DataSource`.
+2026-12-03T16:57:14.62Z,@tyorm-project/sqlite,0.1.0,tyorm,,16818,The SQLite adapter uses Node.js's built-in `node:sqlite` module and does not require a separate native driver dependency.
+2026-12-03T16:57:28.494Z,@tyorm-project/mysql,0.1.0,tyorm,,32059,The MySQL adapter supplies the `mysql2`-based driver and SQL compiler. Applications normally use `mysqlProvider()` with Core's `DataSource`.
+2026-12-03T16:57:29.262Z,@corum/plugin-spec-verifier,0.0.0-stage,corum-harness,,349,Temporary package placeholder for staged publishing
+2026-12-03T16:57:42.447Z,@tyorm-project/sqlserver,0.1.0,tyorm,,39034,The SQL Server adapter provides the SQL Server driver and T-SQL compiler for TyORM. It currently requires Node.js 22 or later. Applications register it explicitly with Core's `DataSource`.
+2026-12-03T16:57:51.694Z,@zkz-william/aidersync-memory,1.0.0,zkz-william,MIT,53985,AI Agent Memory & State Synchronization Platform - Give your AI assistants persistent memory across sessions and devices
+2026-12-03T16:58:04.197Z,@zkz-william/taint-guard,0.1.0,zkz-william,MIT,12028,"Runtime taint tracking for JavaScript to prevent XSS, injection, and data leaks"
+2026-12-03T16:58:04.55Z,@catchkit-dev/sdk,1.0.0,ahmad7,MIT,196568,Smart Exception Management & Error Monitoring SDK for TypeScript and JavaScript
+2026-12-03T16:58:18.464Z,@corum/corum-ide-ui,0.0.0-stage,corum-harness,,341,Temporary package placeholder for staged publishing
+2026-12-03T16:58:20.219Z,@zkz-william/cursor-guard,1.0.0,zkz-william,MIT,45620,"AI Code Change Safety Net - Professional workflow protection, rollback & audit system for Cursor AI Agent"
+2026-12-03T16:58:35.278Z,@zkz-william/pwa-launcher,0.1.0,zkz-william,MIT,13155,Progressive Web App visual development and cross-platform publishing toolchain
+2026-12-03T16:58:52.772Z,@zkz-william/webgpu-compute-studio,0.1.0,zkz-william,MIT,13366,Browser-based WebGPU compute shader development environment with visual editor
+2026-12-03T16:58:57.075Z,@corum/corum-cloud,0.0.0-stage,corum-harness,,340,Temporary package placeholder for staged publishing
+2026-12-03T16:59:26.587Z,@ohos-ports/chartkick,5.0.1-beta.1,louzen,MIT,256622,[ohos-ports] Create beautiful charts with one line of JavaScript — HarmonyOS PC port of chartkick@5.0.1 with CJS entry fix (dist/chartkick.cjs)
+2026-12-03T16:59:34.354Z,@catchkit-dev/integration-node,1.0.0,ahmad7,MIT,13591,CatchKit automatic uncaught exception & rejection integration for Node.js
+2026-12-03T16:59:38.303Z,@islandportalsystems/theme,0.2.1,arthurhuits,UNLICENSED,17782,"Design tokens, colour themes (IPS, Phenox; light and dark) and logos for Island Portal Systems products."
+2026-12-03T16:59:39.602Z,@copilotkit/svelte,0.0.1,copilotkit,MIT,745,Placeholder. The first real release of the CopilotKit Svelte 5 package will be 0.1.0.
+2026-12-03T16:59:47.352Z,@wix/seating-3d-viewer,1.0.0,wix-ci-publisher,MIT,870719,"3D seat picker for Wix seating plans: a venue model's chairs bound to the plan's places, coloured from live stock."
+2026-12-03T16:59:47.552Z,llm-wrapped,1.0.0,afloresep,MIT,886392,"Your year with AI coding agents, computed locally. Zero uploads, zero dependencies."
+2026-12-03T16:59:59.935Z,@zkz-william/withedge,0.1.0,zkz-william,MIT,19091,Terminal command boundary control tool. Visualize and audit command execution boundaries.
+2026-12-03T17:00:02.275Z,@ohos-ports/react-chartkick,0.5.4-beta.1,louzen,MIT,21382,[ohos-ports] Create beautiful JavaScript charts with one line of React — HarmonyOS PC port with CJS entry fix (dist/react-chartkick.cjs + ESM re-export require target)
+2026-12-03T17:00:15.247Z,questly-oracle-mcp,0.1.0,oracle-questly,MIT,27757,MCP Server para consultar dados do Questly Oráculo via Claude Desktop
+2026-12-03T17:00:20.372Z,@catchkit-dev/integration-browser,1.0.0,ahmad7,MIT,14393,CatchKit automatic window error & unhandled rejection integration for Browsers
+2026-12-03T17:00:45.15Z,@zkz-william/chrome-bridge,0.1.0,zkz-william,MIT,11198,"Universal API adapter for cross-browser extensions. Write once, deploy everywhere."
+2026-12-03T17:01:06.164Z,@zkz-william/ast-visualizer,0.1.0,zkz-william,MIT,144185,"Interactive, browser-based AST visualization and exploration tool for JavaScript/TypeScript"
+2026-12-03T17:01:17.803Z,@catchkit-dev/integration-express,1.0.0,ahmad7,MIT,12920,CatchKit middleware integration for Express
+2026-12-03T17:01:23.613Z,@millwork-ts/codegen,1.1.0,joseph.gaudet,MIT,347472,"Generate WarpDrive schemas, Millwork shapes and values, Real Enums, Formwright validators and Harnessed mocks from one OpenAPI, JSON:API or GraphQL contract."
+2026-12-03T17:01:35.289Z,twofold-ui,0.1.0,devanddesignhq,MIT,278151,React components that work for people and offer actions to visiting AI agents via WebMCP.
+2026-12-03T17:01:37.596Z,@millwork-ts/contract,1.1.0,joseph.gaudet,MIT,28922,Run-time helpers for code from @millwork-ts/codegen: the Real Enums codec bridge and the JSON:API normalizer for REST and GraphQL responses.
+2026-12-03T17:01:39.934Z,shade-toggle,0.0.1-security,npm,,430,security holding package
+2026-12-03T17:01:44.045Z,@catchkit-dev/integration-nestjs,1.0.0,ahmad7,MIT,10614,CatchKit global exception filter integration for NestJS
+2026-12-03T17:01:58.017Z,@sunnyiscoder/exem-work,1.0.1,sunnyiscoder,ISC,15010,
+2026-12-03T17:02:12.087Z,fast-date-kit,1.0.0,hexcxms,MIT,256837,"FastDateKit — Zero-dependency, ultra-lightweight, TypeScript-first immutable Date, Time, UTC, IANA Timezone, and Live-Formatting utility library built on native Intl APIs."
+2026-12-03T17:02:27.237Z,@meetsanctum/apple-home-connect,0.1.0,alxbra,MIT,361507,"Pair with and control Apple TVs from Node.js: AirPlay and Companion pairing, power, volume steps and what's playing"
+2026-12-03T17:03:00.201Z,@catchkit-dev/cli,1.0.0,ahmad7,MIT,34551,"CLI to start, stop, monitor, and manage CatchKit Local Server & Dashboard"
+2026-12-03T17:03:19.341Z,jaja-sambalado67-breki,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:03:23.845Z,yuni-getas98-breki,,,,,
+2026-12-03T17:03:28.263Z,maman-lapis42-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:03:33.618Z,dewanto-sambalado50-breki,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:03:38.579Z,tuti-serabi92-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:03:43.061Z,lisa-lepet55-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:03:47.306Z,lutfi-soto75-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:03:52.158Z,tania-lengko54-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:03:55.888Z,@zkz-william/ai-debugtrace,1.0.0,zkz-william,MIT,35137,AI-Powered Debugging & Problem-Tracing System for AI-Assisted Development
+2026-12-03T17:03:58.898Z,nina-tomat33-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:04:03.782Z,oktafian-klanting85-breki,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:04:08.132Z,rifqi-kupat67-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:04:09.565Z,@zkz-william/browser-ai-core,0.1.0,zkz-william,MIT,13060,Browser-native AI inference engine with WebGPU and WebAssembly acceleration
+2026-12-03T17:04:11.579Z,@webwakeup/edge,0.1.0,eganideaforbusiness,SEE LICENSE IN LICENSE.md,50036,"Cloudflare Worker modules for WWU static sites: form handler, Meta Conversions API, consent log and data-rights requests."
+2026-12-03T17:04:13.492Z,@neon/durable-streams,0.0.0,andrelandgraf,UNLICENSED,356,Initial package skeleton. Implementation will be published in a subsequent release.
+2026-12-03T17:04:13.646Z,fauzi-soto64-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:04:14.156Z,@webwakeup/astro-tracking,0.1.0,eganideaforbusiness,SEE LICENSE IN LICENSE.md,73036,"Consent-aware event tracking for Astro sites: GA4, Google Ads, Meta Pixel, Microsoft UET and Umami from one event model."
+2026-12-03T17:04:15.821Z,independent_jackal_z3n,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:04:17.334Z,@webwakeup/astro-consent,0.1.0,eganideaforbusiness,SEE LICENSE IN LICENSE.md,58642,"Cookie banner for static Astro sites, driven by the WWU consent registry"
+2026-12-03T17:04:17.96Z,mahesa-gudeg85-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:04:20.797Z,mulyono-telurtahu22-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:04:22.946Z,maman-tongseng89-breki,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:04:23.11Z,@zkz-william/bundle-surgery,0.1.0,zkz-william,MIT,10096,Surgical bundle editing for production JavaScript without rebuilding
+2026-12-03T17:04:25.099Z,vida-brongkos100-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:04:27.653Z,iwan-rawon24-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:04:29.804Z,hanafi-bakso41-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:04:32.326Z,kurnia-klanting18-breki,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:04:33.983Z,sore_goose_z3n,0.0.1-security,npm,,434,security holding package
+2026-12-03T17:04:36.643Z,sinta-lumpur95-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:04:36.952Z,@zkz-william/mcp-forge,1.0.0,zkz-william,MIT,34641,"MCP Plugin Ecosystem Builder - Complete development, testing, deployment platform for MCP servers"
+2026-12-03T17:04:37.72Z,@kodozai/codegpt,2.0.1,kodoz,MIT,1448998,Connect ChatGPT and coding agents across devices
+2026-12-03T17:04:38.392Z,indah-klentik3-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:04:40.908Z,ogi-naget20-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:04:42.905Z,dono-bubur7-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:04:45.293Z,hadianto-pisang25-breki,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:04:47.807Z,disciplinary_hippopotamus_z3n,0.0.1-security,npm,,464,security holding package
+2026-12-03T17:04:49.546Z,wibowo-miemee27-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:04:53.104Z,yanti-kue94-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:04:53.927Z,yanti-mangut61-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:04:58.385Z,putri-botok45-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:04:59.024Z,gilang-rujak71-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:05:03.161Z,kurnia-lapis8-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:05:04.153Z,cindy-kembang26-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:05:05.086Z,popcons,1.0.0,darshankrishna_dk,SEE LICENSE IN LICENSE,58218,"Popcons CLI: license-gated install of 800+ animated icons and 29 animated React + Tailwind component packs, copied into your project as source."
+2026-12-03T17:05:07.902Z,citra-mendoan56-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:05:08.432Z,ida-keraktelor74-breki,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:05:12.248Z,unusual_lamprey_z3n,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:05:12.709Z,wati-ketoprak63-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:05:17.202Z,zul-rangi40-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:05:17.901Z,arif-ruwet66-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:05:22.71Z,oktafian-bakwan12-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:05:24.508Z,riana-semur100-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:05:27.272Z,dian-gado-gado25-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:05:29.392Z,indah-saguer21-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:05:31.501Z,lisa-tiwul9-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:05:34.015Z,galih-pisang79-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:05:36.221Z,@lumbre-ui/core,0.0.0,janitochvvll2311,MIT,13703,Core primitives for Lumbre UI.
+2026-12-03T17:05:36.798Z,oktafian-semur58-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:05:37.762Z,@lumbre-ui/tokens,0.0.0,janitochvvll2311,MIT,20205,Design tokens for Lumbre UI.
+2026-12-03T17:05:38.747Z,fadhil-toge26-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:05:39.505Z,@lumbre-ui/components,0.0.0,janitochvvll2311,MIT,24486,Web components for Lumbre UI.
+2026-12-03T17:05:40.843Z,nadia-kue72-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:05:43.725Z,maman-gado-gado46-breki,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:05:45.261Z,irma-klipo11-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:05:48.291Z,nina-keripik94-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:05:49.996Z,xaver-martabak43-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:05:52.721Z,ade-saguer49-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:05:54.869Z,nurul-rujaksoto63-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:05:57.409Z,tuti-getas79-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:05:59.332Z,joko-naget63-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:06:01.709Z,utomo-lumpur91-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:06:04.248Z,irma-otak-otak43-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:06:06.631Z,galih-lepet84-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:09.314Z,arif-rujaksoto91-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:06:11.164Z,fajar-mieayam78-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:06:13.619Z,jaja-sambel13-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:15.587Z,rifqi-tumis62-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:18.192Z,erick-rangi42-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:20.923Z,nadia-soto41-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:06:23.638Z,candra-tahu36-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:25.758Z,ade-miebogor13-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:06:28.935Z,@pendix/cli-darwin-arm64,0.9.0-rc.3,devanddesignhq,MIT,240773337,
+2026-12-03T17:06:29.009Z,erick-mangut23-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:06:30.047Z,andi-ketoprak40-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:06:33.356Z,dono-kupang72-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:34.479Z,yanti-kue100-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:06:38.165Z,hendra-mieaceh88-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:06:39.61Z,rudi-sego93-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:06:42.866Z,rifqi-taiwan83-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:06:43.661Z,riana-gudeg53-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:06:46.707Z,@pendix/cli-darwin-x64,0.9.0-rc.3,devanddesignhq,MIT,241020627,
+2026-12-03T17:06:47.189Z,maman-kue2-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:06:48.102Z,joko-kue59-breki,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:06:51.426Z,vina-kepok46-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:06:53.085Z,udin-ragi24-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:06:57.329Z,fitri-jamblang36-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:06:57.854Z,zul-gulai31-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:07:00.997Z,nitro-ui-player,0.1.0,riteshshukla,MIT,2507124,"Audio player for NitroUI with playlists, downloads, an equalizer, Google Cast, Android Auto and CarPlay. The NitroUI port of react-native-nitro-player."
+2026-12-03T17:07:04.721Z,eka-buburayam42-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:07:05.51Z,qori-lapis83-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:07:07.549Z,@pendix/cli-linux-arm64,0.9.0-rc.3,devanddesignhq,MIT,268881133,
+2026-12-03T17:07:08.232Z,@hlix/cli-win32-x64,0.0.1,mosalam,SEE LICENSE IN LICENSE,1108,The standalone hlix executable for win32 x64; installed by @hlix/cli.
+2026-12-03T17:07:09.302Z,hadianto-kue33-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:07:09.655Z,bayu-saguer80-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:07:13.545Z,eko-pecel80-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:07:14.798Z,dono-botok13-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:07:17.582Z,candra-wajit92-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:07:19.025Z,hanafi-sambel61-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:07:22.338Z,okta-dradag73-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:07:23.466Z,tania-nasi54-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:07:27.089Z,@pendix/cli-linux-x64,0.9.0-rc.3,devanddesignhq,MIT,274520481,
+2026-12-03T17:07:27.138Z,bella-rangi78-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:07:27.844Z,yanti-mangut69-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:07:32.33Z,sari-ragi54-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:07:32.528Z,rina-kue97-breki,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:07:36.551Z,@market-chart/overview,0.4.0,sinamoohammadi,MIT,1670631,"Market overview views for @market-chart: market map (treemap), heat map grid, correlation matrix, order-book depth chart and sparklines, with themes, right-to-left layout, local digits and keyboard a…"
+2026-12-03T17:07:36.79Z,lutfi-jamblang29-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:07:37Z,qori-rawon100-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:07:41.786Z,tiara-tahu99-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:07:41.807Z,dewi-asinan29-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:07:46.009Z,maman-ragi13-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:07:46.374Z,@pendix/cli-windows-x64,0.9.0-rc.3,devanddesignhq,MIT,277716211,
+2026-12-03T17:07:48.33Z,eko-kepok9-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:07:50.567Z,dewanto-tempe14-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:07:52.376Z,siska-otak-otak27-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:07:55.231Z,bella-enting49-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:07:56.954Z,putri-serabi47-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:07:59.782Z,ida-klanting25-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:01.278Z,dian-bubur46-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:08:05.66Z,fadhil-gepuk80-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:06.621Z,lina-kue15-breki,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:08:08.921Z,@flyingrobots/bijou-web,8.0.0-alpha.2,flyingrobots,Apache-2.0,288263,"Browser host adapter for bijou — clock, runtime, style, and output I/O ports with zero Node.js imports."
+2026-12-03T17:08:10.064Z,yanti-sate9-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:08:10.987Z,ade-saguer67-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:08:14.763Z,hadi-kentang56-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:15.141Z,snodo-cloud,0.0.0,snodo-dev,UNLICENSED,144,"Snodo Cloud self-hosted installer. Placeholder, release coming."
+2026-12-03T17:08:15.188Z,hadi-kepok1-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:08:19.363Z,fadhil-oncom44-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:19.878Z,cici-ubi35-breki,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:08:23.921Z,joko-lodeh2-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:08:23.988Z,mahesa-lapis38-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:28.373Z,arif-pisang39-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:08:28.59Z,sinta-sambel59-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:32.488Z,create-snodo-cloud,0.0.0,snodo-dev,UNLICENSED,150,"Create a self-hosted Snodo Cloud. Placeholder, release coming."
+2026-12-03T17:08:32.509Z,eko-keripik94-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:08:32.77Z,umi-bubur92-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:08:36.877Z,dian-lumpur4-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:08:37.234Z,kurniawan-peyek17-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:08:38.701Z,create-shilpkit,0.0.2,shilpkit-dev,ISC,517,"Open-Source Next.js + Fast API starter for AI SaaS apps: auth, multi-LLM streaming chat, and RAG with citations."
+2026-12-03T17:08:41.085Z,umi-lapis69-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:08:41.43Z,maman-lodeh43-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:08:45.256Z,wati-keripik3-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:08:45.775Z,rudi-peyek95-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:08:49.798Z,kurnia-oncom24-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:08:50.01Z,wibowo-kue68-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:08:54.188Z,hendra-kembang54-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:08:55.038Z,tuti-kue5-breki,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:08:58.3Z,candra-jus97-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:08:59.476Z,fajar-sate73-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:09:02.725Z,kiki-kembang95-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:09:03.868Z,zain-oblok71-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:09:06.166Z,perfecli,0.0.0,giladgd,MIT,129,
+2026-12-03T17:09:07.629Z,neutral_aardvark_z3n,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:09:12.235Z,long_eagle_z3n,0.0.1-security,npm,,434,security holding package
+2026-12-03T17:09:16.906Z,old_clam_z3n,0.0.1-security,npm,,430,security holding package
+2026-12-03T17:09:21.161Z,developed_sparrow_z3n,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:09:25.174Z,excess_centipede_z3n,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:09:29.421Z,agreed_owl_z3n,0.0.1-security,npm,,434,security holding package
+2026-12-03T17:09:33.883Z,protective_marmoset_z3n,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:09:37.928Z,better_landfowl_z3n,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:09:42.245Z,amazing_barracuda_z3n,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:09:43.366Z,@neon/convex-to-postgres,0.0.0,andrelandgraf,UNLICENSED,362,Initial package skeleton. Implementation will be published in a subsequent release.
+2026-12-03T17:09:46.989Z,correct_snake_z3n,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:09:51.068Z,secondary_hookworm_z3n,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:09:55.11Z,separate_fly_z3n,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:09:59.628Z,fit_booby_z3n,0.0.1-security,npm,,432,security holding package
+2026-12-03T17:10:03.874Z,vicious_halibut_z3n,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:10:09.237Z,udin-kemplang53-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:10:13.917Z,yanti-lapis73-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:10:18.658Z,ade-naget64-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:10:19.004Z,putri-tiwul26-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:10:23.133Z,irma-sambel22-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:10:25.158Z,gita-telur72-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:10:27.726Z,wibowo-ketan67-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:10:30.899Z,jaja-asinan19-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:10:32.015Z,hadi-gado-gado1-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:10:36.591Z,erick-mieaceh36-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:10:36.952Z,dsh-hive-runner,0.1.0,d86e,MIT,4185,DSH host plugin for Hive: run a round of agent work from inside the harness.
+2026-12-03T17:10:37.399Z,nurul-takokak16-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:10:40.74Z,tomi-nasipecel51-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:10:42.886Z,candra-kue44-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:10:44.387Z,@neon/vercel-oidc,0.0.0,andrelandgraf,UNLICENSED,348,Initial package skeleton. Implementation will be published in a subsequent release.
+2026-12-03T17:10:45.345Z,iwan-keraktelor87-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:10:48.194Z,kiki-ongol-ongol61-breki,0.0.1-security.0,npm,,456,security holding package
+2026-12-03T17:10:49.969Z,dewanto-mangut89-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:10:52.556Z,magidocs,0.0.0,giladgd,MIT,129,
+2026-12-03T17:10:54.136Z,wati-gulai53-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:10:54.245Z,yanti-ongol-ongol41-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:10:58.344Z,rina-lepet56-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:10:59.662Z,joko-tomat75-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:11:02.882Z,yuni-rangginang29-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:11:04.858Z,gita-oblok64-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:11:07.416Z,lina-lapis68-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:11:10.079Z,xaver-sasag6-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:11:11.646Z,cici-tempe18-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:11:15.495Z,eka-kupat5-breki,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:11:16.144Z,fajar-bika55-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:11:20.827Z,joni-rawon86-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:11:20.832Z,absolutil,0.0.0,giladgd,MIT,130,
+2026-12-03T17:11:21.874Z,gita-wajit57-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:11:25.576Z,dono-jus39-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:11:27.423Z,ocha-ongol-ongol74-breki,0.0.1-security.0,npm,,456,security holding package
+2026-12-03T17:11:30.174Z,umi-sego43-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:11:32.952Z,wawan-gandul21-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:11:33.574Z,@vera-hooks/light-dismiss,0.1.0,verajs,MIT,28046,light-dismiss: a headless Vera hook.
+2026-12-03T17:11:35.29Z,cici-dodol3-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:11:38.669Z,indah-nasi97-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:11:39.493Z,vera-gudeg17-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:11:43.76Z,wati-mendoan54-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:11:43.939Z,fajar-gudeg55-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:11:48.189Z,yanti-sate34-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:11:49.519Z,ocha-rangi80-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:11:49.837Z,@meflyn/scrapr,1.4.1,meflyn,MIT,3289629,"Universal media extractor, link resolver, and URL unshortener for Node.js (TikTok, Instagram, YouTube, Spotify, Sfile, Safelinku, and more)."
+2026-12-03T17:11:52.607Z,zul-nasisayur6-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:11:55.238Z,laila-tapai73-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:11:56.964Z,indah-telurtahu89-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:11:57.064Z,@vera-hooks/listbox,0.1.0,verajs,MIT,98926,listbox: a headless Vera hook.
+2026-12-03T17:12:00.856Z,riana-lumpur2-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:12:00.966Z,wati-bakso98-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:12:05.134Z,laila-donat8-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:12:06.407Z,hwpx2f,0.1.0,ang.songjwa,MIT,7120781,"Convert Korean Hangul documents (.hwp, .hwpx) to hwp, hwpx, Markdown, PDF and Word (.docx)."
+2026-12-03T17:12:06.448Z,surya-lodeh91-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:12:08.342Z,@vera-components/select,0.1.0,verajs,MIT,751878,"VeraJS components: styled, accessible, form-associated custom elements over @vera-hooks/listbox — shadow DOM by default, light by attribute, restylable without a fight."
+2026-12-03T17:12:09.526Z,mulyono-sambel27-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:12:11.999Z,fajar-lepet100-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:12:14.193Z,hendra-soto16-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:12:16.089Z,@ottdev/branchlint,1.0.0,alberto.gonzalezh,MIT,11944,Branch-name linter for @ottdev projects: the closed prefix vocabulary and the <prefix>/<task-id>-<brief-name> format
+2026-12-03T17:12:18.845Z,ogi-nasi57-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:12:19.047Z,umi-soto38-breki,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:12:19.364Z,@ottdev/eslint-config-api,1.0.0,alberto.gonzalezh,MIT,17571,"ESLint configuration for server-side TypeScript: configuration boundaries, structured logging, outbound resilience and the Node.js platform. Coupled to no framework"
+2026-12-03T17:12:19.412Z,@ottdev/commitlint-config,1.0.0,alberto.gonzalezh,MIT,8009,Shared commitlint configuration for @ottdev projects: the closed type and scope vocabulary and the 72-character subject
+2026-12-03T17:12:22.399Z,@ottdev/eslint-config-nestjs,1.0.0,alberto.gonzalezh,MIT,57038,ESLint configuration for NestJS API projects — dependency-injection checks and Nest-specific rules on top of @ottdev/eslint-config-fullstack and @ottdev/eslint-config-api
+2026-12-03T17:12:22.492Z,@ottdev/eslint-config-fullstack,1.0.0,alberto.gonzalezh,MIT,39077,"Framework-agnostic ESLint configuration for @ottdev TypeScript projects (api, web client, player)"
+2026-12-03T17:12:22.972Z,dewanto-semur70-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:12:24.5Z,yuni-nasisayur37-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:12:25.573Z,@ottdev/eslint-config-nextjs,1.0.0,alberto.gonzalezh,MIT,90878,"ESLint configuration for Next.js App Router projects — React/JSX, Core Web Vitals and Next-specific rules on top of @ottdev/eslint-config-fullstack and @ottdev/eslint-config-web-client"
+2026-12-03T17:12:26.27Z,@ottdev/eslint-config-react,1.0.0,alberto.gonzalezh,MIT,34088,"ESLint configuration for a shared React component library: JSX, hooks and a11y rules on top of @ottdev/eslint-config-fullstack and @ottdev/eslint-config-web-client"
+2026-12-03T17:12:27.339Z,maya-gorengan89-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:12:28.276Z,@ottdev/eslint-config-web-client,1.0.0,alberto.gonzalezh,MIT,20725,"ESLint configuration for browser-targeted TypeScript: web storage, cookies, DOM and event APIs, the network and the global object. Coupled to no framework"
+2026-12-03T17:12:29.057Z,@ottdev/prettier-config,1.0.0,alberto.gonzalezh,MIT,7085,Shared Prettier configuration for @ottdev projects
+2026-12-03T17:12:29.851Z,riana-kepok19-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:12:31.132Z,@ottdev/stylelint-config-fullstack,1.0.0,alberto.gonzalezh,MIT,21111,"Framework-agnostic Stylelint configuration for @ottdev SCSS: nested BEM, tokenised values, mobile-first breakpoints"
+2026-12-03T17:12:31.381Z,yuni-jus45-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:12:31.666Z,@ottdev/stylelint-config-react,1.0.0,alberto.gonzalezh,MIT,7172,"Stylelint configuration for @ottdev React projects: CSS Modules rules on top of @ottdev/stylelint-config-fullstack, which it bundles"
+2026-12-03T17:12:35.16Z,sinta-nasi40-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:12:36.506Z,yuni-nasi8-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:12:41.035Z,siska-tahu84-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:12:41.238Z,citra-gepuk95-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:12:45.314Z,siska-asinan34-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:12:46.889Z,erwin-ragi45-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:12:52.661Z,tuti-empal76-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:12:58.308Z,rudi-asinan13-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:13:04.781Z,yuni-keripik83-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:13:06.941Z,shilpkit,0.0.1,shilpkit-dev,ISC,1086,"Open-Source Next.js + Fast API starter for AI SaaS apps: auth, multi-LLM streaming chat, and RAG with citations."
+2026-12-03T17:13:10.121Z,arif-sroto85-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:13:16.263Z,ade-bakso80-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:13:21.888Z,nadia-lumpur1-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:13:27.381Z,erick-kupat71-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:13:32.801Z,zul-rojak27-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:13:38.122Z,bella-lengko33-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:13:43.477Z,andi-rangi73-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:13:49.912Z,kurniawan-nasi39-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:13:52.552Z,coherent_flyingfish_z3n,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T17:13:55.525Z,ogi-gandul23-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:13:57.974Z,sad_dinosaur_z3n,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:14:00.848Z,cici-lumpur80-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:14:03.595Z,certain_aardvark_z3n,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:14:06.365Z,tuti-empal15-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:14:09.774Z,resonant_crayfish_z3n,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:14:11.756Z,vina-lapis29-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:14:16.013Z,oktafian-donat26-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:14:17.249Z,qori-botok81-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:14:22.263Z,rudi-kupat74-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:14:22.357Z,nina-kripik4-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:14:27.571Z,maman-bakwan1-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:14:27.699Z,nadia-miebogor95-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:14:33.032Z,gita-sambalado74-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:14:33.044Z,dewanto-buburayam97-breki,0.0.1-security.0,npm,,458,security holding package
+2026-12-03T17:14:33.286Z,selfsigned-generator,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:14:36.498Z,langml,0.4.0,cyrusnewday,MIT,38353,"Lightweight Language Markup Language - Convert nested data structures to human-readable, XML-like markup"
+2026-12-03T17:14:39.274Z,utomo-brongkos75-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:14:40.241Z,rudi-gandul33-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:14:43.6Z,@webwriter/runtime,1.0.0,salmenf,AGPL-3.0-only,3890400,Browser layout runtimes and themes for standalone WebWriter documents
+2026-12-03T17:14:45.253Z,gilang-asinan13-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:14:48.1Z,surya-kue68-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:14:51.381Z,maya-teh84-miaww,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:14:53.787Z,vida-lumpur59-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:14:56.919Z,vera-rawon52-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:14:59.044Z,siska-ruwet16-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:15:01.973Z,@dassoauth/auth,0.1.0,lannguyen2205,UNLICENSED,54997,Shared Keycloak (OIDC) integration for DaSSO front-end apps: framework-agnostic core + React bindings.
+2026-12-03T17:15:02.518Z,kiki-klipo5-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:15:04.741Z,oktafian-semur71-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:15:08.79Z,iwan-mieayam94-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:15:10.118Z,jaja-ragi78-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:15:14.369Z,vera-kue38-miaww,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:15:15.719Z,kiki-gembus85-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:15:21.176Z,eka-gado-gado1-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:15:21.482Z,dewi-lapis45-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:15:23.933Z,plop-actions-git,0.2.0,borjalofe,MIT,213594,"PlopJS action pack to initialize a repository, configure its remote, give each work unit its own checkout, then stage, commit, and push changes with git"
+2026-12-03T17:15:26.339Z,wati-bakwan81-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:15:26.969Z,kurniawan-nasisayur6-miaww,0.0.1-security.0,npm,,460,security holding package
+2026-12-03T17:15:31.853Z,dewanto-ongol-ongol5-breki,0.0.1-security.0,npm,,460,security holding package
+2026-12-03T17:15:32.729Z,tomi-jamblang54-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:15:37.469Z,erick-buburayam96-breki,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T17:15:38.184Z,ade-naget81-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:15:43.918Z,mulyono-otak-otak41-miaww,0.0.1-security.0,npm,,458,security holding package
+2026-12-03T17:15:43.951Z,qori-pisang22-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:15:49.845Z,kurniawan-soto8-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:15:50.372Z,joni-martabak54-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:15:55.586Z,fajar-sego73-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:15:56.735Z,andi-kemplang22-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:16:01.66Z,lutfi-papeda64-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:16:02.81Z,wawan-kentang38-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:16:07.06Z,joko-gorengan61-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:16:08.184Z,yanti-buburayam99-breki,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T17:16:12.899Z,fajar-telur94-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:16:13.988Z,indah-ragi26-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:16:18.225Z,zaki-bakwan57-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:16:22.962Z,cindy-tomat66-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:16:27.724Z,ade-lupis89-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:16:29.811Z,candra-kemplang75-breki,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T17:16:31.724Z,voxljs,0.1.0,quellness,MIT,2730246,Zero-dependency TypeScript WebGL2 & WebGPU voxel game engine
+2026-12-03T17:16:33.609Z,tomi-lontong3-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:16:35.409Z,hadianto-getas24-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:16:39.289Z,bayu-soto84-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:16:41.426Z,vida-mangga46-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:16:44.115Z,napcron,0.0.0-stage,ibisrat,,329,Temporary package placeholder for staged publishing
+2026-12-03T17:16:46.327Z,bayu-soto45-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:16:47.062Z,jaja-soto23-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:16:52.072Z,bayu-ketoprak57-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:16:52.84Z,candra-mangut1-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:16:57.519Z,patria-ragi4-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:16:58.805Z,hendra-kue3-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:17:03.119Z,confused_pony_z3n,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:17:05.803Z,galih-martabak9-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:17:09.32Z,frail_chameleon_z3n,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:17:10.194Z,@fishjam-cloud/design-system,0.0.0,swm-bot,Apache-2.0 AND OFL-1.1,17242,"Fishjam design tokens, CSS primitives and the Tailwind theme"
+2026-12-03T17:17:11.771Z,putri-saguer46-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:17:14.951Z,fascinating_squid_z3n,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:17:17.155Z,nadia-soto58-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:17:20.152Z,okta-lupis44-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:17:22.502Z,surya-nasipecel12-breki,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T17:17:25.35Z,unusual_platypus_z3n,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:17:27.954Z,fadhil-gepuk22-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:17:31.978Z,entire_loon_z3n,0.0.1-security.0,npm,,438,security holding package
+2026-12-03T17:17:33.722Z,zaki-gepuk43-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:17:37.371Z,electric_swan_z3n,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:17:39.309Z,agus-klanting34-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:17:42.742Z,misty_python_z3n,0.0.0-stage,npm,,338,Temporary package placeholder for staged publishing
+2026-12-03T17:17:44.999Z,hanafi-kembang52-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:17:48.067Z,persistent_swordfish_z3n,0.0.1-security.0,npm,,456,security holding package
+2026-12-03T17:17:50.661Z,riana-klentik23-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:17:54.141Z,olympic_magpie_z3n,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:17:56.09Z,fadhil-bubursumsum86-breki,0.0.0-stage,npm,,348,Temporary package placeholder for staged publishing
+2026-12-03T17:17:58.826Z,n8n-nodes-brana,0.1.0,isaacvale,MIT,124082,Connect Brana to n8n workflows
+2026-12-03T17:17:59.59Z,moaning_panda_z3n,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:18:01.97Z,budi-kue34-breki,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:18:05.015Z,bambang-tempe67-miaww,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T17:18:07.553Z,yuni-empal43-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:18:10.764Z,moaning_octopus_z3n,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:18:12.871Z,mahesa-dodol17-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:18:16.525Z,andi-tumis17-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:18:18.284Z,fitri-pecel98-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T17:18:22.416Z,maman-menjes7-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:18:23.784Z,tomi-tahu24-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:18:25.99Z,@oddstate/core,0.0.0-stage,ishitintech,,336,Temporary package placeholder for staged publishing
+2026-12-03T17:18:28.382Z,unfair_bass_z3n,0.0.1-security.0,npm,,438,security holding package
+2026-12-03T17:18:29.364Z,andi-lumpur76-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:18:34.655Z,zaki-papeda94-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:18:36.371Z,mulyono-klentik50-breki,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T17:18:40.171Z,laila-sambel83-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:18:41.71Z,vera-tomat34-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:18:45.837Z,xaver-ketan96-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:18:47.027Z,wibowo-gaplek1-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:18:52.104Z,vera-miebogor90-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:18:52.381Z,fauzi-moci1-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:18:57.455Z,riana-martabak72-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T17:18:57.619Z,qori-mendoan28-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:19:02.943Z,okta-klentik57-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:19:03.272Z,fitri-sasag83-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:19:08.242Z,rudi-lodeh33-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:19:09.688Z,sari-tahu21-miaww,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T17:19:14.234Z,lutfi-tahu88-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:19:15.329Z,yanti-empal28-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:19:19.578Z,wibowo-kue96-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:19:20.735Z,joni-gandul7-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:19:24.777Z,cici-mangut74-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T17:19:26.173Z,frightened_unicorn_z3n,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T17:19:28.473Z,@onseason/distribution-api-sdk,0.1.0,mukul-onseason,MIT,2054524,TypeScript SDK for the OnSeason Distribution API
+2026-12-03T17:19:31.76Z,putri-lengko89-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:19:31.969Z,citra-oblok27-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:19:37.459Z,ocha-rojak60-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:19:37.528Z,ocha-kepok5-miaww,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T17:19:42.802Z,putri-bakwan53-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T17:19:43.324Z,putri-rojak32-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T17:19:48.975Z,hadianto-oblok73-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T17:19:49.171Z,andi-gorengan98-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T17:19:54.644Z,gilang-lengko60-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T17:19:55.067Z,jaja-keripik52-miaww,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:20:00.068Z,lina-teh51-breki,0.0.0-stage,npm,,338,Temporary package placeholder for staged publishing
+2026-12-03T17:20:00.35Z,patria-tiwul11-miaww,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:20:05.828Z,andi-wajit47-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:20:05.852Z,kresna-bakwan88-miaww,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T17:20:11.904Z,eka-naget32-miaww,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T17:20:12.364Z,mahesa-tapai28-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:20:17.61Z,agus-telurtahu57-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T17:20:17.689Z,hadi-sasag71-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:20:23.471Z,fajar-bakwan91-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:20:23.617Z,hadianto-lumpur76-miaww,0.0.0-stage,npm,,345,Temporary package placeholder for staged publishing
+2026-12-03T17:20:28.513Z,wawan-oblok9-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:20:29.2Z,umi-pisang36-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:20:33.876Z,irma-nasipecel69-breki,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T17:20:34.747Z,lina-takokak41-miaww,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:20:39.976Z,gita-serabi84-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T17:20:41.559Z,upset_louse_z3n,0.0.0-stage,npm,,337,Temporary package placeholder for staged publishing
+2026-12-03T17:20:45.97Z,ogi-lutis83-breki,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T17:20:47.869Z,tricky_harrier_z3n,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:20:51.472Z,putri-lutis24-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T17:20:53.162Z,wawan-wajit94-miaww,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T17:20:57.234Z,putra-bakwan47-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:20:59.374Z,putri-tahu80-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:21:04.04Z,tania-menjes46-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T17:21:05.601Z,gita-botok69-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T17:21:09.728Z,qori-gembus90-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T17:21:11.392Z,udin-kupang52-miaww,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
