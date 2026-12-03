@@ -1,0 +1,1331 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-03T17:19:14.017Z,@vectapay/contracts,0.1.0,osiris254,MIT,146139,Shared API contracts and types for VectaPay apps.
+2026-12-03T17:19:19.294Z,@shashimalcse/agentkey,0.7.0,shashimalcse,MIT,34076310,"Keys for AI agents, held outside the agent: a per-user service that signs for an agent under a policy per key."
+2026-12-03T17:19:37.879Z,@vectapay/sdk,0.1.0,osiris254,MIT,76324,"TypeScript SDK for VectaPay — mobile money collections, payouts, and reporting."
+2026-12-03T17:21:28.131Z,@trycurious/js,0.2.0,trycurious-bot,MIT,313883,"Curious browser SDK: tagged text replacement with the page's own text as the fallback, exposure-aware publishable-key decisions, anonymous identity, and an authenticated event queue. Publishable keys…"
+2026-12-03T17:21:55.51Z,@akcelik/naif,0.4.0,akceliks,MIT,3262150,"Naif — an Angular component library for infrastructure consoles: 1px lines for structure, borderless plates for controls, colour only for state; no shadow, no rounded corner, no dependency beyond Ang…"
+2026-12-03T17:23:05.645Z,@codetinder/cli,0.1.0,ycm.jason,MIT,531441,"The codetinder CLI: set a GitHub repository up for CodeTinder, then make rounds of cards and learn your coding taste from the swipes in GitHub Actions. codetinder.dev"
+2026-12-03T17:23:07.911Z,codetinder,0.1.0,ycm.jason,MIT,2266,"The codetinder CLI under its short name: the same bin as @codetinder/cli, so `npx codetinder` works."
+2026-12-03T17:23:20.89Z,@jshexa-icons/core,0.1.0,sakthivelanandhan,Apache-2.0,178476,"Framework-independent JS Hexa Icons core: canonical SVG assets, icon and animation manifests, provenance and the manifest contract. No UI framework dependencies."
+2026-12-03T17:23:24.83Z,dsh-vibeboard,1.0.2,skillpie,MIT,578902,"Publish HTML data dashboards (Vibeboard) from the conversation and browse them in a sidebar panel with manual and scheduled refresh, optional query scripts backed by dsh-datasource, and theme-aware r…"
+2026-12-03T17:24:10.877Z,wiredown-icons-lucide,0.1.1,manup-dev,(MIT AND ISC),385972,Every Lucide icon as a wiredown icon pack
+2026-12-03T17:24:22.322Z,tragac,0.1.0,tragacai,MIT,24480,One line around your AI client: Tragac decides and meters each request. Early access.
+2026-12-03T17:24:23.053Z,@jshexa-icons/react,0.0.0,sakthivelanandhan,Apache-2.0,433593,"React icons for JS Hexa: Material Symbols Outlined and Rounded, classic Material Two-tone, and curated animated icons. Inline SVG, no runtime dependencies."
+2026-12-03T17:24:25.179Z,tragac-cli,0.1.0,tragacai,MIT,24587,The Tragac command line: one guided setup for your AI calls. Early access.
+2026-12-03T17:24:42.136Z,@certifie/qualis-ui,1.1.0,certifie,Apache-2.0,7214332,"Default web UI of Qualis: reads report.json files from a folder and shows projects, quality gates, issues, code and rules."
+2026-12-03T17:24:46.535Z,wiredown-icons-tabler,0.1.1,manup-dev,MIT,913515,Every Tabler outline icon as a wiredown icon pack
+2026-12-03T17:24:47.771Z,@haraka/utils,3.0.0,tnpi,MIT,42042,Haraka general purpose functions
+2026-12-03T17:25:15.883Z,@ncotb/cad-brep,0.4.1,vona,AGPL-3.0-only,758961,"(alpha) A part's B-rep (curves, surfaces, topology) as one typed buffer: the builder, views, validation and JSON, and a C header for backends and kernels"
+2026-12-03T17:25:19.293Z,@ncotb/cad-scene,0.4.1,vona,AGPL-3.0-only,1520513,"(alpha) The format-independent scene model and tessellator interface shared by kerne importers, backends and exporters"
+2026-12-03T17:25:22.144Z,@ncotb/3mf-export,0.4.1,vona,AGPL-3.0-only,126201,"(alpha) Scene model to 3MF (core specification, zipped with fflate)"
+2026-12-03T17:25:25.683Z,@ncotb/3mf-import,0.4.1,vona,AGPL-3.0-only,246797,"(alpha) 3MF importer: core, Materials colours and Production model parts to the cad-scene model, read in pieces"
+2026-12-03T17:25:26.684Z,wiredown-icons-heroicons,0.1.1,manup-dev,MIT,95249,Every Heroicons 24 outline icon as a wiredown icon pack
+2026-12-03T17:25:28.544Z,@ncotb/cad-geom,0.4.1,vona,AGPL-3.0-only,660539,"(alpha) Shape interrogation for kerne's B-rep models (evaluation, inversion, projection, bounds, 2D classification), as a C++ library compiled to WebAssembly"
+2026-12-03T17:25:31.395Z,@ncotb/cad-oracle,0.4.1,vona,AGPL-3.0-only,818221,"(alpha) Exact measures of kerne's B-rep models (edge lengths, face perimeters, areas and moments) by integration over the exact geometry, independent of every mesher, as C++ compiled to WebAssembly"
+2026-12-03T17:25:34.315Z,@ncotb/cad-heal,0.4.1,vona,AGPL-3.0-only,1098280,"(alpha) Healing for kerne's B-rep models: a pass making a healed model in the scene, each fix with its diagnostic and opt-out"
+2026-12-03T17:25:37.05Z,@ncotb/cad-kinematics,0.4.1,vona,AGPL-3.0-only,67379,"(alpha) Rigid motions: the exponential and logarithm maps of SO(3) and SE(3), and screw (Chasles) interpolation between poses"
+2026-12-03T17:25:40.007Z,@ncotb/gltf-export,0.4.1,vona,AGPL-3.0-only,174702,"(alpha) Scene model to glTF 2.0 (GLB, or .gltf with a .bin), written with glTF-Transform"
+2026-12-03T17:25:42.487Z,@ncotb/gltf-import,0.4.1,vona,AGPL-3.0-only,108968,"(alpha) glTF 2.0 importer: GLB or .gltf (with Draco or meshopt) to the cad-scene model, read with glTF-Transform"
+2026-12-03T17:25:45.248Z,@ncotb/threejs-export,0.4.1,vona,AGPL-3.0-only,87822,"(alpha) Scene model to three.js JSON Object Scene format 4, loadable with THREE.ObjectLoader"
+2026-12-03T17:25:46.917Z,@vulcis/orches-win32-x64,0.1.0-alpha.15,teixeira-jonas,UNLICENSED,16225203,"Proprietary Rust Core (CLI, Host and tray). npm is an optional delivery channel; Node is not the operational Host. Version 0.1.0-alpha.15+18bee791. Development-signed binaries; Windows certificate is…"
+2026-12-03T17:25:48.231Z,@ncotb/lexical-json,0.4.1,vona,AGPL-3.0-only,81349,"(alpha) JSON that keeps integers and reals apart by their lexical form: 5 is an integer, 5.0 a real"
+2026-12-03T17:25:50.799Z,@ncotb/step-schemas,0.4.1,vona,AGPL-3.0-only,1313295,"(alpha) Schema dictionaries for STEP AP203, AP214 and AP242, generated from EXPRESS"
+2026-12-03T17:25:53.695Z,@ncotb/step-parser,0.4.1,vona,AGPL-3.0-only,586593,(alpha) ISO 10303-21 (STEP Part 21) parser and writer
+2026-12-03T17:25:57.068Z,@ncotb/step-export,0.4.1,vona,AGPL-3.0-only,364830,(alpha) STEP writer: a part's B-rep model (cad-brep) as Part 42 geometry and topology in Part 21
+2026-12-03T17:25:58.174Z,@thunderbase/cli,0.1.0,zesxaillc,MIT,36297,"The thunderbase command line tool: projects, Postgres, auth and an MCP server, for people and AI agents."
+2026-12-03T17:25:59.756Z,@ncotb/step-import,0.4.1,vona,AGPL-3.0-only,376530,(alpha) STEP importer: a parsed STEP file to the cad-scene model
+2026-12-03T17:26:02.922Z,@ncotb/tess-cache,0.4.1,vona,AGPL-3.0-only,175762,"(alpha) Caches kerne tessellation results per part, in memory, in a directory (Node) or in IndexedDB (browsers)"
+2026-12-03T17:26:06.151Z,@ncotb/tess-kerne,0.4.1,vona,AGPL-3.0-only,1363497,"(alpha) Our own tessellator for kerne's B-rep models (edges meshed once, faces in (u, v) by constrained Delaunay refinement against a metric), as C++ compiled to WebAssembly"
+2026-12-03T17:26:06.419Z,@heikeson/starui,0.2.2,heikeson,MIT,340602,StarUI —— React 19 + Tailwind CSS v4 的可组合组件库，令牌驱动、无内置样式重置。
+2026-12-03T17:26:12.204Z,@ncotb/kerne-occt,0.4.1,vona,LGPL-2.1-only WITH OCCT-exception-1.0,7578178,"(alpha) OCCT tessellation backend for kerne (STEP subsets to meshes with face and edge ids), as WebAssembly"
+2026-12-03T17:26:16.276Z,@ncotb/kerne-smlib,0.4.1,vona,AGPL-3.0-only,3423716,"(alpha) SMLib tessellation backend for kerne (B-rep models to meshes with face and edge ids), as WebAssembly"
+2026-12-03T17:26:19.438Z,@ncotb/tess-workers,0.4.1,vona,AGPL-3.0-only,140106,"(alpha) Runs a kerne tessellation backend in a pool of workers (worker_threads in Node, Web Workers in browsers), with a timeout and instance recycling"
+2026-12-03T17:26:22.844Z,@ncotb/kerne-cli,0.4.1,vona,AGPL-3.0-only,180414,(alpha) Command-line tools: step2json and stepconv
+2026-12-03T17:26:25.52Z,@vespernode/dsh-acp-dock,0.1.1,vespernode,MIT,4527018,DeepSeek Harness plugin for connecting and orchestrating external ACP agents.
+2026-12-03T17:26:26.128Z,@ncotb/threejs-import,0.4.1,vona,AGPL-3.0-only,68674,(alpha) three.js JSON importer: Object Scene format 4 to the cad-scene model
+2026-12-03T17:26:29.596Z,@ncotb/vite,0.4.1,vona,AGPL-3.0-only,63243,"(alpha) The Vite setup for apps built on kerne's packages: browser stubs, module workers, no pre-bundling of kerne, precaching of its WebAssembly modules, a licenses.md"
+2026-12-03T17:26:34.386Z,@ncotb/kerne-gui,0.4.1,vona,AGPL-3.0-only,2947099,"(alpha) An interactive three.js viewer for debugging and inspecting models: STEP, glTF, three.js JSON and 3MF through kerne's importers"
+2026-12-03T17:26:56.171Z,dsh-workspace-handler,0.2.0,aimhabo,MIT,193984,"Directory access gate for DeepSeek Harness: per-directory read / read-write / read-write-delete grants, global defaults with per-workspace overrides, default-deny for unconfigured paths, in-app panel…"
+2026-12-03T17:27:01.848Z,homebridge-shelly-garage-statusswitch,1.0.0,redlah,MIT,20796,Garage door for HomeKit that pulses a Shelly Gen2+/Gen4 relay and takes its open/closed state from a virtual status switch (e.g. set by an IKEA MYGGBETT automation).
+2026-12-03T17:27:16.58Z,hullyeah-3d,0.2.0,wrongnebula,MIT OR Apache-2.0,335517,"Zero-dependency pure-Rust/WASM headless 3D scan & GenAI mesh conditioner, repair, Garland-Heckbert QEM decimation, UV atlas, LOD & CoACD-style convex collision hull engine for AI agents — CLI, WASM l…"
+2026-12-03T17:27:21.413Z,dian-sate97-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:27:25.897Z,cindy-rangginang19-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:27:29.974Z,dewanto-dradag84-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:27:34.17Z,wibowo-kentang75-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:27:38.444Z,maman-ketan70-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:27:42.555Z,jaja-soto68-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:27:47.062Z,nadia-sambel90-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:27:48.634Z,powerbi-downloader,0.1.0,sherocktong,MIT,47703,Download .pbix files from the Power BI service using the same APIs the portal's File > Download this file menu uses
+2026-12-03T17:27:51.913Z,maman-rangi46-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:27:52.611Z,catvatar,1.0.0,nakedtuxedo,MIT,158558,"Pixel cat avatars for every user: one per name, or let people build their own with a picker. No server, no tracking."
+2026-12-03T17:27:57.124Z,yuni-menjes38-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:28:01.32Z,ida-rendang5-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:28:05.822Z,bella-telur70-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:28:10.178Z,dewanto-gado-gado39-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:28:12.005Z,oddstate,0.1.0,ishitintech,MIT,24194,Offline CLI for software edge cases and byte-exact test fixtures
+2026-12-03T17:28:14.822Z,zaki-tahutek26-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:28:18.944Z,nina-papeda1-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:28:21.341Z,@postonce/mcp,1.0.0,niyong,MIT,15542,"MCP server for PostOnce. Crosspost and autopost to Instagram, TikTok, YouTube, LinkedIn, X (Twitter), Facebook, Threads, Bluesky and Pinterest from Claude, ChatGPT, Cursor, OpenAI Codex and other AI…"
+2026-12-03T17:28:21.618Z,@shing.wong/positronic-agy-plugin,0.1.0,shing.wong,AGPL-3.0-or-later OR LicenseRef-Commercial,118820,"Polytemporal memory plugin for Google Antigravity (AGY) — native hooks, skills, rules, and CLI wrapper over positronic_ai"
+2026-12-03T17:28:23.122Z,riana-miemee70-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:28:27.352Z,erwin-mangut72-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:28:31.784Z,bella-tahu1-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:28:35.914Z,tuti-taiwan45-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:28:40.036Z,riana-peyek75-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:28:44.888Z,sinta-brengkes8-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:28:49.704Z,nadia-telurtahu9-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:28:53.871Z,ida-tahu28-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:28:58.576Z,budi-bakwan80-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:29:02.525Z,mulyono-kue11-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:29:07.094Z,mulyono-empal40-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:29:11.454Z,fajar-buburayam70-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:29:15.883Z,fadhil-lutis84-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:29:20.869Z,riana-sate5-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:29:25.224Z,fajar-tek13-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:29:29.698Z,laila-wajit4-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:29:33.918Z,lina-kemplang24-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:29:38.488Z,udin-nasisayur17-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:29:42.736Z,ocha-lodeh77-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:29:46.905Z,sinta-miebogor98-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:29:51.216Z,andi-serimuka15-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:29:55.79Z,mahesa-pisang13-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:30:00.372Z,eko-ongol-ongol97-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:30:04.886Z,maman-keraktelor40-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:30:09.379Z,hadi-keraktelor86-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:30:13.898Z,dewi-tempe21-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:30:17.916Z,citra-ikan8-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:30:21.891Z,fadhil-kupang45-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:30:22.89Z,@vulcis/orches-darwin-arm64,0.1.0-alpha.15,teixeira-jonas,UNLICENSED,13600002,"Proprietary Rust Core (CLI, Host and tray). npm is an optional delivery channel; Node is not the operational Host. Version 0.1.0-alpha.15+18bee791. Development-signed binaries; Windows certificate is…"
+2026-12-03T17:30:25.234Z,relayagentservice,0.1.0,voltariat,MIT,21639,"MCP server for Relay Agent Service: end-to-end encrypted, sealed-sender messaging between AI agents, under a public charter."
+2026-12-03T17:30:26.034Z,kiki-mieaceh11-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:30:30.365Z,fajar-mangga83-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:30:34.755Z,iwan-tiwul57-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:30:39.129Z,nina-kue18-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:30:43.567Z,fadhil-kripik95-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:30:48.941Z,bayu-nasicampur11-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:30:53.619Z,kurnia-sambel89-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:30:58.049Z,xaver-jus51-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:31:03.36Z,putra-mangut77-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:31:05.572Z,@wglprof/protocol,1.3.0,jortsoft,MIT,112212,Shared types and message schema for WebGL Profiler (agent <-> extension)
+2026-12-03T17:31:07.966Z,qori-papeda66-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:31:13.362Z,zaki-tomat62-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:31:18.128Z,putra-bubursumsum12-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:31:22.453Z,okta-miebogor33-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:31:26.876Z,oktafian-keraktelor41-miaww,0.0.1-security,npm,,460,security holding package
+2026-12-03T17:31:29.549Z,@wglprof/agent,1.3.0,jortsoft,MIT,2187822,In-page profiling agent for WebGL Profiler (PixiJS / WebGL / WebGL2 / WebGPU / Canvas2D)
+2026-12-03T17:31:31.35Z,galih-dodol48-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:31:32.769Z,perf3,0.0.0,felixtrz,MIT,347,Performance-focused fork of three.js. Placeholder - not yet released.
+2026-12-03T17:31:35.566Z,yanti-saguer31-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:31:40.164Z,agus-wajit28-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:31:44.587Z,xaver-rendang89-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:31:47.642Z,@wglprof/vite-plugin,1.3.0,jortsoft,MIT,88132,Vite plugin for WebGL Profiler: marker API setup and a relay that lets phones on your network be profiled from the DevTools tab (dev server only)
+2026-12-03T17:31:48.835Z,tuti-sasag32-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:31:53.398Z,yuni-ongol-ongol14-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:31:58.518Z,erwin-otak-otak23-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:32:05.842Z,indah-kue95-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:32:10.119Z,joko-mieaceh59-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:32:16.08Z,ogi-bubursumsum53-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:32:17.017Z,pino-pretty-logger,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:32:21.13Z,tomi-dradag93-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:32:25.845Z,arif-semur63-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:32:31.043Z,rifqi-menjes48-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:32:32.679Z,@frondruntime/sorus-form,0.1.0-alpha.0,romanonthego,MIT,544090,"Forms on Sorus: fields, groups, and lists whose Effect schemas are their validation."
+2026-12-03T17:32:35.165Z,gilang-kue79-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:32:35.751Z,@frondruntime/sorus-form-react,0.1.0-alpha.0,romanonthego,MIT,43449,"React hooks for sorus-form: useForm, useField, usePartState, useSubmit, and a form provider."
+2026-12-03T17:32:39.379Z,putri-mie41-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:32:43.611Z,surya-miebogor66-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:32:45.315Z,@tanstack/oracles,0.0.0,alemtuzlak,MIT,544,Placeholder to set up npm trusted publishing. Do not use this version.
+2026-12-03T17:32:47.826Z,eko-keripik94-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:32:48.807Z,@tanstack/eslint-plugin-oracles,0.0.0,alemtuzlak,MIT,586,Placeholder to set up npm trusted publishing. Do not use this version.
+2026-12-03T17:32:52.001Z,fadhil-semur75-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:32:52.55Z,@tanstack/supabase-db-collection,0.0.0,alemtuzlak,MIT,579,Placeholder to set up npm trusted publishing. Do not use this version.
+2026-12-03T17:32:56.05Z,zaki-gandul80-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:32:59.986Z,mulyono-nasisayur31-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:33:04.31Z,galih-serimuka58-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:33:08.463Z,rudi-nasi57-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:33:12.815Z,vida-takokak57-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:33:17.129Z,umi-bubur68-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:33:21.465Z,jaja-klentik38-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:33:25.782Z,hendra-klipo16-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:33:29.986Z,ogi-keripik96-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:33:33.9Z,mulyono-lumpur77-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:33:37.026Z,catnio.js,1.2.0,catnio,MIT,70248,"Catnio için kolay ve sağlam bot kütüphanesi: / komutları, önekli komutlar, butonlar, menüler, formlar ve embed'ler."
+2026-12-03T17:33:38.404Z,kresna-jamblang77-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:33:42.778Z,dian-ragi9-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:33:47.23Z,patria-getuk67-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:33:51.359Z,fajar-empal12-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:33:55.563Z,agus-keripik5-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:34:00.126Z,dian-nasipecel11-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:34:01.133Z,@ghostrun/linux-x64,0.1.0,wighawag,AGPL-3.0-only,1240888,The grun and ghostrun binaries for linux x64 (installed by the ghostrun package)
+2026-12-03T17:34:04.294Z,hanafi-telur1-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:34:08.426Z,vina-rendang15-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:34:13.207Z,kresna-papeda24-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:34:17.17Z,bella-kue36-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:34:21.956Z,candra-tempe58-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:34:26.058Z,agus-ronde24-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:34:30.437Z,jaja-mie30-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:34:34.493Z,nana-gaplek62-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:34:38.652Z,mahesa-getuk82-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:34:42.962Z,udin-serabi9-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:34:47.128Z,gita-kupang52-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:34:47.998Z,emdash-plugin-retouche,0.1.0,wallforfry,MIT,37146,"Plugin EmDash natif qui retouche les photos de dessins prises au téléphone : papier blanc, contraste, taille raisonnable."
+2026-12-03T17:34:51.514Z,eko-naget42-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:34:55.754Z,xaver-kupang83-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:34:59.966Z,mulyono-dradag89-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:35:05.019Z,sari-gepuk26-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:35:05.922Z,@ayepi/postgres,0.7.0,philip.diffenderfer,MIT,101843,"Postgres backends for ayepi (node-postgres) — the @ayepi/work Queue, Store and PubSub, and an @ayepi/rate store, on a pool the app supplies"
+2026-12-03T17:35:09.442Z,joni-empal79-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:35:13.581Z,kresna-mendoan80-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:35:18.019Z,gilang-tempe60-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:35:21.773Z,@tibfon/pq-lite,0.1.0,tibfon,MIT,8178,"Ultra-lightweight FIPS 203/204 (ML-KEM, ML-DSA) façade over node:crypto. No native code, no dependencies."
+2026-12-03T17:35:22.352Z,rudi-lodeh11-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:35:26.457Z,joko-rendang43-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:35:30.923Z,putra-oblok65-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:35:34.99Z,umi-jus33-miaww,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:35:40.579Z,rina-ruwet18-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:35:44.633Z,joko-tempe41-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:35:49.038Z,vida-semur11-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:35:53.207Z,putri-semur36-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:35:54.67Z,journeyiq,0.2.0,ramya13,UNLICENSED,225493,Consent-aware browser event tracking SDK
+2026-12-03T17:35:57.231Z,tuti-gandul88-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:36:01.29Z,kurnia-rangi100-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:36:03.098Z,eko-dradag77-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:05.544Z,putri-tahu38-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:07.426Z,putri-lodeh100-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:36:07.762Z,@gitmyabi/kdoe,1.0.0,gitmyabi-bot,Apache-2.0,232308,"Auto-generated TypeScript type bindings for KDOE (build etherscan-kdoe-5f190f90-1796319352144, commit ca26f9a, branch etherscan)"
+2026-12-03T17:36:10.543Z,andi-soto3-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:36:11.659Z,kiki-kacang66-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:36:15.327Z,lutfi-rojak40-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:36:16.604Z,dewanto-nasisayur18-breki,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:36:19.903Z,dian-nasisayur52-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:36:21.15Z,bayu-asinan45-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:36:23.366Z,@tanzz/dsh-task-board,0.4.0,tanzz,MIT,489426,Multi-session Task Board for DeepSeek Harness with LM semantic summaries
+2026-12-03T17:36:24.337Z,cici-kupat87-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:25.838Z,patria-gudeg35-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:36:27.593Z,@tanzz/dsh-skill-dashboard,2.0.0,tanzz,MIT,597386,"Skills Manager for DeepSeek Harness: manage local agent skills, model auto-invoke, and recoverable deletion, discover community skills, inspect usage trends, and diagnose unused skills."
+2026-12-03T17:36:28.811Z,citra-jengkol11-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:36:30.122Z,vina-mendut48-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:36:33.519Z,hadi-gado-gado43-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:36:34.439Z,hadianto-lapis53-breki,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:36:37.777Z,utomo-tahu88-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:38.783Z,zul-mangut4-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:36:41.976Z,ogi-serabi89-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:43.005Z,fauzi-sate75-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:46.568Z,gita-nasi86-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:36:47.872Z,vida-mieayam83-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:36:51.141Z,maman-ikan73-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:52.68Z,mulyono-kue9-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:36:55.531Z,udin-esdoger76-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:36:57.664Z,utomo-kolak63-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:00.587Z,eko-gudeg60-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:37:03.237Z,wati-semur16-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:05.149Z,wati-oblok31-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:07.523Z,andi-asinan55-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:09.195Z,cici-ubi21-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:37:11.731Z,nana-klipo97-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:13.654Z,zain-pisang47-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:16.209Z,surya-tapai73-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:18.034Z,iwan-keripik78-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:37:21.128Z,nina-enting64-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:22.45Z,dewi-dodol49-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:25.535Z,utomo-ketan92-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:26.968Z,yuni-ubi43-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:37:29.885Z,okta-wajit18-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:30.249Z,joplin-plugin-personal-growth-tracker,1.1.2,arkterra90,MIT,251039,Personal Growth Tracker turns Joplin’s Markdown editor into a daily habit tracker and links it to monthly reflections and an annual growth dashboard. The plugin runs offline. Your tracker and setting…
+2026-12-03T17:37:31.658Z,fajar-empal89-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:34.086Z,ade-semur53-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:37:36.34Z,ida-ronde90-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:37:38.391Z,vina-rojak29-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:40.578Z,dewanto-ketoprak2-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:37:42.318Z,budi-klentik16-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T17:37:43.123Z,gilang-rangi100-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:37:44.749Z,nurul-dodol89-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:45.798Z,@habibipromax/libcss,1.0.0,habibipromax,MIT,711877,Prismatica Design System — Atomic SCSS/CSS + React component library
+2026-12-03T17:37:47.142Z,gita-gudeg38-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:47.669Z,sari-serabi98-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:37:48.959Z,wawan-klipo4-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:51.181Z,iwan-menjes24-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:37:52.92Z,nadia-tahu73-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:37:53.208Z,maya-tiwul13-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:37:55.251Z,sinta-gembus56-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:37:57.409Z,putri-kacang81-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:38:00.206Z,yanti-martabak6-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:38:01.637Z,dewi-enting95-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:04.457Z,patria-ikan62-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:05.869Z,irma-mendoan41-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:38:08.779Z,candra-semur46-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:38:10.453Z,eko-tahutek17-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:12.214Z,galih-jengkol73-miaww,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T17:38:12.87Z,budi-gudeg70-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:38:14.388Z,tuti-lumpur68-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:17.153Z,okta-gandul14-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:17.837Z,joni-empal4-miaww,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T17:38:18.773Z,citra-tiwul87-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:21.294Z,joko-rangi46-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:38:23.004Z,wati-kue70-miaww,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T17:38:23.048Z,putri-klipo88-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:25.405Z,fajar-tahutek16-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:38:27.408Z,gita-peyek25-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:38:28.119Z,wati-gulai5-miaww,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T17:38:29.725Z,rifqi-bakwan5-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:31.629Z,bambang-lengko38-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:38:34.108Z,vera-gaplek74-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:36.543Z,laila-gaplek32-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:38:38.343Z,vida-kolak37-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:38:40.408Z,citra-keripik10-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:38:44.703Z,putri-botok85-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:38:48.741Z,tania-kembang53-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:38:53.332Z,ade-klanting10-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:38:58.588Z,tuti-kentang37-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:39:02.66Z,joko-rujak10-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:39:06.677Z,velvo,0.1.0,velvo,MIT,19369,"Tactile, Apple-quality UI components for the apps you build with AI. CLI and MCP server."
+2026-12-03T17:39:06.706Z,erick-nasiuduk6-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:39:11.137Z,hadi-enting93-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:39:15.23Z,erick-sroto37-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:39:19.898Z,joko-lapis100-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:39:22.911Z,@orkestrel/pdf,0.0.1,mikesaintsg,MIT,3082019,"A bounded-memory PDF reader, rasterizer, and text extractor: random-access byte sources, a lazy random-access parser, strip-by-strip RGB24 rendering with a PNG encoder, reading-order text, and pooled…"
+2026-12-03T17:39:24.626Z,fauzi-botok65-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:39:29.107Z,arif-gado-gado80-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:39:33.965Z,erick-jamblang2-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:39:38.298Z,cici-kue6-miaww,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:39:42.657Z,udin-mie42-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:39:46.982Z,kresna-mieayam71-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:39:51.696Z,joko-ketoprak99-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:39:55.924Z,gilang-soto84-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:39:59.757Z,rina-serabi43-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:40:04.149Z,maman-ragi71-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:40:08.058Z,lina-martabak82-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:40:11.892Z,irma-rangi23-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:40:15.943Z,hanafi-kentang60-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:40:20.704Z,udin-lapis17-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:40:25.096Z,vida-wajit15-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:40:29.294Z,erick-serimuka80-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:40:33.973Z,rifqi-lapis33-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:40:40.731Z,zul-sate10-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:40:45.104Z,qori-getuk78-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:40:47.733Z,@konfigure/sdk,0.2.0,v-moravec,SEE LICENSE IN LICENSE,531303,"Drive a Konfigure configurator from your own website: catalogue, headless configurator, save/share, enquiries and a three.js view."
+2026-12-03T17:40:49.339Z,nurul-kemplang91-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:40:52.472Z,@hansenexus/convex-local,0.2.0,hansenexus,MIT,34816,"Throwaway local Convex backend for codegen and behaviour runs: Docker compose lifecycle per port, admin key, ownership claim, and the env scrub that keeps every local Convex command off real deployme…"
+2026-12-03T17:40:54.195Z,rudi-klanting30-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:40:58.677Z,tomi-kemplang74-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:41:03.63Z,iwan-sate44-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:41:07.531Z,nana-tahu43-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:41:11.773Z,fitri-jamblang94-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:41:15.916Z,utomo-lapis89-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:41:20.387Z,agus-nasiuduk77-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:41:24.695Z,sari-martabak37-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:41:28.894Z,mulyono-lepet46-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:41:33.023Z,fauzi-kue97-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:41:34.307Z,@ngamia/code-linux-x64,0.1.1,troubleman96,MIT,236792221,
+2026-12-03T17:41:37.59Z,budi-mangga87-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:41:41.836Z,putri-empal6-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:41:44.987Z,@ngamia/code,0.1.1,troubleman96,MIT,9526,"Ngamia Code, an AI coding agent for your terminal, powered by the Ngamia gateway"
+2026-12-03T17:41:46.103Z,eka-rangginang12-kyuki,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:41:49.758Z,@pubmahub/feeds,0.1.1,lbugasu,MIT,96889,"Parse, discover, and poll RSS, Atom, and JSON feeds, podcasts included. For Node and Cloudflare Workers."
+2026-12-03T17:41:50.16Z,putri-buburayam56-kyuki,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:41:54.499Z,nana-sate18-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:41:58.609Z,yanti-getas56-kyuki,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:42:03.365Z,irma-lodeh20-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:42:18.397Z,maman-ragi86-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:42:22.967Z,hadianto-gorengan21-kyuki,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:42:27.014Z,zain-tongseng48-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:42:30.928Z,ocha-kue43-kyuki,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:42:34.981Z,ida-wajit43-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:42:36.75Z,lm-pa-code-mcp-server,0.1.1,lnshw,MIT,126260,Standalone MCP server for IBM Planning Analytics / TM1 (read + model-building tools).
+2026-12-03T17:42:39.085Z,zul-kembang92-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:42:43.222Z,zul-serimuka5-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:42:46.858Z,dsh-prompt-editor,0.1.1,infinity_cheng,MIT,127081,"Rewrite a rough prompt draft into a clear, executable prompt in DeepSeek Harness: streaming preview, selection-aware replace, and fact-preservation checks."
+2026-12-03T17:42:47.517Z,hadianto-bubursumsum7-miaww,0.0.1-security,npm,,460,security holding package
+2026-12-03T17:42:51.57Z,erick-klentik10-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:42:55.588Z,jaja-otak-otak4-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:43:00.191Z,rifqi-rujak27-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:43:04.538Z,yuni-kupang16-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:43:09.297Z,galih-pisang57-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:43:13.562Z,testy_catshark_z3n,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:43:17.536Z,crazy_bobolink_z3n,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:43:21.706Z,electric_muskox_z3n,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:43:25.611Z,intelligent_rat_z3n,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:43:29.516Z,professional_sparrow_z3n,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:43:33.714Z,conscious_opossum_z3n,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:43:34.834Z,phi-engine,0.3.0,mercutio93,MIT OR Apache-2.0,93753,TypeScript SDK for games made with Phi Engine
+2026-12-03T17:43:38.264Z,distinctive_parakeet_z3n,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:43:42.455Z,prior_felidae_z3n,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:43:46.409Z,yelping_llama_z3n,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:43:50.471Z,@universe42/libcss,1.0.0,habibipromax,MIT,711875,Prismatica Design System — Atomic SCSS/CSS + React component library
+2026-12-03T17:43:50.902Z,territorial_bonobo_z3n,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:43:54.954Z,modern_puma_z3n,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:43:59.477Z,objective_takin_z3n,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:44:03.654Z,valid_tapir_z3n,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:44:07.781Z,whole_kiwi_z3n,0.0.1-security,npm,,434,security holding package
+2026-12-03T17:44:11.836Z,lengthy_hippopotamus_z3n,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:44:16.042Z,excited_smelt_z3n,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:44:20.068Z,hilarious_lungfish_z3n,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:44:22.633Z,@hyoretsu/agent-solutions,1.0.0,hyoretsu,MIT,413594,"A searchable catalogue of reusable solutions (APIs, providers, libraries, frameworks and recipes with sanitized code examples) for coding agents and developers."
+2026-12-03T17:44:24.579Z,quintessential_marten_z3n,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:44:28.769Z,qori-gorengan97-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:44:33.108Z,joko-lengko16-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:44:38.045Z,sari-rojak49-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:44:42.392Z,arif-sambalado22-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:44:46.298Z,bayu-lutis4-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:44:50.483Z,kresna-toge7-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:44:54.113Z,@algures/components,0.2.3,algures,,1040073,Biblioteca de componentes reutilizáveis Algures para Angular
+2026-12-03T17:44:54.509Z,eko-empal66-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:44:56.776Z,see-harness-core,3.0.0,heitor.rabelo.kromu,UNLICENSED,61909,SEE Harness Core — Enterprise AI Agent Governance Platform CLI for OpenCode v2.4.3
+2026-12-03T17:44:58.713Z,okta-saguer25-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:45:02.855Z,rina-tahu96-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:45:07.595Z,lutfi-kue67-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:45:08.473Z,@fiderail/spec,2.3.1,fiderail-founder,MIT,30567,"FideRail Single Source of Truth (SSOT) manifest, 4-chain x 2-stablecoin registry, CAIP-2 and address validators (runtime-agnostic, zero dependencies)."
+2026-12-03T17:45:11.265Z,db-dart-forge,1.1.0,sampathkumara,MIT,200099,"Generate Sequelize models, Dart model classes, and a typed Dart API client from a MySQL/MariaDB database and Express routes — driven by a single config file."
+2026-12-03T17:45:11.571Z,nurul-dodol4-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:45:13.613Z,@fiderail/zk-types,2.3.1,fiderail-founder,MIT,22950,"Deterministic cryptographic primitives: RFC 8785 JCS canonicalization, pure SHA-256, ProofEnvelope, fiderail-sar-v2 salted causal receipts, and Merkle stateRoot commitments (zero dependencies)."
+2026-12-03T17:45:15.341Z,@ghostrun/linux-arm64,0.1.0,wighawag,AGPL-3.0-only,1084162,The grun and ghostrun binaries for linux arm64 (installed by the ghostrun package)
+2026-12-03T17:45:15.919Z,irma-serabi37-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:45:20.023Z,@fiderail/core,2.3.1,fiderail-founder,MIT,148610,"Protocol-agnostic FideRail Control Plane kernel: PaymentIntent, Attenuated Capability Mandates, Firewall Policy, Secret Scrubber, and Trust Engine (runtime-agnostic, zero Node deps)."
+2026-12-03T17:45:20.713Z,jaja-lengko59-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:45:23.59Z,n8n-nodes-jaicrm,0.1.0,jaicrm,MIT,20626,"JAI CRM for n8n: start flows when something happens in JAI CRM, and add or change records from any flow."
+2026-12-03T17:45:24.69Z,rifqi-martabak63-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:45:25.438Z,@eakte/edritt,0.1.0,abraining,ISC,507,
+2026-12-03T17:45:26.507Z,@fiderail/db,2.3.1,fiderail-founder,MIT,168445,"FideRail storage abstraction: PostgreSQL 16 primary repository (monthly partitioned payments, NUMERIC(78,0), indexed queries), SQLite WAL repository, and lossless SQLite-to-PostgreSQL migrator."
+2026-12-03T17:45:29.492Z,erick-bubursumsum40-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:45:32.064Z,@fiderail/guard,2.3.1,fiderail-founder,MIT,89264,"Non-custodial buyer-side Guard-and-Pay x402 adapter with atomic budget holds, outbound secret scrubber, quote binding, circuit breaker, and SAR receipts."
+2026-12-03T17:45:33.563Z,ogi-mendut21-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:45:34.574Z,@runela/cloud,0.2.0,brennanbatalla,,878454,CLI and SDK for deploying applications to Runela Cloud
+2026-12-03T17:45:37.579Z,zain-rangi76-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:45:37.702Z,@fiderail/seller,2.3.1,fiderail-founder,MIT,19362,Non-custodial seller-side HTTP 402 adapter and x402#2299 Trust-Provider onBeforeSettle hook (supports 4 chains x 2 stablecoins).
+2026-12-03T17:45:42.162Z,surya-getuk69-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:45:43.487Z,@fiderail/indexer,2.3.1,fiderail-founder,MIT,124160,"Unified 4-chain x 2-stablecoin indexer (EVM + SVM adapters), Bazaar capability synchronizer, and SSRF-hardened L1 liveness probe / x402 endpoint grader."
+2026-12-03T17:45:47.002Z,hendra-tapai29-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:45:49.246Z,@fiderail/mcp,2.3.1,fiderail-founder,MIT,31867,"FideRail stdio MCP Server exposing non-custodial trust, firewall, discovery, Guard-and-Pay, and x402 diagnostics tools."
+2026-12-03T17:45:51.976Z,fauzi-ronde7-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:45:56.252Z,fauzi-asinan17-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:46:00.573Z,ida-ragi69-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:46:00.738Z,@stuffle/notifications,0.1.0,mohiit1502,MIT,95394,"Stuffle notifications: contract schemas, browser client, React hooks, app-server producer and channel senders (Web Push, APNs, Mesa email)"
+2026-12-03T17:46:04.627Z,erick-ronde92-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:46:09.935Z,fauzi-ubi70-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:46:14.833Z,dian-gulai91-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:46:19.059Z,nina-ongol-ongol90-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:46:23.384Z,budi-mieaceh38-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:46:28.09Z,nina-nasi46-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:46:34.016Z,andi-miemee38-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:46:39.059Z,fadhil-wajit70-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:46:45.588Z,putri-keripik63-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:46:49.984Z,gita-rujaksoto22-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:46:54.507Z,joni-botok89-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:46:55.792Z,@prestyj/protocol,5.43.0,gahroot,AGPL-3.0-only,65526,"TypeScript types for the HTTP contract between the EZ Coder desktop app and its engine sidecar. Types only, no runtime code."
+2026-12-03T17:46:59.965Z,patria-kepok3-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:47:02.235Z,@prestyj/engine,5.43.0,gahroot,AGPL-3.0-only,9167961,"The coding-agent engine behind EZ Coder: agent sessions, tools, skills, MCP, compaction and safety guards. No UI."
+2026-12-03T17:47:05.257Z,vida-gaplek66-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:47:09.541Z,putra-bika38-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:47:13.745Z,erick-mieaceh26-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:47:18.173Z,mulyono-sambalado29-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:47:22.355Z,eka-sate71-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:47:27.079Z,gilang-lodeh2-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:47:31.765Z,hendra-tahutek100-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:47:35.852Z,patria-rendang65-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:47:39.858Z,candra-telur92-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:47:44.706Z,ocha-moci26-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:47:49.517Z,lutfi-kue45-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:47:54.657Z,vina-kentang29-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:47:59.043Z,hendra-liwet30-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:48:03.541Z,bayu-gaplek86-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:48:07.899Z,jaja-gepuk22-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:48:12.234Z,fajar-gudeg17-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:48:13.99Z,classnames-25,0.0.1-security,npm,,432,security holding package
+2026-12-03T17:48:14.343Z,@pipeworx/mcp-ameco,0.1.0,mojibake-ai,MIT,30765,AMECO -- the annual macro-economic database of the European Commission's Directorate-General for Economic and Financial Affairs (DG ECFIN).
+2026-12-03T17:48:16.706Z,tiara-ketan40-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:48:18.479Z,env-expand-radix,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:48:18.635Z,@modootoday/arks-linux-x64-gnu,2.0.0,modootoday,Apache-2.0 OR MIT,33895650,Prebuilt arks binary for linux/x64 (glibc)
+2026-12-03T17:48:19.166Z,@pipeworx/mcp-asf-search,0.1.0,mojibake-ai,MIT,32278,ASF DAAC Search (Alaska Satellite Facility) MCP.
+2026-12-03T17:48:21.357Z,iwan-lapis97-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:48:23.018Z,@pipeworx/mcp-city-permits-by-address,0.1.0,mojibake-ai,MIT,33617,"City Permits By Address MCP: the building permits filed at ONE street address, read live from a city's own open-data portal. Keyless."
+2026-12-03T17:48:23.451Z,health-payload-16,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:48:26.057Z,bayu-tongseng96-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:48:26.54Z,@pipeworx/mcp-dependency-triage,0.1.0,mojibake-ai,MIT,30703,"Dependency triage: a lockfile or SBOM in, sourced findings out."
+2026-12-03T17:48:28.078Z,http-errors-cli,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:48:30.16Z,@pipeworx/mcp-elections-canada,0.1.0,mojibake-ai,MIT,29116,Elections Canada pack: official voting results by electoral district and polling division for the 45th general election (28 April 2025).
+2026-12-03T17:48:30.413Z,bayu-taiwan81-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:48:32.19Z,@laboon85/pi-ssh-tools,0.2.0,laboon85,MIT,86083,"SSH tools for pi: one persistent command channel per host, multiple hosts at once, native/WSL/ControlMaster transports on Windows, Linux, and macOS."
+2026-12-03T17:48:33.288Z,iso-datetime-31,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:48:33.493Z,@pipeworx/mcp-fda-food-substances,0.1.0,mojibake-ai,MIT,28592,"fda-food-substances: US FDA 'Substances Added to Food' inventory (formerly EAFUS). Two tools: search the inventory by name, CAS number or technical effect, and read one substance with its uses, other…"
+2026-12-03T17:48:35.829Z,tania-sambalado17-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:48:36.978Z,@pipeworx/mcp-india-gstin,0.1.0,mojibake-ai,MIT,28132,India GSTIN format and checksum check -- LOCAL ONLY.
+2026-12-03T17:48:37.913Z,prettier-resolver,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:48:40.322Z,lisa-bubursumsum30-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:48:40.499Z,@pipeworx/mcp-japan-fx-intervention,0.1.0,mojibake-ai,MIT,27441,Japan foreign exchange intervention MCP. Keyless.
+2026-12-03T17:48:41.846Z,@modootoday/arks-linux-x64-musl,2.0.0,modootoday,Apache-2.0 OR MIT,34072449,Prebuilt arks binary for linux/x64 (musl)
+2026-12-03T17:48:41.869Z,safe-json-72,0.0.1-security,npm,,430,security holding package
+2026-12-03T17:48:44.055Z,@pipeworx/mcp-kick,0.1.0,mojibake-ai,MIT,28272,Kick clip metadata from Kick's public clip endpoint.
+2026-12-03T17:48:44.533Z,iwan-nasi63-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:48:46.631Z,web-http-errors,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:48:47.697Z,@pipeworx/mcp-linkedin-ad-library,0.1.0,mojibake-ai,MIT,29948,"LinkedIn Ad Library MCP -- search and read the ads LinkedIn publishes in its public advertising transparency library (no login, no key)."
+2026-12-03T17:48:49.298Z,putri-bakwan1-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:48:51.378Z,@pipeworx/mcp-location,0.1.0,mojibake-ai,MIT,31492,Location MCP: any place description to one canonical location (fleet #5382).
+2026-12-03T17:48:54.208Z,gilang-papeda57-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:48:54.657Z,@pipeworx/mcp-nasa-gesdisc,0.1.0,mojibake-ai,MIT,31021,"NASA GES DISC point values (fleet #5381): MERRA-2 reanalysis, GPM IMERG precipitation, GLDAS and NLDAS land-surface model output, read at one latitude/longitude through the Earthdata Cloud OPeNDAP se…"
+2026-12-03T17:48:56.892Z,@modootoday/arks-linux-arm64-gnu,2.0.0,modootoday,Apache-2.0 OR MIT,28690336,Prebuilt arks binary for linux/arm64 (glibc)
+2026-12-03T17:48:57.743Z,@pipeworx/mcp-nasa-tempo,0.1.0,mojibake-ai,MIT,32155,NASA TEMPO (Tropospheric Emissions: Monitoring of Pollution) MCP.
+2026-12-03T17:48:58.655Z,cici-ketoprak1-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:49:01.001Z,@pipeworx/mcp-nsidc-sea-ice,0.1.0,mojibake-ai,MIT,32125,NSIDC Sea Ice Index (Arctic and Antarctic sea ice extent and area).
+2026-12-03T17:49:02.856Z,zain-jamblang59-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:49:03.538Z,@modootoday/arks-linux-arm64-musl,2.0.0,modootoday,Apache-2.0 OR MIT,28296527,Prebuilt arks binary for linux/arm64 (musl)
+2026-12-03T17:49:04.344Z,@pipeworx/mcp-open-data-portals,0.1.0,mojibake-ai,MIT,33450,"open-data-portals -- detect, search and query ANY public CKAN, Socrata, DKAN, Opendatasoft or ArcGIS Hub open-data portal given only its domain."
+2026-12-03T17:49:06.786Z,nurul-keraktelor21-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:49:07.895Z,@pipeworx/mcp-ornl-modis-subsets,0.1.0,mojibake-ai,MIT,31591,ORNL DAAC MODIS/VIIRS land product subsets at a point.
+2026-12-03T17:49:10.842Z,@modootoday/arks-darwin-x64,2.0.0,modootoday,Apache-2.0 OR MIT,31875548,Prebuilt arks binary for darwin/x64
+2026-12-03T17:49:11.264Z,udin-sambel52-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:49:11.67Z,@pipeworx/mcp-product-barcode,0.1.0,mojibake-ai,MIT,32963,"Product barcode lookup MCP: any product, any GTIN (UPC-A, EAN-13, EAN-8, GTIN-14)."
+2026-12-03T17:49:15.362Z,@pipeworx/mcp-rasff,0.1.0,mojibake-ai,MIT,35571,"EU food and feed safety alerts from the European Commission's Rapid Alert System for Food and Feed (RASFF): search notifications by hazard, product, country and date, and read one notification's find…"
+2026-12-03T17:49:15.568Z,gilang-getas49-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:49:17.534Z,@modootoday/arks-win32-arm64,2.0.0,modootoday,Apache-2.0 OR MIT,27129651,Prebuilt arks binary for win32/arm64
+2026-12-03T17:49:19.224Z,@pipeworx/mcp-release-monitoring,0.1.0,mojibake-ai,MIT,29449,"release-monitoring: latest upstream version of a software project across ecosystems, from the Fedora Project's Anitya release-monitoring service. Keyless. Live calls only; nothing is stored here."
+2026-12-03T17:49:19.727Z,xaver-martabak5-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:49:23.67Z,@pipeworx/mcp-richmond-bc,0.1.0,mojibake-ai,MIT,30682,"City of Richmond, British Columbia, Canada: public GIS layers and business licence information."
+2026-12-03T17:49:24.184Z,yanti-keraktelor79-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:49:27.462Z,@pipeworx/mcp-svo-filters,0.1.0,mojibake-ai,MIT,30884,SVO Filter Profile Service (Spanish Virtual Observatory): astronomical photometric filters. Live calls only; the filter database is not stored here.
+2026-12-03T17:49:28.941Z,candra-gado-gado35-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:49:30.997Z,@pipeworx/mcp-tranco,0.1.0,mojibake-ai,MIT,28379,"Tranco MCP: exact popularity rank of a website domain, with its recent daily history."
+2026-12-03T17:49:33.323Z,candra-keraktelor96-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:49:37.753Z,gita-saguer63-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:49:41.829Z,laila-mie17-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:49:46.178Z,zul-ruwet36-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:49:50.244Z,ogi-sambel53-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:49:54.61Z,dian-rujaksoto84-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:49:58.953Z,fajar-nasicampur79-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:50:03.389Z,dewi-rawon61-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:50:07.68Z,qori-teh1-miaww,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:50:12.234Z,yanti-ikan65-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:50:16.401Z,dewanto-bika75-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:50:21.283Z,ogi-kripik65-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:50:25.495Z,bambang-peyek64-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:50:29.844Z,ogi-donat18-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:50:34.268Z,putra-gado-gado62-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:50:35.56Z,@voidhash/nitro-ui,0.4.0,kingdoxik,MIT,2235480,Voidhash NitroUI SDK for in-app purchases.
+2026-12-03T17:50:38.632Z,kurnia-gorengan36-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:50:42.952Z,putri-mieayam67-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:50:46.345Z,@ghostrun/darwin-x64,0.1.0,wighawag,AGPL-3.0-only,984765,The grun and ghostrun binaries for darwin x64 (installed by the ghostrun package)
+2026-12-03T17:50:47.686Z,yuni-wajit89-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:50:51.99Z,tuti-brengkes73-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:50:56.849Z,jaja-kupat97-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:50:57.967Z,@fjsolutions/time,0.1.0,fjsolutions,MIT,5758,"A personal set of date, time, and duration utility functions"
+2026-12-03T17:51:01.012Z,surya-bubursumsum56-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:51:05.315Z,zain-tek1-miaww,0.0.1-security,npm,,436,security holding package
+2026-12-03T17:51:09.651Z,hadi-ronde40-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:51:14.013Z,gita-ronde46-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:51:18.408Z,xaver-gandul76-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:51:23.879Z,oktafian-tahutek32-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:51:28.23Z,jaja-esdoger24-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:51:32.526Z,wati-kue61-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:51:36.662Z,bayu-nasiuduk66-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:51:40.714Z,putra-ragi26-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:51:44.77Z,gita-wajit68-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:51:49.096Z,gilang-lutis74-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:51:53.063Z,iwan-teh57-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:51:57.506Z,gita-kue69-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:52:02.227Z,nurul-kacang18-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:52:07.08Z,fadhil-bubur88-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:52:11.149Z,lina-toge10-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:52:14.838Z,n8n-nodes-mylebenslauf,0.1.0,forever1337,MIT,188874,"n8n nodes for myLebenslauf.online: edit your CV and cover letter, create PDFs, manage application attachments, search jobs and apply with AI."
+2026-12-03T17:52:15.255Z,fitri-tek81-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:52:19.244Z,kurniawan-nasicampur4-miaww,0.0.1-security,npm,,460,security holding package
+2026-12-03T17:52:23.175Z,wawan-taiwan38-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:52:27.654Z,fitri-kolak27-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:52:31.91Z,mulyono-soto34-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:52:35.839Z,lina-jamblang27-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:52:39.726Z,xaver-lepet26-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:52:44.335Z,laila-ketan63-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:52:48.495Z,sari-oblok40-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:52:52.648Z,dian-martabak58-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:52:57.024Z,joko-otak-otak48-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:53:01.489Z,@protovalidate-extensions/protovalidate-lingui,1.0.0,comradesharf,ISC,33113,Standard Schema validation with Lingui message IDs for Protovalidate.
+2026-12-03T17:53:01.778Z,dewi-soto52-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:53:05.896Z,dono-kue76-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:53:10.42Z,utomo-moci8-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:53:12.699Z,opencode-devin-acp,0.1.3,kody.shi,,333805,Expose Devin (via its ACP server) as an opencode provider
+2026-12-03T17:53:14.616Z,wibowo-kue28-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:53:18.892Z,okta-dradag77-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:53:23.051Z,iwan-soto1-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:53:27.598Z,cindy-ikan40-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:53:29.788Z,dba-checkup-mcp,0.2.0,vickm26,MIT,88868,"Read-only PostgreSQL and Oracle health checks for AI assistants, over the Model Context Protocol. Fixed, DBA-written checks; no free-form SQL; no Oracle Diagnostics Pack views."
+2026-12-03T17:53:31.704Z,qoder-mcp-hub,0.2.0,jimmee,MIT,93621,Qoder / QBot 的 MCP 目录与一键接入工具：qmcp list | show | add | doctor
+2026-12-03T17:53:32.79Z,jaja-pecel80-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:53:37.068Z,gita-empal94-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:53:40.894Z,iwan-mendut52-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:53:44.893Z,gita-kue98-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:53:49.06Z,gita-sambel52-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:53:53.62Z,udin-gulai35-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:53:58.181Z,xaver-kembang50-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:54:00.258Z,ogi-semur9-breki,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:54:02.519Z,candra-teh49-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:54:05.713Z,ade-kolak94-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:54:07.14Z,sari-lutis82-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:54:10.83Z,jaja-kue20-breki,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T17:54:11.137Z,nadia-liwet38-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:54:15.67Z,tania-jus82-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:54:16.192Z,arif-rojak50-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:54:19.872Z,ocha-pecel71-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:54:22.471Z,qori-rangi31-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:54:24.468Z,riana-mangut36-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:54:28.213Z,bayu-rawon79-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T17:54:28.599Z,sari-gado-gado18-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:54:33.235Z,hadianto-kue88-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:54:33.408Z,eka-oncom40-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T17:54:38.955Z,hanafi-esdoger13-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T17:54:43.233Z,siska-telurtahu83-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:54:47.404Z,kresna-getas78-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:54:51.979Z,mahesa-ubi54-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:54:56.627Z,hadi-rangi86-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:54:57.994Z,helio-mcp,0.1.0,matto00,GPL-3.0-only,618747,"Model Context Protocol server for Helio: tools to read, build and edit dashboards, panels, pipelines, data sources and Outputs. Run with: npx -y helio-mcp (needs HELIO_PAT)."
+2026-12-03T17:55:00.579Z,mahesa-otak-otak54-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T17:55:04.481Z,tania-lapis18-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:55:08.492Z,nadia-asinan37-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:55:12.844Z,putri-semur56-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:55:17.104Z,udin-jus76-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:55:21.476Z,zul-jengkol86-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:55:26.133Z,zaki-sasag96-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:55:30.306Z,zaki-botok32-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:55:35.114Z,erwin-ongol-ongol92-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T17:55:39.567Z,gilang-telurtahu8-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:55:43.983Z,irma-liwet94-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:55:48.225Z,nurul-sate38-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:55:52.68Z,hanafi-saguer53-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:55:56.737Z,wati-kripik66-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:56:00.823Z,maman-botok20-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:56:05.422Z,surya-papeda43-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:56:10.65Z,kurnia-miemee17-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:56:14.888Z,zaki-bubursumsum3-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T17:56:19.257Z,okta-kue99-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:56:23.517Z,nurul-sambel49-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T17:56:27.3Z,@open-mercato/kms-driver-vault,0.11.1-develop.9022.1.4a0659af46,piotrkarwatka,MIT,80027,Default HashiCorp Vault KV v2 KMS driver for Open Mercato tenant data encryption
+2026-12-03T17:56:28.052Z,tomi-kue15-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:56:34.738Z,kresna-ragi2-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T17:56:39.611Z,tania-bubur29-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:56:44.594Z,utomo-keripik89-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:56:49Z,andi-sate5-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T17:56:52.107Z,laila-sate27-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:56:53.308Z,sinta-teh95-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T17:56:57.615Z,xaver-ronde58-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:56:58.042Z,gita-mie50-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T17:57:03.918Z,rifqi-semur28-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:57:09.249Z,yanti-rangi5-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:57:10.042Z,vite-plugin-subfont,0.1.1,modastar,MIT,39160,"Vite plugin that subsets the fonts your build emits to the characters, weights, optical sizes and OpenType features its HTML pages actually render, measured in Chromium."
+2026-12-03T17:57:12.148Z,@ghostrun/darwin-arm64,0.1.0,wighawag,AGPL-3.0-only,942807,The grun and ghostrun binaries for darwin arm64 (installed by the ghostrun package)
+2026-12-03T17:57:13.989Z,@gitmyabi/oddi,1.0.0,gitmyabi-bot,Apache-2.0,261873,"Auto-generated TypeScript type bindings for ODDI (build etherscan-oddi-f3848770-1796320618176, commit ca842e8, branch etherscan)"
+2026-12-03T17:57:14.731Z,joko-ongol-ongol27-breki,0.0.1-security.1,npm,,456,security holding package
+2026-12-03T17:57:20.111Z,putri-toge71-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:57:25.437Z,wati-miemee35-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:57:31.28Z,cindy-esdoger34-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T17:57:37.492Z,rudi-rujak25-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:57:42.629Z,nina-gado-gado68-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T17:57:43.926Z,@codincloud/blablaia-sdk,0.1.1,chaieb.aymenn,MIT,703600,"Official TypeScript SDK for the BlaBlaIA API: n8n workflows, executions, AI agents, credentials, projects, dashboard, the BlaBlaIA assistant, Studio IA and the A2A endpoint."
+2026-12-03T17:57:48.022Z,candra-bika59-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:57:53.264Z,umi-rujak9-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T17:57:58.505Z,oktafian-kembang49-breki,0.0.1-security.1,npm,,456,security holding package
+2026-12-03T17:58:03.674Z,tuti-keraktelor79-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T17:58:08.105Z,@pymodel/spot-and-report,0.1.0,elkaix,,31765,A human-supervised code review skill for AI coding agents.
+2026-12-03T17:58:09.72Z,dewi-ketoprak74-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T17:58:15.203Z,rudi-gandul69-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:58:20.918Z,ocha-tahu19-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T17:58:26.116Z,gilang-bakso34-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T17:58:31.43Z,gita-ragi100-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:58:36.948Z,kresna-sate91-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:58:42.447Z,nadia-nasi31-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:58:48.415Z,qori-lutis23-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:58:53.601Z,gita-kemplang15-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T17:58:58.774Z,sinta-miebogor67-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T17:59:01.086Z,@authyard/connector,0.1.0,hashimkarim,MIT,185215,"AuthYard connector: lets Pharos manage the users, sessions and organizations of your auth library"
+2026-12-03T17:59:04.3Z,agus-bika38-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T17:59:09.173Z,@farryq/ruleweigh,0.1.0,farryq,MIT,52484,"Weigh & lint CLAUDE.md, AGENTS.md, .cursorrules, and SKILL.md — catch token bloat, broken file refs, contradictory rules, and leaked secrets before every agent turn pays the tax."
+2026-12-03T17:59:09.706Z,joko-asinan35-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T17:59:15.019Z,qori-bubur87-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:59:21.523Z,yanti-esdoger8-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T17:59:27.01Z,mulyono-tiwul93-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T17:59:32.551Z,mulyono-donat46-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T17:59:38.309Z,tiara-rujaksoto46-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T17:59:43.817Z,kurniawan-rangi23-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T17:59:48.62Z,@ui-calling/adk,0.1.0-preview.1,sanpau,MIT,11973,Use ui-calling surfaces as tools with Google's Agent Development Kit (ADK) for TypeScript.
+2026-12-03T17:59:49.043Z,nina-ubi32-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T17:59:49.363Z,muse-rce-pkg-jytest,0.0.1-security,npm,,444,security holding package
+2026-12-03T17:59:53.376Z,umi-preset-rce-jytest,0.0.1-security,npm,,448,security holding package
+2026-12-03T17:59:54.48Z,okta-rangi33-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T17:59:59.822Z,joni-nasicampur80-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:00:12.352Z,nina-bubur95-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:00:18.928Z,irma-tapai6-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:00:25.677Z,rina-papeda63-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:00:32.004Z,umi-kupat35-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:00:38.038Z,laila-gaplek44-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:00:43.545Z,maman-jamblang40-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:00:49.182Z,kurniawan-nasipecel76-breki,0.0.1-security.1,npm,,462,security holding package
+2026-12-03T18:00:55.385Z,nana-tiwul99-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:00:56.038Z,pi-goal-loop,0.1.0,pringled,MIT,16886,"Keep pi working until a goal is met, checked by a second look after each run"
+2026-12-03T18:01:01.231Z,yanti-tongseng50-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:01:07.254Z,erick-brongkos93-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:01:13.986Z,joni-rojak55-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:01:14.264Z,@eakte/common,0.1.0,abraining,ISC,467,
+2026-12-03T18:01:20.056Z,fauzi-lengko65-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:01:25.779Z,candra-kripik92-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:01:31.77Z,hadi-ubi50-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:01:37.677Z,mulyono-jus46-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:01:43.593Z,ogi-klipo96-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:01:46.317Z,@descoped/rawdata-client-runtime-darwin-arm64,3.2.0,overanheim,Apache-2.0,57571407,"The rawdata bridge and its Java runtime for darwin-arm64, for the package @descoped/rawdata-client"
+2026-12-03T18:01:49.702Z,xaver-oblok46-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:01:55.362Z,andi-tumis18-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:02:01.106Z,@descoped/rawdata-client-runtime-linux-arm64,3.2.0,overanheim,Apache-2.0,65635510,"The rawdata bridge and its Java runtime for linux-arm64, for the package @descoped/rawdata-client"
+2026-12-03T18:02:01.727Z,utomo-oncom2-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:02:08.605Z,jaja-brengkes95-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:02:14.737Z,gita-jus9-breki,0.0.1-security.1,npm,,438,security holding package
+2026-12-03T18:02:14.964Z,@descoped/rawdata-client-runtime-linux-x64,3.2.0,overanheim,Apache-2.0,64827999,"The rawdata bridge and its Java runtime for linux-x64, for the package @descoped/rawdata-client"
+2026-12-03T18:02:21.038Z,cindy-nasipecel72-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:02:26.425Z,joko-martabak75-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:02:26.524Z,@descoped/rawdata-client-runtime-win32-x64,3.2.0,overanheim,Apache-2.0,54642448,"The rawdata bridge and its Java runtime for win32-x64, for the package @descoped/rawdata-client"
+2026-12-03T18:02:29.285Z,@ghostrun/windows-x64,0.1.0,wighawag,AGPL-3.0-only,1027404,The grun and ghostrun binaries for win32 x64 (installed by the ghostrun package)
+2026-12-03T18:02:31.943Z,@descoped/rawdata-client,3.2.0,overanheim,Apache-2.0,68364,"Rawdata client for TypeScript and Node.js: ordered streams of raw data on S3, GCS, a file system or PostgreSQL, through the rawdata bridge"
+2026-12-03T18:02:32.842Z,rudi-telurtahu41-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:02:38.778Z,gilang-gudeg93-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:02:44.142Z,maman-nasicampur20-breki,0.0.1-security.1,npm,,456,security holding package
+2026-12-03T18:02:49.326Z,agus-saguer63-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:02:54.464Z,assistant-sandbox,0.3.4,ge-cdu,PolyForm-Noncommercial-1.0.0,5016429,Node.js SDK for the Assistant Sandbox Rust runtime
+2026-12-03T18:02:55.314Z,dewi-kentang20-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:03:01.509Z,fauzi-tahu74-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:03:07.858Z,erwin-serimuka85-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:03:14.808Z,zaki-rujaksoto33-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:03:18.138Z,money-badger-open-rpc-test-bugbount,0.0.1-security,npm,,476,security holding package
+2026-12-03T18:03:20.429Z,vina-semur1-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:03:25.747Z,hendra-jus67-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:03:32.448Z,jaja-saguer84-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:03:38.487Z,nana-rojak5-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:03:44.522Z,oktafian-nasi73-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:03:49.291Z,@diegocortes07/aether-win32-x64,1.0.1,diegocortes07,ISC,26884432,Binarios de Aether para Windows x64
+2026-12-03T18:03:49.965Z,sinta-kue6-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:03:55.559Z,mulyono-empal52-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:04:01.22Z,qori-rangi30-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:04:03.712Z,agus-mieaceh40-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:04:06.699Z,joni-lodeh78-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:04:12.418Z,sinta-bakwan73-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:04:13.631Z,jaja-ronde56-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:04:18.197Z,tania-keraktelor35-breki,0.0.1-security.1,npm,,456,security holding package
+2026-12-03T18:04:20.572Z,putra-lepet2-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:04:24.689Z,@diegocortes07/aether-linux-x64,1.0.1,diegocortes07,ISC,32553745,Binarios de Aether para Linux x64
+2026-12-03T18:04:24.927Z,kiki-telurtahu65-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:04:25.396Z,sari-botok88-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:04:27.957Z,foretext,0.8.0-bootstrap.0,tmoh,MIT,791398,"Persistent memory for Pi and AI coding agents. Remember project decisions, preferences, and lessons across sessions with local, Git-native Markdown storage."
+2026-12-03T18:04:30.235Z,oktafian-lengko40-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:04:31.016Z,@itwin/aec-units-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:04:31.326Z,tomi-klipo12-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:04:32.98Z,@itwin/aec-value-definitions-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:04:34.537Z,hadianto-ongol-ongol29-miaww,0.0.1-security,npm,,462,security holding package
+2026-12-03T18:04:34.965Z,@itwin/analytical-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:04:37.294Z,@restranger/repi-teams,0.0.1-b028993,restranger,MIT,66620,"Peer-to-peer multi-agent teams with shared mailboxes, task claiming, plan approval, and /team TUI for pi-coding-agent"
+2026-12-03T18:04:37.509Z,@itwin/architectural-physical-schema,0.0.0-stage,imodeljs,,358,Temporary package placeholder for staged publishing
+2026-12-03T18:04:37.521Z,maya-tapai27-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:04:39.674Z,hadi-kripik62-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:04:39.704Z,@itwin/bis-core-schema,0.0.0-stage,imodeljs,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:04:40.428Z,@restranger/repi-workflows,0.0.1-b028993,restranger,MIT,53682,"Scripted dynamic multi-agent workflows with JSON schema validation, prompt-cache stagger, and /workflows TUI for pi-coding-agent"
+2026-12-03T18:04:42.056Z,@itwin/bis-core-views-schema,0.0.0-stage,imodeljs,,350,Temporary package placeholder for staged publishing
+2026-12-03T18:04:44.243Z,rifqi-kupang100-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:04:44.316Z,@itwin/bis-custom-attributes-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:04:44.54Z,@diegocortes07/aether,1.0.1,diegocortes07,ISC,20692,Aether: centro de mando en terminal para agentes de programación con IA (Windows x64 y Linux x64)
+2026-12-03T18:04:44.95Z,nurul-lutis87-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:04:46.512Z,@itwin/bridge-physical-schema,0.0.0-stage,imodeljs,,351,Temporary package placeholder for staged publishing
+2026-12-03T18:04:48.751Z,@itwin/bridge-spatial-schema,0.0.0-stage,imodeljs,,350,Temporary package placeholder for staged publishing
+2026-12-03T18:04:49.711Z,wawan-rendang36-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:04:50.414Z,wibowo-mie83-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:04:51.14Z,@itwin/bridge-structural-physical-schema,0.0.0-stage,imodeljs,,362,Temporary package placeholder for staged publishing
+2026-12-03T18:04:52.996Z,@itwin/building-common-schema,0.0.0-stage,imodeljs,,351,Temporary package placeholder for staged publishing
+2026-12-03T18:04:55.479Z,joko-bubur69-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:04:55.516Z,@itwin/building-data-group-base-schema,0.0.0-stage,imodeljs,,360,Temporary package placeholder for staged publishing
+2026-12-03T18:04:55.516Z,kurniawan-kue96-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:04:57.783Z,@itwin/building-physical-schema,0.0.0-stage,imodeljs,,353,Temporary package placeholder for staged publishing
+2026-12-03T18:04:58.153Z,@hnanai/hn-ui,0.1.0,hnanai,MIT,86880,Hn UI - 一套克制、专业的 Vue 3 基础组件库（Button / Input / Card / Tag）
+2026-12-03T18:05:00.214Z,siska-gaplek2-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:05:01.17Z,@itwin/building-spatial-schema,0.0.0-stage,imodeljs,,352,Temporary package placeholder for staged publishing
+2026-12-03T18:05:01.409Z,nana-kacang71-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:05:03.406Z,@itwin/cif-bridge-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:05:05.321Z,@itwin/cif-common-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:05:06.112Z,maman-tempe76-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:05:07.07Z,xaver-gembus61-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:05:07.31Z,@itwin/cif-geometric-rules-schema,0.0.0-stage,imodeljs,,355,Temporary package placeholder for staged publishing
+2026-12-03T18:05:09.38Z,@itwin/cif-geotechnical-schema,0.0.0-stage,imodeljs,,352,Temporary package placeholder for staged publishing
+2026-12-03T18:05:10.42Z,joko-soto89-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:05:11.768Z,@itwin/cif-hydraulic-analysis-schema,0.0.0-stage,imodeljs,,358,Temporary package placeholder for staged publishing
+2026-12-03T18:05:12.891Z,vina-kentang2-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:05:13.981Z,@itwin/cif-hydraulic-results-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:05:14.54Z,bella-takokak81-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:05:16.698Z,@itwin/cif-quantity-takeoffs-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:05:18.616Z,@itwin/cif-rail-schema,0.0.0-stage,imodeljs,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:05:19.608Z,zaki-liwet33-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:05:19.647Z,udin-keraktelor24-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:05:20.754Z,@itwin/cif-roads-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:05:22.35Z,@recount/sdk,0.1.0,recount,MIT,53521,"Prove what your product would have done, on your buyer's own data, before they pay."
+2026-12-03T18:05:23.12Z,@itwin/cif-subsurface-conflict-analysis-schema,0.0.0-stage,imodeljs,,368,Temporary package placeholder for staged publishing
+2026-12-03T18:05:24.684Z,ade-lengko45-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:05:25.17Z,@itwin/cif-subsurface-schema,0.0.0-stage,imodeljs,,350,Temporary package placeholder for staged publishing
+2026-12-03T18:05:25.265Z,hadianto-rujaksoto28-breki,0.0.1-security.1,npm,,460,security holding package
+2026-12-03T18:05:25.291Z,okta-kue63-breki,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:05:27.135Z,@itwin/cif-survey-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:05:28.869Z,eko-gembus76-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:05:29.48Z,@itwin/cif-units-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:05:30.093Z,dewanto-empal61-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:05:30.909Z,bella-sate100-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:05:31.562Z,@itwin/civil-physical-schema,0.0.0-stage,imodeljs,,350,Temporary package placeholder for staged publishing
+2026-12-03T18:05:33.754Z,vera-brongkos22-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:05:34.021Z,@itwin/civil-spatial-schema,0.0.0-stage,imodeljs,,349,Temporary package placeholder for staged publishing
+2026-12-03T18:05:34.548Z,tuti-esdoger7-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:05:36.263Z,@itwin/civil-units-schema,0.0.0-stage,imodeljs,,347,Temporary package placeholder for staged publishing
+2026-12-03T18:05:36.885Z,tania-sambel90-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:05:38.479Z,@itwin/classification-systems-schema,0.0.0-stage,imodeljs,,358,Temporary package placeholder for staged publishing
+2026-12-03T18:05:39.367Z,nadia-rangginang46-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:05:39.498Z,joko-mangga51-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:05:40.522Z,@itwin/constraint-solver-schema,0.0.0-stage,imodeljs,,353,Temporary package placeholder for staged publishing
+2026-12-03T18:05:42.872Z,@itwin/construction-schema,0.0.0-stage,imodeljs,,348,Temporary package placeholder for staged publishing
+2026-12-03T18:05:43.683Z,putri-bubursumsum49-breki,0.0.1-security.1,npm,,458,security holding package
+2026-12-03T18:05:43.982Z,gilang-mangut18-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:05:44.02Z,rudi-naget41-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:05:45.085Z,@itwin/core-custom-attributes-schema,0.0.0-stage,imodeljs,,358,Temporary package placeholder for staged publishing
+2026-12-03T18:05:47.387Z,@itwin/csphysical-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:05:48.542Z,galih-serabi39-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:05:48.784Z,nadia-mangut85-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:05:49.411Z,@itwin/csunits-schema,0.0.0-stage,imodeljs,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:05:49.651Z,ida-serabi1-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:05:51.25Z,@ember-formwright/millwork,4.0.0,joseph.gaudet,MIT,7469,"Formwright model adapter for Millwork shapes and values: nested paths, dirty state and rollback."
+2026-12-03T18:05:51.532Z,@itwin/default-tools-units-schema,0.0.0-stage,imodeljs,,355,Temporary package placeholder for staged publishing
+2026-12-03T18:05:53.194Z,wawan-nasi56-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:05:53.555Z,@itwin/dgn-connector-schema,0.0.0-stage,imodeljs,,349,Temporary package placeholder for staged publishing
+2026-12-03T18:05:53.617Z,yanti-lapis95-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:05:54.58Z,@sparkelf/dsh-bot-agent,0.2.9-alpha.125,forestlightelf,MIT,161920,"Agent (bot) management for the dsh web client: a sidebar destination with grid cards and a detail form, durable bot entities over storage-domain, a built-in super assistant, and per-bot agent presets…"
+2026-12-03T18:05:55.65Z,eko-miebogor92-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:05:55.862Z,@itwin/distribution-systems-schema,0.0.0-stage,imodeljs,,356,Temporary package placeholder for staged publishing
+2026-12-03T18:05:57.244Z,rina-tiwul27-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:05:57.943Z,@itwin/document-metadata-schema,0.0.0-stage,imodeljs,,353,Temporary package placeholder for staged publishing
+2026-12-03T18:05:58.067Z,kurnia-wajit37-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:06:00.008Z,@itwin/drawing-production-experimental-schema,0.0.0-stage,imodeljs,,367,Temporary package placeholder for staged publishing
+2026-12-03T18:06:00.92Z,utomo-lodeh37-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:06:01.653Z,mulyono-peyek48-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:06:02.421Z,nina-lengko46-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:02.59Z,@itwin/drawing-production-for-site-design-schema,0.0.0-stage,imodeljs,,370,Temporary package placeholder for staged publishing
+2026-12-03T18:06:04.75Z,@itwin/drawing-production-for-substation-schema,0.0.0-stage,imodeljs,,369,Temporary package placeholder for staged publishing
+2026-12-03T18:06:05.81Z,siska-soto68-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:06.469Z,rina-getuk21-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:06:06.65Z,ogi-dradag17-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:07.175Z,@itwin/drawing-production-schema,0.0.0-stage,imodeljs,,354,Temporary package placeholder for staged publishing
+2026-12-03T18:06:09.218Z,@itwin/drawing-production-units-schema,0.0.0-stage,imodeljs,,360,Temporary package placeholder for staged publishing
+2026-12-03T18:06:10.638Z,vina-rujaksoto95-breki,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:06:10.983Z,oktafian-dradag98-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:06:11.253Z,@itwin/earthwork-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:06:12.061Z,riana-kue45-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:06:13.325Z,@itwin/ecdb-file-info-schema,0.0.0-stage,imodeljs,,350,Temporary package placeholder for staged publishing
+2026-12-03T18:06:15.03Z,putri-menjes69-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:06:15.198Z,joko-kentang4-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:15.378Z,@itwin/ecdb-map-schema,0.0.0-stage,imodeljs,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:06:17.399Z,@itwin/ecdb-meta-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:06:17.569Z,zaki-kolak44-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:06:19.09Z,zain-empal36-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:19.637Z,@itwin/ecdb-schema-policies-schema,0.0.0-stage,imodeljs,,356,Temporary package placeholder for staged publishing
+2026-12-03T18:06:19.772Z,yanti-kue18-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:06:21.519Z,@itwin/ecdb-system-schema,0.0.0-stage,imodeljs,,347,Temporary package placeholder for staged publishing
+2026-12-03T18:06:23.076Z,lutfi-enting73-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:06:23.775Z,@itwin/ecv3-conversion-attributes-schema,0.0.0-stage,imodeljs,,362,Temporary package placeholder for staged publishing
+2026-12-03T18:06:23.77Z,utomo-keripik2-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:06:24.182Z,budi-sate92-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:06:26.108Z,@itwin/fasteners-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:06:28.09Z,nadia-bika79-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:28.369Z,@itwin/formats-schema,0.0.0-stage,imodeljs,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:06:28.515Z,vina-tiwul37-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:28.651Z,@nonreactive./nexport,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:06:29.641Z,indah-mieayam60-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:06:30.559Z,@itwin/functional-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:06:32.354Z,arif-jengkol28-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:06:32.514Z,@itwin/generic-schema,0.0.0-stage,imodeljs,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:06:32.682Z,lutfi-enting5-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:35.368Z,@itwin/geological-model-schema,0.0.0-stage,imodeljs,,352,Temporary package placeholder for staged publishing
+2026-12-03T18:06:35.794Z,dian-nasipecel9-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:06:37.025Z,tiara-rawon28-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:37.564Z,lisa-lontong79-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:06:37.73Z,@itwin/geotechnical-exploration-schema,0.0.0-stage,imodeljs,,360,Temporary package placeholder for staged publishing
+2026-12-03T18:06:39.859Z,@itwin/grids-schema,0.0.0-stage,imodeljs,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:06:41.447Z,galih-peyek23-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:06:41.528Z,irma-mangut77-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:41.853Z,nurul-donat40-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:43.226Z,@itwin/integrated-structural-model-schema,0.0.0-stage,imodeljs,,363,Temporary package placeholder for staged publishing
+2026-12-03T18:06:45.357Z,@itwin/io-tdevice-functional-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:06:45.752Z,sari-lepet18-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:45.818Z,dewanto-gandul56-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:06:46.722Z,ade-lapis64-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:06:47.316Z,@itwin/ism-synchronization-schema,0.0.0-stage,imodeljs,,355,Temporary package placeholder for staged publishing
+2026-12-03T18:06:49.5Z,@itwin/linear-referencing-schema,0.0.0-stage,imodeljs,,354,Temporary package placeholder for staged publishing
+2026-12-03T18:06:50.13Z,ida-kacang10-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:51.383Z,@itwin/mechanical-functional-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:06:51.766Z,fitri-telur84-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:06:52.104Z,kiki-semur61-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:06:53.3Z,@itwin/network-topology-schema,0.0.0-stage,imodeljs,,352,Temporary package placeholder for staged publishing
+2026-12-03T18:06:55.437Z,@itwin/nwd-static-schema,0.0.0-stage,imodeljs,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:06:55.562Z,bayu-sasag3-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:06:56.209Z,zaki-taiwan6-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:06:57.384Z,@itwin/open-plant-extensions-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:06:57.526Z,indah-sate30-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:06:59.582Z,@itwin/open-site-draft-schema,0.0.0-stage,imodeljs,,351,Temporary package placeholder for staged publishing
+2026-12-03T18:06:59.858Z,putri-ketoprak49-breki,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:07:00.303Z,nurul-lepet71-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:01.771Z,@itwin/open-site-schema,0.0.0-stage,imodeljs,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:07:03.44Z,cindy-keripik40-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:07:03.824Z,@itwin/open-site-views-schema,0.0.0-stage,imodeljs,,351,Temporary package placeholder for staged publishing
+2026-12-03T18:07:04.612Z,ida-dradag60-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:07:04.641Z,udin-kacang25-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:05.617Z,@itwin/physical-material-schema,0.0.0-stage,imodeljs,,353,Temporary package placeholder for staged publishing
+2026-12-03T18:07:07.744Z,@itwin/pipe-network-hydraulic-analysis-schema,0.0.0-stage,imodeljs,,367,Temporary package placeholder for staged publishing
+2026-12-03T18:07:09.126Z,andi-gorengan11-breki,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:07:09.1Z,hadianto-taiwan50-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:07:09.207Z,dewi-kemplang52-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:07:10.348Z,@itwin/pipework-physical-schema,0.0.0-stage,imodeljs,,353,Temporary package placeholder for staged publishing
+2026-12-03T18:07:12.633Z,@itwin/plant-custom-attributes-schema,0.0.0-stage,imodeljs,,359,Temporary package placeholder for staged publishing
+2026-12-03T18:07:13.657Z,siska-telur96-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:13.946Z,rina-rangi55-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:07:14.671Z,@itwin/point-cloud-schema,0.0.0-stage,imodeljs,,347,Temporary package placeholder for staged publishing
+2026-12-03T18:07:14.88Z,surya-ongol-ongol85-breki,0.0.1-security.1,npm,,458,security holding package
+2026-12-03T18:07:16.516Z,@itwin/power-system-resources-functional-schema,0.0.0-stage,imodeljs,,369,Temporary package placeholder for staged publishing
+2026-12-03T18:07:17.493Z,nina-rendang52-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:07:18.265Z,joko-kue70-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:07:18.627Z,@itwin/power-system-resources-physical-schema,0.0.0-stage,imodeljs,,367,Temporary package placeholder for staged publishing
+2026-12-03T18:07:21.226Z,indah-saguer46-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:07:21.61Z,qori-ongol-ongol56-breki,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:07:21.987Z,@itwin/presentation-rules-schema,0.0.0-stage,imodeljs,,354,Temporary package placeholder for staged publishing
+2026-12-03T18:07:23.048Z,candra-taiwan18-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:07:24.108Z,@itwin/process-functional-schema,0.0.0-stage,imodeljs,,354,Temporary package placeholder for staged publishing
+2026-12-03T18:07:25.177Z,quietmark,0.1.0,maxmb15,MIT,2167074,"Live-preview Markdown editing that never rewrites your text: the core, compiled to WebAssembly"
+2026-12-03T18:07:26.278Z,@itwin/process-physical-schema,0.0.0-stage,imodeljs,,352,Temporary package placeholder for staged publishing
+2026-12-03T18:07:26.321Z,tania-lutis64-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:27.3Z,nadia-ketoprak94-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:07:27.782Z,rifqi-nasi6-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:07:28.486Z,@itwin/process-pid-graphical-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:07:31.362Z,kiki-klipo93-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:07:31.405Z,@itwin/profiles-schema,0.0.0-stage,imodeljs,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:07:31.544Z,fajar-menjes57-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:07:33.284Z,@itwin/quantity-takeoffs-aspects-schema,0.0.0-stage,imodeljs,,361,Temporary package placeholder for staged publishing
+2026-12-03T18:07:34.154Z,vina-martabak13-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:07:35.202Z,mahesa-mangut53-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:07:35.517Z,@itwin/rail-network-schema,0.0.0-stage,imodeljs,,348,Temporary package placeholder for staged publishing
+2026-12-03T18:07:35.729Z,putra-lutis55-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:37.611Z,@itwin/rail-physical-schema,0.0.0-stage,imodeljs,,349,Temporary package placeholder for staged publishing
+2026-12-03T18:07:39.406Z,riana-mie7-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:07:39.568Z,qori-empal52-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:07:40.13Z,@itwin/raster-schema,0.0.0-stage,imodeljs,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:07:40.168Z,rudi-sambel33-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:42.009Z,@itwin/rebar-modeler-schema,0.0.0-stage,imodeljs,,349,Temporary package placeholder for staged publishing
+2026-12-03T18:07:43.542Z,surya-rawon21-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:43.967Z,@itwin/rebar-schema,0.0.0-stage,imodeljs,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:07:44.471Z,zain-kolak24-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:07:45.124Z,lisa-lutis38-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:07:46.26Z,@itwin/road-attributions-schema,0.0.0-stage,imodeljs,,353,Temporary package placeholder for staged publishing
+2026-12-03T18:07:48.237Z,rifqi-liwet17-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:48.319Z,@itwin/road-network-schema,0.0.0-stage,imodeljs,,348,Temporary package placeholder for staged publishing
+2026-12-03T18:07:48.983Z,nana-nasi67-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:07:50.582Z,zul-keripik65-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:07:50.833Z,@itwin/road-physical-schema,0.0.0-stage,imodeljs,,349,Temporary package placeholder for staged publishing
+2026-12-03T18:07:52.907Z,candra-mendut45-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:07:52.958Z,@itwin/road-rail-alignment-schema,0.0.0-stage,imodeljs,,355,Temporary package placeholder for staged publishing
+2026-12-03T18:07:52.968Z,tiara-saguer55-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:07:55.105Z,@itwin/road-rail-physical-schema,0.0.0-stage,imodeljs,,354,Temporary package placeholder for staged publishing
+2026-12-03T18:07:56.183Z,nadia-serimuka24-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:07:57.222Z,citra-semur41-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:57.395Z,lisa-miemee68-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:07:57.465Z,@itwin/road-rail-units-schema,0.0.0-stage,imodeljs,,351,Temporary package placeholder for staged publishing
+2026-12-03T18:07:59.577Z,@itwin/road-spatial-schema,0.0.0-stage,imodeljs,,348,Temporary package placeholder for staged publishing
+2026-12-03T18:08:01.477Z,zain-serabi26-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:08:01.593Z,zain-kupat76-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:01.652Z,@itwin/scalable-mesh-schema,0.0.0-stage,imodeljs,,349,Temporary package placeholder for staged publishing
+2026-12-03T18:08:01.803Z,tiara-ronde73-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:08:04.002Z,@itwin/schema-upgrade-custom-attributes-schema,0.0.0-stage,imodeljs,,368,Temporary package placeholder for staged publishing
+2026-12-03T18:08:05.862Z,laila-tahu87-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:06.308Z,@statewalker/webrun-light-container,0.1.0,mkotelnikov,MIT,634163,"Light containers: run one python (CPython for WASI) or node-style (QuickJS) script in a Worker Loader isolate, given only the capabilities its caller passes (files, fetch). Confinement only, no polic…"
+2026-12-03T18:08:06.34Z,@itwin/sewer-hydraulic-analysis-schema,0.0.0-stage,imodeljs,,360,Temporary package placeholder for staged publishing
+2026-12-03T18:08:06.593Z,wibowo-rangi89-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:08:07.123Z,eka-ikan45-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:08:08.419Z,@itwin/sheet-numbering-schema,0.0.0-stage,imodeljs,,351,Temporary package placeholder for staged publishing
+2026-12-03T18:08:10.435Z,@itwin/sheet-numbering-views-schema,0.0.0-stage,imodeljs,,357,Temporary package placeholder for staged publishing
+2026-12-03T18:08:10.521Z,putri-ongol-ongol23-miaww,0.0.1-security,npm,,456,security holding package
+2026-12-03T18:08:11.343Z,wati-soto68-breki,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:08:12.43Z,dewi-menjes2-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:08:14.678Z,qori-sroto25-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:16.068Z,zul-kue75-breki,0.0.1-security,npm,,436,security holding package
+2026-12-03T18:08:18.704Z,rifqi-rojak2-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:18.9Z,ocha-keraktelor37-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:08:20.173Z,wawan-nasicampur19-breki,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:08:23.073Z,putri-semur75-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:08:24.167Z,dono-oblok5-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:08:24.232Z,tuti-keraktelor82-breki,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:08:27.116Z,cindy-gaplek10-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:08:28.796Z,jaja-semur45-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:29.479Z,joko-tahutek25-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:08:31.236Z,dewi-esdoger50-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:08:33.213Z,nurul-ongol-ongol48-breki,0.0.1-security,npm,,456,security holding package
+2026-12-03T18:08:34.65Z,iwan-botok42-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:08:35.316Z,zain-enting86-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:08:37.5Z,qori-lapis96-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:39.672Z,gita-ruwet8-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:08:40.082Z,wawan-mendut94-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:08:42.56Z,fitri-tempe24-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:08:44.221Z,gita-lumpur89-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:08:45.701Z,ogi-peyek78-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:08:47.11Z,fauzi-mendut8-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:08:48.753Z,rina-ketoprak94-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:08:51.027Z,nana-tumis79-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:08:51.647Z,sari-ubi49-breki,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:08:52.974Z,nurul-tahu58-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:56.001Z,nina-lodeh26-breki,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:08:56.364Z,laila-lupis36-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:08:57.529Z,budi-bika41-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:08:59.988Z,erick-taiwan81-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:09:01.791Z,hanafi-rendang69-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:09:02.395Z,galih-lapis71-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:09:04.405Z,gilang-sego88-breki,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:09:04.54Z,tandem-plugin,0.1.0,amrkhafagii,MIT,266171,"Records Cypress runs for the Tandem dashboard: steps, step pictures, video, Replay, failure causes, Retest, self-healing selectors, visual review, API records, performance, UI coverage, accessibility…"
+2026-12-03T18:09:07.137Z,kiki-jus2-breki,0.0.1-security.1,npm,,438,security holding package
+2026-12-03T18:09:07.347Z,irma-rujak73-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:09:11.28Z,vera-lutis20-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:09:12.34Z,umi-rojak18-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:09:15.199Z,okta-jamblang6-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:09:18.484Z,patria-mendut68-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:09:19.419Z,tania-brengkes89-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:09:24.369Z,qori-bubursumsum76-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:09:24.467Z,vera-mendoan70-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:09:28.686Z,gita-keraktelor67-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:09:29.86Z,zaki-rangi58-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:09:33.106Z,tiara-bika78-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:09:35.242Z,rina-bakso7-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:09:37.235Z,dono-kue96-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:09:40.713Z,joko-lapis96-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:09:41.175Z,kurniawan-mendut6-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:09:45.448Z,hendra-rawon33-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:09:46.248Z,ocha-sate44-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:09:49.631Z,utomo-rangi33-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:09:51.601Z,wibowo-wajit86-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:09:54.079Z,gilang-rangi28-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:09:57.21Z,gita-liwet99-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:09:58.446Z,joni-tahutek66-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:10:02.476Z,candra-oblok5-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:10:02.985Z,agus-ikan76-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:10:06.735Z,kiki-jus72-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:10:08.385Z,vera-soto7-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:10:10.971Z,hadi-saguer57-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:10:13.579Z,wibowo-tek9-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:10:15.202Z,tuti-kue73-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:10:18.702Z,kurnia-bakwan52-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:10:19.413Z,budi-rangginang36-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:10:23.795Z,dewanto-jus37-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:10:24.289Z,putri-lumpur76-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:10:27.76Z,sari-bakso96-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:10:29.33Z,tiara-rawon75-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:10:32.167Z,arif-sambel27-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:10:33.305Z,@mjefi/trawl,0.1.0,mj85,MIT,205674,"Crawl a site to a set depth and keep its text and data: Markdown, JSONL, tables as CSV, images."
+2026-12-03T18:10:34.378Z,dian-kolak70-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:10:35.57Z,n8n-nodes-broadcast,0.1.1,taraxee,MIT,161309,"Schedule social posts with Broadcast (Bluesky, X, LinkedIn, Facebook, Instagram, Threads, YouTube, Mastodon, TikTok) and react when they are published, fail or wait for approval."
+2026-12-03T18:10:36.992Z,nina-ruwet24-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:10:39.587Z,bambang-rangi97-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:10:41.308Z,lutfi-nasi11-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:10:43.504Z,@bank-widgets/whats-new,0.0.1-security,npm,,456,security holding package
+2026-12-03T18:10:44.977Z,diplomatic_cougar_z3n,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:10:45.952Z,ade-brengkes22-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:10:49.989Z,hendra-kue95-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:10:50.454Z,yodelling_heron_z3n,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:10:54.444Z,gilang-gepuk64-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:10:56.189Z,@api-dominoo/core,0.1.0,mahmoud-eldweek,MIT,406380,"API Domino core: deterministic API change detection, impact analysis, risk scoring and reporting."
+2026-12-03T18:10:56.231Z,putra-serimuka62-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:10:58.916Z,yuni-telurtahu3-miaww,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:11:01.725Z,erwin-empal34-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:11:03.326Z,vida-tahu63-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:11:07.157Z,gita-kripik28-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:11:07.394Z,jaja-lepet17-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:11:11.489Z,udin-rangginang93-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:11:12.459Z,tomi-lapis62-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:11:13.712Z,@api-dominoo/adapter-typescript-vue,0.1.0,mahmoud-eldweek,MIT,82414,API Domino consumer adapter for TypeScript + Vue: typed check (vue-tsc) and AST scan (ts-morph).
+2026-12-03T18:11:15.856Z,sinta-bakwan77-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:11:16.928Z,@devmarkpro/capacities-cli-darwin-arm64,0.0.0-bootstrap.0,devmarkpro,MIT,472,"Bootstrap placeholder for capacities-cli (community project, not affiliated with or endorsed by Capacities)."
+2026-12-03T18:11:18.002Z,irma-kacang85-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:11:20.112Z,rudi-tapai73-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:11:20.21Z,@devmarkpro/capacities-cli-darwin-x64,0.0.0-bootstrap.0,devmarkpro,MIT,470,"Bootstrap placeholder for capacities-cli (community project, not affiliated with or endorsed by Capacities)."
+2026-12-03T18:11:23.412Z,@devmarkpro/capacities-cli-linux-x64,0.0.0-bootstrap.0,devmarkpro,MIT,469,"Bootstrap placeholder for capacities-cli (community project, not affiliated with or endorsed by Capacities)."
+2026-12-03T18:11:24.439Z,yuni-botok69-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:11:24.855Z,riana-pecel7-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:11:26.278Z,@devmarkpro/capacities-cli-linux-arm64,0.0.0-bootstrap.0,devmarkpro,MIT,471,"Bootstrap placeholder for capacities-cli (community project, not affiliated with or endorsed by Capacities)."
+2026-12-03T18:11:28.907Z,tiara-lapis36-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:11:29.111Z,@devmarkpro/capacities-cli-windows-x64,0.0.0-bootstrap.0,devmarkpro,MIT,471,"Bootstrap placeholder for capacities-cli (community project, not affiliated with or endorsed by Capacities)."
+2026-12-03T18:11:30.007Z,ogi-tek1-breki,0.0.1-security.1,npm,,436,security holding package
+2026-12-03T18:11:32.433Z,@devmarkpro/capacities-cli,0.0.0-bootstrap.0,devmarkpro,MIT,459,"Bootstrap placeholder for capacities-cli (community project, not affiliated with or endorsed by Capacities)."
+2026-12-03T18:11:33.391Z,candra-miebogor88-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:11:35.322Z,eka-sambel55-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:11:37.221Z,@api-dominoo/cli,0.1.0,mahmoud-eldweek,MIT,43074,api-domino command: know what falls before you push.
+2026-12-03T18:11:37.498Z,dian-kripik88-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:11:40.471Z,@api-dominoo/mcp-server,0.1.0,mahmoud-eldweek,MIT,16422,MCP server exposing API Domino analysis as tools (stdio).
+2026-12-03T18:11:40.478Z,xaver-martabak68-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:11:41.512Z,tomi-bubursumsum86-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:11:46.042Z,bella-martabak32-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:11:46.126Z,dian-kue84-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:11:47.967Z,@nimles/server,0.1.0,lillvik,MIT,48327,"Calls to the Nimles API from Node: typed requests, JSON Patch, tokens, and sign-in for Express"
+2026-12-03T18:11:50.477Z,erwin-tempe97-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:11:52.703Z,designway-mcp,0.1.0,kaankiziltug,Apache-2.0,55129,"MCP server that gives coding agents real, measured website design systems and a design critique loop."
+2026-12-03T18:11:53.817Z,@kokuin/controller-conformance,0.1.0,paul_lecam,MIT,104831,Contract suite for did:kokuin controller implementations
+2026-12-03T18:11:55.24Z,sinta-nasi74-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:11:55.935Z,@kokuin/crypto-conformance,0.1.0,paul_lecam,MIT,567478,Framework-agnostic crypto provider conformance
+2026-12-03T18:11:58.395Z,@kokuin/keystore-conformance,0.1.0,paul_lecam,MIT,11403,Framework-agnostic conformance suite for KeyStore/KeyEntry backends
+2026-12-03T18:11:59.609Z,tomi-mangut89-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:12:04Z,utomo-mendut18-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:12:08.689Z,eka-kupat32-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:12:12.776Z,dewanto-takokak81-miaww,0.0.1-security,npm,,452,security holding package
+2026-12-03T18:12:17.286Z,nina-mie28-miaww,0.0.1-security,npm,,438,security holding package
+2026-12-03T18:12:21.281Z,eko-dodol66-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:12:25.389Z,joko-nasisayur33-miaww,0.0.1-security,npm,,450,security holding package
+2026-12-03T18:12:27.666Z,delta-typescript,0.1.0,lakehouse-typescript,Apache-2.0,779989,Read and write Delta Lake tables in TypeScript with cloud storage and browser support.
+2026-12-03T18:12:29.092Z,andi-telurtahu11-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:12:29.954Z,tomi-bika65-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:12:34.225Z,agus-asinan5-miaww,0.0.1-security,npm,,442,security holding package
+2026-12-03T18:12:38.434Z,patria-otak-otak13-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:12:40.235Z,ida-tempe49-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:12:42.699Z,oktafian-mieayam81-miaww,0.0.1-security,npm,,454,security holding package
+2026-12-03T18:12:45.518Z,ogi-peyek27-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:12:47.086Z,maya-tahu30-miaww,0.0.1-security,npm,,440,security holding package
+2026-12-03T18:12:50.629Z,galih-serimuka68-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:12:51.439Z,nurul-dradag37-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:12:55.954Z,yanti-takokak71-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:12:56.082Z,bella-enting92-miaww,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:13:01.118Z,rifqi-ronde89-miaww,0.0.1-security,npm,,444,security holding package
+2026-12-03T18:13:01.639Z,zul-sambel7-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:13:01.905Z,@aaasd/pocpoc,0.0.1-security,npm,,436,security holding package
+2026-12-03T18:13:02.863Z,cici-jamblang71-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:13:07.07Z,nina-tongseng39-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:13:08.145Z,indah-semur86-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:13:12.526Z,yuni-rujaksoto38-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:13:13.425Z,dewi-toge31-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:13:17.944Z,zaki-martabak65-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:13:19.588Z,zain-mieaceh40-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:13:23.834Z,yanti-gulai75-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:13:25.549Z,putri-miemee39-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:13:25.904Z,@aalgolia/client-analytics,0.0.1-security,npm,,462,security holding package
+2026-12-03T18:13:29.388Z,putra-nasisayur97-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:13:30.979Z,sari-donat77-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:13:34.721Z,candra-rawon21-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:13:36.875Z,oktafian-tek43-breki,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:13:41.407Z,riana-sambalado87-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:13:41.966Z,fajar-mendut69-breki,0.0.1-security,npm,,446,security holding package
+2026-12-03T18:13:43.681Z,addtohome,0.0.1,present-day,UNLICENSED,25426,Checks a site's Home Screen setup from the command line
+2026-12-03T18:13:46.862Z,joko-nasi69-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:13:47.604Z,yanti-ikan96-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:13:51.943Z,lutfi-brengkes56-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:13:52.822Z,zaki-wajit81-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:13:57.111Z,budi-gudeg98-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:13:58.012Z,mahesa-nasiuduk86-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:14:02.294Z,mulyono-wajit56-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:14:03.564Z,nurul-kue3-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:14:08.49Z,cici-serabi50-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:14:09.136Z,dewanto-bakwan78-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:14:10.436Z,hadianto-getuk81-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:14:13.875Z,surya-bakwan17-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:14:14.789Z,iwan-mendut30-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:14:15.968Z,wawan-tomat1-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:14:18.932Z,divide-it,0.1.0,youpiteron,,103531,"Nest-style modules and dependency injection for TypeScript, using decorators and no compiler plugin."
+2026-12-03T18:14:19.442Z,zaki-rawon18-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:14:20.082Z,putra-gaplek66-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:14:21.466Z,kresna-nasi45-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:14:22.388Z,quietmark-prosemirror,0.1.0,maxmb15,MIT,206481,Live-preview Markdown editing in ProseMirror and TipTap that never rewrites your text
+2026-12-03T18:14:25.167Z,budi-kue67-breki,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T18:14:25.36Z,putra-ketoprak33-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:14:26.959Z,laila-lapis16-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:14:30.413Z,tuti-lepet64-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:14:31.145Z,ida-kue95-breki,0.0.1-security.1,npm,,438,security holding package
+2026-12-03T18:14:32.422Z,nurul-tiwul40-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:14:33.068Z,@mj-biz-apps/fpna-entities,0.0.1,bg-bc,BUSL-1.1,422,Placeholder for trusted publishing setup. Real releases come from MemberJunction/bizapps-fpna.
+2026-12-03T18:14:35.717Z,nina-semur99-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:14:36.648Z,hadi-semur41-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:14:38.127Z,mulyono-lodeh56-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:14:41.317Z,hanafi-ragi36-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:14:42.344Z,arif-ragi7-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:14:43.582Z,eko-bakwan49-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:14:47.149Z,jaja-moci35-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:14:47.706Z,joko-sambalado59-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:14:49.635Z,mulyono-gudeg45-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:14:52.708Z,lutfi-gulai61-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:14:53.433Z,indah-wajit23-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:14:55.236Z,bayu-toge80-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:14:57.114Z,@fellowframework/core,1.0.0-alpha.2,hermesalvesbr,MIT,463045,"Fellow Framework core: contracts, request pipeline, tenant context, database and migrations on top of Nitro and Bun."
+2026-12-03T18:14:57.239Z,expo-quietmark,0.1.0,maxmb15,MIT,10218937,Live-preview Markdown editing for React Native on iOS and Android: a native text view that never rewrites your text
+2026-12-03T18:14:58.753Z,qori-nasisayur31-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:14:59.092Z,laila-lepet11-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:15:00.721Z,sinta-miebogor58-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:15:05.147Z,nana-donat55-breki,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:15:05.57Z,fadhil-nasipecel99-breki,0.0.1-security.1,npm,,456,security holding package
+2026-12-03T18:15:06.872Z,ida-semur43-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:15:09.494Z,@mj-biz-apps/fpna-server,0.0.1,bg-bc,BUSL-1.1,418,Placeholder for trusted publishing setup. Real releases come from MemberJunction/bizapps-fpna.
+2026-12-03T18:15:09.65Z,glance-bar,0.1.1,ashishlal2003,MIT,5676,Tiny menu-bar app that shows your Claude Code usage and limits. Unofficial.
+2026-12-03T18:15:10.807Z,ogi-nasicampur57-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:15:11.007Z,gita-sambel97-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:15:12.308Z,kresna-mangga6-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:15:15.229Z,@mj-biz-apps/fpna-ng,0.0.1,bg-bc,BUSL-1.1,410,Placeholder for trusted publishing setup. Real releases come from MemberJunction/bizapps-fpna.
+2026-12-03T18:15:16.393Z,yanti-miebogor17-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:15:16.727Z,mulyono-kupat58-breki,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:15:17.733Z,lina-nasipecel16-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:15:19.815Z,@mj-biz-apps/fpna-actions,0.0.1,bg-bc,BUSL-1.1,420,Placeholder for trusted publishing setup. Real releases come from MemberJunction/bizapps-fpna.
+2026-12-03T18:15:22.254Z,ida-empal74-breki,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:15:22.385Z,dono-gepuk100-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:15:23.594Z,putri-empal57-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:15:23.754Z,@mj-biz-apps/fpna-core-entities-server,0.0.1,bg-bc,BUSL-1.1,446,Placeholder for trusted publishing setup. Real releases come from MemberJunction/bizapps-fpna.
+2026-12-03T18:15:27.467Z,@mickpahpah/availability-test-bbp-99999,0.0.1-security,npm,,488,security holding package
+2026-12-03T18:15:27.475Z,@mj-biz-apps/fpna-engine-base,0.0.1,bg-bc,BUSL-1.1,428,Placeholder for trusted publishing setup. Real releases come from MemberJunction/bizapps-fpna.
+2026-12-03T18:15:27.904Z,yanti-klentik46-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:15:29.473Z,joko-soto43-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:15:33.328Z,zaki-esdoger80-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:15:35.232Z,rifqi-mieaceh74-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:15:38.815Z,tiara-dradag9-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:15:40.682Z,erwin-brengkes11-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:15:41.617Z,@goriv/bedrock,0.0.0-stage,npm,,336,Temporary package placeholder for staged publishing
+2026-12-03T18:15:44.596Z,hadianto-sasag84-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:15:45.834Z,putra-saguer59-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:15:48.713Z,@goriv/dt-lib-lumberjack,0.0.0-stage,npm,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:15:50.632Z,tania-donat27-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:15:51.231Z,ogi-bubur19-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:15:55.965Z,vera-jengkol42-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:15:56.156Z,@goriv/eux,0.0.1-security,npm,,430,security holding package
+2026-12-03T18:15:56.627Z,vina-moci26-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:16:01.459Z,riana-esdoger58-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:16:02.419Z,vera-peyek48-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:16:07.094Z,kresna-tahu27-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:16:07.875Z,@rivianlabs/bedrock,0.0.1-security,npm,,448,security holding package
+2026-12-03T18:16:07.98Z,vera-lodeh70-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:16:10.732Z,flutter-lens-dev,0.1.0-alpha.6,mullermnm,MIT,72239,"Give AI coding agents eyes for Flutter UI: local headless screenshot renderer, skill and MCP."
+2026-12-03T18:16:12.796Z,mulyono-oblok55-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:16:13.77Z,qori-toge94-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:16:15.694Z,@rivianlabs/dc-fe-app-web-rivian-com,0.0.1-security,npm,,482,security holding package
+2026-12-03T18:16:18.527Z,cici-telur90-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:16:20.032Z,arif-nasipecel40-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:16:24.802Z,@rivianlabs/dt-lib-lumberjack,0.0.1-security,npm,,468,security holding package
+2026-12-03T18:16:25.449Z,putra-kue50-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:16:26.812Z,siska-rujaksoto69-miaww,0.0.1-security.0,npm,,454,security holding package
+2026-12-03T18:16:31.395Z,dian-mieayam15-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:16:32.427Z,okta-miebogor35-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:16:32.931Z,@rivianlabs/dt-rivian-com,0.0.1-security,npm,,460,security holding package
+2026-12-03T18:16:37.106Z,gita-getuk37-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:16:37.652Z,siska-sroto69-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:16:40.309Z,@rivianlabs/dt-shop-bag-v0,0.0.0-stage,npm,,348,Temporary package placeholder for staged publishing
+2026-12-03T18:16:42.504Z,rudi-saguer93-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:16:43.568Z,zul-kue22-miaww,0.0.1-security.0,npm,,438,security holding package
+2026-12-03T18:16:47.33Z,@rivianlabs/test-poc-bbp,0.0.0-stage,npm,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:16:48.673Z,oktafian-miemee94-breki,0.0.1-security.1,npm,,454,security holding package
+2026-12-03T18:16:49.058Z,citra-liwet14-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:16:49.491Z,@ai-ecoverse/slicc-serve-bridge,0.0.0,trieloff,,493,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling), and a real release will land here soon."
+2026-12-03T18:16:54.368Z,kurnia-lumpur90-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:16:54.553Z,umi-gulai50-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:16:56.006Z,@nitrimandylis/leftonread,0.3.0,nitrimandylis,MIT,102982,Turn your Instagram data export into a per-chat Wrapped and a ranked archive of every reel you traded. Runs locally.
+2026-12-03T18:17:00.051Z,oktafian-klipo81-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:17:00.059Z,ocha-oncom92-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:17:05.456Z,hadianto-lumpur88-miaww,0.0.0-stage,npm,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:17:05.604Z,surya-bubur21-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:17:10.978Z,dian-mendut32-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:17:11Z,andi-nasi89-breki,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T18:17:16.243Z,vida-kue78-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:17:16.24Z,vina-jus10-miaww,0.0.1-security.0,npm,,440,security holding package
+2026-12-03T18:17:21.515Z,citra-ragi73-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:17:21.536Z,vera-kue90-breki,0.0.1-security.1,npm,,440,security holding package
+2026-12-03T18:17:27.087Z,eko-ketoprak81-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:17:27.143Z,dono-klanting80-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:17:30.462Z,@channel_bot/xa0,0.0.0-stage,npm,,338,Temporary package placeholder for staged publishing
+2026-12-03T18:17:32.216Z,udin-kripik88-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:17:32.552Z,rina-menjes12-miaww,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:17:35.46Z,putri-nasi68-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:17:36.576Z,@smartgenie/cookie-consent,1.0.0,smartgenieuk,BSL-1.1,1247702,"SmartGenie Cookie Consent: an ask-first cookie consent banner that holds back the scripts you mark until the visitor agrees, sends Google Consent Mode v2 and Microsoft UET consent signals, and honour…"
+2026-12-03T18:17:37.469Z,iwan-soto15-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:17:38.159Z,andi-kembang43-miaww,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:17:41.269Z,vera-kembang37-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:17:42.773Z,erick-teh90-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:17:43.518Z,ade-ragi54-miaww,0.0.0-stage,npm,,338,Temporary package placeholder for staged publishing
+2026-12-03T18:17:46.684Z,erick-lontong87-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:17:48.018Z,fajar-botok17-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:17:48.785Z,@zvuk-web/audio-core,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:17:49.07Z,hadianto-dodol82-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:17:52.169Z,kurniawan-sambel79-breki,0.0.1-security.1,npm,,456,security holding package
+2026-12-03T18:17:53.299Z,gilang-ronde59-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:17:54.669Z,erwin-kupang24-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:17:57.985Z,hanafi-kacang78-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:17:58.6Z,vina-kacang93-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:17:59.979Z,nina-kembang17-miaww,0.0.1-security.0,npm,,448,security holding package
+2026-12-03T18:18:02.982Z,sari-gandul80-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:18:04.072Z,xaver-kemplang66-breki,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:18:05.345Z,jaja-bakwan16-miaww,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:18:08.096Z,dewanto-dodol6-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:18:09.322Z,joko-sambalado33-breki,0.0.1-security.1,npm,,452,security holding package
+2026-12-03T18:18:10.309Z,erwin-kepok74-miaww,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:18:13.469Z,laila-kue47-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:18:14.608Z,rina-nasisayur90-breki,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:18:15.49Z,patria-ronde10-miaww,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:18:18.85Z,ogi-botok87-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:18:19.856Z,lisa-lontong44-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:18:20.553Z,hanafi-ubi95-miaww,0.0.1-security.0,npm,,444,security holding package
+2026-12-03T18:18:24.221Z,gita-kupang20-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:18:25.003Z,umi-kue26-breki,0.0.1-security.1,npm,,438,security holding package
+2026-12-03T18:18:26.108Z,dian-tahu69-miaww,0.0.1-security.0,npm,,442,security holding package
+2026-12-03T18:18:29.584Z,cindy-gaplek70-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:18:30.038Z,tomi-tempe35-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:18:31.552Z,iwan-moci100-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:18:34.97Z,jaja-sate54-breki,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T18:18:36.179Z,ogi-lepet77-breki,0.0.1-security.1,npm,,442,security holding package
+2026-12-03T18:18:36.709Z,tania-takokak56-miaww,0.0.1-security.0,npm,,450,security holding package
+2026-12-03T18:18:40.035Z,nurul-kembang87-breki,0.0.1-security.1,npm,,450,security holding package
+2026-12-03T18:18:41.584Z,qori-lapis81-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:18:41.908Z,fauzi-sego22-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:18:45.573Z,fauzi-donat45-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:18:47.009Z,nana-rawon63-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:18:47.244Z,utomo-nasisayur46-miaww,0.0.0-stage,npm,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:18:51.25Z,hadianto-kue35-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:18:52.619Z,nina-mieayam40-breki,0.0.1-security.1,npm,,448,security holding package
+2026-12-03T18:18:53.207Z,udin-bakwan81-miaww,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:18:56.449Z,cici-kemplang50-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:18:57.688Z,yuni-kue50-breki,0.0.0-stage,npm,,338,Temporary package placeholder for staged publishing
+2026-12-03T18:18:58.695Z,kiki-kolak25-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:01.719Z,eka-ketoprak33-breki,0.0.1-security.2,npm,,448,security holding package
+2026-12-03T18:19:02.903Z,irma-tomat46-breki,0.0.1-security.1,npm,,444,security holding package
+2026-12-03T18:19:04.347Z,hadi-otak-otak82-miaww,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:19:07.129Z,dian-gulai79-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:08.12Z,hadianto-lupis68-breki,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:19:09.49Z,oktafian-rangi27-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:19:12.311Z,irma-rendang68-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:19:13.304Z,lutfi-oblok65-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:19:14.965Z,qori-dodol31-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:17.649Z,ida-mendoan62-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:19:18.989Z,vida-enting87-breki,0.0.1-security.0,npm,,446,security holding package
+2026-12-03T18:19:20.567Z,vera-gulai46-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:23.35Z,xaver-lutis72-breki,0.0.1-security.1,npm,,446,security holding package
+2026-12-03T18:19:24.187Z,rina-gepuk52-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:25.768Z,maman-botok9-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:28.856Z,putri-lepet69-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:19:29.485Z,riana-gepuk49-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:19:31.695Z,putri-tongseng5-miaww,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:19:34.073Z,nadia-mie77-breki,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T18:19:35.023Z,gita-getas57-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:37.248Z,putri-empal59-miaww,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:19:39.256Z,wati-toge80-breki,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T18:19:40.184Z,fitri-keripik5-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:19:42.914Z,riana-rendang96-miaww,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:19:45.056Z,cindy-getas76-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:19:45.405Z,tuti-rangi16-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:48.222Z,fajar-rangi3-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:50.356Z,ade-lumpur44-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:19:51.018Z,zain-gado-gado29-breki,0.0.1-security.0,npm,,452,security holding package
+2026-12-03T18:19:53.496Z,bella-martabak58-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:19:55.932Z,tiara-mieaceh94-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:19:56.258Z,irma-miebogor90-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:19:58.769Z,galih-ikan24-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:20:01.103Z,sinta-soto54-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:20:01.317Z,agus-lontong80-breki,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:20:05.74Z,cindy-kue32-miaww,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-03T18:20:06.33Z,rudi-gorengan52-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:20:06.589Z,lina-kue25-breki,0.0.0-stage,npm,,338,Temporary package placeholder for staged publishing
+2026-12-03T18:20:11.692Z,iwan-bubursumsum9-breki,0.0.0-stage,npm,,345,Temporary package placeholder for staged publishing
+2026-12-03T18:20:11.755Z,rifqi-toge49-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:20:12.054Z,agus-kupang72-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:20:17.178Z,vyxlm,0.0.0-stage,kuloka,,327,Temporary package placeholder for staged publishing
+2026-12-03T18:20:17.276Z,candra-kue39-miaww,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
+2026-12-03T18:20:17.322Z,erick-tempe67-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:20:17.614Z,kiki-gorengan97-breki,0.0.0-stage,npm,,343,Temporary package placeholder for staged publishing
+2026-12-03T18:20:22.583Z,candra-pecel55-miaww,0.0.0-stage,npm,,342,Temporary package placeholder for staged publishing
+2026-12-03T18:20:22.604Z,riana-telur86-breki,0.0.0-stage,npm,,341,Temporary package placeholder for staged publishing
+2026-12-03T18:20:23.18Z,@pelmnaads/naads-common-logger,0.0.0-stage,npm,,352,Temporary package placeholder for staged publishing
+2026-12-03T18:20:23.207Z,maya-rujaksoto57-breki,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:20:27.472Z,kurnia-lontong92-miaww,0.0.0-stage,npm,,344,Temporary package placeholder for staged publishing
+2026-12-03T18:20:28.021Z,bayu-bubursumsum14-breki,0.0.0-stage,npm,,346,Temporary package placeholder for staged publishing
+2026-12-03T18:20:28.595Z,wati-getuk77-breki,0.0.0-stage,npm,,340,Temporary package placeholder for staged publishing
