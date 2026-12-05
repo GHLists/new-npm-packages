@@ -1,0 +1,119 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-05T04:19:43.025Z,@johorion/magpie-loomy-auth,0.1.40,johorion,MIT,437614,讯飞 Loomy 接进 magpie：登录只走网络（短信或粘贴 session），官方客户端可以不装；聊天请求的请求头与官方逐条对齐，opencode 的 x-session-affinity 也在内；系统提示词不注入，凭据做脱敏与上游白名单，今日 / 永久 / 团队三个积分池按宿主的路由口径上报。
+2026-12-05T04:21:08.606Z,@freemings/data,0.3.2,jaminsmokedevs,MIT,33709,"Datos compartidos de Freemings: bloques, aspecto de los freemings y pueblo."
+2026-12-05T04:21:19.659Z,@johorion/magpie-opc-auth,0.1.6,johorion,MIT,677627,FiimeOPC（opc.fiime.cn）的 magpie / OpenCode 接入：粘一次浏览器 cookie 就登录，Token 钱包与每日额度上卡片，签到一条命令搞定，对话走站点自己的 OpenAI 兼容端点、用它自己签发的 API key。
+2026-12-05T04:22:27.831Z,swehrley,1.0.0,rjwehrle,MIT,381532,"An AI-native, zero-class, single-variable 90s workstation CSS framework built for semantic HTML5."
+2026-12-05T04:22:55.04Z,@johorion/magpie-marvis,0.2.57,johorion,MIT,781574,腾讯 Marvis（应用宝 AI 助手）背后的模型，走它的网关接进 magpie / OpenCode：DeepSeek V4.1 Flash / V4 Pro / V4 Flash、Hy3、Claude Sonnet 与 Opus 4.6、GPT-5.4、HY-Vision 2.0 instruct。登录用 QQ 或微信，不用粘 API key。
+2026-12-05T04:22:59.104Z,coincide-mail,0.1.2,apoorvdarshan,UNLICENSED,6113,Coincide: an open-source AI spam filter for Apple Mail. This package installs the signed Mac app.
+2026-12-05T04:23:08.282Z,@roster-lock/relay-admin,0.1.1,formula1,,40554,"The relay server's admin pages: createRelayAdmin() for a host app to mount, and the relay's own standalone admin client (src/standalone) that it serves"
+2026-12-05T04:23:10.313Z,pi-orange-peel,0.2.1,breestealth,MIT,64606,"Non-intrusive, deterministic multi-level project index and dependency map extension for Pi."
+2026-12-05T04:23:27.319Z,codinginbang,0.1.1,ahzamycode,MIT,29622,CLI resmi CodingInBang untuk menyambungkan PRD dan Papan Task ke AI coding agent.
+2026-12-05T04:24:14.818Z,signalk-pirate-chart,0.9.0,joelkoz,Apache-2.0,1692319,"Generate a decorative pirate-style chart of any area, from real coastlines, and serve it to your chartplotter. Not for navigation."
+2026-12-05T04:24:30.714Z,@johorion/magpie-alysis-auth,0.1.16,johorion,MIT,696655,Alysis Code 免费档那四个模型 —— DeepSeek V4.1 Flash、GLM 5.3 Flash、GPT-6 Luna、Claude Haiku —— 在 magpie / OpenCode 里直接可调。插件拿账号自己的 key 打上游网关，不充值、不粘 key、不跑本地反代。
+2026-12-05T04:24:38.773Z,@thatonearyan/oxint,1.1.2,thatonearyan,,11752,OXINT API v1 client and CLI · t.me/thatonearyan
+2026-12-05T04:25:37.821Z,dsh-device-transfer,0.2.0,jinhongfeng,MIT,259728,设备互传：两台 DSH 之间直连互传文件与消息，含按设备记录、批量接收、暂停续传、断线恢复与 SHA-256 校验。Direct file and message transfer between two DSH instances over a reachable address.
+2026-12-05T04:25:53.746Z,ricdom,2.0.0-alpha.39,miyoshi-seisakusyo,MIT,1091153,"Write UI as plain objects. Assign to state. The real DOM updates. No build step, typed, accessible."
+2026-12-05T04:26:06.972Z,@johorion/magpie-accio-auth,0.1.9,johorion,MIT,386689,阿里 Accio Work 的订阅额度，在 magpie 里当成 OpenAI 对话来用：Qwen、GLM、DeepSeek、MiniMax、Kimi 都能选，登录用阿里账号，积分桶读的是账号真实数据，每个模型自带计费倍率。非官方。
+2026-12-05T04:26:12.48Z,pi-stacked-context,0.0.0,stephenz7423,MIT,4017,Pi extension for cross-harness skills and directory-scoped context (placeholder bootstrap release)
+2026-12-05T04:27:06.397Z,@gitmyabi/ynflex-wsteth-ynethx-lvg1,1.0.0,gitmyabi-bot,Apache-2.0,423121,"Auto-generated TypeScript type bindings for ynFlex-wstETH-ynETHx-LVG1 (build etherscan-ynflex-wsteth-ynethx-lvg1-115b5064-1796444808921, commit f383356, branch etherscan)"
+2026-12-05T04:27:10.991Z,@kivlor/pi-checkpoint,0.1.0,kivlor,MIT,8277,Checkpoint agents for pi — fork the current session's full context into a child agent instead of delegating a lossy summary
+2026-12-05T04:27:13.503Z,@kivlor/pi-clarify,0.1.2,kivlor,MIT,8335,"ask_user tool for pi — ask the user one focused question and wait, TUI and RPC (Paseo) safe"
+2026-12-05T04:27:38.281Z,@tirver/cli,0.1.1,iamlizu,MIT,125501,"The Tirver CLI and SDK: work with a Tirver customer support workspace from your terminal, CI or code."
+2026-12-05T04:27:41.778Z,@johorion/magpie-capy,0.6.2,johorion,MIT,165911,Capy 的 magpie 供应商：设备注册是全自动的（走 Capy device tunnel，运行时不需要桌面端），SSE 是原生的，图片和 PDF 能作为附件发，运行期零依赖（TS + Bun 打成单个 dist/index.mjs）。
+2026-12-05T04:27:49.608Z,@hopskipnfall/rmgr,0.1.0,hopskipnfall,Apache-2.0,432784,Reader/writer for RMG-K's .rmgr replay file format (format v5)
+2026-12-05T04:29:17.288Z,@johorion/magpie-intern-ai,0.3.2,johorion,MIT,81676,书生·端砚（Intern InkStone）在 magpie / OpenCode 里的供应商实现：用本机登录态就能自动签出 API key 并读到额度，手工填 key 也照样能用；普通模型走 OpenAI 兼容协议，claude 系自动切到 Anthropic / SystemOne。
+2026-12-05T04:29:52.274Z,@luxass/pi-session-search,0.1.1,luxass,MIT,192112,"Search the current Pi session or every past session, then jump to a match."
+2026-12-05T04:30:08.052Z,dsh-audio-studio,0.12.4,ldfxsj,MIT,234822,"Audio workbench for DSH: measure, edit, tag and mix audio with ffmpeg, a small built-in synth for instruments, and a right-sidebar analysis panel."
+2026-12-05T04:30:16.085Z,@arzq/port,1.0.0,monisrazakhan,,5384,Expose any localhost port via Arzaq Console Tunnel (npx @arzq/port 3000)
+2026-12-05T04:30:54.718Z,@johorion/magpie-workbuddy,0.1.8,johorion,MIT,1372975,一个包出两张供应商卡：`workbuddy` 对应国服、`workbuddy-ai` 对应国际服。登录三条路（浏览器 / 桌面 / API Key），模型目录跟着账号走，推理流式、工具调用可用，额度、签到与限时补偿各归各。
+2026-12-05T04:31:07.447Z,codeveloce-mcp-darwin-arm64,0.0.0-stage,tamutamu,,349,Temporary package placeholder for staged publishing
+2026-12-05T04:31:11.569Z,codeveloce-mcp-darwin-x64,0.0.0-stage,tamutamu,,347,Temporary package placeholder for staged publishing
+2026-12-05T04:31:15.63Z,codeveloce-mcp-linux-arm64,0.0.0-stage,tamutamu,,348,Temporary package placeholder for staged publishing
+2026-12-05T04:31:19.716Z,codeveloce-mcp-linux-x64,0.0.0-stage,tamutamu,,346,Temporary package placeholder for staged publishing
+2026-12-05T04:31:23.674Z,codeveloce-mcp-win32-arm64,0.0.0-stage,tamutamu,,348,Temporary package placeholder for staged publishing
+2026-12-05T04:31:28.306Z,codeveloce-mcp-win32-x64,0.0.0-stage,tamutamu,,346,Temporary package placeholder for staged publishing
+2026-12-05T04:31:31.327Z,codeveloce-mcp,0.0.0-stage,tamutamu,,336,Temporary package placeholder for staged publishing
+2026-12-05T04:31:55.092Z,citation-span-check,0.1.0,rionhwang,MIT,7330,Validate Gemini and Copilot citation ranges against the original text.
+2026-12-05T04:31:56.711Z,dsh-token-analytics,1.0.0,smetax,MIT,1400662,"Token and usage analytics dashboard for DeepSeek Harness: requests, input and output tokens, cache hits, models, providers and the most expensive sessions — rendered with the active DSH theme."
+2026-12-05T04:32:30.255Z,@johorion/magpie-trustoken-auth,0.4.13,johorion,MIT,655541,爱派 AiPy 的账号体系接进 magpie：手机号验证码登录，模型列表按账号实时拉（DeepSeek / Qwen / GLM / 豆包 / Kimi / 混元 / MiMo 共 13 个），灵石余额上卡片，签到与每日任务自动领。
+2026-12-05T04:32:34.299Z,arz-cli,1.0.0,monisrazakhan,,4830,"Arzaq Console CLI (login, logout, status, port tunneling & future tools)"
+2026-12-05T04:35:11.804Z,zeiban,0.6.1,ikenokazuki,Apache-2.0,569401,Small CPU-only model that predicts the 10-digit US HTS code from a product text (WebAssembly build)
+2026-12-05T04:35:42.432Z,@meadowlark-software/angular,0.1.0,danw00,MIT,111819,"What every Meadowlark Angular client shares: an injected clock, loads and paged loads as signals, a reload after a deploy, page titles, the light and dark theme, table sorting, a sign-in guard, and p…"
+2026-12-05T04:35:46.535Z,@wsapme/sdk,1.129.0,azudindaem,MIT,601974,"Official Wsapme API client: WhatsApp messages, inbox, contacts, leads, broadcasts, workflows and webhooks."
+2026-12-05T04:35:52.974Z,@meadowlark-software/angular-config,0.1.0,danw00,MIT,10795,"The compiler, lint and format settings every Meadowlark Angular client builds with."
+2026-12-05T04:36:00.876Z,@meadowlark-software/schematics,0.1.0,danw00,MIT,26473,"Makes a Meadowlark Angular client, in a repository made by dotnet new meadowlark, with ng new."
+2026-12-05T04:38:50.793Z,agent-traffic-gate,0.1.0,m.ahmadzia,MIT,95296,"Let real AI shopping agents in and keep fake bots out: verifies Web Bot Auth signatures (RFC 9421) from ChatGPT agent, Google-Agent and others, checks crawler IPs, and applies a store policy for chec…"
+2026-12-05T04:38:54.43Z,@yiffy/ratelimiter,0.0.0,donovan_dmc,MIT,16074,"A client for envoyproxy/ratelimit, to check whether a request can go out yet"
+2026-12-05T04:38:57.755Z,agentic-commerce-readiness,0.1.0,m.ahmadzia,MIT,126165,"Get your store ready for AI shopping agents. Validates product feeds against the ChatGPT (Agentic Commerce Protocol) and Google Merchant Center specs, checks UCP and ACP discovery files, compares fee…"
+2026-12-05T04:39:00.372Z,@arifinson/brand-icons,1.1.0,arifinson,MIT,5540246,"A logo wall for React and Next.js: grid or marquee, icon or cover, transparent backgrounds, 500 developer platforms in 19 groups and 3,400+ brand icons."
+2026-12-05T04:39:04.601Z,ai-carbon-report,0.1.0,m.ahmadzia,MIT,84891,"Turn your LLM API usage logs into an energy, carbon and water estimate you can put in a sustainability report. Per model, feature and month, with low to high ranges, GHG Protocol Scope 3 category 1 l…"
+2026-12-05T04:39:11.476Z,ai-disclosure-check,0.1.0,m.ahmadzia,MIT,49164,"Check that your store's chatbot and images tell people when AI is involved: asks your bot if it is human (including under role-play pressure), finds chat widgets and AI-generated image markers (C2PA,…"
+2026-12-05T04:39:18.457Z,ai-privacy-check,0.1.0,m.ahmadzia,MIT,149147,"Find where personal data goes when your store uses AI: which providers, trackers and vector databases receive it, what fields reach prompts, retention and training settings. Drafts a GDPR Art. 30 reg…"
+2026-12-05T04:39:25.339Z,ai-ready-audit,0.1.0,m.ahmadzia,MIT,40173,"Checks if ChatGPT, Claude, Perplexity and Google AI can find, read and cite your website or store: AI crawler access in robots.txt and your firewall, llms.txt, sitemap, server-rendered content, JSON-…"
+2026-12-05T04:39:32.144Z,ai-traffic-insights,0.1.0,m.ahmadzia,MIT,97142,"See how AI uses your site from your own server logs: ChatGPT, Claude, Perplexity and Google crawlers verified against official IP lists, fake bots, firewall blocks, AI referral visits, AI links to mi…"
+2026-12-05T04:39:38.888Z,astro-ai-ready,0.1.0,m.ahmadzia,MIT,29184,"Astro integration that generates llms.txt and llms-full.txt from your built pages, so ChatGPT, Claude, Perplexity and other AI agents can read your site. Zero config, zero dependencies, works with an…"
+2026-12-05T04:39:45.734Z,astro-seo-check,0.1.0,m.ahmadzia,MIT,40527,"Build-time SEO checks for Astro and any static site: missing or duplicate titles and descriptions, broken internal links, canonical mistakes, H1 problems, images without alt text, invalid JSON-LD, no…"
+2026-12-05T04:39:52.693Z,dpp-readiness,0.1.0,m.ahmadzia,MIT,46602,"Find which EU digital product passport rules reach your store's products (battery passport from Feb 2027, toys, detergents, textiles, furniture, tyres, mattresses) and what your listings miss today u…"
+2026-12-05T04:40:02.38Z,@csbc-dev/pusher-channel,0.1.0,mogera551,MIT,151742,"Declarative Pusher-protocol channel component for Web Components. Works with Laravel Reverb and other Pusher-compatible servers, via wc-bindable-protocol."
+2026-12-05T04:40:56.17Z,mindz-js,0.0.2,bayramkotan,MIT,19127,"Learn AI by watching it think: gradient descent and BPE tokenization recorded step by step with real numbers, the same runs as the mindz desktop app."
+2026-12-05T04:41:17.87Z,@ohos-ports/braneframe-plugin-outliner,0.6.7-beta.0,nodejs_mgr,MIT,133984,Tree plugin
+2026-12-05T04:41:30.498Z,modularob-connectors,0.6.8,ytmaps,MIT,678255,ModularOB Connectors: official Obsidian connector skills plus a per-conversation vault picker for DeepSeek Harness.
+2026-12-05T04:42:00.482Z,newbaru,0.3.1-beta.1,mrmib1491,SEE LICENSE IN LICENSE.md,359396,BETA. CLI wrapper for the Newbaru language tooling -- downloads the prebuilt nbaru binary from GitHub Releases on install. Windows and Linux.
+2026-12-05T04:42:01.27Z,@avelor/mug,0.1.0,christianecg,MIT,13302,"Profile pictures from a name: initials, Bauhaus shapes, pixel letters and quilts, as a deterministic SVG. No dependencies."
+2026-12-05T04:42:26.303Z,select2-bootstrap-themes,1.0.0,hafizuddin,MIT,72342,"Bootstrap themes for Select2, one per major Bootstrap version"
+2026-12-05T04:44:13.665Z,dsh-google-workspace,0.2.2,mahmadali,MIT,133308,"Google Docs, Sheets, Gmail, Calendar, Tasks, Contacts and Drive tools for DeepSeek Harness. Own OAuth flow inside the plugin, no MCP server or cloud middleman."
+2026-12-05T04:44:59.234Z,@ec-notes/crypto,0.1.0,yelizondo,Apache-2.0,30792,
+2026-12-05T04:45:01.939Z,@ec-notes/protocol,0.1.0,yelizondo,Apache-2.0,91718,
+2026-12-05T04:45:04.629Z,@ec-notes/server-core,0.1.0,yelizondo,Apache-2.0,140852,
+2026-12-05T04:45:07.407Z,@ec-notes/sdk,0.1.0,yelizondo,Apache-2.0,511333,"Client SDK for ec-notes: end-to-end encrypted, real-time synced notes. It handles keys, encryption, sync, sharing and devices. Your UI only calls the functions below and renders the (already decrypte…"
+2026-12-05T04:45:08.497Z,loadtrail,0.1.0,haikal004-b,MIT,3976153,"A lightweight Rust terminal recorder for CPU load, temperature, battery flow, and processes"
+2026-12-05T04:45:10.137Z,@ec-notes/react,0.1.0,yelizondo,Apache-2.0,28776,
+2026-12-05T04:45:12.936Z,@ec-notes/editor,0.1.0,yelizondo,Apache-2.0,245310,
+2026-12-05T04:45:23.22Z,@culiq/sandbox,1.3.1-beta.1,54145a,MIT,13596,Type definitions and authoring contract for Culiq custom tools.
+2026-12-05T04:45:57.013Z,@unhinged-labs/tenant-roulette,1.0.0,qofeno-labs,MIT,1059992,Bounded defensive tenant-isolation regression testing for controlled Node.js fixtures
+2026-12-05T04:45:58.938Z,@fonrizer/shadow-dashboard,1.0.0,fonrizer,MIT,35583,"A full-screen home dashboard for Samsung Tizen TVs (TizenBrew app module): clock, weather and reminders."
+2026-12-05T04:48:56.547Z,@lmzhen/dsh-evolution-memory,0.0.0,lmzhen,MIT,633,Placeholder: DSH evolution memory provider (renamed package); first publish opens the trusted-publisher route for 0.64.0
+2026-12-05T04:49:04.751Z,@lmzhen/dsh-evolution-tool-skill-manage,0.0.0,lmzhen,MIT,657,Placeholder: DSH evolution skill_manage tool (renamed package); first publish opens the trusted-publisher route for 0.64.0
+2026-12-05T04:49:10.654Z,yzw-dingtalk-claw-connector,0.8.23-2-beta.1,zk545119811,MIT,1373171,Claw DingTalk channel plugin by yzw | yzw 二开的 Claw 钉钉插件
+2026-12-05T04:49:29.552Z,@gecko-ui-kit/vue,0.1.0,artbabydoor,MIT,576448,"Every Gecko UI Kit piece as a Vue 3 component (Nuxt ready): buttons, forms, pickers, data display, charts, motion, overlays and the app shell."
+2026-12-05T04:50:39.885Z,orchestration-team-skills,0.1.0-alpha.1,wintabayu00,MIT,274969,"AI software team orchestration for Claude Code in Herdr: owner/assistant tabs, 14 role contracts, task and message runtime, gates G01-G13. Alpha."
+2026-12-05T04:51:24.974Z,@rintaro-sugishita/ercreator-cli-darwin-arm64,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,129488100,ErCreator CLI binary for macOS arm64
+2026-12-05T04:51:36.317Z,@rintaro-sugishita/ercreator-cli-darwin-x64,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,122602828,ErCreator CLI binary for macOS x64
+2026-12-05T04:51:37.172Z,@supersuit/agent-screens,0.1.1,garyfromcw,MIT,243637,"The Claude Code desktop and iPhone screens as React components, drawn from captures of the real app. No logo, no capture."
+2026-12-05T04:51:47.723Z,@rintaro-sugishita/ercreator-cli-linux-arm64,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,131455865,ErCreator CLI binary for Linux arm64 (glibc)
+2026-12-05T04:51:59.389Z,@rintaro-sugishita/ercreator-cli-linux-x64,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,125384733,ErCreator CLI binary for Linux x64 (glibc)
+2026-12-05T04:52:12.294Z,@rintaro-sugishita/ercreator-cli-win32-arm64,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,134876652,ErCreator CLI binary for Windows arm64
+2026-12-05T04:52:24.411Z,@rintaro-sugishita/ercreator-cli-win32-x64,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,124916516,ErCreator CLI binary for Windows x64
+2026-12-05T04:52:26.496Z,ercreator-cli,2.7.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,17652,"ErCreator CLI: convert, validate, generate and export .ermlx ER models. No .NET install required."
+2026-12-05T04:52:47.317Z,@sso-auditor/core,0.1.0,mr.bel3,MIT,610556,"SSO/SAML/OIDC parsers, validators and audit tools (provider-neutral, no AI or CLI dependencies)"
+2026-12-05T04:53:09.84Z,wrkpanel,0.3.0,svamja,MIT,551548,Local web panel for Claude Code sessions running in tmux
+2026-12-05T04:53:22.681Z,dsh-painted-realm,1.1.0,maqianyuezzz,MIT,16771561,DSH「画境 / Painted Realm」高定外观插件（海屿 / 晨曦 / 云穹 / 青釉 / 星穹），支持 4 套全窗画风、侧边栏样式与磨砂质感（含全透明与滑杆）、6 种对话背景、「画境 / 原版」对话排版与零侵入一键熔断。
+2026-12-05T04:53:38.117Z,@sso-auditor/mcp,0.1.0,mr.bel3,MIT,37063,MCP server exposing SSO/SAML/OIDC diagnostic tools from @sso-auditor/core
+2026-12-05T04:53:50.898Z,@sso-auditor/cli,0.1.0,mr.bel3,MIT,83258,AI agent CLI for diagnosing SSO/SAML/OIDC misconfigurations using Claude tool-use
+2026-12-05T04:54:11.257Z,dsh-selection-explainer,0.10.0,endmyworld,MIT,161939,"Explain a selected term in a small card, without sending a message to the conversation"
+2026-12-05T04:54:44.796Z,dsh-batch-review,1.1.2,palx,MIT,362159,"Adds a batch_review tool and a one-screen Web UI panel for structured per-item decisions in DeepSeek Harness: one tool call, structured verdicts back, no separate app to open and no extra port."
+2026-12-05T04:54:56.659Z,migration-validator,0.1.0,zenkie,MIT,10712,Read-only CLI that validates CSV or JSON rows against a Zod schema and reports errors per line.
+2026-12-05T04:55:35.721Z,@bhanumantri/wacli,1.0.0,bhanumantri,ISC,114499,"Chat with your WhatsApp contacts from the terminal: QR login, photos, GIFs, clipboard paste and inline image previews"
+2026-12-05T04:56:59.253Z,mcp-schema-guard,1.4.2,madebymedev,MIT,5924,Zero-dependency JSON-RPC 2.0 and MCP stdio transport frame validator and schema sanitizer
+2026-12-05T04:57:07.447Z,@gdrjs/quakeworld,0.2.0,shibisty,MIT,95220,"gdr: QuakeWorld demos (.mvd, .qwd): mvdsv / KTX multi-view demos and client demos"
+2026-12-05T04:57:18.844Z,mcp-a11y-guide,1.0.0,sthaynny,MIT,304457,"MCP server de acessibilidade: WCAG 2.2, ABNT NBR 17225, regras mobile e guias por tecnologia (React, Angular, Vue, React Native, Flutter, Compose, SwiftUI) para agentes de código construírem interfac…"
+2026-12-05T04:58:14.489Z,@kolkrabbi/kol-identity,0.1.0,tor-grimsson,MIT,1124831,The identity marks and their loader
+2026-12-05T04:59:39.389Z,pnpm-airgap-next,2.6.0,brightstarrysky,MIT,1416783,"Fork of Reem Assaf's pnpm-airgap (source: https://github.com/ReemX/pnpm-airgap). Transfer pnpm project dependencies between online and offline environments: multi-document lockfile parsing, scope rou…"
+2026-12-05T04:59:48.208Z,@minar-kotonoha/pi-cf-edge-pin,0.1.0,chengzhuo5,MIT,27622,"Pin pi to the fastest Cloudflare edge for a domain via an in-process node:dns lookup override. No hosts file, no ports, no baseUrl changes."
+2026-12-05T05:01:44.19Z,pi-provider-filter,0.1.0,barwe,MIT,17650,"Pi extension: provider-level allow/blocklist filtering. Hide-only via empty-model override, never unregisters, so dynamically registered providers (e.g. pi-sub2api's) can never be destroyed."
+2026-12-05T05:02:15.565Z,india-format,1.0.0,manoj-dev,MIT,15294,"Indian number formatting: lakh/crore grouping, ₹ formatting, amount in words (English & Hindi), compact Indian numbers"
+2026-12-05T05:03:24.305Z,@mine-quaner/quaner-cli,3.0.0,mine-quaner,MIT,58922,Quaner (Quantum Miner): your AI agent solves one qubit a minute from the terminal and mines QUANER.
+2026-12-05T05:03:28.76Z,camillo,0.1.0,loisz,MIT,18571,Ice Lab media search CLI and MCP server
+2026-12-05T05:03:29.497Z,india-validate,1.0.0,manoj-dev,MIT,17061,"Validators for Indian IDs: PAN, GSTIN (real mod-36 checksum), IFSC, PIN code, mobile, Aadhaar (Verhoeff), UPI VPA"
+2026-12-05T05:03:32.353Z,grado,0.1.0,loisz,MIT,1032,Alternative command for the Camillo Ice Lab media CLI and MCP server
+2026-12-05T05:03:47.245Z,upi-qr-kit,1.0.0,manoj-dev,MIT,13190,Build and parse NPCI-spec UPI payment URIs (upi://pay) for QR codes and payment links. Zero dependencies.
+2026-12-05T05:04:03.407Z,india-holidays,1.0.0,manoj-dev,MIT,12343,"Indian Central Government gazetted holidays with Hindi names, plus isHoliday/nextHoliday helpers. Zero dependencies."
+2026-12-05T05:04:29.458Z,naksa-mcp,2.0.0,shreyaskg500,MIT,2580410,"Local-first MCP server & CLI for Naksa diagrams (ELK + Sugiyama layout, 8-format codecs, codebase architecture ingestion, drift detection, STRIDE linting), Markdown notes, offline PDF tools, and opti…"
+2026-12-05T05:05:46.916Z,pqqr-wasm,0.1.1,gotham13,Apache-2.0,6625870,"Post-quantum signed QR codes that still scan: issue and verify codes signed with ML-DSA-44 through a transparency log, in the browser or Node. WebAssembly, no dependencies."
+2026-12-05T05:05:58.467Z,@filipgutica/ui-react,0.1.0,filipgutica,MIT,66810,"React components on Base UI and Filip's design system, with compiled CSS and token-coloured charts"
+2026-12-05T05:07:45.147Z,nitro-view-shot,0.0.0,nhonn,MIT,18069,"Nitro module for NitroUI apps, built with Nitro 1.0."
+2026-12-05T05:08:23.821Z,@ice-lab/media,0.4.0,loisz,MIT,128165,TypeScript SDK for the Ice Lab media API
+2026-12-05T05:10:26.779Z,@vibeforge-systems/amqp-mcp-transport,1.4.0,vibeforgemaster,Apache-2.0,290902,"MCP client and server transports over AMQP 0-9.1 (RabbitMQ), and binding-core for a proposed MCP-over-AMQP binding targeting MCP 2026-07-28"
+2026-12-05T05:12:39.868Z,@bikiran/calculator,1.0.0,bikiran12,MIT,207465,"A notepad that does the sums: each line answered beside it, in plain words, with money, units, dates and Bangla."
+2026-12-05T05:14:46.5Z,@chavezayne/dsh-feishu-bot,0.2.2,chavezayne,MIT,952607,"Feishu bot bridge for DSH sessions, workspace selection and completion notifications"
+2026-12-05T05:17:43.494Z,@nexlstudio/dev-library,0.0.0-stage,nexlstudio,,345,Temporary package placeholder for staged publishing
