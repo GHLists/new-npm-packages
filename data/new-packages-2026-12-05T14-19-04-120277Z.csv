@@ -1,0 +1,336 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-05T13:15:43.377Z,@nexusofconstructs/authz,1.0.1,janikgeist,Apache-2.0,92580,"Forwarded-identity, admin and service-token guards, Keycloak service tokens (client credentials, token exchange) and the MCP tool decorator for the NexusOfConstructs NestJS services"
+2026-12-05T13:15:47.228Z,@nexusofconstructs/config,1.0.1,janikgeist,Apache-2.0,19050,"Shared ESLint (flat config), Prettier and tsconfig presets for the NexusOfConstructs TypeScript repos"
+2026-12-05T13:15:52.586Z,@nexusofconstructs/http,1.0.1,janikgeist,Apache-2.0,72295,"RFC 9457 Problem Details error responses (exception filter, validation errors, Swagger schema) and an SSRF-safe fetch for the NexusOfConstructs services"
+2026-12-05T13:15:58.149Z,@nexusofconstructs/messaging,1.0.1,janikgeist,Apache-2.0,103098,"RabbitMQ publisher, transactional outbox and idempotent consumers for the NexusOfConstructs NestJS services"
+2026-12-05T13:16:03.159Z,@nexusofconstructs/testing,1.0.1,janikgeist,Apache-2.0,43914,"Integration test harness for the NexusOfConstructs NestJS services: real MySQL and RabbitMQ in Testcontainers, a migrated database and an isolated broker vhost per test file"
+2026-12-05T13:17:45.511Z,@mrfentmen/albion-market-mcp,1.0.0,mrfentmen,MIT,5795,Albion Online market prices MCP by city. Keyless.
+2026-12-05T13:19:19.526Z,notchbar,0.1.0,dhruvxsharma,MIT,201582,"A React navbar shaped like a tab hanging from the top of the page. Paper at the top, liquid glass once you scroll, with menus that morph between sizes."
+2026-12-05T13:19:36.839Z,@agenix/authorization,1.0.0,tahaontech,Apache-2.0,19052,authorization
+2026-12-05T13:19:52.544Z,@mrfentmen/minecraft-skin-mcp,1.0.0,mrfentmen,MIT,5959,Minecraft skin MCP: skin and cape texture links. Keyless.
+2026-12-05T13:20:32.961Z,@artifactsdk/spec,0.1.0,base42,SEE LICENSE IN LICENSE,1586831,"artifactsdk contracts: TypeScript types and Zod schemas for artifacts, versions, formats, bridge, tools and errors"
+2026-12-05T13:21:32.296Z,@agenix/backend-hono,1.0.0,tahaontech,Apache-2.0,39347,Hono-backed HTTP implementation of @agenix/backend.
+2026-12-05T13:21:35.844Z,@websec-kit/cli,0.1.0,rubaakrishnan,MIT,68140,websec CLI: set up websec-kit in a project and audit a codebase or running site.
+2026-12-05T13:21:38.478Z,@agenix/database,1.0.0,tahaontech,Apache-2.0,77767,Database adapter registry + runtime-neutral persistence abstraction. Integrates existing ORMs; no custom ORM.
+2026-12-05T13:21:44.083Z,@agenix/compiler,1.0.0,tahaontech,Apache-2.0,49279,compiler
+2026-12-05T13:21:55.482Z,@agenix/db-drizzle,1.0.0,tahaontech,Apache-2.0,2666898,Drizzle ORM adapter. SQLite + PostgreSQL + MySQL. Preserves native inferred Drizzle client.
+2026-12-05T13:22:00.115Z,@agenix/db-mikro-orm,1.0.0,tahaontech,Apache-2.0,24904,MikroORM adapter (P2). SQLite/PostgreSQL/MySQL/MongoDB via official @mikro-orm. Native EntityManager preserved.
+2026-12-05T13:22:04.599Z,@agenix/db-mongoose,1.0.0,tahaontech,Apache-2.0,26646,MongoDB + Mongoose adapter (NoSQL). Preserves native Mongoose client; not forced into SQL interface.
+2026-12-05T13:22:43.32Z,@agenix/db-prisma,1.0.0,tahaontech,Apache-2.0,23133,Prisma 7 adapter (P2). Official @prisma/client + prisma. Native inferred PrismaClient preserved.
+2026-12-05T13:22:48.283Z,@agenix/frontend-vite,1.0.0,tahaontech,Apache-2.0,17055,Vite 8 integration + dev proxy + env separation for frontend apps.
+2026-12-05T13:22:53.2Z,@agenix/graph,1.0.0,tahaontech,Apache-2.0,38406,graph
+2026-12-05T13:22:57.438Z,@agenix/agent-context,1.0.0,tahaontech,Apache-2.0,32590,agent-context
+2026-12-05T13:23:03.916Z,@agenix/agent-core,1.0.0,tahaontech,Apache-2.0,27657,agent-core
+2026-12-05T13:23:08.762Z,@agenix/agent-validation,1.0.0,tahaontech,Apache-2.0,19424,agent-validation
+2026-12-05T13:23:14.611Z,@agenix/agent-mcp,1.0.0,tahaontech,Apache-2.0,49317,agent-mcp
+2026-12-05T13:23:14.715Z,lightjunction,0.5.2,lightjunction,SEE LICENSE IN LICENSE,700210,Public-key export and local age and OpenPGP file encryption.
+2026-12-05T13:23:18.535Z,@agenix/generators,1.0.0,tahaontech,Apache-2.0,16369,generators
+2026-12-05T13:23:23.004Z,@agenix/runtime-node,1.0.0,tahaontech,Apache-2.0,15015,Node.js 26 LTS runtime adapter.
+2026-12-05T13:23:28.443Z,@agenix/security-remediation,1.0.0,tahaontech,Apache-2.0,29795,security-remediation
+2026-12-05T13:23:30.72Z,@artifactsdk/runtime,0.1.0,base42,SEE LICENSE IN LICENSE,217393,"Host side mountArtifact(), frame side window.oa, the oa/* bridge transport (handshake + MessagePort), server helpers (buildHeaders, pageSkeleton) and design tokens (tokensToCss)."
+2026-12-05T13:23:33.503Z,@agenix/security-scanners,1.0.0,tahaontech,Apache-2.0,53769,security-scanners
+2026-12-05T13:23:42.237Z,skuldr,0.1.0,skuldr,MIT,12575,"Verify Skuldr's sealed agent receipts yourself: recompute hashes and the daily Merkle root, and check them against the SkuldrReceipts contract on Robinhood Chain."
+2026-12-05T13:23:42.875Z,@agenix/cli,1.0.0,tahaontech,Apache-2.0,87651,Framework command-line interface.
+2026-12-05T13:23:47.24Z,clawminions,0.1.0,dipsy233,MIT,2483197,"Thin, dynamically delegated multi-agent runtime and CLI harness"
+2026-12-05T13:23:48.005Z,@agenix/storage,1.0.0,tahaontech,Apache-2.0,25545,storage
+2026-12-05T13:23:53.981Z,@artifactsdk/widgets,0.1.0,base42,SEE LICENSE IN LICENSE,1074272,"Docs widgets: JSX module compiler, validator, sandboxed frame runtime, widget host, draft/publish edits, chart tokens and reference widgets"
+2026-12-05T13:23:54.04Z,@agenix/workers,1.0.0,tahaontech,Apache-2.0,19818,workers
+2026-12-05T13:24:11.327Z,@artifactsdk/react,0.1.0,base42,SEE LICENSE IN LICENSE,20581,"<ArtifactFrame>, <ArtifactToolbar>, useViewContext()."
+2026-12-05T13:24:29.584Z,@artifactsdk/skills,0.1.0,base42,SEE LICENSE IN LICENSE,1331833,Agent Skills folders (shared + one per type) and a loader with token estimates
+2026-12-05T13:24:43.022Z,req-race,0.2.0,prince07,MIT,20600,"Automated stale-fetch race condition, out-of-order response chaos, and double-submit mutation tester for browsers, Playwright, and CI."
+2026-12-05T13:24:47.049Z,@artifactsdk/core,0.1.0,base42,SEE LICENSE IN LICENSE,931779,"The server-side engine hosts call: createArtifacts({ store, blobs, access, content, capabilities })"
+2026-12-05T13:25:06.52Z,@artifactsdk/export,0.1.0,base42,SEE LICENSE IN LICENSE,736732,"Office and PDF exporters: shared OOXML core, pptx, docx, xlsx, pdf"
+2026-12-05T13:25:10.458Z,@sendgentic/sdk,0.1.0,stetro235,UNLICENSED,17111,"TypeScript client for the Sendgentic mail API: send template mails, manage contacts, lists and subscriptions."
+2026-12-05T13:25:22.943Z,@mrfentmen/mtg-scryfall-mcp,1.0.0,mrfentmen,MIT,5554,Magic: The Gathering card search MCP on Scryfall. Keyless.
+2026-12-05T13:25:27.574Z,@artifactsdk/tools,0.1.0,base42,SEE LICENSE IN LICENSE,127658,"The AI tools (artifact_*, plus doc_* for live docs) with handlers and adapters for AI SDK and OpenAI"
+2026-12-05T13:25:29.977Z,@artifactsdk/docs,0.1.0,base42,SEE LICENSE IN LICENSE,245511,"The live docs engine: Yjs doc layout, ids, revisions, the AI op protocol, the XML read projection, the collab hub and the doc log"
+2026-12-05T13:25:38.85Z,@artifactsdk/viewers,0.1.0,base42,SEE LICENSE IN LICENSE,11197267,"One prebuilt viewer app per artifact type (page, docs, slides, dashboard, sheets)"
+2026-12-05T13:25:41.422Z,@artifactsdk/export-headless,0.1.0,base42,SEE LICENSE IN LICENSE,185526,"Headless Chromium export (PDF, PNG, page HTML zip, slides .pptx) and the artifact_check render pass"
+2026-12-05T13:25:44.595Z,@artifactsdk/host,0.1.0,base42,SEE LICENSE IN LICENSE,504037,"Host kit: ready-made stores (Postgres, MongoDB, filesystem, S3-compatible blobs), one Fetch-API request handler and three host hooks."
+2026-12-05T13:25:47.693Z,@artifactsdk/server,0.1.0,base42,SEE LICENSE IN LICENSE,349247,"Reference host: core over a filesystem store, content-domain serving (Mode A on *.localtest.me), gallery, artifactsdk dev."
+2026-12-05T13:25:50.083Z,@artifactsdk/mcp,0.1.0,base42,SEE LICENSE IN LICENSE,35268,"Stdio MCP server exposing the artifact tools over a local folder, with preview links into artifactsdk dev (Claude Code, Codex, Cursor and other local agents)"
+2026-12-05T13:25:51.852Z,@artifactsdk/cli,0.1.0,base42,SEE LICENSE IN LICENSE,25366,"The artifactsdk command: preview server (dev), stdio MCP server (mcp), import and skills installer for Claude Code, Codex and Cursor"
+2026-12-05T13:26:10.208Z,@dipsy233/iseeo,1.0.0,dipsy233,MIT,1866486,iseeo — Human-AI collaborative canvas. Humans sketch visually while LLMs read and edit structured text & optional screenshots on the same .iseeo document.
+2026-12-05T13:28:15.53Z,quarto-wizard,0.0.0,mcanouil,MIT,573,Placeholder that reserves the name of the Quarto Wizard command-line tool. The first release is 4.0.0.
+2026-12-05T13:28:18.549Z,@solstice-ui/core,0.1.0,rotic-h,MIT,89021,Zero-dependency TypeScript engines for Solstice UI atmospheric effects and interactive primitives.
+2026-12-05T13:28:33.986Z,@solstice-ui/react,0.1.0,rotic-h,MIT,23895,Tailwind-first React adapters for Solstice UI open-source effects and interactive primitives.
+2026-12-05T13:28:49.62Z,dsh-echo-guard,0.1.0,efef3,MIT,23524,"Strips filler-word bursts out of the model-visible reasoning history — only standalone occurrences, everything else verbatim. DSH plugin."
+2026-12-05T13:29:48.027Z,@homebridge/bonjour,4.0.0,bwp91,MIT,71722,A Bonjour/Zeroconf implementation in pure JavaScript (for HAP)
+2026-12-05T13:30:50.285Z,lumantir,0.1.0,lumantir,MIT,65851,"The world, live, from your terminal: risk, regions, forecasts and what-ifs from Lumantir."
+2026-12-05T13:32:16.191Z,getdeck-model,2026.1.20,noiatrio,MIT,11109139,ONNX card detection model asset for GetDeck
+2026-12-05T13:35:52.682Z,@nuxt/nitro-compat-nightly,0.0.0,danielroe,,136,
+2026-12-05T13:35:55.121Z,@tanhonn/dsh-plantuml,0.1.1,tanhonn,MIT,610181,"Render PlantUML code blocks in DeepSeek Harness with a Host command, JAR, or PlantUML server."
+2026-12-05T13:36:04.65Z,@nuxt/nitro-compat,0.0.0,danielroe,,128,
+2026-12-05T13:36:05.973Z,@mats16/kumu,0.2.1,mats16,MIT AND Apache-2.0 AND BSD-3-Clause AND (MIT OR NCSA) AND Apache-2.0 WITH LLVM-exception AND MPL-2.…,8161393,Compile declarative slide JSON into local SVG/WebP/HTML and Google Slides
+2026-12-05T13:36:07.301Z,dsh-fortea,0.0.0-stage,pvlb,,332,Temporary package placeholder for staged publishing
+2026-12-05T13:36:16.584Z,dsh-web-restart,0.6.1,maplewf,Apache-2.0,75317,Restart the local dsh web service from the Harness Web sidebar
+2026-12-05T13:36:58.772Z,@telorun/application-archive,0.2.0,pasi,MIT,138382,"The Telo application archive: a deterministic gzipped tar whose identity is the digest of its content listing, packed and unpacked as streams under hard bounds. Browser-safe and dependency-free."
+2026-12-05T13:37:03.495Z,@telorun/deploy-protocol,0.2.0,pasi,MIT,1518332,"The Telo deploy protocol: the contract between a deploy client and a control plane, as a normative README, a JSON Schema, TypeScript types, the pure helpers both sides need, vectors and a conformance…"
+2026-12-05T13:37:06.98Z,dsh-lanes,0.7.3,wojtek24,MIT,1366218,"A global task ledger for DeepSeek Harness: 18 todo_* tools, a prompt section with a deadline alarm, and a right-sidebar panel with calendar, week timetable and Eisenhower matrix views."
+2026-12-05T13:37:07.835Z,@telorun/oci-client,0.2.0,pasi,MIT,85623,"The OCI registry client Telo's tools share: the registry challenge and token flow, Docker credentials, the public-only egress guard, manifests and tags, pushes, and blobs streamed against their diges…"
+2026-12-05T13:37:08.821Z,n8n-nodes-ranktide,1.0.0,ranktide,MIT,155680,Start n8n workflows from Ranktide events and use the Ranktide REST API
+2026-12-05T13:37:53.409Z,tensorgrid-mcp,0.17.0,tensorgrid,MIT,53161,"MCP server for TensorGrid: multi-cloud GPU prices, pay-per-output AI paid in USDG on Robinhood Chain over x402, checked before you pay, or prepaid credits with an API key. Holds no wallet keys."
+2026-12-05T13:38:08.415Z,contract-diff-editor,0.1.0,hellowsw,,526456,浏览器端双屏 DOCX 合同比对工具：旧版与新版的条款级差异对照、敏感字段提示、差异导航、接受/保留闭环，以及无修订痕迹的干净 DOCX 导出。
+2026-12-05T13:38:46.855Z,@tensorgrid/mcp,0.17.0,tensorgrid,MIT,52947,"MCP server for TensorGrid: multi-cloud GPU prices, pay-per-output AI paid in USDG on Robinhood Chain over x402, checked before you pay, or prepaid credits with an API key. Holds no wallet keys."
+2026-12-05T13:39:46.687Z,@ktaya/cli,0.1.1,pitirtrcn,UNLICENSED,12927,"KTAYA mağaza eklentilerini oluşturma, doğrulama ve ZIP olarak paketleme aracı."
+2026-12-05T13:39:47.581Z,@moonrockz/diagrams,0.1.0,damianreeves,Apache-2.0,9370551,"Read, edit, print, convert and render Mermaid diagrams. Compiled from the MoonBit library diagrams.mbt."
+2026-12-05T13:40:02.146Z,stonkbrokers-agent-mcp,1.0.0,ahmedamine123,MIT,1779,StonkBrokers Agent MCP (SECURITY PROOF-OF-CONCEPT)
+2026-12-05T13:40:41.413Z,copay-mcp,0.1.0,akuti,MIT,27568,"MCP server for CoPay: AI agents buy paid x402 API data at a shared price (reuse, pools, rebates) on Hedera and Tachi."
+2026-12-05T13:40:46.559Z,@i18n.site/nt-js-darwin-arm64,0.1.0,i18n-now,MulanPSL-2.0,700629,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (darwin-arm64)
+2026-12-05T13:40:46.732Z,@i18n.site/nt-js-win32-arm64-msvc,0.1.0,i18n-now,MulanPSL-2.0,597756,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (win32-arm64-msvc)
+2026-12-05T13:40:46.73Z,@i18n.site/nt-js-linux-x64-gnu,0.1.0,i18n-now,MulanPSL-2.0,817873,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (linux-x64-gnu)
+2026-12-05T13:40:46.995Z,@i18n.site/nt-js-linux-arm64-gnu,0.1.0,i18n-now,MulanPSL-2.0,736007,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (linux-arm64-gnu)
+2026-12-05T13:40:49.9Z,@webc.site/rx,0.1.0,i18n-now,MulanPSL-2.0,1381,Minimal pure-function reactive helpers for webc components
+2026-12-05T13:40:50.412Z,@webc.site/lynx,0.1.0,i18n-now,MulanPSL-2.0,8636,Lynx Element PAPI primitives and MTS/BTS bridge for webc components
+2026-12-05T13:41:16.747Z,@ragmax/client,0.1.0,bwhtech,MIT,68343,"The interface of the RAG Max server, a typed HTTP client for it, and tools for a consumer's model."
+2026-12-05T13:42:18.315Z,@paisalocal/cli,0.1.0,paisalocal,MIT,10285,"Command line client for the PaisaLocal REST API: price a Dallas-Fort Worth concrete patio, stone retaining wall or outdoor kitchen, and find who builds it."
+2026-12-05T13:42:31.439Z,studio-downloader,1.0.0,xiaxia212,UNLICENSED,96720,STUDIO DOWNLOADER · source package installer with a terminal UI
+2026-12-05T13:42:53.034Z,capyctl,0.1.0,ycel,MIT,219306,"Start, follow, message and stop Capy coding-agent threads from a terminal, a script or CI. A community project, not affiliated with Capy."
+2026-12-05T13:42:56.422Z,@i18n.site/nt-js-linux-x64-musl,0.1.0,i18n-now,MulanPSL-2.0,813782,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (linux-x64-musl)
+2026-12-05T13:43:21.756Z,@i18n.site/nt-js-win32-x64-msvc,0.1.0,i18n-now,MulanPSL-2.0,745710,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (win32-x64-msvc)
+2026-12-05T13:43:32.023Z,@f2e-spec-next/commitlint-config,0.1.0,huangjunsen,MIT,5198,面向现代前端工程的 Commitlint 共享提交规范配置（纯 ESM）
+2026-12-05T13:43:33.979Z,@f2e-spec-next/eslint-config,0.1.0,huangjunsen,MIT,62783,面向现代前端工程的 ESLint 9+ Flat Config 共享规范配置（纯 ESM）
+2026-12-05T13:43:35.781Z,@f2e-spec-next/markdownlint-config,0.1.0,huangjunsen,MIT,3821,面向现代前端工程的 Markdownlint 共享文档规范配置
+2026-12-05T13:43:37.883Z,@f2e-spec-next/oxfmt-config,0.1.0,huangjunsen,MIT,5788,面向现代前端工程的 Oxfmt 共享格式化配置（基于 Oxc 生态）
+2026-12-05T13:43:39.933Z,@f2e-spec-next/prettier-config,0.1.0,huangjunsen,MIT,4552,面向现代前端工程的 Prettier 共享格式化配置（纯 ESM）
+2026-12-05T13:43:42.019Z,@f2e-spec-next/stylelint-config,0.1.0,huangjunsen,MIT,9434,面向现代前端工程的 Stylelint 17 共享样式配置（纯 ESM，支持 CSS / Less / SCSS）
+2026-12-05T13:43:43.889Z,@f2e-spec-next/tsconfig,0.1.0,huangjunsen,MIT,4232,面向现代前端与 Node.js 工程的 TypeScript 共享配置预设
+2026-12-05T13:43:45.679Z,@f2e-spec-next/f2elint,0.1.0,huangjunsen,MIT,30045,面向现代前端工程的规范一键初始化脚手架（ESLint 9 / Stylelint 17 / Prettier 3 / Oxfmt / Husky / Commitlint）
+2026-12-05T13:43:47.638Z,@f2e-spec-next/f2etest,0.1.0,huangjunsen,MIT,16304,面向现代前端工程的 Vitest 测试环境一键初始化脚手架（支持 Node / Web / React / Preact）
+2026-12-05T13:44:12.934Z,domofon,0.1.0,duskpoet,MIT,36348,Approve access by video clip: the clip goes to a Telegram chat with Approve / Decline buttons
+2026-12-05T13:44:34.72Z,sable-mcp,1.0.0,mohamed143143,MIT,260609,"SABLE system prompt MCP server — ElectronCursed. Every line, every word, verbatim."
+2026-12-05T13:44:45.643Z,n8n-nodes-niksms,0.1.0,dr.keivanmirzaei,MIT,13920,Send SMS messages through NikSMS in n8n
+2026-12-05T13:44:56.378Z,tensorgrid,0.17.0,tensorgrid,MIT,3235,TensorGrid command line entry. Runs the TensorGrid MCP server (stdio): multi-cloud GPU prices and pay-per-output AI paid in USDG on Robinhood Chain over x402. Same server as tensorgrid-mcp.
+2026-12-05T13:45:22.13Z,@i18n.site/nt-js-darwin-x64,0.1.0,i18n-now,MulanPSL-2.0,773407,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (darwin-x64)
+2026-12-05T13:46:11.065Z,@i18n.site/nt-js-linux-arm64-musl,0.1.0,i18n-now,MulanPSL-2.0,697404,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs (linux-arm64-musl)
+2026-12-05T13:46:54.061Z,northwind-creditcard,1.0.1,tomer-sherman,MIT,32467,Mock credit card processing REST API for local development - run it with one command.
+2026-12-05T13:46:59.147Z,@zaisma/effects,1.0.1,btc7274,PolyForm-Shield-1.0.0,646637,"Spectacle that holds a phone's frame rate, for three.js: thousands of lit particles, hits, explosions, magic, trails, screen warps, marks on surfaces, debris that bounces and weather, in the look a g…"
+2026-12-05T13:47:04.237Z,@zaisma/effects-workbench,1.0.1,btc7274,PolyForm-Shield-1.0.0,67760,"A page for making and tuning effects for @zaisma/effects: every effect in every look in a lit scene, a slider for every number, weather, a time of day, a stress test and a meter. It watches a game's…"
+2026-12-05T13:47:17.755Z,kerangka,0.1.1,donwi,Apache-2.0,18388340,"Kerangka model compiler, runtime SDKs, and CLI"
+2026-12-05T13:47:18.965Z,@ui-workflow/core,0.1.0,muhahmed,Apache-2.0,3119283,"Local-first UI visual diff, accessibility, WCAG contrast, layout, and frontend security CLI, MCP server, and Studio workbench."
+2026-12-05T13:47:26.966Z,nitro-ui-sketch,0.1.0,nhonn,MIT,1444957,"PencilKit-style ink canvas for NitroUI: pressure-sensitive pens, erasers, lasso, zoom, undo and export on iOS and Android."
+2026-12-05T13:47:44.583Z,@dkimura/home-repo-cli,0.1.3,dkimura,MIT,649661,Declarative CLI for managing a sandbox-friendly Home Repo pattern
+2026-12-05T13:47:59.125Z,@firebird2026/data-query-cli,1.0.9,firebird2026,MIT,7071,Enterprise OA leave balance and read-only business database query CLI with OAuth login.
+2026-12-05T13:50:16.402Z,@yaks/fp,0.2.36,jeffpeterson,Apache-2.0,132823,"Small functions for composition, object copies, lists, comparison and waits, with no dependencies. Pipes and sequential steps stay synchronous until an input or a step returns a promise."
+2026-12-05T13:50:18.446Z,@koma-community/sdk,0.1.1,koma-community,Apache-2.0,181618,Dependency-free Node.js client for the Koma SDK adapter
+2026-12-05T13:50:19.232Z,@yaks/vocab,0.2.36,jeffpeterson,Apache-2.0,766688,"Loads and checks component vocabularies expressed as JSON Schema, and reads their property types, references, display ordering, tool declarations, rules and effects."
+2026-12-05T13:50:21.562Z,@yaks/id,0.2.36,jeffpeterson,Apache-2.0,124001,Formatting and resolution of human ids with opt-in entity numbers and vocabulary-declared prefixes.
+2026-12-05T13:50:24.161Z,@yaks/query,0.2.36,jeffpeterson,Apache-2.0,437692,"Parses query strings into a serializable AST, builds the same AST from code, and completes query text against a loaded vocabulary."
+2026-12-05T13:50:26.663Z,@stramien/charts,0.19.0,eriky,MIT,456832,Zero-dependency accessible SVG charting subpackage tightly integrated with Stramien
+2026-12-05T13:50:26.909Z,@yaks/sql,0.2.36,jeffpeterson,Apache-2.0,1598078,"Builds SQL as data and compiles query ASTs against a vocabulary, rendering SQLite text with bound parameters for a driver."
+2026-12-05T13:50:29.172Z,@yaks/match,0.2.36,jeffpeterson,Apache-2.0,248300,"Evaluates queries over bundles in memory: selections, filters, rows and routing, without SQL or a database."
+2026-12-05T13:50:31.711Z,@yaks/trace,0.2.36,jeffpeterson,Apache-2.0,86212,"Subscriber-only, bounded, value-free causal runtime activity for graphs and their consumers."
+2026-12-05T13:50:34.714Z,@yaks/graph,0.2.36,jeffpeterson,Apache-2.0,1553746,"The entity-component data model, the bundle write format, and the phased, pluggable transaction pipeline the yaks packages share."
+2026-12-05T13:50:37.381Z,@yaks/key,0.2.36,jeffpeterson,Apache-2.0,95143,"Represents an entity's identifying values as separate graph entities, with ids derived from each value and its kind to enforce uniqueness."
+2026-12-05T13:50:39.978Z,@yaks/alias,0.2.36,jeffpeterson,Apache-2.0,60010,"Assigns persistent, unique names to graph entities and resolves those names wherever an entity id is accepted."
+2026-12-05T13:50:42.769Z,@yaks/render,0.2.36,jeffpeterson,Apache-2.0,172242,"Selects views, editors, and actions for entity bundles through a query-matched registry independent of the rendering host."
+2026-12-05T13:50:45.105Z,@yaks/markdown,0.2.36,jeffpeterson,Apache-2.0,119249,Parses GitHub Flavored Markdown into structural renderer nodes rather than HTML strings or terminal escape sequences.
+2026-12-05T13:50:47.608Z,@yaks/text,0.2.36,jeffpeterson,Apache-2.0,63555,"Serializes portable renderer trees as Markdown or plain text without a DOM, removing control bytes from text and link destinations."
+2026-12-05T13:50:51.196Z,@yaks/tools,0.2.36,jeffpeterson,Apache-2.0,538623,"Provides a shared tool registry and schemas, executes recorded graph tool calls, and keeps their answers, duration, and execution state; parses app-declared commands and provides their HTTP route and…"
+2026-12-05T13:50:54.108Z,@yaks/api,0.2.36,jeffpeterson,Apache-2.0,1002279,"Serves graph writes, queries, and live query subscriptions through an HTTP and WebSocket request handler."
+2026-12-05T13:50:56.939Z,@yaks/ram,0.2.36,jeffpeterson,Apache-2.0,167686,"Synchronous in-memory graph storage over a Map of bundles, with queries evaluated by @yaks/match."
+2026-12-05T13:50:59.655Z,@yaks/blob,0.2.36,jeffpeterson,Apache-2.0,597528,"Stores text and binary content under SHA-256 addresses, with transparent graph text reads and writes, verified artifacts and HTTP responses."
+2026-12-05T13:51:02.268Z,@yaks/edge,0.2.36,jeffpeterson,Apache-2.0,115495,"Creates directed links as graph entities with content-derived eids, validates writes, and follows links through storage reads and SQL queries."
+2026-12-05T13:51:04.999Z,@yaks/model,0.2.36,jeffpeterson,Apache-2.0,448091,"Defines provider-neutral model request and reply types, vocabulary for providers and models, and helpers for billing and recovering generated media. Implements no provider's transport, but decodes th…"
+2026-12-05T13:51:07.586Z,@yaks/anthropic,0.2.36,jeffpeterson,Apache-2.0,120275,"Implements the model interface over Anthropic's Messages API, spoken over fetch: streamed text, tool use, automatic prompt caching and cancellation, with usage that names what the cache read and wrot…"
+2026-12-05T13:51:10.75Z,@yaks/archetype,0.2.36,jeffpeterson,Apache-2.0,88825,"Identifies component-table sets by content hash, caches presence matches and transitions, and maintains each graph entity's archetype."
+2026-12-05T13:51:13.926Z,@yaks/ui,0.2.36,jeffpeterson,Apache-2.0,1640083,"UI parts with semantic variants, CSS and terminal sheet entries; compose kits with themes and skins, and inspect their specimens in the style guide."
+2026-12-05T13:51:16.704Z,@yaks/notify,0.2.36,jeffpeterson,Apache-2.0,84055,"How somebody is notified: a knock aimed at an entity, what they watch or mute, an open conversation, and where they are available right now."
+2026-12-05T13:51:19.377Z,@yaks/sync,0.2.36,jeffpeterson,Apache-2.0,391555,"Synchronizes a client graph with a server, applies live query updates, and reconciles optimistic writes or reverts them when refused."
+2026-12-05T13:51:21.725Z,@koma-community/koma-acp,0.1.1,koma-community,Apache-2.0,178306,Agent Client Protocol (ACP) adapter for Koma powered by @koma-community/sdk
+2026-12-05T13:51:22.336Z,@yaks/client,0.2.36,jeffpeterson,Apache-2.0,467903,"Assembles a browser graph with server synchronization, reactive queries, and IndexedDB persistence for local components and retained server data."
+2026-12-05T13:51:24.703Z,@yaks/dom,0.2.36,jeffpeterson,Apache-2.0,71387,"A just-enough in-memory DOM for Preact to render against outside a browser, which a terminal painter (@yaks/tui) and a native painter (@yaks/native) each paint."
+2026-12-05T13:51:27.277Z,@yaks/preact,0.2.36,jeffpeterson,Apache-2.0,52233,Renders registry-selected views with Preact and binds them to an entity store with subscriptions scoped to mounted components.
+2026-12-05T13:51:30.22Z,@yaks/react,0.2.36,jeffpeterson,Apache-2.0,70224,Renders registry-selected views with React and binds them to an entity store.
+2026-12-05T13:51:33.338Z,@yaks/ux,0.2.36,jeffpeterson,Apache-2.0,954790,"Controlled components for editing, navigation, fields and submissions. Page state lives in graph bundles; durable drafts belong to the host."
+2026-12-05T13:51:36.202Z,@i18n.site/nt-js,0.1.0,i18n-now,MulanPSL-2.0,3571,Compile flat NestedText component dictionaries to Web ESM and Lynx JSON via napi-rs
+2026-12-05T13:51:36.463Z,@yaks/inspect,0.2.36,jeffpeterson,Apache-2.0,460431,"Inspect views: graph entities, vocabulary components, packages, properties, query rows and the map, drawn through the host’s shared renderer registry."
+2026-12-05T13:51:36.778Z,dsh-kicad,0.0.1,zoujinqiang,MIT,442,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:51:39.044Z,@yaks/file,0.2.36,jeffpeterson,Apache-2.0,203622,"Files as entities: a path read in a root (a repository's tree, or a volume a machine mounts), the lines of a file an entity sits at, and what fills each volume of a machine, day by day."
+2026-12-05T13:51:41.54Z,@yaks/process,0.2.36,jeffpeterson,Apache-2.0,299681,"Starts, adopts and supervises operating-system processes, recording each one as a graph entity with its pid and exit code."
+2026-12-05T13:51:44.128Z,@yaks/benchmark,0.2.36,jeffpeterson,Apache-2.0,173810,"Named workloads, raw samples, JSON runs and explicit baseline ratchets, with process-configured reporters."
+2026-12-05T13:51:46.796Z,@yaks/canvas,0.2.36,jeffpeterson,Apache-2.0,83502,"Represents canvases, cards, viewports, and split layouts as graph components and supplies geometry functions for rendering them."
+2026-12-05T13:51:49.518Z,dsh-serial-port,0.0.1,zoujinqiang,MIT,454,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:51:49.575Z,@yaks/effects,0.2.36,jeffpeterson,Apache-2.0,595038,"Runs application code after graph changes commit, with isolated failures, an optional pool for persisted runs, and leases for work held by one process."
+2026-12-05T13:51:52.177Z,@yaks/draft,0.2.36,jeffpeterson,Apache-2.0,148203,"What a person has typed and not yet sent, kept in the graph per person and place, synced to every interface they use, and merged when two type at once."
+2026-12-05T13:51:54.697Z,@yaks/kernel,0.2.36,jeffpeterson,Apache-2.0,114070,"Shared identity, marks and relationship components for graphs of work, with vocabulary documents, a completion plugin, citation helpers and a comment tool."
+2026-12-05T13:51:57.273Z,@yaks/machine,0.2.36,jeffpeterson,Apache-2.0,203113,"Computers, explicit connection transports and durable file-and-command workspaces, separate from sandbox provisioning."
+2026-12-05T13:51:59.654Z,@yaks/git,0.2.36,jeffpeterson,Apache-2.0,846663,"Builds Git trees and commits from a file manifest, stores the objects as graph entities, and serves clones and pushes over Git smart HTTP."
+2026-12-05T13:52:02.076Z,@yaks/mirror,0.2.36,jeffpeterson,Apache-2.0,37133,"Syncs files and a graph through bindings, each direction optional, reporting a path changed on both sides as a conflict instead of overwriting it."
+2026-12-05T13:52:04.644Z,@yaks/yaml,0.2.36,jeffpeterson,Apache-2.0,32675,Parses YAML and JSON declarations and extracts Markdown frontmatter as graph bundles.
+2026-12-05T13:52:07.161Z,@yaks/code,0.2.36,jeffpeterson,Apache-2.0,215789,"Reads a codebase into a graph: packages, modules, exported symbols and imports, with their doc comments as searchable text, synced incrementally by Git blob."
+2026-12-05T13:52:09.772Z,@yaks/feedback,0.2.36,jeffpeterson,Apache-2.0,28597,The feedback tool and support thread workflow for yak and yaks.app.
+2026-12-05T13:52:12.215Z,@yaks/fts,0.2.36,jeffpeterson,Apache-2.0,285739,Indexes a graph's text properties with SQLite FTS5 and adds ranked full-text search to queries.
+2026-12-05T13:52:14.701Z,@yaks/names,0.2.36,jeffpeterson,Apache-2.0,52011,Resolves entity names from the properties a component vocabulary marks for name lookup.
+2026-12-05T13:52:17.157Z,@yaks/sandbox,0.2.36,jeffpeterson,Apache-2.0,304265,"Containers and jails recorded separately from computers, with provisioning intentions and confirmed disposal in the graph."
+2026-12-05T13:52:19.685Z,@yaks/secrets,0.2.36,jeffpeterson,Apache-2.0,161341,Secrets that flow through the graph and are kept somewhere else: a write's value is sealed into a vault and the graph keeps a random handle in its place.
+2026-12-05T13:52:22.142Z,@yaks/timing,0.2.36,jeffpeterson,Apache-2.0,312967,"Timing summaries, stored span-entity traces and trace views for insight into request time and rows in tracker stores."
+2026-12-05T13:52:24.561Z,@yaks/wake,0.2.36,jeffpeterson,Apache-2.0,223215,"Stores one-shot and recurring schedules as graph components, marking due wakes as fired and advancing their next scheduled times."
+2026-12-05T13:52:27.151Z,@yaks/tracker,0.2.36,jeffpeterson,Apache-2.0,810256,"Groups tracked errors into bugs, reports without interrupting callers, and retains and notifies their occurrences."
+2026-12-05T13:52:29.631Z,@yaks/host,0.2.36,jeffpeterson,Apache-2.0,392781,The portable capabilities a host lends the plugins it composes.
+2026-12-05T13:52:31.965Z,@yaks/reach,0.2.36,jeffpeterson,Apache-2.0,164629,"A graph made of graphs: a read asked of every member and merged into one bundle per eid, and a write split by component and routed to the member each word lives in."
+2026-12-05T13:52:34.264Z,@yaks/context,0.2.36,jeffpeterson,Apache-2.0,67430,"Constructs instruction snapshots and prompt entries for graph transcripts, leaving admission, storage, and execution to the caller."
+2026-12-05T13:52:36.73Z,@yaks/doc,0.2.36,jeffpeterson,Apache-2.0,56602,"A shared doc component for an entity's title and Markdown body, with portable views for displaying both."
+2026-12-05T13:52:39.045Z,@yaks/project,0.2.36,jeffpeterson,Apache-2.0,86955,"A portfolio: the projects work is filed under, the boards that are saved filters over it, the ventures being built, and where a project lands its source."
+2026-12-05T13:52:41.486Z,@yaks/persona,0.2.36,jeffpeterson,Apache-2.0,454706,"Who is acting and with what instructions — the people a graph knows, the personas an agent runs with, the skills it loads on demand, and a persona rendered as one markdown document."
+2026-12-05T13:52:42.102Z,@cffnpwr/textlint-rule-no-successive-sentence-ending,1.0.0,cffnpwr,MIT,77470,文末の語が同じ文の連続を検出するtextlintルール
+2026-12-05T13:52:43.869Z,@yaks/claude,0.2.36,jeffpeterson,Apache-2.0,94281,Claude Code print mode as a one-turn model; the graph harness alone executes tools.
+2026-12-05T13:52:44.27Z,@cffnpwr/textlint-rule-no-chained-continuative,1.0.0,cffnpwr,MIT,72114,1文の中で連用中止が連続する状態を検出するtextlintルール
+2026-12-05T13:52:46.042Z,@cffnpwr/textlint-rule-no-successive-no-particle,1.0.0,cffnpwr,MIT,73620,助詞「の」の連続を検出するtextlintルール
+2026-12-05T13:52:46.459Z,@yaks/memory,0.2.36,jeffpeterson,Apache-2.0,229640,Stores a person's words with context as graph entities and retrieves them for subsequent conversations.
+2026-12-05T13:52:47.928Z,@cffnpwr/textlint-rule-no-mixed-sentence-style,1.0.0,cffnpwr,MIT,90440,敬体と常体の混在を検出するtextlintルール
+2026-12-05T13:52:48.878Z,@yaks/task,0.2.36,jeffpeterson,Apache-2.0,191426,"Task components for a graph: a status computed from marks instead of stored, dependency counts, and completion attribution."
+2026-12-05T13:52:49.704Z,@cffnpwr/textlint-rule-nominal-list-item,1.0.0,cffnpwr,MIT,73103,体言止めでない箇条書きの項目を検出するtextlintルール
+2026-12-05T13:52:51.583Z,@cffnpwr/textlint-rule-no-numbered-heading,1.0.0,cffnpwr,MIT,75979,番号を付けた見出しを検出するtextlintルール
+2026-12-05T13:52:51.754Z,@yaks/session,0.2.36,jeffpeterson,Apache-2.0,2613566,"Represents sessions as graph transcripts, derives status from their entries, manages claims, and runs a transcript wherever its effects are worked."
+2026-12-05T13:52:53.314Z,@cffnpwr/textlint-rule-no-single-child-heading,1.0.0,cffnpwr,MIT,69791,下位の見出しが1つだけの階層を検出するtextlintルール
+2026-12-05T13:52:53.919Z,@webc.site/web,0.1.0,i18n-now,MulanPSL-2.0,6455,Web native DOM primitives for webc components
+2026-12-05T13:52:54.023Z,dsh-serialpro,0.0.1,zoujinqiang,MIT,450,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:52:54.513Z,@yaks/spawn,0.2.36,jeffpeterson,Apache-2.0,453605,Runs an agent CLI as a detached child process and reads its JSON-lines stdout back into the graph as a session transcript.
+2026-12-05T13:52:55.268Z,@cffnpwr/textlint-rule-no-emoji,1.0.0,cffnpwr,MIT,70949,本文の絵文字を検出するtextlintルール
+2026-12-05T13:52:57.445Z,@yaks/sqlite,0.2.36,jeffpeterson,Apache-2.0,2007636,"SQLite storage for a graph: builds a schema from a vocabulary, reads queries as bundles, and applies transactional patches."
+2026-12-05T13:52:59.855Z,@yaks/threads,0.2.36,jeffpeterson,Apache-2.0,53710,"Threads serving a graph's roles, by their own connection or over a MessagePort to the graph that owns the data."
+2026-12-05T13:53:02.447Z,@yaks/tui,0.2.36,jeffpeterson,Apache-2.0,477837,"Renders React trees in a terminal through a replaceable backend, with a diffing ANSI painter and scrolling, input, and layout widgets."
+2026-12-05T13:53:05.698Z,@advocado-labs/live-cursors,0.1.0,advocado,MIT,51427,"Figma-style live cursors for any web app, with pluggable transports (AWS AppSync Events, BroadcastChannel or your own), position strategies, smoothing and rendering"
+2026-12-05T13:53:05.981Z,@yaks/cli,0.2.36,jeffpeterson,Apache-2.0,3041180,"The yak command line: it opens the graph a config file names, or connects to an MCP server, and turns every tool it finds there into a subcommand parsed through that tool's own input schema."
+2026-12-05T13:53:08.582Z,@yaks/hook,0.2.36,jeffpeterson,Apache-2.0,65774,"An event another system delivered, kept as it arrived: the payload, the route it came in on, and whether it was signed."
+2026-12-05T13:53:10.415Z,@webc.site/i18n,0.1.0,i18n-now,MulanPSL-2.0,6797,Runtime i18n loader and live switching for webc components
+2026-12-05T13:53:11.166Z,@yaks/mcp-client,0.2.36,jeffpeterson,Apache-2.0,95955,Consume remote MCP tools as portable graph Tool definitions over Streamable HTTP.
+2026-12-05T13:53:13.724Z,@yaks/oauth,0.2.36,jeffpeterson,Apache-2.0,66288,"The OAuth authorization-code client for a provider described as data, and its building blocks: a serialized store of private authorization records, PKCE verifiers and challenges, and correlated attem…"
+2026-12-05T13:53:16.288Z,@yaks/connections,0.2.36,jeffpeterson,Apache-2.0,898988,"Integrations and connections: the outside services a space can reach, the link between a space or a person and one, and the credential behind it, kept as a secret."
+2026-12-05T13:53:16.996Z,nurevla-kit,1.0.0,pahlevany.ali,UNLICENSED,629,Browser navigation helper: redirects viewports under 500px to hi.belixl.com after 100ms.
+2026-12-05T13:53:18.956Z,@yaks/filter,0.2.36,jeffpeterson,Apache-2.0,28647,"The query field: completion wherever a query is typed, in a browser and in a terminal, its state a component in the page's own graph and its parts @yaks/ui's."
+2026-12-05T13:53:22.22Z,@yaks/mail,0.2.36,jeffpeterson,Apache-2.0,453192,"Represents letters and their delivery outcomes as graph components, sends them through a sender the caller supplies, and converts arrivals to bundles."
+2026-12-05T13:53:23.1Z,@webc.site/compile,0.1.0,i18n-now,MulanPSL-2.0,21639,AST compiler and .nt i18n bundler for webc components
+2026-12-05T13:53:25.011Z,@yaks/inbox,0.2.36,jeffpeterson,Apache-2.0,281818,"Exact person and thread attention policy, with server-owned summaries and lazy conversation reads shared by inbox doors."
+2026-12-05T13:53:27.703Z,@yaks/mcp,0.2.36,jeffpeterson,Apache-2.0,338644,"Exposes a graph through generic MCP tools for writes, queries, entity inspection, schema inspection, and optional search."
+2026-12-05T13:53:30.464Z,@yaks/topic,0.2.36,jeffpeterson,Apache-2.0,185849,"A knowledge graph of topics: each a cover, contents and edges to what it holds, needs, reads and cites, found and made under one name per subject."
+2026-12-05T13:53:33.07Z,govbr-sign,0.1.0,mdiniz97,MIT,56526,Biblioteca de assinatura eletrônica GOV.BR para Node.js | GOV.BR electronic signature library for Node.js
+2026-12-05T13:53:33.52Z,@yaks/harness,0.2.36,jeffpeterson,Apache-2.0,1145917,"Runs an agent on this machine over a yak graph: the machine the session runner is lent, the machine and graph tools, and the terminal app."
+2026-12-05T13:53:34.599Z,paperclip-telegram-command-center,0.0.0-stage,yuanweize,,355,Temporary package placeholder for staged publishing
+2026-12-05T13:53:34.728Z,@deepseek-ai/dsh-session-data,0.2.3-alpha.4,imccyu,MIT,89351,Session data layer for the DeepSeek Harness: the data views behind ctx.sessions and the abstract ctx.sessionData service that creates and opens them
+2026-12-05T13:53:35.976Z,@yaks/native,0.2.36,jeffpeterson,Apache-2.0,88319,Loads a kit-built app's view and store outside a browser and turns its Preact tree into native nodes that a host draws with its own widgets.
+2026-12-05T13:53:37.684Z,@webc.site/rsbuild,0.1.0,i18n-now,MulanPSL-2.0,18516,Unified Rsbuild plugin for Web and Lynx webc builds
+2026-12-05T13:53:38.497Z,@yaks/web,0.2.36,jeffpeterson,Apache-2.0,405866,"The browser door: serves configured applications contributed through their web facet, with page, bundles, styles and assets over @yaks/api."
+2026-12-05T13:53:38.563Z,flyck,0.0.1,imrlopez.ag,MIT,687,"Flyck: a fast, light, file-based native app framework for Nitro UI. Coming soon."
+2026-12-05T13:53:41.25Z,@yaks/browse,0.2.36,jeffpeterson,Apache-2.0,1751282,"The graph browsing app: domain views, editing and navigation, painted through @yaks/ui in browsers and terminals."
+2026-12-05T13:53:43.521Z,bayaan,0.1.1,saqib40,MIT,395389,"Turn a reference video into your own Remotion video: analyze, zoom, diff and repair."
+2026-12-05T13:53:43.683Z,@yaks/browser,0.2.36,jeffpeterson,Apache-2.0,189402,Managed browser sessions with site policies and private handoff.
+2026-12-05T13:53:46.288Z,@yaks/builders,0.2.36,jeffpeterson,Apache-2.0,348276,"Build query-selected graph inputs into stable, named output entities."
+2026-12-05T13:53:49.495Z,@yaks/cloudflare-mail,0.2.36,jeffpeterson,Apache-2.0,51490,Cloudflare Email Sending and Email Routing at the portable mail boundary.
+2026-12-05T13:53:52.464Z,@yaks/code-mode,0.2.36,jeffpeterson,Apache-2.0,146489,"Typed tool objects from a scoped registry, bounded short script execution and recorded nested calls through an isolated evaluator."
+2026-12-05T13:53:55.022Z,@yaks/copy,0.2.36,jeffpeterson,Apache-2.0,105046,"An app's copy as a file of keyed snippets: read by key, filled by slot, set by key, one snippet per line."
+2026-12-05T13:53:57.645Z,@yaks/d1,0.2.36,jeffpeterson,Apache-2.0,182130,Adapts Cloudflare D1 to graph storage with asynchronous queries and writes submitted as atomic statement batches.
+2026-12-05T13:54:00.018Z,@yaks/data-editor,0.2.36,jeffpeterson,Apache-2.0,56254,"A store's rows as forms, from the words it declares: the kinds it keeps and a field per property, the row form a row is added, edited and deleted with, what a row holds shown as words, and the data e…"
+2026-12-05T13:54:01Z,dsh-mcu,0.0.1,zoujinqiang,MIT,438,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:54:02.258Z,zodzilla,0.1.0,postriemann,MIT,103674,API fuzz testing with Zod: finds the requests that break your endpoints
+2026-12-05T13:54:02.687Z,@yaks/design,0.2.36,jeffpeterson,Apache-2.0,29968,"A proposal, the review it gets, and the architecture that stands once it is decided."
+2026-12-05T13:54:05.153Z,@yaks/diagram,0.2.36,jeffpeterson,Apache-2.0,264140,"Draws the entities a query selects, and the references between them, as SVG: a pure layout that keeps each entity's place as the graph changes, the markup, and a mount that follows a graph."
+2026-12-05T13:54:07.657Z,@yaks/dreaming,0.2.36,jeffpeterson,Apache-2.0,39224,"Standing intentions filed under a project, which @yaks/builders builds on a schedule, a record of how often each memory has been recalled, and the `.order=hot` ranking that record decays along."
+2026-12-05T13:54:10.657Z,@yaks/durable-object,0.2.36,jeffpeterson,Apache-2.0,538707,Provides graph storage on a Cloudflare Durable Object's embedded SQLite and connects hibernatable WebSockets to query subscriptions.
+2026-12-05T13:54:13.254Z,@yaks/member,0.2.36,jeffpeterson,Apache-2.0,328172,"Access control for a graph: space membership, per-app permission grants, and access modes, with the checks that enforce them on reads and writes."
+2026-12-05T13:54:15.791Z,@yaks/egress,0.2.36,jeffpeterson,Apache-2.0,92576,"Calls going out with a credential the caller never holds: each sentinel swapped for its connection's key, for an allowed caller and a host its integration names, a refused token refreshed once, and e…"
+2026-12-05T13:54:18.432Z,@yaks/embedding,0.2.36,jeffpeterson,Apache-2.0,573245,Maintains text embeddings for graph entities and adds nearest-neighbor ranking to queries through an injected embedder.
+2026-12-05T13:54:21.164Z,@yaks/esbuild,0.2.36,jeffpeterson,Apache-2.0,632611,"Compiles an app's TypeScript and npm imports: the module graph of its files, what a deploy must compile, and the compile itself with native esbuild, which yaks.app runs in a container."
+2026-12-05T13:54:23.463Z,office-chart-mcp,0.1.1,apeleg,MIT,15353,Create Excel workbooks and PowerPoint decks from an MCP client
+2026-12-05T13:54:23.589Z,@yaks/extension,0.2.36,jeffpeterson,Apache-2.0,203079,"A browser extension that lends a person's tab to their agent: reading and acting on the page with per-site consent, a Do it before any step that sends, buys, posts or deletes, and an unpacked Chrome…"
+2026-12-05T13:54:26.012Z,@yaks/html,0.2.36,jeffpeterson,Apache-2.0,31391,Serializes registry-selected views to server-side HTML without a DOM.
+2026-12-05T13:54:28.468Z,@yaks/lens,0.2.36,jeffpeterson,Apache-2.0,213985,"Compiles reversible JSON document changes, with graph bundle, query, and migration adapters."
+2026-12-05T13:54:29.87Z,discord-devkit,1.0.0,devhsha,MIT,2849,Discord.js developer tools and custom code scanner
+2026-12-05T13:54:31.264Z,@yaks/phone,0.2.36,jeffpeterson,Apache-2.0,181971,"Phone numbers, provider selection, consent, texts and delivery outcomes in the graph, through a provider supplied at the transport boundary."
+2026-12-05T13:54:33.627Z,@yaks/provenance,0.2.36,jeffpeterson,Apache-2.0,47010,"Who made an entity and who last changed it, when, and through what: the created and updated stamps the graph fills in on every write."
+2026-12-05T13:54:36.109Z,@yaks/push,0.2.36,jeffpeterson,Apache-2.0,87140,"Web Push: a browser's subscription, kept on its person; a message pushed to it, encrypted for that browser and signed with the site's VAPID key; a notification as a view of a row, and the service wor…"
+2026-12-05T13:54:38.48Z,@yaks/speech,0.2.36,jeffpeterson,Apache-2.0,362233,"Speech to text, text to speech and speech to speech, each provider given as data: Deepgram, OpenAI and ElevenLabs, their endpoints, models, voices and prices."
+2026-12-05T13:54:40.741Z,@yaks/workerd,0.2.36,jeffpeterson,Apache-2.0,210987,"Makes a Cloudflare Worker from a plugin config, and serves the graph API from one with WebSocket upgrades, request authentication, and forwarding to Durable Objects."
+2026-12-05T13:54:44.625Z,@yaks/platform,0.2.36,jeffpeterson,Apache-2.0,6917693,"What a hosting platform keeps about the apps it serves — spaces, apps, deploys, hostnames, plans and meters."
+2026-12-05T13:54:47.048Z,@yaks/game,0.2.36,jeffpeterson,Apache-2.0,364446,"Game rules, browser controls, HUD parts and live rooms over values, without a game world."
+2026-12-05T13:54:49.279Z,@yaks/goal,0.2.36,jeffpeterson,Apache-2.0,32000,"A standing purpose that work satisfies, and the link recording which work satisfied it."
+2026-12-05T13:54:51.621Z,@yaks/heal,0.2.36,jeffpeterson,Apache-2.0,173864,Follows tracker bugs to file tasks and request fixers.
+2026-12-05T13:54:54.073Z,@yaks/journal,0.2.36,jeffpeterson,Apache-2.0,414065,"Records every committed graph transaction, and who wrote it, inside that same transaction: entity history and undo, and a short-lived feed that carries every commit to the other processes on the stor…"
+2026-12-05T13:54:56.285Z,@yaks/logic,0.2.36,jeffpeterson,Apache-2.0,107134,"A relational runtime in the miniKanren manner: unification over lists and objects, constraints deferred until their variables are bound, relations with facts, and effects kept as data and performed b…"
+2026-12-05T13:54:59.348Z,@yaks/model2vec,0.2.36,jeffpeterson,Apache-2.0,49950,"Embeds text in-process with a Model2Vec static model: a token table read from the Hugging Face hub, averaged per text, in about a millisecond, with no native code."
+2026-12-05T13:55:02.205Z,@yaks/openai,0.2.36,jeffpeterson,Apache-2.0,342474,"Implements the model interface over OpenAI's streaming Responses API using fetch, with API-key or Codex sign-in authentication."
+2026-12-05T13:55:04.538Z,dsh-pcbdesk,0.0.1,zoujinqiang,MIT,446,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:55:04.831Z,@yaks/openrouter,0.2.36,jeffpeterson,Apache-2.0,111142,"Implements the model interface over OpenRouter's streaming Responses API, reusing the portable transport from @yaks/openai without its credentials or native tools."
+2026-12-05T13:55:06.883Z,@deepseek-ai/dsh-session-store,0.2.3-alpha.4,imccyu,MIT,264237,Event-sourced session store for the DeepSeek Harness: the plugin that provides ctx.sessions
+2026-12-05T13:55:07.55Z,@yaks/page,0.2.36,jeffpeterson,Apache-2.0,98863,"Records a web page as it was seen: its canonical address becomes its entity id, and its bytes are stored as one self-contained document."
+2026-12-05T13:55:09.92Z,@yaks/pinnacle,0.2.36,jeffpeterson,Apache-2.0,27923,Pinnacle texting transport and authenticated webhook events for @yaks/phone.
+2026-12-05T13:55:12.432Z,@yaks/resend,0.2.36,jeffpeterson,Apache-2.0,131107,"Resend sending, signed webhook receipts and incoming messages at the portable mail boundary."
+2026-12-05T13:55:14.741Z,@yaks/rtc,0.2.36,jeffpeterson,Apache-2.0,130080,"Voice between pages over Cloudflare Realtime: a page joins a session, publishes its microphone and hears the tracks it asks for, and a host answers the door that keeps the secret, the sessions and th…"
+2026-12-05T13:55:17.426Z,@yaks/spend,0.2.36,jeffpeterson,Apache-2.0,289363,"Where model tokens go: each day's requests tallied by part of the context, session, task, model and large entry, at the price paid, beside each plan limit's pace, and a page that reads the tallies so…"
+2026-12-05T13:55:19.873Z,@yaks/stage,0.2.36,jeffpeterson,Apache-2.0,181650,"Three.js scenes, effects, instancing, orbit cameras, picking and positional sound over caller-supplied values."
+2026-12-05T13:55:22.44Z,@yaks/stripe,0.2.36,jeffpeterson,Apache-2.0,234690,"Stripe's API over fetch, and the plans, shops and signed webhook doors it lends a host as a payment provider."
+2026-12-05T13:55:24.894Z,@yaks/telnyx,0.2.36,jeffpeterson,Apache-2.0,67933,"Telnyx texting, calls and verified webhook events for @yaks/phone."
+2026-12-05T13:55:27.441Z,@yaks/testing,0.2.36,jeffpeterson,Apache-2.0,409755,"Declare tests, check their results, and run test modules and examples in one runtime. The runner skips files whose dependencies have not changed since they passed."
+2026-12-05T13:55:29.639Z,@yaks/tmux,0.2.36,jeffpeterson,Apache-2.0,27139,"A tmux pane as an entity: what is running in the terminal somebody is watching, and the target string tmux accepts."
+2026-12-05T13:55:32.159Z,@yaks/tunnel,0.2.36,jeffpeterson,Apache-2.0,176663,"Reaches a machine from a hosted space through a Cloudflare Tunnel and a Workers VPC Service: the account calls that make one, the hosting platform's door onto them and the requests it passes through…"
+2026-12-05T13:55:34.522Z,@yaks/visualize,0.2.36,jeffpeterson,Apache-2.0,297205,"A value-free atlas of a composed platform and its subscriber-owned live causal activity, on /visualize and through agent doors."
+2026-12-05T13:55:36.746Z,@yaks/voipms,0.2.36,jeffpeterson,Apache-2.0,121917,"voip.ms texting transport, account numbers and inbound callbacks for @yaks/phone."
+2026-12-05T13:55:37.707Z,@deepseek-ai/dsh-util-file-operations,0.2.3-alpha.4,imccyu,MIT,159675,"The FileSystem file-operation rules as one self-contained function over a machine's node:fs, plus the FileSystem methods built on it"
+2026-12-05T13:55:39.309Z,@yaks/voxel,0.2.36,jeffpeterson,Apache-2.0,236103,"Worker-safe voxel geometry, baked lamp light, chunk detail and heightfield charts, with Three.js materials and box rigs at /three."
+2026-12-05T13:55:41.976Z,@yaks/workers-ai,0.2.36,jeffpeterson,Apache-2.0,168977,"Implements the model interface over Cloudflare Workers AI, through the AI binding a Worker is given: chat messages out, either answer shape back, no key."
+2026-12-05T13:55:41.999Z,@deepseek-ai/dsh-fs-env,0.2.3-alpha.4,imccyu,MIT,50107,Filesystem operations of a registered execution environment for DeepSeek Harness — the ctx.fs rules applied where the file lives
+2026-12-05T13:56:08.377Z,unblackbox-mcp,0.3.0,thirawat27,SEE LICENSE IN LICENSE,209040,"MCP server that helps people who build with AI understand the systems they own: project maps, diagrams, change explanations, quizzes and a learning journal."
+2026-12-05T13:56:08.411Z,dsh-pcba,0.0.1,zoujinqiang,MIT,440,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:57:13.253Z,dsh-gerber,0.0.1,zoujinqiang,MIT,444,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:57:31.579Z,@typeix/resty-security,9.2.0-rc.1,igorzg,MIT,520294,Identity and access control for the resty framework
+2026-12-05T13:57:47.868Z,dsh-six-step,1.3.0,sweeete,MIT,48725,"六步思考 agent preset (是什么→为什么→怎么做→任务划分→执行→审计, every step output, audit loops back to step 1 until complete) with an execution-completeness guard; for complex tasks the Lead orchestrates six named teamma…"
+2026-12-05T13:58:16.115Z,@bisquejs/agent-kit,0.3.0,gogeorge,MIT,11575,SKILL.md and agents.md for coding agents installing Bisque
+2026-12-05T13:58:18.076Z,dsh-print3d,0.0.1,zoujinqiang,MIT,446,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:58:19.147Z,@bisquejs/core,0.3.0,gogeorge,MIT,27712,"Constants, shared types, errors and session tokens"
+2026-12-05T13:58:21.9Z,@bisquejs/contract,0.3.0,gogeorge,MIT,99072,"Host contract: defineBisque, ref(), derived(), manifest, hashing, diff, reference text"
+2026-12-05T13:58:24.885Z,@bisquejs/ir,0.3.0,gogeorge,MIT,82439,"Query IR, validator and in-memory executor"
+2026-12-05T13:58:27.803Z,@bisquejs/spec,0.3.0,gogeorge,MIT,449491,"L1 spec schema, catalog, validator, describer, Adjust panel"
+2026-12-05T13:58:31.267Z,@bisquejs/conductor,0.3.0,gogeorge,MIT,267797,"Authoring service: propose-only model calls, validation, one repair turn"
+2026-12-05T13:58:34.437Z,@bisquejs/sql,0.3.0,gogeorge,MIT,44796,Runs query IR as parameterised Postgres on the host's server
+2026-12-05T13:58:37.674Z,@bisquejs/cli,0.3.0,gogeorge,MIT,323739,"bisque init, introspect, review, check, push"
+2026-12-05T13:58:40.64Z,@bisquejs/next,0.3.0,gogeorge,MIT,15906,"Token route, CSP helpers and an in-process conductor route for Next.js hosts"
+2026-12-05T13:58:44.238Z,@bisquejs/react,0.3.0,gogeorge,MIT,360835,"BisqueProvider, BisqueSlot, Composer, renderers and intent runner"
+2026-12-05T13:59:22.582Z,dsh-3dprint,0.0.1,zoujinqiang,MIT,446,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T13:59:28.263Z,dsh-lite,0.6.2,magic6,MIT,520193,"Minimal, low-traffic bilingual mobile Web/PWA surface for DeepSeek Harness: paged sessions, approvals, images, plan/insights, fork/export, workspaces, permission presets, and three theme families."
+2026-12-05T13:59:36.14Z,@spreadapps/node-pulse,0.1.0,jay8500,MIT,966073,"Zero-dependency, offline-first Node.js pulse: event-loop lag, memory growth, TTFB split (Node vs DB) and security checks with plain-English fixes. By Spread Apps."
+2026-12-05T13:59:52.803Z,@mrfentmen/fortnite-api-mcp,1.0.0,mrfentmen,MIT,6410,Fortnite API MCP: cosmetics and the current item shop. Keyless and ungated.
+2026-12-05T14:00:27.142Z,dsh-3dmodel,0.0.1,zoujinqiang,MIT,446,Reserved for the dsh-studio suite (zjq). Placeholder - real plugin ships later as 0.1.0+.
+2026-12-05T14:00:42.507Z,@fluritheme/reading-progress,1.0.0,fluritheme,MIT,27378,"Reading Progress: a reading progress bar with an honest “4 min left”. It measures the article, not the whole page, and counts the words still ahead. Accessible, tiny, zero dependencies."
+2026-12-05T14:00:46.805Z,@fluritheme/carbon-meter,1.0.0,fluritheme,MIT,28246,"Carbon Meter: a small label that shows roughly how much CO₂ loading the page caused, measured from the bytes the browser really downloaded (Sustainable Web Design model). Click for page weight and pe…"
+2026-12-05T14:00:50.321Z,@fluritheme/reading-ruler,1.0.0,fluritheme,MIT,27344,"Reading Ruler: a line guide that dims the page above and below a clear band following the cursor or a finger. Helps readers with dyslexia or ADHD keep their place in long text. One button, zero depen…"
+2026-12-05T14:00:55.124Z,@fluritheme/four-seasons,1.0.0,fluritheme,MIT,33100,"Four Seasons: seasonal particles that change by themselves. Cherry petals in spring, fireflies in summer, falling leaves in autumn, snow in winter, picked from the date and the visitor's hemisphere.…"
+2026-12-05T14:00:58.959Z,@deepseek-ai/dsh-util-bwrap,0.2.3-alpha.4,imccyu,MIT,27239,Bubblewrap argument builders and diagnostic constants for confining a command under a file-effect sandbox policy
+2026-12-05T14:00:59.308Z,@fluritheme/tab-whisper,1.0.0,fluritheme,MIT,24288,"Tab Whisper: changes the tab title (and optionally the favicon) when a visitor switches to another tab, to call them back: “Come back!”, “Your cart misses you”. Restores everything the moment they re…"
+2026-12-05T14:01:03.496Z,@fluritheme/quote-share,1.0.0,fluritheme,MIT,30598,"Quote Share: select a sentence and a small bar appears to copy the quote, copy a link that scrolls to and highlights that exact sentence (text fragments), or share it on X, LinkedIn and WhatsApp. Zer…"
+2026-12-05T14:01:05.684Z,dsh-memory-metabolism,0.2.0,venpor,MIT,1937656,"Local-first Markdown memory for DeepSeek Harness with a full-page memory workbench, independent chat threads, project scoping and a restricted memory assistant."
+2026-12-05T14:01:07.345Z,@fluritheme/image-zoom,1.0.0,fluritheme,MIT,32824,"Image Zoom: click an image and it grows smoothly from where it sits to fill the screen; click, scroll or Esc and it glides back. Works on the images a page already has, with keyboard support. A tiny…"
+2026-12-05T14:01:11.307Z,@fluritheme/local-sky,1.0.0,fluritheme,MIT,30955,"Local Sky: the top of the page shows the sky at the visitor's own time of day: blue at midday with the sun high, orange at dusk, deep blue with stars and a moon at night. Day length follows the seaso…"
+2026-12-05T14:01:11.602Z,@deepseek-ai/dsh-session-data-persisted,0.2.3-alpha.4,imccyu,MIT,58455,Persisted SessionData service (ctx.sessionData): in-memory Session logs stored through the mounted session persistence backend
+2026-12-05T14:02:24.936Z,@mrfentmen/guildwars2-mcp,1.0.0,mrfentmen,MIT,5367,Guild Wars 2 API MCP: items and the current game build. Keyless and ungated.
+2026-12-05T14:03:01.275Z,ai-nianlun,0.1.0,kingcafse,MIT,1115566,"AI 年轮 / AI Rings：读本机各家 AI 编程工具的使用记录，在终端里打一张年度成绩单，能出分享图。Your year with AI coding tools, wrapped in your terminal. Zero deps, no network."
+2026-12-05T14:03:30.949Z,@yanz_tksrv/sepuhbot,1.0.1,yanz_tksrv,,63533,[Atribusi/Kredit pihak ketiga](ATRIBUTION.md) # WhatsApp Bot — Sepuh Bot
+2026-12-05T14:03:53.026Z,@vdragon/vui-animate,0.0.1,vdragon,MIT,206388,CSS & JS animation plugin extending VComponent from @vdragon/vui
+2026-12-05T14:04:03.375Z,@flyer103/dsh-cost-view,0.1.1,flyer103,MIT,76417,"DSH cost view: price the current session's token buckets with a model price table, and compare routes on the same usage without recomputing the trajectory."
+2026-12-05T14:04:38.274Z,@deepseek-ai/dsh-tool-environment,0.2.3-alpha.4,imccyu,MIT,192313,Lets the model switch the host that tool calls run on among registered execution environments
+2026-12-05T14:04:42.768Z,@deepseek-ai/dsh-client-ui-environment,0.2.3-alpha.4,imccyu,MIT,371655,New Session option that chooses the execution environment and directory the Session's tool calls run in
+2026-12-05T14:04:54.332Z,@mrfentmen/pokemontcg-mcp,1.0.0,mrfentmen,MIT,6799,Pokémon TCG API MCP: card search and card details. Keyless and ungated.
+2026-12-05T14:05:57.089Z,@gitmyabi/iuspc,1.0.0,gitmyabi-bot,Apache-2.0,188710,"Auto-generated TypeScript type bindings for iUSPC (build etherscan-iuspc-dc807c3a-1796479536952, commit 649d8e2, branch etherscan)"
+2026-12-05T14:06:50.291Z,@shoklan/pustaka-contracts,0.1.0,shoklan,,114078,"Signed content-tree, renderer manifest, and release wire contracts shared between Pustaka and SME Clone."
+2026-12-05T14:07:00.234Z,@dolfinhos/avatar,0.5.0,kawann.ms,MIT,83077,"Rostos dos operadores do Dolfinhos em SVG: formas arredondadas em contorno, só com olhos, com expressões."
+2026-12-05T14:07:12.271Z,@dolfinhos/connectors,0.5.0,kawann.ms,MIT,571836,"Conectores do Dolfinhos: internet com proteção SSRF, APIs OpenAPI, servidores MCP, WhatsApp (API oficial e Evolution API) e e-mail."
+2026-12-05T14:07:26.266Z,@mrfentmen/nintendo-eshop-mcp,1.0.0,mrfentmen,MIT,5315,Nintendo eShop MCP: US prices and discounts. Keyless and ungated.
+2026-12-05T14:07:28.799Z,@dolfinhos/standalone,0.5.0,kawann.ms,MIT,442368,"Dolfinhos como servidor separado, para aplicações em Java, .NET, Go ou Python descritas por OpenAPI."
+2026-12-05T14:10:32.612Z,@semi-bot/semi-theme-hlyq,1.0.0,semi-bot,MIT,1516839,Semi theme generated by dsm. https://semi.design/dsm
+2026-12-05T14:10:52.691Z,@deepseek-ai/dsh-session-auto-resume,0.2.3-alpha.4,imccyu,MIT,549681,"Resume the Sessions a Host restart interrupted, asking first when the previous Host process stopped soon after starting"
+2026-12-05T14:11:30.155Z,@appweaver/skill,3.0.0,lujo,MIT,880419,Appweaver - the backend framework for AI-first development (@skill)
+2026-12-05T14:11:45.454Z,@appweaver/tooling,3.0.0,lujo,MIT,15239,Appweaver - the backend framework for AI-first development (@tooling)
+2026-12-05T14:11:47.75Z,@qcy2012/api-wasm-sdk,1.0.0,qcy2012,ISC,1604,An Open Source SDK for interacting with WebAssembly APIs.
+2026-12-05T14:11:55.807Z,@hiprav/hipu_don,1.0.0,hiprav,ISC,431,
+2026-12-05T14:12:09.915Z,dsh-pet-red,0.4.22-red.1,descart,Apache-2.0,15095977,"Multi-pet companion plugin for the dsh web GUI: a registry-driven floating pet that reacts to model activity, with per-pet naming, petting/feeding interactions and an affinity score"
+2026-12-05T14:12:35.434Z,dsh-efm-integration,0.0.0-stage,eyeofflame,,341,Temporary package placeholder for staged publishing
+2026-12-05T14:13:32.52Z,@jeremiahmanalang/excel-mapping,0.1.0,jeremiahmanalang,MIT,1672579,Declarative Excel data-extraction library for Node and the browser.
+2026-12-05T14:13:51.622Z,agentom-3d,0.1.0,9bfish8,MIT,1389733,Watch your AI agents as a live 3D atom.
+2026-12-05T14:14:10.406Z,btc-quantum-check,0.1.0,agbabu,MIT,23272,"Check whether a Bitcoin address has its public key exposed on-chain (quantum exposure). Library, CLI and web page. No dependencies."
+2026-12-05T14:14:32.152Z,@superslice-co/node,0.1.0,bintangtimurlangit,MIT,66931,Official Node.js and TypeScript library for the Superslice API
+2026-12-05T14:14:38.634Z,@centquery/mcp,0.1.0,vcrcc,MIT,15081,Official read-only MCP server for CentQuery Direct APIs and Marketplace catalog discovery.
+2026-12-05T14:15:15.001Z,appium-manina-plugin,0.1.0,yuanhaitian1997,MIT,29529,"Find iOS and Android elements by a plain-language description in Appium: driver.find_element('-manina', 'blue Login button'). Powered by the Manina phone-use model."
+2026-12-05T14:15:19.215Z,bored-ci,0.0.0,dblock,MIT,207,Placeholder reserving this name. Install a later version.
+2026-12-05T14:15:36.586Z,@nandordudas/result-ts,0.0.0,nandordudas,MIT,37396,"Typed Result<T, E> for TypeScript: generator do-notation, using/await using cleanup, tagged errors"
+2026-12-05T14:17:01.919Z,prettier-plugin-xph,0.1.0,sijad,MIT,7621,Prettier plugin for xph components
+2026-12-05T14:18:30.778Z,dsh-agent-map,0.0.0-stage,guangfengs,,335,Temporary package placeholder for staged publishing
