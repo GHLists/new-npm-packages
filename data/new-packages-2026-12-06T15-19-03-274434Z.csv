@@ -1,0 +1,301 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-06T14:14:22.4Z,@amykit/workflow-look-check,0.10.0,amykit,MIT,16483,"The look-check workflow: a page is compared with its design, and the pixel difference it reports is classified before the look ships."
+2026-12-06T14:15:05.282Z,@echois/cli,0.1.0,7seas,MIT,129695,回声岛开发者命令行：代码节点作品的本地开发 / 检查 / 发布（echois frame），以及让 Agent 当 Bot 的 MCP 服务（echois mcp）
+2026-12-06T14:15:08.639Z,@tsootr/validation,0.1.0,tsootrdev,MIT,95365,"Schemas and validators: Standard Schema, JSON Schema export."
+2026-12-06T14:15:08.851Z,@comvi/editor,0.0.0,eugenebalabai,MIT,2139,Placeholder that reserves the name. The first real version is 0.8.0: the in-context editor script that the Comvi browser extension loads.
+2026-12-06T14:15:17.423Z,@tsootr/http,0.1.0,tsootrdev,MIT,119910,"HTTP kernel on Bun.serve: router, middleware, Context helpers, sessions, CSRF, SSE, static files."
+2026-12-06T14:15:18.869Z,@faustwave/audio-file,0.1.1,crafics,MIT,34851,"Read, describe and write WAV files: every PCM variant read as Float32 planes and metadata; whole files written as 32-bit float or dithered 16-bit. Pure TypeScript, no dependencies, no DOM, no Node."
+2026-12-06T14:15:21.825Z,@tsootr/database,0.1.0,tsootrdev,MIT,136369,"PostgreSQL on Bun.sql: tables, query builder, sql tag, transactions, SQL-file migrations (RFC 0005)."
+2026-12-06T14:15:26.131Z,@tsootr/queue,0.1.0,tsootrdev,MIT,67458,"Jobs on Postgres (RFC 0006): defineJob, transactional dispatch, workers, retries, the failed table, the scheduler."
+2026-12-06T14:15:30.434Z,@tsootr/cache,0.1.0,tsootrdev,MIT,30620,"Cache, locks and rate limits: Postgres driver by default, Redis driver optional."
+2026-12-06T14:15:34.6Z,@tsootr/mail,0.1.0,tsootrdev,MIT,41365,Mailer and messages; HTTP API and SMTP transports; previews.
+2026-12-06T14:15:38.815Z,@tsootr/notification,0.1.0,tsootrdev,MIT,35931,"Notifications over mail, SMS, WhatsApp and database channels."
+2026-12-06T14:15:43.148Z,@tsootr/auth,0.1.0,tsootrdev,MIT,60923,"Sessions, API tokens, passwords, phone + OTP, policies."
+2026-12-06T14:15:47.671Z,@tsootr/storage,0.1.0,tsootrdev,MIT,28596,Disks: local and S3-compatible; signed URLs; upload type sniffing.
+2026-12-06T14:15:52.243Z,@tsootr/telemetry,0.1.0,tsootrdev,MIT,26146,"OpenTelemetry traces, metrics and logs (OTLP/HTTP) for every kernel."
+2026-12-06T14:15:56.705Z,@tsootr/cli,0.1.0,tsootrdev,MIT,46948,"The kit CLI: RFC 0009 verbs, generators, dev supervisor."
+2026-12-06T14:16:00.91Z,@tsootr/testing,0.1.0,tsootrdev,MIT,39319,"Test kit: testApp(), HTTP assertions, database isolation, fakes, time travel."
+2026-12-06T14:16:05.133Z,@tsootr/vue,0.1.0,tsootrdev,MIT,114136,"Views and islands (RFC 0012): Vue pages rendered on the server, components hydrated as islands, asset build."
+2026-12-06T14:17:18.151Z,@mailquilt/templates,0.5.0,yourcodebuddy,MIT,597365,"Production-ready Starter emails and Saved Rows for the Mail Quilt email editor, in format v4. Zero runtime dependencies."
+2026-12-06T14:17:40.444Z,@duckwork-ai/quack-tts,0.1.0,azettl,Apache-2.0,102518,Quack TTS in the browser: a small English text-to-speech model (35.5M parameters) on ONNX Runtime
+2026-12-06T14:17:57.589Z,@mailquilt/mcp,0.5.0,yourcodebuddy,MIT,236353,"Model Context Protocol (MCP) server for Mail Quilt: create, edit, check, and render emails over stdio without a DOM."
+2026-12-06T14:18:31.914Z,@mailquilt/cli,0.5.0,yourcodebuddy,MIT,254382,"Command-line interface for Mail Quilt: render HTML and plain text, check emails in CI, launch MCP, and run a local live editor."
+2026-12-06T14:19:08.338Z,yardmaster-darwin-arm64,0.1.0,bartan34,MIT,15749552,"The macOS, Apple silicon binaries of Yardmaster. Install ""yardmaster"" instead."
+2026-12-06T14:19:13.33Z,yardmaster-darwin-x64,0.1.0,bartan34,MIT,17272234,"The macOS, Intel binaries of Yardmaster. Install ""yardmaster"" instead."
+2026-12-06T14:19:18.041Z,yardmaster-linux-arm64,0.1.0,bartan34,MIT,16010756,"The Linux arm64 (glibc 2.35 or newer) binaries of Yardmaster. Install ""yardmaster"" instead."
+2026-12-06T14:19:23.082Z,yardmaster-linux-x64,0.1.0,bartan34,MIT,18678048,"The Linux x86_64 (glibc 2.35 or newer) binaries of Yardmaster. Install ""yardmaster"" instead."
+2026-12-06T14:19:45.095Z,independoc,1.1.0,stakme,MIT,310201,"Zero-dependency static documentation site generator powered by Node.js standard APIs, Markdown, and standard HTML / Web Components."
+2026-12-06T14:20:42.187Z,ultimate,0.0.1,haza,MIT,334,Placeholder: this name is reserved for Ultimate.
+2026-12-06T14:20:58.164Z,@axelon/shared,0.1.0,rexen-studio,MIT,45761,"Axelon layer 0: error model, diagnostic types, error-code registry, escaping helpers."
+2026-12-06T14:21:23.569Z,@axelon/cache,0.1.0,rexen-studio,MIT,32961,"Axelon bounded LRU cache with single-flight, generations, tags, SWR, metrics."
+2026-12-06T14:21:29.328Z,@axelon/compiler,0.1.0,rexen-studio,MIT,430711,"Axelon .axl compiler: section scanner, template parser, analysis, codegen, scoped CSS."
+2026-12-06T14:21:33.805Z,@axelon/reactivity,0.1.0,rexen-studio,MIT,57175,"Axelon fine-grained push-pull signals, scopes, scheduler, resources, context."
+2026-12-06T14:21:50.786Z,@axelon/runtime,0.1.0,rexen-studio,MIT,60297,"Axelon component instances, lifecycle hooks, renderer contract."
+2026-12-06T14:21:55.635Z,@axelon/runtime-web,0.1.0,rexen-studio,MIT,78686,"Axelon DOM renderer (no virtual DOM), keyed lists, events, binding, mount/hydrate."
+2026-12-06T14:21:56.987Z,@qwen-code/native-linux-x64,0.29.5,yiliang114,,6471918,Platform native binaries for @qwen-code/qwen-code (linux-x64)
+2026-12-06T14:21:59.886Z,@axelon/core,0.1.0,rexen-studio,MIT,24206,"Axelon public authoring API: import { state, computed, onMount, ... } from ""@axelon/core""."
+2026-12-06T14:22:04.039Z,@axelon/ssr,0.1.0,rexen-studio,MIT,46558,"Axelon server renderer, request isolation, safe state serializer."
+2026-12-06T14:22:07.58Z,@axelon/router,0.1.0,rexen-studio,MIT,22718,"Axelon route patterns, ranking, ambiguity detection, file-route conventions."
+2026-12-06T14:22:12.101Z,@axelon/server,0.1.0,rexen-studio,MIT,141398,"Axelon HTTP runtime: routing, middleware, limits, errors, security headers, static files."
+2026-12-06T14:22:18.275Z,create-axelon,0.1.0,rexen-studio,MIT,1654183,Create a new Axelon project: npm create axelon@latest
+2026-12-06T14:22:22.22Z,@axelon/cli,0.1.0,rexen-studio,MIT,402645,"Axelon command line: create, dev, build, start, doctor."
+2026-12-06T14:22:23.008Z,@qwen-code/native-linux-arm64,0.29.5,yiliang114,,5489144,Platform native binaries for @qwen-code/qwen-code (linux-arm64)
+2026-12-06T14:22:25.654Z,@qwen-code/native-darwin-arm64,0.29.5,yiliang114,,5188677,Platform native binaries for @qwen-code/qwen-code (darwin-arm64)
+2026-12-06T14:22:25.769Z,@axelon/pulse,0.1.0,rexen-studio,MIT,241035,"Axelon PULSE: HTTP engine for Axelon — retries, HTTP cache, dedupe, queues, uploads/downloads with progress, streams, SSRF-safe Node transport, SSR integration, metrics."
+2026-12-06T14:22:28.674Z,@qwen-code/native-darwin-x64,0.29.5,yiliang114,,4754671,Platform native binaries for @qwen-code/qwen-code (darwin-x64)
+2026-12-06T14:22:30.582Z,@axelon/video,0.1.0,rexen-studio,MIT,515360,"Axelon Video Engine: FFmpeg processing (probe, convert, export, HLS, thumbnails), custom player, WebGL color, Video Studio."
+2026-12-06T14:22:31.778Z,@qwen-code/native-win32-x64,0.29.5,yiliang114,,5442262,Platform native binaries for @qwen-code/qwen-code (win32-x64)
+2026-12-06T14:24:21.738Z,medusa-kit-core,0.1.0,bines,MIT,302307,"Medusa Kit definitions and value checks, shared by the server and the admin. Plain TypeScript, no Node, no Medusa."
+2026-12-06T14:24:33.746Z,medusa-kit-admin,0.1.0,bines,MIT,376006,"Medusa Kit admin screens: a resource's table and form, settings, lists and roles, from the store's definitions."
+2026-12-06T14:24:47.101Z,@mdwrk/mdwrk-studio,0.0.0-stage,cobycloud,,341,Temporary package placeholder for staged publishing
+2026-12-06T14:24:58.931Z,medusa-kit,0.1.0,bines,MIT,785416,"Medusa Kit for Medusa 2: resources, settings, lists and roles defined as JSON, with their admin screens, API, import, export and activity log."
+2026-12-06T14:25:53.081Z,dsh-ontyra-memory,1.0.0,firefox2100,GPL-3.0-or-later,283461,"Long-term memory for DeepSeek Harness: a session briefing, recall on each prompt, the ontyra_* tools, and a ledger of episodes."
+2026-12-06T14:27:01.006Z,game-asset-pipeline,0.1.0,cplante,UNLICENSED,2833934,"Suivi local de la production d'assets de jeu vidéo : pipelines, approbations, contextes de génération. Interface Web et commandes JSON pour agents IA."
+2026-12-06T14:27:06.113Z,sitefix-guard,1.0.0,kotutitan,MIT,238948,SiteFix Guard — deterministic pre-deploy launch & SEO auto-fix CLI for static builds (dist/build/out/public) and live URLs.
+2026-12-06T14:27:42.572Z,apily-cli,0.2.0,yan_labs,UNLICENSED,39559,"Apily SDK, command-line client and MCP server"
+2026-12-06T14:28:04.362Z,remicache,0.1.1,jaswanthremiel,MIT,694987,Know when it's safe to reuse an LLM answer. A safety checker for semantic caches (not a cache itself).
+2026-12-06T14:28:16.21Z,@efficimo/cache,0.1.1,tejerka,MIT,47713,"Persistent browser cache on IndexedDB — per-entry TTL, atomic ops, cross-tab getOrSet, zero deps"
+2026-12-06T14:28:24.656Z,remicache-verifier,0.1.1,jaswanthremiel,MIT,17157,"Optional verifier for remicache: a small local cross-encoder (Transformers.js, ONNX, CPU)."
+2026-12-06T14:28:27.209Z,remicache-bench,0.1.1,jaswanthremiel,(MIT AND CC-BY-4.0),588901,Benchmark for false hits and true hits in semantic caches for LLM apps.
+2026-12-06T14:28:30.406Z,@ololadestephen/vouch-client,0.1.2,ololadestephen,MIT,20079,"Buyer SDK and MCP server for Vouch: verified, HCS-anchored market data over x402 on Hedera"
+2026-12-06T14:28:44.573Z,@equinor/fusion-components-web,0.0.0-trusted-publishing.0,_odin_,MIT,352,Placeholder reserving @equinor/fusion-components-web for npm trusted publishing.
+2026-12-06T14:28:49.693Z,@equinor/fusion-components-web-a2ui,0.0.0-trusted-publishing.0,_odin_,MIT,363,Placeholder reserving @equinor/fusion-components-web-a2ui for npm trusted publishing.
+2026-12-06T14:28:54.312Z,@equinor/fusion-components-web-markdown,0.0.0-trusted-publishing.0,_odin_,MIT,375,Placeholder reserving @equinor/fusion-components-web-markdown for npm trusted publishing.
+2026-12-06T14:28:58.887Z,@equinor/fusion-components-web-framework,0.0.0-trusted-publishing.0,_odin_,MIT,378,Placeholder reserving @equinor/fusion-components-web-framework for npm trusted publishing.
+2026-12-06T14:29:03.732Z,@equinor/fusion-components-react,0.0.0-trusted-publishing.0,_odin_,MIT,358,Placeholder reserving @equinor/fusion-components-react for npm trusted publishing.
+2026-12-06T14:29:10.335Z,craquelure,0.1.0,nissanboss,MIT,702356,"Coverage-guided fuzzer for JavaScript libraries that finds logic and security bugs without a harness, and hands the maintainer a ten-line reproducer."
+2026-12-06T14:29:59.883Z,@fidemcheck/mppx-guard,0.1.0,fidem-ops,MIT,15122,"Pre-payment guard for mppx (Machine Payments Protocol): on a 402, check which company runs the seller's domain at Fidem and stop unless it is verified. No dependencies."
+2026-12-06T14:30:04.496Z,@amphion/hash,0.3.0,nimajs,MIT,71035,"Password hashing manager with argon2id (default), bcrypt and scrypt drivers. Part of the Amphion framework for Node.js."
+2026-12-06T14:30:15.456Z,@faberlang/darwin-arm64,1.32.0,ianzepp,(MIT OR Apache-2.0),132592632,Prebuilt darwin-arm64 binary for the Faber programming language
+2026-12-06T14:30:17.532Z,@amphion/session,0.3.0,nimajs,MIT,184452,"Sessions with cookie, database and memory drivers, flash data, old input and CSRF protection. Part of the Amphion framework for Node.js."
+2026-12-06T14:30:33.516Z,@hp_song5/dsh-leave-mode,0.2.0,hp_song5,MIT,31865,离机模式：命令与界面按钮二合一。一次授权后自动放行所有会话的审批请求、自动答复提问，并在全部会话空闲后关机。
+2026-12-06T14:30:36.99Z,@amphion/auth,0.3.0,nimajs,MIT,398885,"Authentication: session, API token and JWT guards, the Authenticatable model, remember me and the auth middleware. Part of the Amphion framework for Node.js."
+2026-12-06T14:30:41.214Z,@gitmyabi/qsave,1.0.0,gitmyabi-bot,Apache-2.0,235835,"Auto-generated TypeScript type bindings for QSAVE (build etherscan-qsave-901f7802-1796567426036, commit 0176eaa, branch etherscan)"
+2026-12-06T14:30:49.632Z,sui-multi-client,0.1.1,berk-turan,MIT,61139,A Sui Core API client that uses gRPC and GraphQL together and falls back from one to the other when a transport fails
+2026-12-06T14:30:57.353Z,@amphion/authorization,0.3.0,nimajs,MIT,82695,"Gates and policies for authorization, like Laravel's. Part of the Amphion framework for Node.js."
+2026-12-06T14:31:15.642Z,@amphion/socialite,0.3.0,nimajs,MIT,76696,"OAuth 2.0 and OpenID Connect login (GitHub, Google, any OIDC provider), like Laravel Socialite. Part of the Amphion framework for Node.js."
+2026-12-06T14:31:40.756Z,iprinter,1.0.0,yusufksksjsjk,MIT,8696,"iPrinter uzaktan kontrol: sunucu, komut satırı ve kütüphane. Bağımlılık yok."
+2026-12-06T14:31:57.818Z,peer-bridge,0.6.0,uhd_kr,MIT,337560,"Zero-dependency local message broker, multi-AI orchestrator, MCP/Channel server, and standalone TUI viewer bridging Claude Code, Antigravity, Codex CLI, Gemini CLI, and Paseo sessions"
+2026-12-06T14:32:03.864Z,@heavendotdev/mastra,0.1.1,open-mesa,Apache-2.0,26020,Heaven (heaven.dev) Computers for Mastra workspaces
+2026-12-06T14:32:14.814Z,podmanager,1.0.0,rgdlr,MIT,323163,"The lightweight, native, and modern web based interface for Podman environments"
+2026-12-06T14:32:20.991Z,@wocker/db-plugin,1.0.0-beta.0,kearisp,MIT,412643,Database plugin for wocker
+2026-12-06T14:32:26.283Z,@faberlang/linux-x64,1.32.0,ianzepp,(MIT OR Apache-2.0),161733537,Prebuilt linux-x64 binary for the Faber programming language
+2026-12-06T14:33:31.298Z,@mirrorearth/weather-core,0.1.0,mirrorearth,Apache-2.0,523878,"Zero-map-dependency WebGL2 weather rendering engine with dual-frame scalar layers, GPU wind particles, palettes & point sampling for MirrorEarth"
+2026-12-06T14:33:34.152Z,proctord,0.0.1,ankit-tiwari-dev,MIT,1454,proctord: supervision for AI coding agents. Placeholder; the CLI is not released yet.
+2026-12-06T14:33:36.608Z,@mirrorearth/adapter-maplibre,0.1.0,mirrorearth,Apache-2.0,21767,MapLibre GL JS CustomLayerInterface adapter for @mirrorearth/weather-core (2D Mercator & 3D Globe)
+2026-12-06T14:33:39.919Z,@mirrorearth/adapter-mapbox,0.1.0,mirrorearth,Apache-2.0,23559,Mapbox GL JS v2/v3 CustomLayerInterface adapter for @mirrorearth/weather-core (2D Mercator & 3D Globe)
+2026-12-06T14:33:43.512Z,@mirrorearth/adapter-cesium,0.1.0,mirrorearth,Apache-2.0,26877,CesiumJS (3D Globe / 2.5D Columbus / 2D) adapter for @mirrorearth/weather-core
+2026-12-06T14:33:46.884Z,@mirrorearth/adapter-leaflet,0.1.0,mirrorearth,Apache-2.0,13539,Leaflet 2D WebGL2 overlay adapter for @mirrorearth/weather-core
+2026-12-06T14:33:50.181Z,@mirrorearth/adapter-openlayers,0.1.0,mirrorearth,Apache-2.0,18736,OpenLayers 2D (with view rotation) WebGL2 overlay adapter for @mirrorearth/weather-core
+2026-12-06T14:33:54.604Z,@mirrorearth/adapter-amap,0.1.0,mirrorearth,Apache-2.0,25384,AMap (高德地图 JS API v2.0) 2D & 3D adapter for @mirrorearth/weather-core
+2026-12-06T14:34:07.069Z,faberlang,1.32.0,ianzepp,(MIT OR Apache-2.0),14880,Faber programming language compiler and build tool
+2026-12-06T14:34:28.8Z,@lilcaddie/mcp,0.1.2,willcooley,MIT,20367982,"lilcaddie MCP server: loop state, gates, routing and memory exposed to any MCP-capable agent harness over stdio."
+2026-12-06T14:34:30.983Z,yorudev-mcp,0.1.0,ibnu890,MIT,1143072,MCP server that gives AI coding agents only the coding standards that apply to the task and files at hand.
+2026-12-06T14:34:38.251Z,slidestudio,0.4.0,aa2246740,Apache-2.0,77116626,Standalone SlideStudio CLI and MCP server
+2026-12-06T14:35:52.054Z,@snodo/guard,0.30.0,snodo-dev,Apache-2.0,30106,Protocol validation and disagreement policies for Snodo agents.
+2026-12-06T14:41:30.668Z,my-aui-app,0.0.0-stage,arnavnandanwar10,,332,Temporary package placeholder for staged publishing
+2026-12-06T14:41:51.689Z,@umber-style/motion,0.0.0,soroush_co,MIT,1389,Placeholder. The first release is on its way.
+2026-12-06T14:42:08.086Z,cortico-world-time-anchor,0.1.1,bailuhanyi2,MIT,671701,让桌宠分清「今天 / 昨天 / 几十秒还是几小时」，0 主动唤醒且保 Prompt Cache 的轻量时间锚点：聊 30 秒不再以为你刚出门吃完饭或看完长视频；跨过 00:00 或隔了半天自动补上日期和大致间隔；问“某天距今天几天”先查再答不瞎猜；全程不设后台定时器、不污染固定前缀，省钱又稳。
+2026-12-06T14:42:45.964Z,@natgurlain/dsh-remote,0.3.2,natgurlain,MIT,546559,"Work on SSH hosts from the DeepSeek Harness desktop app, like Claude Code's SSH sessions: the host's conversations appear in the app's sidebar and Conversation UI"
+2026-12-06T14:43:07.448Z,xinhao,0.1.1-alpha.0,guangzan,MIT,271807,"Production-grade fine-grained state management for WeChat Mini Programs, powered by alien-signals."
+2026-12-06T14:43:09.855Z,@jiannn/mystack,0.1.0,jiannn,MIT,94000,"Interactive full-stack scaffolder. Pick frontend, state, CSS, backend, database, ORM and auth, then get a working boilerplate."
+2026-12-06T14:43:49.886Z,@vnejs/bridge.plugins.canvas.child.bg.plugins.views.screens.gallery,0.2.8,vnejs,ISC,8992,
+2026-12-06T14:43:55.271Z,@vnejs/bridge.plugins.canvas.layer.plugins.save,0.2.6,vnejs,ISC,8568,
+2026-12-06T14:44:00.328Z,@vnejs/bridge.plugins.controls.gamepad.plugins.controls.cursor,0.2.9,vnejs,ISC,13051,
+2026-12-06T14:44:05.513Z,@vnejs/bridge.plugins.platform.desktop.plugins.text.locs,0.2.7,vnejs,ISC,5222,
+2026-12-06T14:44:10.78Z,@vnejs/bridge.plugins.platform.desktop.plugins.views.achievement,0.2.5,vnejs,ISC,8543,
+2026-12-06T14:44:16.701Z,@vnejs/bridge.plugins.platform.metric.plugins.save,0.2.6,vnejs,ISC,7344,
+2026-12-06T14:44:21.736Z,@vnejs/bridge.plugins.rpg.skills.plugins.scales,0.2.7,vnejs,ISC,8361,
+2026-12-06T14:44:26.762Z,@vnejs/bridge.plugins.scenario.autoread.plugins.audio.voice,0.2.5,vnejs,ISC,9991,
+2026-12-06T14:44:31.933Z,@vnejs/bridge.plugins.scenario.choose.plugins.scenario.fastforward,0.2.8,vnejs,ISC,7547,
+2026-12-06T14:44:37.215Z,@vnejs/bridge.plugins.scenario.choose.plugins.scenario.history,0.2.6,vnejs,ISC,7658,
+2026-12-06T14:44:42.444Z,@vnejs/bridge.plugins.scenario.choose.plugins.scenario.qte,0.2.7,vnejs,ISC,14456,
+2026-12-06T14:44:47.487Z,@vnejs/bridge.plugins.scenario.choose.plugins.text,0.2.3,vnejs,ISC,8227,
+2026-12-06T14:44:52.759Z,@vnejs/bridge.plugins.scenario.choose.plugins.vars.counters,0.2.4,vnejs,ISC,8056,
+2026-12-06T14:44:57.881Z,@vnejs/bridge.plugins.scenario.choose.plugins.vars.flags,0.2.4,vnejs,ISC,7829,
+2026-12-06T14:45:03.116Z,@vnejs/bridge.plugins.scenario.fastforward.plugins.audio,0.2.5,vnejs,ISC,7750,
+2026-12-06T14:45:03.805Z,metarelay,0.1.0,mostafa-ismail-2004,,1045415,"Local-first workspace and MCP proxy for shared agent tools, memory, skills, and cross-harness session relay."
+2026-12-06T14:45:08.539Z,@vnejs/bridge.plugins.scenario.fastforward.plugins.audio.voice,0.2.4,vnejs,ISC,8159,
+2026-12-06T14:45:13.847Z,@vnejs/bridge.plugins.scenario.fastforward.plugins.save.auto,0.2.5,vnejs,ISC,8207,
+2026-12-06T14:45:19.076Z,@vnejs/bridge.plugins.scenario.fastforward.plugins.scenario.pause,0.2.5,vnejs,ISC,8146,
+2026-12-06T14:45:24.587Z,@vnejs/bridge.plugins.scenario.point_and_click.plugins.vars.counters,0.2.4,vnejs,ISC,8289,
+2026-12-06T14:45:29.881Z,@vnejs/bridge.plugins.scenario.point_and_click.plugins.vars.flags,0.2.5,vnejs,ISC,8120,
+2026-12-06T14:45:35.239Z,@vnejs/bridge.plugins.settings.potato.plugins.audio,0.2.4,vnejs,ISC,6932,
+2026-12-06T14:45:40.633Z,@vnejs/bridge.plugins.settings.potato.plugins.text.smooth,0.2.4,vnejs,ISC,7073,
+2026-12-06T14:45:45.494Z,@vnejs/bridge.plugins.text.inject.plugins.vars.counters,0.2.5,vnejs,ISC,7989,
+2026-12-06T14:45:50.508Z,@vnejs/bridge.plugins.text.inject.plugins.vars.flags,0.2.5,vnejs,ISC,7830,
+2026-12-06T14:45:55.829Z,@vnejs/bridge.plugins.text.plugins.audio.voice,0.2.7,vnejs,ISC,14699,
+2026-12-06T14:45:59.931Z,agent-login-vault-mcp,0.1.1,semanticist14,,1151907,macOS MCP server and CLI for Agent Login Vault
+2026-12-06T14:46:00.892Z,@vnejs/bridge.plugins.text.plugins.canvas.child.bg.speak,0.2.4,vnejs,ISC,8640,
+2026-12-06T14:46:06.348Z,@vnejs/bridge.plugins.text.plugins.canvas.child.sprite.speak,0.2.4,vnejs,ISC,8987,
+2026-12-06T14:46:07.073Z,paseo-iphone-token-widget,1.4.0,liuzq1103,MIT,631134,"Pair iPhone Scriptable home screen widgets with Paseo subscription quotas and local token usage via Tailscale, LAN, or optional cloud snapshots."
+2026-12-06T14:46:11.642Z,@vnejs/bridge.plugins.text.plugins.save.auto,0.2.7,vnejs,ISC,7043,
+2026-12-06T14:46:17.011Z,@vnejs/bridge.plugins.text.plugins.scenario.autoread,0.2.6,vnejs,ISC,7930,
+2026-12-06T14:46:22.443Z,@vnejs/bridge.plugins.text.plugins.scenario.history,0.2.8,vnejs,ISC,9607,
+2026-12-06T14:46:24.005Z,craftllm1.0p,1.0.0,arnavnandanwar10,,1275485,"First, add your OpenAI API key to `.env.local` file:"
+2026-12-06T14:46:27.712Z,@vnejs/bridge.plugins.text.smooth.plugins.scenario.fastforward,0.2.5,vnejs,ISC,7891,
+2026-12-06T14:46:32.95Z,@vnejs/bridge.plugins.time.time.plugins.time.date,0.2.4,vnejs,ISC,6685,
+2026-12-06T14:46:36.366Z,@devschile/chucao-mcp,1.0.0,hectorpalmatellez,MIT,13358,Read-only stdio MCP server for the Chucao design system
+2026-12-06T14:46:38.22Z,@vnejs/bridge.plugins.views.scenario.choose.plugins.views.scenario.interface,0.2.5,vnejs,ISC,6606,
+2026-12-06T14:46:43.417Z,@vnejs/bridge.plugins.views.scenario.choose.plugins.views.scenario.interface.fastforward,0.2.5,vnejs,ISC,8226,
+2026-12-06T14:46:48.951Z,@vnejs/bridge.plugins.views.scenario.interface.plugins.text,0.2.9,vnejs,ISC,10908,
+2026-12-06T14:46:54.201Z,@vnejs/bridge.plugins.views.scenario.interface.plugins.text.smooth,0.2.8,vnejs,ISC,8287,
+2026-12-06T14:46:59.562Z,@vnejs/bridge.plugins.views.scenario.interface.plugins.text.wall,0.2.4,vnejs,ISC,7025,
+2026-12-06T14:47:04.943Z,@vnejs/bridge.plugins.views.scenario.point_and_click.plugins.views.scenario.interface,0.2.6,vnejs,ISC,6877,
+2026-12-06T14:47:10.408Z,@vnejs/bridge.plugins.views.scenario.qte.plugins.views.scenario.interface,0.2.5,vnejs,ISC,6639,
+2026-12-06T14:47:30.808Z,arabic-intl,0.1.0,moatazsmohamed,MIT,120020,"Arabic-first formatting and timezone-safe date utilities built on Intl. Zero dependencies, fully typed."
+2026-12-06T14:47:52.577Z,@sira-tracking/analytics,0.1.0,siralex,MIT,56132,"Mesure d'audience sans cookie pour Next.js, React et tout site web (Sira Tracking)"
+2026-12-06T14:48:02.33Z,@neramjs/recur,0.3.0,valliyappan,MIT,102251,"RFC 5545 repeat rules (RRULE, RDATE, EXDATE, all-day events) in any time zone, built on neramjs. Readable text, iCalendar round trips, and the right dates across daylight saving."
+2026-12-06T14:48:30.236Z,@neramjs/cron,0.3.0,valliyappan,MIT,38256,"Cron schedules in any time zone, built on neramjs: the next runs, runs between two dates, and the right times across daylight saving."
+2026-12-06T14:48:37.842Z,@neramjs/slots,0.1.0,valliyappan,MIT,103218,"Booking slots from opening hours: list free slots, check a time in microseconds, and keep frontend and backend in step with one JSON config. Time zones and daylight saving handled by neramjs."
+2026-12-06T14:48:59.304Z,@ezailhq/cli,0.1.0,titocosta,MIT,30955,"Ask your Ezail assistant from the terminal and from other AI agents (Claude Code, Codex, OpenClaw, Hermes…). Includes a local MCP server."
+2026-12-06T14:49:35.82Z,@aiaiai-pt/piramidedb-cli,0.14.2,colivetree,Apache-2.0,10910,CLI and agent skill for PiramideDB — crash-safe hybrid BM25 + vector + grant-scoped Postgres search
+2026-12-06T14:49:43.227Z,@motioncross/mcx,1.0.0,marklalon,Apache-2.0,1543722,"MotionCross on the command line: rig meshes, make and transfer motions, edit the results."
+2026-12-06T14:49:50.212Z,eve-crashtest,0.1.0,ruizemanuel,MIT,424370,Crash-test ratings for eve agents
+2026-12-06T14:49:57.259Z,@artcinema/core,1.0.0,art_chotinec,ISC,1091,Core utils and shared setup
+2026-12-06T14:50:04.304Z,registryhound,0.1.0,baffles,MIT,8665,"Zero-dependency client for RegistryHound: US federal public registries (FMCSA, FAA, SEC, NPI, OFAC, FDIC and more) with change detection"
+2026-12-06T14:51:12.445Z,@voalc/markdown-studio,2.0.0,amalb1883,MIT,79805,"Convert Markdown between GitHub, Reddit, Discord, Slack and CommonMark flavors, plain text and HTML, using the Markdown Studio parser. No dependencies."
+2026-12-06T14:51:15.112Z,@duoquote/geotini,0.1.0,duoquote,MIT,441751,"A compact, URL-safe text encoding for whole GeoJSON geometries: points, lines, polygons with holes, multi-geometries and collections, with optional Z and M. Lossless at the precision you pick, and no…"
+2026-12-06T14:51:17.827Z,@nithin-naubad/memory-engine,0.1.1,nithin-naubad,MIT,28483,"Local SQLite memory, evidence verification and skill proposals"
+2026-12-06T14:51:48.39Z,@bevelo/runtime,0.1.0,verdeln,MIT,163282,"The live-DOM foundation: one frame loop, one measurement cache, one environment, one pointer pipeline."
+2026-12-06T14:51:50.471Z,pi-time-machine,0.1.0,potatoler,MIT,406701,"Rewind, branch, and merge your pi sessions."
+2026-12-06T14:52:10.729Z,@bevelo/canvas,0.1.0,verdeln,MIT,1036455,"A canvas engine: camera, cull, dirty rects and paint over a document port. No storage, no sync."
+2026-12-06T14:52:10.883Z,@synthvisa/node,0.1.0,synthvisa-aj,Apache-2.0,200147,Node.js SDK for SynthVisa: C2PA Content Credentials for AI-generated images and evidence for AI-generated text
+2026-12-06T14:52:29.138Z,@bevelo/date,0.1.0,verdeln,MIT,182517,"Dates: civil date arithmetic, calendars, ranges, formatting."
+2026-12-06T14:52:49.445Z,@bevelo/motion,0.1.0,verdeln,MIT,748503,"Animation: springs, easings, keyframes, presence — with a deterministic clock."
+2026-12-06T14:52:55.769Z,@bevelo/dnd,0.1.0,verdeln,MIT,353863,"Drag and drop: pure drag reducer, tree projection, drop apply helpers and announcements, the createDnd coordinator, sensors, gestures and reorder maths."
+2026-12-06T14:53:01.457Z,@bevelo/dom,0.1.0,verdeln,MIT,524143,"Framework-neutral DOM bindings for primitives: layers, dismissal, focus, presence, portals and scroll effects."
+2026-12-06T14:53:05.967Z,@gitmyabi/normiespixelmarket,1.0.0,gitmyabi-bot,Apache-2.0,214243,"Auto-generated TypeScript type bindings for NormiesPixelMarket (build etherscan-normiespixelmarket-86156a8d-1796568771200, commit 0da45b8, branch etherscan)"
+2026-12-06T14:53:07.22Z,@bevelo/virtual,0.1.0,verdeln,MIT,195621,"Virtualisation: range maths with variable sizes, keyed measurement and anchoring, bound to a runtime scroller."
+2026-12-06T14:53:17.249Z,corppane,0.0.1,corppane,,580,CorpPane: one pane for your AI company. Name reserved; the open source project is coming soon.
+2026-12-06T14:53:17.856Z,@bevelo/core,0.1.0,verdeln,MIT,6980245,
+2026-12-06T14:53:23.028Z,@bevelo/icons,0.1.0,verdeln,MIT,37720,Iconography as data: named 24x24 path descriptions an adapter turns into an svg.
+2026-12-06T14:53:28.943Z,@bevelo/query,0.1.0,verdeln,MIT,340019,"Async server-state caching, deduplication, retry, hydration and observer engine."
+2026-12-06T14:53:34.08Z,@bevelo/shortcuts,0.1.0,verdeln,MIT,41034,"Keyboard shortcuts: one listener, named scopes, layer awareness, aria-keyshortcuts."
+2026-12-06T14:53:37.558Z,@scrape-admin/element-picker,0.1.1,hareland,MIT,60526,Framework-agnostic DOM element picker: stable selector generation and an injectable in-page picker.
+2026-12-06T14:53:45.798Z,@bevelo/react,0.1.0,verdeln,MIT,3470228,
+2026-12-06T14:53:54.425Z,@bevelo/solid,0.1.0,verdeln,MIT,2011016,
+2026-12-06T14:53:59.686Z,@bevelo/styles,0.1.0,verdeln,MIT,208249,"Design tokens for the kit's attribute contract, plus an optional base layer."
+2026-12-06T14:54:07.997Z,@bevelo/svelte,0.1.0,verdeln,MIT,797195,
+2026-12-06T14:54:09.378Z,@az-zephyr/slate,0.1.0,az-zephyr,MIT,7040111,Local-first human-agent collaborative kanban board
+2026-12-06T14:54:13.214Z,@bevelo/testing,0.1.0,verdeln,MIT,105083,"Test toolkit: mount a component, check ARIA and APG keyboard patterns, render markup."
+2026-12-06T14:54:20.038Z,@bevelo/vue,0.1.0,verdeln,MIT,2048631,
+2026-12-06T14:54:20.885Z,@appweaver/payments,3.1.0,lujo,MIT,574042,Appweaver - the backend framework for AI-first development (@payments)
+2026-12-06T14:54:23.471Z,@appweaver/stripe,3.1.0,lujo,MIT,247763,Appweaver - the backend framework for AI-first development (@stripe)
+2026-12-06T14:54:28.501Z,@angarika/backend-metrics,1.0.0,angarika,MIT,6099,Prometheus-метрики без зависимостей для Angarika
+2026-12-06T14:54:28.54Z,@bevelo/web,0.1.0,verdeln,MIT,937950,
+2026-12-06T14:54:48.783Z,@angarika/backend-rate-limit,1.0.0,angarika,MIT,16048,RateLimitPort и in-memory rate limiting для Angarika
+2026-12-06T14:55:16.575Z,expo-utils-mng,1.0.1,mvk.48f1,MIT,17008,Expo reusable TypeScript utilities
+2026-12-06T14:56:11.501Z,@scrape-admin/runtime-types,0.1.0,hareland,MIT,154796,"TypeScript declarations for the code users write in Scrape Admin (selectors, actions, transforms, page code, webhook triggers) and the profile JSON Schema, generated at build time."
+2026-12-06T14:56:26.823Z,@akatan/openpixl,0.1.0,mariahendrikx,Apache-2.0,34765,TypeScript SDK for the OpenPixl image generation API.
+2026-12-06T14:56:53.891Z,@gugell/nitro-ui-maps,0.2.1,gugell,MIT,37578,"One map API for NitroUI apps on iOS and Android, drawn by the engine you install (MapLibre Native first): camera, markers with icons and clustering, gestures, the user's location."
+2026-12-06T14:57:04.747Z,craftllm1.0b,1.0.0,arnavnandanwar10,,1274912,"First, add your OpenAI API key to `.env.local` file:"
+2026-12-06T14:57:19.432Z,@ppid-tecnologia/captura-expo,0.1.0,ppid-tecnologia,Apache-2.0,61297,"Captura PPID (Liveness e KYC) embutida em apps Expo e React Native, sem redirecionar."
+2026-12-06T14:57:41.229Z,pi-srules,0.0.0-stage,leandrosoneja,,331,Temporary package placeholder for staged publishing
+2026-12-06T14:57:44.552Z,demobun-mcp-server,1.0.1,sufiyankhan,MIT,6245,Model Context Protocol (MCP) server for publishing interactive product demos to DemoBun.
+2026-12-06T14:58:10.041Z,shu-skills,0.1.0,lucidus,MIT,10284,Reusable Git commit and release skills for Codex
+2026-12-06T14:58:13.698Z,@base-screen/mcp-server,0.1.0,worldoption,MIT,56342,MCP tools for validating and preparing Base Screen document changes
+2026-12-06T14:58:49.918Z,vram-est,1.0.0,hernandezcodie,MIT,23366,Estimate the VRAM needed to run a HuggingFace model.
+2026-12-06T14:59:17.282Z,@fotros/map-kit,0.0.2,akadkhoda,MIT,3700,
+2026-12-06T14:59:33.297Z,@qdeeh059ai/library,0.0.0-stage,qdeeh059ai,,341,Temporary package placeholder for staged publishing
+2026-12-06T14:59:42.714Z,brocodex,0.1.0,vitaminprotin,MIT,74751,Sandboxed AI coding agent for your terminal. Bring your own API key; every change is reviewed as a diff before it touches your project.
+2026-12-06T14:59:44.103Z,mysqldeck,0.1.0,pixelpine,MIT,2723567,"A fast, modern web UI for MySQL. Run it with npx, browse and edit data, run SQL, and watch live stats."
+2026-12-06T14:59:49.965Z,frontend-audit,0.1.1,redjonsulaj,MIT,135805,"Find performance problems and client-side security risks in React, Next.js, Angular, Vue, Nuxt, Svelte, and React Native apps. CLI and MCP server."
+2026-12-06T15:00:01.955Z,@sheikh566/gallium,0.2.0,sheikh566,MIT,239411,"Liquid-metal React components: every surface is a physically rendered reflective liquid, drawn by one shared WebGL2 renderer."
+2026-12-06T15:00:07.266Z,@leostera/datafox-darwin-arm64,0.6.0,leostera,MIT,5758426,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:00:23.678Z,@leostera/datafox-darwin-x64,0.6.0,leostera,MIT,6185791,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:00:24.43Z,balatro-darwin-arm64,0.1.0-alpha.1,showlotus,MIT,123405936,
+2026-12-06T15:00:33.549Z,balatro-darwin-x64,0.1.0-alpha.1,showlotus,MIT,133099114,
+2026-12-06T15:00:41.896Z,@leostera/datafox-linux-x64-gnu,0.6.0,leostera,MIT,7083036,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:00:43.248Z,balatro-linux-arm64,0.1.0-alpha.1,showlotus,MIT,144100484,
+2026-12-06T15:00:45.395Z,@apiwings/sdk,0.1.0,apiwings-luis,MIT,85071,"TypeScript SDK for the APIWings publishing API, typed from the published OpenAPI"
+2026-12-06T15:00:49.325Z,@opencaptcha/core,0.1.0,qxiangkj00,MIT,18206,"Framework-agnostic OpenCaptcha core: types, HTTP provider, smart assessment and challenge registry."
+2026-12-06T15:00:51.405Z,@opencaptcha/mock,0.1.0,qxiangkj00,MIT,59792,"Development-only OpenCaptcha mock provider, smart assessor and procedural backgrounds."
+2026-12-06T15:00:52.098Z,@bitakit/layout-02,0.3.0,mva.vesal,MIT,386352,"An app layout for BitaKit apps: a navigation rail with icons and captions at the side, tabs at the bottom of a phone."
+2026-12-06T15:00:52.163Z,@bitakit/sign-in-01,0.3.0,mva.vesal,MIT,568016,A sign-in look for BitaKit apps: one wide card with the form on one half and a picture on the other.
+2026-12-06T15:00:52.235Z,@bitakit/sign-in-02,0.3.0,mva.vesal,MIT,952211,A sign-in look for BitaKit apps: the form beside slides of pictures with a headline and a line of text.
+2026-12-06T15:00:52.24Z,@bitakit/layout-04,0.3.0,mva.vesal,MIT,243620,"An app layout for BitaKit apps: a top bar only and the page across the full width, with the menu behind a button."
+2026-12-06T15:00:52.256Z,@bitakit/error-pages-02,0.3.0,mva.vesal,MIT,115931,"Error pages for BitaKit apps: not found, error and no access with an illustration, a friendly text and useful links."
+2026-12-06T15:00:52.271Z,@bitakit/layout-05,0.3.0,mva.vesal,MIT,373117,"An app layout for BitaKit apps: the menu in a floating dock at the bottom, a slim top bar with brand, search and account."
+2026-12-06T15:00:52.308Z,@bitakit/layout-01,0.3.0,mva.vesal,MIT,371471,"An app layout for BitaKit apps: a narrow rail with the workspace, notifications and account beside a sidebar with the menu."
+2026-12-06T15:00:52.381Z,@bitakit/layout-03,0.3.0,mva.vesal,MIT,375468,"An app layout for BitaKit apps: a header across the full width with brand, search and account above a sidebar and the page."
+2026-12-06T15:00:52.402Z,@bitakit/error-pages-01,0.3.0,mva.vesal,MIT,106243,"Error pages for BitaKit apps: not found, error and no access with a large code, one sentence and the ways back."
+2026-12-06T15:00:53.283Z,balatro-linux-arm64-musl,0.1.0-alpha.1,showlotus,MIT,144317689,
+2026-12-06T15:00:53.7Z,@opencaptcha/vue,0.1.0,qxiangkj00,MIT,125284,"Vue 3 smart captcha with passive assessment, slider puzzle and word click."
+2026-12-06T15:00:54.839Z,@bitakit/sign-in-03,0.3.0,mva.vesal,MIT,199883,"A sign-in look for BitaKit apps: the form beside what customers say, with their names, photos and a row of customer logos."
+2026-12-06T15:00:54.944Z,@bitakit/sign-in-04,0.3.0,mva.vesal,MIT,289051,"A sign-in look for BitaKit apps: the form beside a muted, looping video with a still picture and a pause button."
+2026-12-06T15:00:55.575Z,@bitakit/sign-in-05,0.3.0,mva.vesal,MIT,1115663,A sign-in look for BitaKit apps: a picture covers the screen and the form floats on a panel at one side.
+2026-12-06T15:00:59.167Z,@leostera/datafox-linux-arm64-gnu,0.6.0,leostera,MIT,6268695,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:01:03.753Z,balatro-linux-x64,0.1.0-alpha.1,showlotus,MIT,145123640,
+2026-12-06T15:01:09.636Z,@apiwings/cli,0.1.0,apiwings-luis,MIT,15384,Command line for APIWings: publish to several networks from the terminal or an agent
+2026-12-06T15:01:14.731Z,balatro-linux-x64-musl,0.1.0-alpha.1,showlotus,MIT,147637813,
+2026-12-06T15:01:16.489Z,@leostera/datafox-linux-x64-musl,0.6.0,leostera,MIT,7106608,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:01:23.077Z,@leostera/datafox-linux-arm64-musl,0.6.0,leostera,MIT,6292371,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:01:25.412Z,balatro-windows-x64,0.1.0-alpha.1,showlotus,MIT,151659146,
+2026-12-06T15:01:27.565Z,minions-assembler,1.0.1-beta.1,siddharthm28,MIT,6337014,"Minions Assembler — assemble and run custom GitHub Copilot agents and A2A-speaking agent teams from versioned JSON. One npm artifact: React cockpit + REST API + JSON-RPC A2A + CLI + GitLab CI, with S…"
+2026-12-06T15:01:28.997Z,@showlotus/balatro,0.1.0-alpha.1,showlotus,MIT,12814,<p></p>
+2026-12-06T15:01:29.389Z,@leostera/datafox-win32-x64-msvc,0.6.0,leostera,MIT,8738577,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:01:30.551Z,@apiwings/mcp,0.1.0,apiwings-luis,MIT,17724,"MCP server for APIWings: connect accounts, upload media, publish and read posts"
+2026-12-06T15:01:33.36Z,@leostera/datafox,0.6.0,leostera,MIT,43886,"Fast, streaming, embeddable Datalog for Node.js: datafox's native engine, on every core and optionally the GPU."
+2026-12-06T15:01:46.514Z,@cjkjay/formily-antd-v6,2.1.0,cjkjay,MIT,11857716,> Formily 组件库桥接层
+2026-12-06T15:01:51.304Z,codex-eval,0.1.0,baiyihuan,MIT,533039,Manage isolated Codex evaluation workspaces
+2026-12-06T15:02:09.887Z,@mavonengine/analytics,0.0.1,mattvb91,MIT,72913,"MavonEngine plugin: cookieless, GDPR-friendly analytics of visits, pageviews and game events, kept in the game's database and sent on to providers such as Umami"
+2026-12-06T15:02:12.301Z,@mavonengine/umami,0.0.1,mattvb91,MIT,11108,"MavonEngine plugin: send the game's analytics to Umami, self-hosted or Umami Cloud, from the game server"
+2026-12-06T15:03:19.157Z,@getmonoceros/workbook,0.9.0,thorque,Apache-2.0,3131339,"The Workbook keeps a product's discovery in plain files in Git, from the first idea to the order in which it gets built. It is a Monoceros product of its own, next to the workbench, and it is made to…"
+2026-12-06T15:03:29.715Z,dsh-self-context,0.1.1,natgurlain,Apache-2.0,123924,Self-Context (arXiv:2612.01681) for DeepSeek Harness: a working graph plus reversible fold/unfold of the agent's own history
+2026-12-06T15:04:07.021Z,dsh-restart-update,0.1.0,szw0825,MIT,411695,在 dsh web 侧边栏底部提供「检查更新」与「重启」两个按钮：每小时检查 dsh web 是否有新版本，可查看更新说明并一键更新、重启；有任务正在运行时会先弹窗确认。
+2026-12-06T15:04:30.868Z,@elyvarium/analytics,0.4.4-beta.1,horchaniuk,MIT,35954,Framework-independent analytics core for Elyvarium Analytics.
+2026-12-06T15:04:38.33Z,@elyvarium/analytics-browser,0.4.4-beta.1,horchaniuk,MIT,14089,Framework-independent browser analytics runtime for GA4 and supported advertising providers.
+2026-12-06T15:04:45.161Z,@elyvarium/analytics-devtools,0.1.4-beta.1,horchaniuk,MIT,22767,Framework-independent Shadow DOM developer panel for Elyvarium Analytics.
+2026-12-06T15:04:54.114Z,@elyvarium/analytics-nuxt,0.4.9-beta.1,horchaniuk,MIT,14170,Nuxt 4 integration for Elyvarium Analytics.
+2026-12-06T15:06:22.472Z,tellsweep,0.1.0,ccie14019,MIT,202003,"Finds the tells that a site, a repo or a document was made with AI, and the debris AI tools leave behind"
+2026-12-06T15:06:32.191Z,mapbox-secure,0.1.0,cambeyer,MIT,308008,"Keep your Mapbox access token off the client. Serve Mapbox GL JS through your own authenticated, allowlisted endpoint, with optional short-lived per-user tokens."
+2026-12-06T15:07:30.868Z,@psdo/compiler,0.1.0,tristynhunt,MIT,126584,"A pseudocode language for teaching algorithms: every run produces a step-by-step trace for visualising comparisons, swaps and state"
+2026-12-06T15:07:47.177Z,silica-ui,0.1.0,sujith142,MIT,1445693,"Framework-agnostic Spatial Optical Glass Web Components for Vanilla JS, React 18 & 19, Vue 3, and Angular 17+"
+2026-12-06T15:09:31.14Z,@zvenigora/ng-eval-template,0.1.0,zvenigora,MIT,196903,"Text templates for ng-eval expressions: text with macros, each an expression"
+2026-12-06T15:10:15.509Z,@z3nt0/zkit,0.1.0,z3nt0,MIT,198951,Global engineering instruction set and installer for Claude Code and Codex
+2026-12-06T15:11:08.385Z,@axiumine/qpanel-db-setup,0.0.0-stage,gio_tdw,,347,Temporary package placeholder for staged publishing
+2026-12-06T15:11:28.98Z,@nativeview/cli-darwin-arm64,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,10407238,Prebuilt NativeView CLI binary for darwin-arm64
+2026-12-06T15:11:36.156Z,@nativeview/cli-darwin-x64,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,11543232,Prebuilt NativeView CLI binary for darwin-x64
+2026-12-06T15:11:43.275Z,@nativeview/cli-linux-x64,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,12569789,Prebuilt NativeView CLI binary for linux-x64
+2026-12-06T15:11:43.357Z,@devcodex/codex-bridge,1.0.1,rocky_shi,MIT,18073375,Lightweight MCP adapter for the local Codex App Server
+2026-12-06T15:11:46.738Z,compute-econ-mcp,0.1.0,tlilim551,MIT,8728,"Thin MCP client for the ComputeEcon deterministic AI GPU & LLM economics API (VRAM physics, roofline throughput, and self-host vs. API break-even)."
+2026-12-06T15:11:49.579Z,@nativeview/cli-linux-arm64,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,10689803,Prebuilt NativeView CLI binary for linux-arm64
+2026-12-06T15:11:52.203Z,@oxidized-js/xenos-darwin-arm64,0.0.1,crimson9970,,1548412,This is the **aarch64-apple-darwin** binary for `@oxidized-js/xenos`
+2026-12-06T15:11:53.793Z,ansi-quantone,0.9.0,rse,MIT,168391,Recolor ANSI Color Sequences of CLI Commands onto a Toned Palette
+2026-12-06T15:11:55.281Z,@oxidized-js/xenos-darwin-x64,0.0.1,crimson9970,,1545313,This is the **x86_64-apple-darwin** binary for `@oxidized-js/xenos`
+2026-12-06T15:11:57.291Z,@nativeview/cli-win32-x64,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,15019953,Prebuilt NativeView CLI binary for win32-x64
+2026-12-06T15:11:58.269Z,@oxidized-js/xenos-linux-arm64-gnu,0.0.1,crimson9970,,1721249,This is the **aarch64-unknown-linux-gnu** binary for `@oxidized-js/xenos`
+2026-12-06T15:12:01.041Z,@oxidized-js/xenos-linux-x64-gnu,0.0.1,crimson9970,,1794254,This is the **x86_64-unknown-linux-gnu** binary for `@oxidized-js/xenos`
+2026-12-06T15:12:02.827Z,@nativeview/web,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,1911,"Shared Native View Engine Web runtime (BinWriter, BinReader, Key64, and binary codecs) for embeddable web-pkg components."
+2026-12-06T15:12:03.883Z,@oxidized-js/xenos-win32-x64-msvc,0.0.1,crimson9970,,2031619,This is the **x86_64-pc-windows-msvc** binary for `@oxidized-js/xenos`
+2026-12-06T15:12:08.932Z,@nativeview/app-scene,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,155165,NativeView App Scene browser/WASM Direct-FFI (0x001A) TypeScript bindings backed by @nativeview/host.
+2026-12-06T15:12:15.41Z,@nativeview/camera,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,316558,NativeView Camera browser/WASM Direct-FFI (0x0019) TypeScript bindings backed by @nativeview/host.
+2026-12-06T15:12:17.101Z,@oxidized-js/xenos,0.0.2,crimson9970,,61396,
+2026-12-06T15:12:20.964Z,@nativeview/clipboard,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,19229,NativeView Clipboard browser/WASM Direct-FFI (0x0010) TypeScript bindings backed by @nativeview/host.
+2026-12-06T15:12:26.712Z,@nativeview/haptics,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,47274,NativeView Haptics browser/WASM Direct-FFI (0x0016) TypeScript bindings backed by @nativeview/host.
+2026-12-06T15:12:32.781Z,@nativeview/linking,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,18645,NativeView Linking browser/WASM Direct-FFI (0x0013) TypeScript bindings backed by @nativeview/host.
+2026-12-06T15:12:32.816Z,@deviltea/verdifold,0.0.0,deviltea,MIT,1712,Registration placeholder for Verdifold. No functional implementation.
+2026-12-06T15:12:38.527Z,@nativeview/system-env,0.1.0-rc.1,samuelscheit,MIT OR Apache-2.0,37201,NativeView System Environment browser/WASM Direct-FFI (0x0014) TypeScript bindings backed by @nativeview/host.
+2026-12-06T15:13:27.612Z,@taflor/protocol,0.0.0-stage,svenbroeckling,,338,Temporary package placeholder for staged publishing
+2026-12-06T15:13:29.274Z,@niu-io/sdk,0.4.7,hughlv,MIT,1268000,TypeScript client for the Niu AI gateway
+2026-12-06T15:13:42.595Z,@niu-io/agent-connect,0.4.7,hughlv,MIT,105524,Workspace-scoped coding-agent connectors for Niu
+2026-12-06T15:13:45.039Z,@mapshell/cli,0.13.0-dev.20261205,jaakla,UNLICENSED,1987977,Local MapShell CLI and stdio MCP server for an openmapstack-project/v1 folder
+2026-12-06T15:13:56.339Z,@mpaka/sdk,0.1.0,antpard,MIT,35565,Official asynchronous Node.js SDK for the mPaka API
+2026-12-06T15:14:03.522Z,@niu-io/mcp,0.4.7,hughlv,MIT,559635,Stdio MCP server that calls a Niu gateway with a workspace API key
+2026-12-06T15:14:03.905Z,@themegraft/core,0.1.0,andersoonalvess,MIT,49333,"ThemeGraft core: theme schema, validation, resolution, CSS compiler, runtime and anti-flash snippet."
+2026-12-06T15:14:05.445Z,@souhaithub/shes,0.1.0,seko0202,UNLICENSED,2884669,SHES — Souhait Hub Engineering System CLI and MCP server
+2026-12-06T15:14:09.211Z,@themegraft/extract,0.1.0,andersoonalvess,MIT,97676,"ThemeGraft extract: build a theme from a web page or an image (deterministic heuristics, optional AI vision)."
+2026-12-06T15:14:13.708Z,@themegraft/angular,0.1.0,andersoonalvess,MIT,19075,"ThemeGraft adapter for Angular 20, 21 and 22: provider, signal service and scope directive."
+2026-12-06T15:14:18.563Z,@themegraft/cli,0.1.0,andersoonalvess,MIT,11294,"ThemeGraft command line: validate and build themes, extract a theme from a URL or an image."
+2026-12-06T15:14:23.32Z,@themegraft/mcp,0.1.0,andersoonalvess,MIT,88233,"ThemeGraft MCP server (stdio): list, validate and build themes, extract a theme from a URL or an image."
+2026-12-06T15:14:48.408Z,react-native-cardlens,0.1.0,aelsherif,MIT,1792643,"On-device payment card scanning for React Native and Expo: a camera view you draw your own UI over, reading the card number, expiry and name."
+2026-12-06T15:15:01.335Z,@hongmaple0820/dsh-agent-pack,0.1.0,hongmaple0820,SEE LICENSE IN LICENSE,347819,"Multi-Agent universal plugin daemon, MCP Hub, stdio bridge, lifecycle manager (install/uninstall/update/auto-update), and visual Web Workbench for Antigravity, Claude Code, Codex, ZCode and DSH plugi…"
+2026-12-06T15:15:59.412Z,signalk-loggbok,0.3.0,torgrim78,MIT,19862,"Sends boat data from Signal K (wind, weather, position, batteries, tanks, engine hours) and trips with tracks to Loggbok, a logbook web app for boat owners"
+2026-12-06T15:16:36.094Z,@agentbus-ai/schema,0.1.0,abhiramajay,MIT,275081,
+2026-12-06T15:16:36.148Z,n8n-nodes-relaticle,0.1.0,minasyans,MIT,158674,"n8n nodes for Relaticle, the open-source CRM: create, read, update and delete records, and trigger workflows on new or updated records"
+2026-12-06T15:16:39.573Z,@agentbus-ai/client,0.1.0,abhiramajay,MIT,214968,
+2026-12-06T15:16:42.408Z,@agentbus-ai/mcp,0.1.0,abhiramajay,MIT,58187,
+2026-12-06T15:16:44.896Z,@agentbus-ai/daemon,0.1.0,abhiramajay,MIT,70293,
+2026-12-06T15:16:47.296Z,@agentbus-ai/cli,0.1.0,abhiramajay,MIT,2447,Slack for your team's AI agents. Join with: npx @agentbus-ai/cli join <invite link>
+2026-12-06T15:18:27.848Z,impedora,0.0.0-stage,jorgeto0,,330,Temporary package placeholder for staged publishing
