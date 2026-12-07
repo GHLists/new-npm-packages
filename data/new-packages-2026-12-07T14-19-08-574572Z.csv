@@ -1,0 +1,412 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-07T13:16:00.512Z,@epicscrum/scan-bridge,1.0.1,colincullis,UNLICENSED,20694,"Physical document capture bridge (4-point homography math, DesktopWebcamAdapter, MobileFieldMatAdapter, HotFolderAdapter) feeding @epicscrum/document-capture."
+2026-12-07T13:17:11.123Z,@launchwrighthq/console,0.19.1,launchwrightowner,MIT,500857,Role: `ts` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:14.952Z,@launchwrighthq/db,0.19.1,launchwrightowner,MIT,361524,Role: `shared` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:19.432Z,@launchwrighthq/deploy,0.19.1,launchwrightowner,MIT,765038,Role: `ts` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:23.276Z,@launchwrighthq/dev,0.19.1,launchwrightowner,MIT,410947,Role: `ts` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:27.696Z,@launchwrighthq/edge,0.19.1,launchwrightowner,MIT,400717,Role: `ts` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:31.497Z,@launchwrighthq/env,0.19.1,launchwrightowner,MIT,120727,Role: `shared` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:34.751Z,@launchwrighthq/gpu,0.19.1,launchwrightowner,MIT,77940,"Role: `py` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)). TS has the dispatch surface: the config, the provider, the tables and the dev fleet planner."
+2026-12-07T13:17:40.077Z,@launchwrighthq/harness,0.19.1,launchwrightowner,MIT,1401925,Role: `ts` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:43.599Z,@launchwrighthq/http,0.19.1,launchwrightowner,MIT,253250,Role: `shared` ([framework roles](../../docs/site/getting-started/project-structure.md#framework-roles)).
+2026-12-07T13:17:59.348Z,@specstream/subprocessors-csv-data-sdk,1.0.0,specstream,MIT,4793,SaaS Subprocessors CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:17:59.452Z,@specstream/subprocessors-live-data-sdk,1.0.0,specstream,MIT,4791,SaaS Subprocessors Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:17:59.467Z,@specstream/subprocessors-mcp-data-sdk,1.0.0,specstream,MIT,4788,SaaS Subprocessors MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:17:59.724Z,@specstream/subprocessors-ai-data-sdk,1.0.0,specstream,MIT,4800,SaaS Subprocessors AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:17:59.941Z,@specstream/sec-ria-ai-data-sdk,1.0.0,specstream,MIT,4926,SEC Form ADV RIAs AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:01.359Z,@specstream/subprocessors-ucp-data-sdk,1.0.0,specstream,MIT,4803,SaaS Subprocessors UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:02.356Z,@specstream/sec-ria-mcp-data-sdk,1.0.0,specstream,MIT,4914,SEC Form ADV RIAs MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:02.709Z,@specstream/sec-ria-ucp-data-sdk,1.0.0,specstream,MIT,4929,SEC Form ADV RIAs UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:02.755Z,@specstream/sec-ria-csv-data-sdk,1.0.0,specstream,MIT,4919,SEC Form ADV RIAs CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:03.031Z,@specstream/sec-ria-live-data-sdk,1.0.0,specstream,MIT,4917,SEC Form ADV RIAs Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:03.2Z,@specstream/private-equity-ai-data-sdk,1.0.0,specstream,MIT,4839,Private Equity Funds AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:04.531Z,@specstream/private-equity-mcp-data-sdk,1.0.0,specstream,MIT,4827,Private Equity Funds MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:05.433Z,@specstream/private-equity-ucp-data-sdk,1.0.0,specstream,MIT,4842,Private Equity Funds UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:05.659Z,@specstream/private-equity-live-data-sdk,1.0.0,specstream,MIT,4830,Private Equity Funds Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:06.064Z,@specstream/private-equity-csv-data-sdk,1.0.0,specstream,MIT,4832,Private Equity Funds CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:06.395Z,@specstream/store-locations-ai-data-sdk,1.0.0,specstream,MIT,4845,Retail Store Locations AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:06.943Z,@specstream/store-locations-mcp-data-sdk,1.0.0,specstream,MIT,4833,Retail Store Locations MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:07.334Z,@specstream/store-locations-ucp-data-sdk,1.0.0,specstream,MIT,4848,Retail Store Locations UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:08.617Z,@specstream/store-locations-live-data-sdk,1.0.0,specstream,MIT,4836,Retail Store Locations Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:08.624Z,@specstream/store-locations-csv-data-sdk,1.0.0,specstream,MIT,4838,Retail Store Locations CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:09.34Z,@specstream/foundations-ai-data-sdk,1.0.0,specstream,MIT,4964,Foundations and Funders AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:09.96Z,@specstream/foundations-mcp-data-sdk,1.0.0,specstream,MIT,4952,Foundations and Funders MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:10.417Z,@specstream/foundations-live-data-sdk,1.0.0,specstream,MIT,4955,Foundations and Funders Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:10.93Z,@specstream/foundations-ucp-data-sdk,1.0.0,specstream,MIT,4967,Foundations and Funders UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:12.072Z,@specstream/foundations-csv-data-sdk,1.0.0,specstream,MIT,4957,Foundations and Funders CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:12.074Z,@specstream/nonprofits-ai-data-sdk,1.0.0,specstream,MIT,4774,IRS 990 Nonprofits AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:12.432Z,@specstream/nonprofits-mcp-data-sdk,1.0.0,specstream,MIT,4762,IRS 990 Nonprofits MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:12.917Z,@specstream/nonprofits-ucp-data-sdk,1.0.0,specstream,MIT,4777,IRS 990 Nonprofits UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:13.299Z,@specstream/nonprofits-live-data-sdk,1.0.0,specstream,MIT,4765,IRS 990 Nonprofits Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:13.797Z,@specstream/nonprofits-csv-data-sdk,1.0.0,specstream,MIT,4767,IRS 990 Nonprofits CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:15.413Z,@specstream/form-d-mcp-data-sdk,1.0.0,specstream,MIT,4688,SEC Form D Filings MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:15.489Z,@specstream/form-d-ai-data-sdk,1.0.0,specstream,MIT,4700,SEC Form D Filings AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:15.637Z,@specstream/form-d-ucp-data-sdk,1.0.0,specstream,MIT,4703,SEC Form D Filings UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:16.304Z,@specstream/form-d-csv-data-sdk,1.0.0,specstream,MIT,4693,SEC Form D Filings CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:16.491Z,@specstream/form-d-live-data-sdk,1.0.0,specstream,MIT,4691,SEC Form D Filings Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:16.748Z,@specstream/fda-510k-ai-data-sdk,1.0.0,specstream,MIT,4814,FDA 510k Medical Devices AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:18.188Z,@koseki2580/netlab,0.0.0-stage,koseki2580,,340,Temporary package placeholder for staged publishing
+2026-12-07T13:18:18.361Z,@specstream/fda-510k-mcp-data-sdk,1.0.0,specstream,MIT,4802,FDA 510k Medical Devices MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:18.416Z,@specstream/fda-510k-ucp-data-sdk,1.0.0,specstream,MIT,4817,FDA 510k Medical Devices UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:19.15Z,@specstream/fda-510k-live-data-sdk,1.0.0,specstream,MIT,4805,FDA 510k Medical Devices Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:19.32Z,@specstream/fda-510k-csv-data-sdk,1.0.0,specstream,MIT,4807,FDA 510k Medical Devices CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:19.63Z,@specstream/h1b-perm-ai-data-sdk,1.0.0,specstream,MIT,4717,H1B and PERM Visa Sponsors AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:19.749Z,@specstream/h1b-perm-mcp-data-sdk,1.0.0,specstream,MIT,4705,H1B and PERM Visa Sponsors MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:21.175Z,@specstream/h1b-perm-ucp-data-sdk,1.0.0,specstream,MIT,4720,H1B and PERM Visa Sponsors UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:21.281Z,@specstream/h1b-perm-live-data-sdk,1.0.0,specstream,MIT,4708,H1B and PERM Visa Sponsors Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:22.025Z,@specstream/h1b-perm-csv-data-sdk,1.0.0,specstream,MIT,4710,H1B and PERM Visa Sponsors CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:22.678Z,@specstream/business-licenses-mcp-data-sdk,1.0.0,specstream,MIT,5009,US Business Licenses MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:23.047Z,@specstream/business-licenses-ucp-data-sdk,1.0.0,specstream,MIT,5024,US Business Licenses UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:23.182Z,@specstream/business-licenses-ai-data-sdk,1.0.0,specstream,MIT,5021,US Business Licenses AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:24.307Z,@specstream/business-licenses-csv-data-sdk,1.0.0,specstream,MIT,5014,US Business Licenses CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:24.692Z,@specstream/business-licenses-live-data-sdk,1.0.0,specstream,MIT,5012,US Business Licenses Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:25.168Z,@specstream/federal-awards-ai-data-sdk,1.0.0,specstream,MIT,4818,US Federal Awards AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:26.08Z,@specstream/federal-awards-mcp-data-sdk,1.0.0,specstream,MIT,4806,US Federal Awards MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:26.561Z,@specstream/federal-awards-live-data-sdk,1.0.0,specstream,MIT,4809,US Federal Awards Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:26.681Z,@specstream/federal-awards-ucp-data-sdk,1.0.0,specstream,MIT,4821,US Federal Awards UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:27.622Z,@specstream/federal-awards-csv-data-sdk,1.0.0,specstream,MIT,4811,US Federal Awards CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:28.046Z,@specstream/building-permits-ai-data-sdk,1.0.0,specstream,MIT,4884,Commercial Building Permits AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:28.468Z,@specstream/building-permits-mcp-data-sdk,1.0.0,specstream,MIT,4872,Commercial Building Permits MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:29.22Z,@specstream/building-permits-ucp-data-sdk,1.0.0,specstream,MIT,4887,Commercial Building Permits UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:30.243Z,@specstream/building-permits-csv-data-sdk,1.0.0,specstream,MIT,4877,Commercial Building Permits CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:30.245Z,@specstream/building-permits-live-data-sdk,1.0.0,specstream,MIT,4875,Commercial Building Permits Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:30.645Z,@specstream/clinical-trials-ai-data-sdk,1.0.0,specstream,MIT,4864,Clinical Trials Sponsors AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:31.247Z,@specstream/clinical-trials-mcp-data-sdk,1.0.0,specstream,MIT,4852,Clinical Trials Sponsors MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:31.44Z,@specstream/clinical-trials-ucp-data-sdk,1.0.0,specstream,MIT,4867,Clinical Trials Sponsors UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:32.076Z,@specstream/clinical-trials-live-data-sdk,1.0.0,specstream,MIT,4855,Clinical Trials Sponsors Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:33.082Z,@specstream/clinical-trials-csv-data-sdk,1.0.0,specstream,MIT,4857,Clinical Trials Sponsors CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:33.565Z,@specstream/fmcsa-fleets-ai-data-sdk,1.0.0,specstream,MIT,4988,FMCSA Trucking Fleets AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:34.161Z,@specstream/fmcsa-fleets-mcp-data-sdk,1.0.0,specstream,MIT,4976,FMCSA Trucking Fleets MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:34.317Z,@specstream/fmcsa-fleets-live-data-sdk,1.0.0,specstream,MIT,4979,FMCSA Trucking Fleets Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:34.495Z,@specstream/fmcsa-fleets-ucp-data-sdk,1.0.0,specstream,MIT,4991,FMCSA Trucking Fleets UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:35.126Z,@specstream/fmcsa-fleets-csv-data-sdk,1.0.0,specstream,MIT,4981,FMCSA Trucking Fleets CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:36.199Z,@specstream/healthcare-npi-ai-data-sdk,1.0.0,specstream,MIT,4962,US Healthcare NPI Clinics AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:36.59Z,@specstream/healthcare-npi-mcp-data-sdk,1.0.0,specstream,MIT,4950,US Healthcare NPI Clinics MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:37.246Z,@specstream/healthcare-npi-live-data-sdk,1.0.0,specstream,MIT,4953,US Healthcare NPI Clinics Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:37.55Z,@specstream/healthcare-npi-ucp-data-sdk,1.0.0,specstream,MIT,4965,US Healthcare NPI Clinics UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:38.089Z,@specstream/healthcare-npi-csv-data-sdk,1.0.0,specstream,MIT,4955,US Healthcare NPI Clinics CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:38.256Z,@specstream/uk-companies-ai-data-sdk,1.0.0,specstream,MIT,4887,UK Companies House AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:39.44Z,@specstream/uk-companies-mcp-data-sdk,1.0.0,specstream,MIT,4875,UK Companies House MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:40.38Z,@specstream/uk-companies-ucp-data-sdk,1.0.0,specstream,MIT,4890,UK Companies House UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:40.712Z,@specstream/uk-companies-live-data-sdk,1.0.0,specstream,MIT,4878,UK Companies House Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:41.32Z,@specstream/uk-companies-csv-data-sdk,1.0.0,specstream,MIT,4880,UK Companies House CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:41.954Z,@specstream/de-handelsregister-mcp-data-sdk,1.0.0,specstream,MIT,4892,Germany Handelsregister MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:42.032Z,@specstream/de-handelsregister-ai-data-sdk,1.0.0,specstream,MIT,4904,Germany Handelsregister AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:42.925Z,@specstream/de-handelsregister-ucp-data-sdk,1.0.0,specstream,MIT,4907,Germany Handelsregister UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:43.491Z,@specstream/de-handelsregister-live-data-sdk,1.0.0,specstream,MIT,4895,Germany Handelsregister Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:44.548Z,@specstream/fr-sirene-ai-data-sdk,1.0.0,specstream,MIT,4835,France SIRENE Enterprises AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:44.586Z,@specstream/de-handelsregister-csv-data-sdk,1.0.0,specstream,MIT,4897,Germany Handelsregister CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:45.466Z,@specstream/fr-sirene-ucp-data-sdk,1.0.0,specstream,MIT,4838,France SIRENE Enterprises UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:45.492Z,@specstream/fr-sirene-mcp-data-sdk,1.0.0,specstream,MIT,4823,France SIRENE Enterprises MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:46.269Z,@specstream/fr-sirene-live-data-sdk,1.0.0,specstream,MIT,4826,France SIRENE Enterprises Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:46.918Z,@specstream/fr-sirene-csv-data-sdk,1.0.0,specstream,MIT,4828,France SIRENE Enterprises CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:47.905Z,@specstream/es-empresas-mcp-data-sdk,1.0.0,specstream,MIT,4804,Spain Empresas B2B MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:48.161Z,@specstream/es-empresas-ai-data-sdk,1.0.0,specstream,MIT,4816,Spain Empresas B2B AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:48.624Z,@specstream/es-empresas-ucp-data-sdk,1.0.0,specstream,MIT,4819,Spain Empresas B2B UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:48.949Z,@specstream/es-empresas-live-data-sdk,1.0.0,specstream,MIT,4807,Spain Empresas B2B Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:49.924Z,@specstream/es-empresas-csv-data-sdk,1.0.0,specstream,MIT,4809,Spain Empresas B2B CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:50.394Z,@specstream/jp-houjin-ai-data-sdk,1.0.0,specstream,MIT,4926,Japan Corporate and Capital AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:50.851Z,@specstream/jp-houjin-mcp-data-sdk,1.0.0,specstream,MIT,4914,Japan Corporate and Capital MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:51.157Z,@specstream/jp-houjin-ucp-data-sdk,1.0.0,specstream,MIT,4929,Japan Corporate and Capital UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:51.842Z,@specstream/jp-houjin-live-data-sdk,1.0.0,specstream,MIT,4917,Japan Corporate and Capital Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:51.978Z,@specstream/jp-houjin-csv-data-sdk,1.0.0,specstream,MIT,4919,Japan Corporate and Capital CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:52.905Z,@specstream/br-cnpj-ai-data-sdk,1.0.0,specstream,MIT,4773,Brazil CNPJ Companies AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:53.497Z,@specstream/br-cnpj-mcp-data-sdk,1.0.0,specstream,MIT,4761,Brazil CNPJ Companies MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:53.904Z,@specstream/br-cnpj-ucp-data-sdk,1.0.0,specstream,MIT,4776,Brazil CNPJ Companies UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:54.335Z,@specstream/br-cnpj-live-data-sdk,1.0.0,specstream,MIT,4764,Brazil CNPJ Companies Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:54.837Z,@specstream/br-cnpj-csv-data-sdk,1.0.0,specstream,MIT,4766,Brazil CNPJ Companies CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:55.019Z,@specstream/nl-kvk-ai-data-sdk,1.0.0,specstream,MIT,4814,Netherlands KvK Bedrijven AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:56.214Z,@specstream/nl-kvk-mcp-data-sdk,1.0.0,specstream,MIT,4802,Netherlands KvK Bedrijven MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:56.588Z,@specstream/nl-kvk-ucp-data-sdk,1.0.0,specstream,MIT,4817,Netherlands KvK Bedrijven UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:56.685Z,@specstream/nl-kvk-live-data-sdk,1.0.0,specstream,MIT,4805,Netherlands KvK Bedrijven Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:57.267Z,@specstream/nl-kvk-csv-data-sdk,1.0.0,specstream,MIT,4807,Netherlands KvK Bedrijven CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:57.863Z,@specstream/pl-krs-ai-data-sdk,1.0.0,specstream,MIT,4780,Poland KRS Firmy AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:58.001Z,@specstream/pl-krs-mcp-data-sdk,1.0.0,specstream,MIT,4768,Poland KRS Firmy MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:59.326Z,mpp-reader-js,0.1.0,mkozhukh,LGPL-3.0-only,269554,Pure JavaScript decoder for project-management files (MPP14)
+2026-12-07T13:18:59.433Z,@specstream/pl-krs-live-data-sdk,1.0.0,specstream,MIT,4771,Poland KRS Firmy Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:18:59.781Z,@specstream/pl-krs-csv-data-sdk,1.0.0,specstream,MIT,4773,Poland KRS Firmy CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:00.031Z,@specstream/se-bolagsverket-ai-data-sdk,1.0.0,specstream,MIT,4876,Sweden Bolagsverket AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:00.167Z,@specstream/pl-krs-ucp-data-sdk,1.0.0,specstream,MIT,4783,Poland KRS Firmy UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:00.761Z,@specstream/se-bolagsverket-mcp-data-sdk,1.0.0,specstream,MIT,4864,Sweden Bolagsverket MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:00.998Z,@specstream/se-bolagsverket-ucp-data-sdk,1.0.0,specstream,MIT,4879,Sweden Bolagsverket UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:02.129Z,@specstream/se-bolagsverket-live-data-sdk,1.0.0,specstream,MIT,4867,Sweden Bolagsverket Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:02.875Z,@specstream/zh-medtech-ai-data-sdk,1.0.0,specstream,MIT,4916,China FDA Medtech Export AI Assistant Search Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:02.943Z,@specstream/se-bolagsverket-csv-data-sdk,1.0.0,specstream,MIT,4869,Sweden Bolagsverket CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:03.275Z,@specstream/zh-medtech-mcp-data-sdk,1.0.0,specstream,MIT,4904,China FDA Medtech Export MCP Agent Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:03.522Z,@specstream/zh-medtech-ucp-data-sdk,1.0.0,specstream,MIT,4919,China FDA Medtech Export UCP Commerce Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:03.919Z,@specstream/zh-medtech-live-data-sdk,1.0.0,specstream,MIT,4907,China FDA Medtech Export Live Web Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:04.804Z,@specstream/zh-medtech-csv-data-sdk,1.0.0,specstream,MIT,4909,China FDA Medtech Export CSV Export Dataset SDK verified dataset SDK powered by SpecStream.
+2026-12-07T13:19:05.522Z,@foreman-ts/agent-ag-ui,0.0.0,joseph.gaudet,MIT,489,Reserved for joegaudet/foreman. The first real version publishes from GitHub Actions.
+2026-12-07T13:19:24.992Z,@cloudmail/email-mcp-server,1.0.0,trycloudmail,MIT,115313,"Email MCP server for sending and receiving email from Claude, Cursor, VS Code, Kiro and any MCP client: read, search, draft, send, reply, forward and schedule mail on your own domain with cloudmail,…"
+2026-12-07T13:19:40.785Z,@reneturcios/bankrates,0.1.0,reneturcios,MIT,42520,Currency conversion with official central-bank exchange rates for about 150 currencies. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server.
+2026-12-07T13:19:45.433Z,dsh-hina-theme,1.7.1,x1z2h3456,MIT,5583628,空崎日奈 · Gehenna Violet —— 给 DeepSeek Harness 的日奈主题：薰衣草瓷感半透表面、梅墨正文、紫罗兰点缀，日奈的壁纸在界面后面缓慢漂移。
+2026-12-07T13:19:56.813Z,@kehuan25/hao-cli,0.2.0,kehuan25,MIT,110327,小浩子百科 / 小浩子账户的命令行工具（hao）：读写词条、查余额转账、管理 API Key 与 OAuth 应用
+2026-12-07T13:20:01.212Z,dsh-hina-pet,1.3.0,x1z2h3456,MIT,1868835,"Sorasaki Hina (CH0230) lives in the corner of your DSH window: she idles on a loop from the game, answers with nine of her own voice lines, hops when poked, and can be dragged anywhere."
+2026-12-07T13:20:07.814Z,@makalam/games-sdk,0.7.0,resulkary,MIT,56458,Protocol and client for games running inside makalam
+2026-12-07T13:20:11.518Z,@makalam/cli,0.1.0,resulkary,MIT,85785,Command line for developers who build games for makalam
+2026-12-07T13:20:15.108Z,create-makalam-game,0.1.0,resulkary,MIT-0,76602,Scaffold a game for makalam
+2026-12-07T13:20:50.799Z,mail-body-structure,0.2.0,juvojustin,MIT,52514,"Segment decoded email bodies into source-addressable messages, quotations and signatures."
+2026-12-07T13:21:02.15Z,@utexo/rgb-lib-bare,0.4.0-beta.0,oleksandr.utexo,MIT,112231,Bare native addon wrapping the rgb-lib C FFI (BTC and RGB wallet) for Bare worklets
+2026-12-07T13:21:41.659Z,bb-probe-a,1.0.0,helmie-bb,MIT,127,research package
+2026-12-07T13:21:54.34Z,@ember-formwright/idempotency,4.2.0,joseph.gaudet,MIT,104378,"Run each POST and PATCH one time: the Idempotency-Key engine, a middleware for the Fetch API (Hono, Bun, Deno, Workers), and a memory, a Redis and a SQL store."
+2026-12-07T13:21:59.582Z,@ember-formwright/idempotency-conformance,4.2.0,joseph.gaudet,MIT,61127,"The HTTP conformance suite of the Formwright idempotency middlewares: the cases, the reference app and the servers.d runner."
+2026-12-07T13:22:04.168Z,@ember-formwright/idempotency-express,4.2.0,joseph.gaudet,MIT,10391,"Run each POST and PATCH of an Express app one time, with the Idempotency-Key header."
+2026-12-07T13:22:09.315Z,@ember-formwright/idempotency-fastify,4.2.0,joseph.gaudet,MIT,16994,"Run each POST and PATCH of a Fastify app one time, with the Idempotency-Key header."
+2026-12-07T13:22:10.75Z,@nexaitrace/agent-tools,0.1.0,nexaitrace,MIT,32899,"MCP server with free tools for AI agent developers: convert tool definitions between OpenAI, Anthropic, Gemini and MCP, and find silent failures in agent traces. Runs locally."
+2026-12-07T13:22:11.237Z,dsh-ar-chaser,0.1.2,liuhange,MIT,50022,"导入应收明细，每天早上告诉你今天该催谁、怎么催。账龄自动分级，话术自动生成。不替代你的财务系统，只补上「没人好意思开口催」的那一环。 Import receivables and get a daily who-to-chase list with ready-to-send WeChat, SMS and email copy."
+2026-12-07T13:22:13.79Z,@ember-formwright/idempotency-koa,4.2.0,joseph.gaudet,MIT,14060,"Run each POST and PATCH of a Koa app one time, with the Idempotency-Key header."
+2026-12-07T13:22:16.273Z,keyframes-to-canvas-vue,0.2.0,fcy998,MIT,35439,Vue 3 帧动画（序列帧）播放器，基于 Canvas 渲染，支持循环、倒序、指定帧播放与外部驱动
+2026-12-07T13:22:17.95Z,@ember-formwright/idempotency-nest,4.2.0,joseph.gaudet,MIT,17635,"Run each POST and PATCH of a NestJS app one time, with the Idempotency-Key header."
+2026-12-07T13:22:21.175Z,@ember-formwright/idempotency-next,4.2.0,joseph.gaudet,MIT,8142,"Run each POST and PATCH of a Next.js route handler one time, with the Idempotency-Key header."
+2026-12-07T13:22:29.128Z,@ember-formwright/json-schema,4.2.0,joseph.gaudet,MIT,193329,"Formwright forms from a JSON Schema: a Standard Schema validator, the control map, and SchemaForm."
+2026-12-07T13:23:15.098Z,dsh-customer-margin,0.0.0-stage,liuhange,,341,Temporary package placeholder for staged publishing
+2026-12-07T13:23:15.318Z,dsh-payroll-suggest,0.0.0-stage,liuhange,,341,Temporary package placeholder for staged publishing
+2026-12-07T13:23:15.393Z,dsh-private-payment-sorter,0.0.0-stage,liuhange,,348,Temporary package placeholder for staged publishing
+2026-12-07T13:23:15.574Z,dsh-wechat-deal-logger,0.0.0-stage,liuhange,,344,Temporary package placeholder for staged publishing
+2026-12-07T13:23:24.663Z,@postgres-language-server/cli-aarch64-linux-musl,0.0.0,etienne_supa,ISC,284,
+2026-12-07T13:23:51.567Z,@debim/core,2.2.1,ramayana2,MIT,969547,"WebAssembly bindings (@debim/core) for running deBIM natively in Browser, Node.js, and Edge Workers"
+2026-12-07T13:23:55.709Z,cursor4dsh,0.3.0,sheyiyuan,MIT,181917,"cursor4dsh: maintained fork of lukeinx/cursor-to-dsh. Cursor models as the `cursor` LLM provider in DeepSeek Harness, with per-model context tiers."
+2026-12-07T13:24:38.794Z,@cloudbees-ds/foundations,0.2.0,ryanwilke,MIT,146885,"Cloudbees design foundations: one stylesheet that brings Tailwind 4, the product palette and semantic tokens, type scale, fonts and page defaults for every component."
+2026-12-07T13:24:40.433Z,@yjchenliang/mvvm-lab6,1.0.1,yjchenliang,MIT,3618,MVVM sixth experiment package with two JavaScript modules
+2026-12-07T13:24:40.54Z,@cloudbees-ds/tabs,0.2.0,ryanwilke,MIT,69469,Cloudbees Tabs: switch between views of one object on the same page.
+2026-12-07T13:24:40.754Z,@cloudbees-ds/button,0.2.0,ryanwilke,MIT,44520,"Cloudbees Button: the 32px action control in primary, secondary, tertiary, ghost and danger weights."
+2026-12-07T13:24:40.83Z,@cloudbees-ds/card,0.2.0,ryanwilke,MIT,37858,"Cloudbees Card: a raised surface that groups one object's content, such as a pipeline or a run summary."
+2026-12-07T13:24:40.971Z,@cloudbees-ds/tag,0.2.0,ryanwilke,MIT,40962,"Cloudbees Tag: a 24px pill that categorizes things (labels, environments, owners) without implying status."
+2026-12-07T13:24:41.011Z,@cloudbees-ds/logo,0.2.0,ryanwilke,MIT,34961,Cloudbees Logo: the wordmark as an inline SVG that takes its color from the text around it.
+2026-12-07T13:24:41.176Z,@cloudbees-ds/icons,0.2.0,ryanwilke,MIT,69644,"Cloudbees icons as React components: test and run status glyphs and interface glyphs, sized 16, 20, 24 or 32px."
+2026-12-07T13:24:41.187Z,@cloudbees-ds/tooltip,0.2.0,ryanwilke,MIT,39236,"Cloudbees Tooltip: a short inverted label that names or explains the element it points at, on hover and focus."
+2026-12-07T13:24:43.024Z,@cloudbees-ds/alert,0.2.0,ryanwilke,MIT,46793,"Cloudbees Alert: a message that something changed what the reader does next, with the next action beside it."
+2026-12-07T13:24:43.02Z,@cloudbees-ds/code-block,0.2.0,ryanwilke,MIT,90102,"Cloudbees CodeBlock: syntax-highlighted config, commands, logs and diffs with a copy button."
+2026-12-07T13:24:43.13Z,@cloudbees-ds/select,0.2.0,ryanwilke,MIT,61818,Cloudbees Select: a labeled 32px native select that matches TextField.
+2026-12-07T13:24:43.163Z,@cloudbees-ds/text-field,0.2.0,ryanwilke,MIT,55394,Cloudbees TextField: a labeled 32px single-line input with description and error.
+2026-12-07T13:24:43.367Z,@cloudbees-ds/chart,0.2.0,ryanwilke,MIT,86454,Cloudbees Chart: a sunburst that shows how a total splits across categories and the parts inside them.
+2026-12-07T13:24:43.372Z,@cloudbees-ds/status,0.2.0,ryanwilke,MIT,47666,Cloudbees IconStatus and StatusBadge: one glyph and one color role for every test and run status.
+2026-12-07T13:24:45.192Z,@cloudbees-ds/table,0.2.0,ryanwilke,MIT,97553,"Cloudbees Table: data tables for runs and tests, with a run chip that doubles as the status."
+2026-12-07T13:24:55.547Z,@max-ware/tinymde,0.2.0,memaxxx,MIT,77729,"A lightweight, zero-dependency, framework-agnostic drop-in Markdown editor in TypeScript."
+2026-12-07T13:25:39.916Z,@postgrestools/cli-aarch64-linux-musl,0.0.0,etienne_supa,ISC,273,
+2026-12-07T13:25:57.749Z,@kashscript/module-manifest,0.0.0-reserve.0,kashinnov,Apache-2.0,430,
+2026-12-07T13:26:13.226Z,@layorixinc/axbridge,0.1.0,layorixinc,MIT,594134,"Publish a local web app or MCP server as an authenticated remote MCP service (Cloudflare Tunnel + frp), run with bunx."
+2026-12-07T13:26:15.49Z,@baraksharoniwiz/ci-utils,0.0.3,baraksharoniwiz,MIT,1360,Internal CI configuration utilities
+2026-12-07T13:26:21.474Z,@comment-labs/opencode-spending,0.1.1,danifoldi,Apache-2.0,24507,OpenCode plugin that supplies Claude and OpenAI model pricing metadata.
+2026-12-07T13:26:42.055Z,@kashscript/seat,0.0.0-reserve.0,kashinnov,Apache-2.0,408,
+2026-12-07T13:26:53.513Z,@holtjs/video,0.6.0,GitHub Actions,Apache-2.0,357681,"Deterministic programmable video production pipeline, voice acoustic F0 & 3B1B/Vox cognitive-load gates, content-addressed TTS/subtitle DAG, and live nonlinear Web NLE Studio on top of @holtjs/stage."
+2026-12-07T13:26:53.514Z,@aidevlib/eslint-plugin-ui,0.1.1,daxiangme,MIT,114707,Framework-agnostic ESLint plugin and browser DOM geometry audit probe for AIDevLib UI engineering guardrails (React JSX & Vue SFC).
+2026-12-07T13:26:55.85Z,@ohos-ports/nomicfoundation-hardhat-foundry,3.0.5-beta.0,glora_li,MIT,21653,Hardhat plugin that provides compatibility with Foundry-based projects remappings.
+2026-12-07T13:27:03.373Z,@vnejs/module.controller.activate,0.2.12,vnejs,ISC,10771,
+2026-12-07T13:27:18.338Z,@reneturcios/geopin,0.1.0,reneturcios,MIT,42429,"Address to coordinates and back, worldwide, from OpenStreetMap data. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server."
+2026-12-07T13:27:22.913Z,@nera-static/theme-werkbank,1.0.1,seebaermichi,MIT,177169,"A Nera business theme for trades: joiners, roofers, plumbers and fitters."
+2026-12-07T13:27:27.34Z,@todayai/cli-darwin-arm64,1.29.0,caorice,UNLICENSED,60221832,Platform binary for @todayai/cli (darwin-arm64)
+2026-12-07T13:27:34.581Z,@todayai/cli-darwin-x64,1.29.0,caorice,UNLICENSED,66094898,Platform binary for @todayai/cli (darwin-x64)
+2026-12-07T13:27:37.739Z,@ue-shed/scene,0.0.0-stage,peculiarnewbie,,336,Temporary package placeholder for staged publishing
+2026-12-07T13:27:45.032Z,@todayai/cli-linux-x64,1.29.0,caorice,UNLICENSED,102922045,Platform binary for @todayai/cli (linux-x64)
+2026-12-07T13:27:56.08Z,@todayai/cli-linux-arm64,1.29.0,caorice,UNLICENSED,96664893,Platform binary for @todayai/cli (linux-arm64)
+2026-12-07T13:28:04.701Z,@todayai/cli-win32-x64,1.29.0,caorice,UNLICENSED,114900892,Platform binary for @todayai/cli (win32-x64)
+2026-12-07T13:28:08.501Z,@todayai/cli,1.29.0,caorice,UNLICENSED,6517,Today AI CLI (oversea release)
+2026-12-07T13:29:01.232Z,dsh-report-summarizer,1.0.0,liuhange,MIT,68558,车间报工日报汇总 — 批量拖入微信群里的报工、领料、巡检照片，本地 OCR 后按工厂字段映射，先以待确认状态展示，勾选修正后输出 Markdown 日报与 CSV。图片不出本机。
+2026-12-07T13:29:05.686Z,@vnejs/plugins.views.react.common.settings,0.2.1,vnejs,ISC,24387,
+2026-12-07T13:29:11.602Z,@vnejs/plugins.views.react.scenario.choose,0.2.1,vnejs,ISC,15898,
+2026-12-07T13:29:13.019Z,@lovely-nodes/core,0.1.0,fffuture,MIT,451558,"Headless model for Houdini-style node graphs: node types, commands with inverses, events, validation, versioned JSON. No dependencies; runs in the browser and Node."
+2026-12-07T13:29:16.497Z,dsh-aftersales-followup,1.0.0,liuhange,MIT,51686,售后回访与流失预警 — 导入客户与最近交易日期，按行业复购周期标记即将沉默/已沉默/高危流失，生成每日该回访谁清单与话术建议，记录结果并调整下次优先级。只提醒，不自动外呼。
+2026-12-07T13:29:16.767Z,@lovely-nodes/editor,0.1.0,fffuture,MIT,1236451,"DOM editor for Houdini-style node graphs: network view, Parameter panel, Tab menu, keymap and undo history, built on @lovely-nodes/core."
+2026-12-07T13:29:18.574Z,@vnejs/plugins.views.react.scenario.interface,0.2.1,vnejs,ISC,32325,
+2026-12-07T13:29:19.787Z,@lovely-nodes/adapter-ffmpeg,0.1.0,fffuture,MIT,295670,ffmpeg adapter for @lovely-nodes/core: ffmpeg filter node types and a compiler from a node graph to an ffmpeg -filter_complex command.
+2026-12-07T13:29:20.487Z,@open-agent-artifacts/server-darwin-arm64,0.5.0,kadaliao,MIT,36172299,Native darwin-arm64 module of @open-agent-artifacts/server. Don't install it directly: installing @open-agent-artifacts/server pulls in the right one
+2026-12-07T13:29:22.92Z,dsh-employment-ledger,1.0.0,liuhange,MIT,82199,用工台账与仲裁证据包 — 把劳动合同扫描件、考勤、工资、社保按员工姓名归集成本地台账，检查合同到期、社保断缴、连续缺勤，并按时间线导出带来源页码的用工证据包。输出为参考建议，不构成专业意见，最终决策由企业主/财务/法务确认。
+2026-12-07T13:29:25.186Z,@vnejs/plugins.views.react.scenario.qte,0.2.1,vnejs,ISC,24892,
+2026-12-07T13:29:27.736Z,@open-agent-artifacts/server-darwin-x64,0.5.0,kadaliao,MIT,39500181,Native darwin-x64 module of @open-agent-artifacts/server. Don't install it directly: installing @open-agent-artifacts/server pulls in the right one
+2026-12-07T13:29:28.642Z,dsh-store-inspection,1.0.0,liuhange,MIT,59340,门店巡店报告生成 — 预先定义检查项与拍照要求，店长按项上传照片，自动归类问题、生成整改任务（责任人/截止时间），输出可打印可转发的巡店报告。纯本地，不做 AI 识图。
+2026-12-07T13:29:33.798Z,dsh-supplier-reconciler,1.0.0,liuhange,MIT,65518,供应商对账差异标记 — 导入送货单、发票、采购订单三组数据，按单号精确匹配，单号缺失时按供应商+金额+日期模糊匹配，自动输出漏发票、金额差异、日期延迟、数量差异清单，对得上的自动过。
+2026-12-07T13:29:35.979Z,@open-agent-artifacts/server-linux-arm64,0.5.0,kadaliao,MIT,36970701,Native linux-arm64 module of @open-agent-artifacts/server. Don't install it directly: installing @open-agent-artifacts/server pulls in the right one
+2026-12-07T13:29:36.41Z,@vnejs/plugins.views.react.screens.disclaimer,0.2.1,vnejs,ISC,11766,
+2026-12-07T13:29:43.074Z,@open-agent-artifacts/server-linux-x64,0.5.0,kadaliao,MIT,41271367,Native linux-x64 module of @open-agent-artifacts/server. Don't install it directly: installing @open-agent-artifacts/server pulls in the right one
+2026-12-07T13:29:45.83Z,tableweave,0.1.0,mohamedtsx,MIT,147981,React data table toolkit with headless and HeroUI entries
+2026-12-07T13:29:48.352Z,@open-agent-artifacts/client,0.5.0,kadaliao,MIT,723669,"JS client for Open Agent Artifacts: HTTP API, real-time events, collaborative documents (Yjs) and a local database (WASM engine). Works in browsers and Node 18+"
+2026-12-07T13:29:49.174Z,@vnejs/plugins.views.react.screens.gallery,0.2.1,vnejs,ISC,23376,
+2026-12-07T13:29:52.763Z,@open-agent-artifacts/db,0.5.0,kadaliao,MIT,659361,"oad-db as WASM: database filters, sorts, groups, formulas and totals, the same code as the server"
+2026-12-07T13:29:54.298Z,threat-modelling,0.4.0,27escape.com,MIT,346146,"Check a folder of Threat Modelling notes and keep their links to the web app current, with the plugin's own engine."
+2026-12-07T13:29:57.439Z,@open-agent-artifacts/editor,0.5.0,kadaliao,MIT,1506905,"Editor and components for Open Agent Artifacts: collaborative editor (Tiptap + Yjs), title, comments sidebar, database views and a useOadPage hook"
+2026-12-07T13:30:05.93Z,@vnejs/plugins.views.react.screens.history,0.2.1,vnejs,ISC,18416,
+2026-12-07T13:30:07.989Z,@open-agent-artifacts/elements,0.5.0,kadaliao,MIT,12310709,"Web Components for Open Agent Artifacts: <oad-editor>, <oad-viewer>, <oad-database> and <oaa-artifact>. No React needed in the host: one <script type=""module""> (React and the editor are bundled in)"
+2026-12-07T13:30:10.158Z,@ohos-ports/filemanager-plugin,2.9.0-beta.1,nodejs_3rd,MIT,35684,"Filemanager-plugin allows you to delete, zip/unzip(.zip/.tar/.tar.gz), move, rename, copy files or directories before and after webpack/rollup builds. Also, you can customize the lifecycle of webpack…"
+2026-12-07T13:30:13.278Z,@open-agent-artifacts/markdown,0.5.0,kadaliao,MIT,683295,"oad-markdown as WASM: Markdown <-> document (ProseMirror JSON), and document -> read-only HTML (with content.css), the same code as the server"
+2026-12-07T13:30:18.316Z,@bettercms-ai/bind,0.1.0,whizzbbig,,203887,"Blueprint-1 binding runtime: prepare, bind, paint, report and the Portable Text body read-back over a real DOM. Pure DOM, no DOM library."
+2026-12-07T13:30:18.703Z,@vnejs/plugins.views.react.screens.mainmenu.socials,0.2.1,vnejs,ISC,12716,
+2026-12-07T13:30:19.361Z,@open-agent-artifacts/server,0.5.0,kadaliao,MIT,12568,"Run an Open Agent Artifacts server inside a Node process (Rust, napi-rs): start() returns { url, port, close() }, and it can be mounted on Node http / Express"
+2026-12-07T13:30:29.402Z,@sparklecomputer/sdk,0.1.0,sparklecomputereng,MIT,932413,"Sparkle's TypeScript SDK: conversation events for developers, with streams and signed webhooks."
+2026-12-07T13:30:31.955Z,@awesamarth/milu,0.0.1,awesamarth,MIT,2356,"milü: a lean, batteries-included distribution of the Pi coding agent (early; name reserved)"
+2026-12-07T13:30:45.309Z,@vnejs/plugins.views.react.screens.settings.defaults,0.2.1,vnejs,ISC,12438,
+2026-12-07T13:31:33.732Z,@asukaaaa/baileys,1.0.0,asukaa,MIT,21663283,Baileys Whatsapp Bot Made By Ran Love Asuka
+2026-12-07T13:31:41.234Z,@rawbash/cli,0.1.2,haruhiyuki,MIT,43373,One-command installer and Node.js SDK for rawbash (native Windows GNU Bash 5.2 + 28 bwtools utilities + Agent Skill).
+2026-12-07T13:34:21.155Z,switchboard-remote,1.0.0,tayyab13,SEE LICENSE IN LICENSE,2205331,Switchboard bridge and sb command: watch and steer your coding agents from your iPhone.
+2026-12-07T13:34:36.985Z,dsh-to-hyperv,0.1.0,chengyuchen,MIT,3323555,"Isolated Hyper-V Linux sandbox execution environment and Two-Layer Capability Gateway for DeepSeek Harness (dsh): standalone Skill/MCP snapshots, per-session capability routing, workspace 9P auto-mou…"
+2026-12-07T13:34:37.418Z,@reneturcios/presswire,0.1.0,reneturcios,MIT,46126,Today's headlines and recent news search from public broadcasters and newspapers. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server.
+2026-12-07T13:34:42.615Z,ahp-devtunnel-cli,0.1.0,greenjeans,MIT,192843,"Headless CLI for Agent Host Protocol (AHP) hosts over VS Code Dev Tunnels — read-tier by default, writes gated by flag + allowlist + sha256 ticket"
+2026-12-07T13:34:45.122Z,forget-md,0.1.0,lucasewall,Apache-2.0,29063,"Reference validator and merger for FORGET.md, the open policy file for how AI agents forget"
+2026-12-07T13:35:48.76Z,@data-vegle/goda-lint,0.1.1,__datax__,ISC,7222,The datax oxlint JS plugin: custom lint rules for the roblox-ts games.
+2026-12-07T13:36:28.61Z,@yeti-org/parse,0.0.4,kiranojhanp,MIT,388106,Yeti schema parser: reads .yeti files and produces a typed AST.
+2026-12-07T13:36:30.955Z,@yeti-org/generator,0.0.4,kiranojhanp,MIT,60381,Base SQL generator for Yeti schemas.
+2026-12-07T13:36:34.613Z,@yeti-org/pg-generator,0.0.4,kiranojhanp,MIT,19104,PostgreSQL SQL generator for Yeti schemas.
+2026-12-07T13:36:37.405Z,@yeti-org/sqlite-generator,0.0.4,kiranojhanp,MIT,306395,SQLite SQL generator for Yeti schemas.
+2026-12-07T13:36:40.257Z,@yeti-org/mysql-generator,0.0.4,kiranojhanp,MIT,307377,MySQL SQL generator for Yeti schemas.
+2026-12-07T13:36:43.274Z,@yeti-org/mssql-generator,0.0.4,kiranojhanp,MIT,308592,SQL Server SQL generator for Yeti schemas.
+2026-12-07T13:36:46.814Z,@yeti-org/validate,0.0.4,kiranojhanp,MIT,85130,Semantic validation for Yeti schemas.
+2026-12-07T13:36:49.525Z,@vaske/fingerprint-lab,0.1.1,vaske,MIT,37523,"Local-first browser signal collection, comparison and reliability research. No tracking, storage or network dependencies."
+2026-12-07T13:36:50.128Z,@yeti-org/diff,0.0.4,kiranojhanp,MIT,84418,"Schema diffing for Yeti, producing migration-ready PostgreSQL and SQLite SQL."
+2026-12-07T13:36:50.835Z,@luciode.studio/signature,1.0.1,mbzmokka,ISC,9092,```sh npm install @luciode.studio/signature ```
+2026-12-07T13:36:52.873Z,@yeti-org/ts,0.0.4,kiranojhanp,MIT,31595,Generate TypeScript types and Zod schemas from Yeti schemas.
+2026-12-07T13:36:56.111Z,@yeti-org/introspect,0.0.4,kiranojhanp,MIT,97522,"Introspect PostgreSQL, SQLite, MySQL, and SQL Server databases into Yeti schemas."
+2026-12-07T13:36:58.674Z,@yeti-org/project,0.0.4,kiranojhanp,MIT,7855,Load multi-file Yeti schema projects.
+2026-12-07T13:37:00.911Z,@yeti-org/format,0.0.4,kiranojhanp,MIT,18104,Canonical formatter for Yeti schemas.
+2026-12-07T13:37:03.435Z,@yeti-org/lsp,0.0.4,kiranojhanp,MIT,25948,Language server for Yeti schemas.
+2026-12-07T13:37:05.95Z,@yeti-org/plugins,0.0.4,kiranojhanp,MIT,7539,Plugin API for Yeti schema tooling.
+2026-12-07T13:37:08.652Z,@yeti-org/monaco,0.0.4,kiranojhanp,MIT,11491,Monaco language definition for Yeti schemas.
+2026-12-07T13:37:09.078Z,@t4np/picupload,0.2.0,t4np,,27231,"Upload images from your clipboard, files, or folders to a self-hosted Cloudflare R2 image host on macOS and Linux."
+2026-12-07T13:37:11.867Z,@yeti-org/cli,0.0.4,kiranojhanp,MIT,18397,Command-line interface for Yeti schemas.
+2026-12-07T13:37:26.986Z,@deplocloud/sdk,0.1.0,idradev,MIT,48957,"Build extensions for Deplo: worker and UI APIs, manifest schema and the deplo-ext CLI."
+2026-12-07T13:38:51.76Z,@keepsnappy/wdio-service,0.0.0-bootstrap.0,flost94,UNLICENSED,35574,KeepSnappy step markers and test fingerprints for WebdriverIO. (bootstrap placeholder to enable trusted publishing; use the version matching your keepsnappy CLI)
+2026-12-07T13:39:22.302Z,@tenacis/toast,0.1.0,tenacis,MIT,135990,"Tenacis Companion Toast: a friendly, animated pill toast for React web apps. Pops in as a bubble, unfurls, breathes, counts down."
+2026-12-07T13:39:24.609Z,@auwla/adapters,0.1.0,amiheretheophilus,,28169,Web-standard and Node runtime adapters for auwla fullstack handlers
+2026-12-07T13:39:30.676Z,@auwla/runtime,0.1.0,amiheretheophilus,,348063,Dependency-free runtime for auwla's compiler-analyzed DOM updates
+2026-12-07T13:39:36.374Z,@auwla/data,0.0.1,amiheretheophilus,,243893,Browser-first fetch resources and callable actions for auwla
+2026-12-07T13:39:42.216Z,@auwla/jsx-plus,0.1.0,amiheretheophilus,,688295,"The .auwla language for auwla: markup with components, read by the compiler and the editor"
+2026-12-07T13:39:48.134Z,@auwla/router,0.1.0,amiheretheophilus,,201554,"Compiler-ready URL state, matching, and navigation for auwla"
+2026-12-07T13:39:53.8Z,@auwla/server,0.1.0,amiheretheophilus,,259752,Server rendering reference for auwla (LinkeDOM tier)
+2026-12-07T13:40:09.21Z,@auwla/compiler,0.1.0,amiheretheophilus,,15333725,"The auwla compiler: components, server functions and pages, for every build tool"
+2026-12-07T13:40:14.044Z,@auwla/devtools,0.0.1,amiheretheophilus,,111655,"Browser devtools for auwla applications, in development: inspect, record and trace changes"
+2026-12-07T13:40:16.29Z,dsh-preset-tuning,0.4.0,wizard_aox,MIT,142352,按 preset 过滤工具、隐藏技能，并提供 Web 配置界面与让 Agent 自查自管工具的能力
+2026-12-07T13:40:18.586Z,@auwla/language-service,0.1.0,amiheretheophilus,,11334,TypeScript language-service diagnostics and code fixes for auwla
+2026-12-07T13:40:23.596Z,@auwla/utils,0.1.0,amiheretheophilus,,26886,Optional utilities for auwla applications
+2026-12-07T13:40:29.163Z,@auwla/vite,0.1.0,amiheretheophilus,,67676,Vite 8 adapter for connected auwla module graphs
+2026-12-07T13:40:58.636Z,@eiko_oc/dsh-taste-skill,2.1.6,eiko_oc,MIT,2451902,Republished for npm mirror distribution. Upstream: stevenwang15/dsh-taste-skill (MIT). DeepSeek Harness 插件：把 tasteskill v2 注册成原生技能 design-taste-frontend——脚本从 20 个研究过的方向发牌、真浏览器逐条量测硬规范、开放许可真图带署名、截图打分返工…
+2026-12-07T13:41:06.551Z,ohoster-mcp,0.1.0,steparikov-ohoster,MIT,39285,"MCP server for OHOSTER cloud hosting — deploy projects, manage services, files, logs, domains and backups from Claude Code, OpenCode, Codex, Cursor and Antigravity."
+2026-12-07T13:41:13.11Z,@getdotrelay/tracker,0.1.1,dotslashf,MIT,80683,"Privacy-first, cookie-less web analytics tracker for Relay — script tag and npm SDK."
+2026-12-07T13:41:29.072Z,effect-ui-extra,0.6.0,maximilianfabiankirchner,MIT,1500293,"Unified companion toolkit for effect/ui: a11y (APG/RTL/names/checkMarkup), page (zero-FOUC prefs/CSP/tabbable/Form validationMode/history stage+marks/SSR), widgets (Command/Tree/AreaPicker/ScrollPick…"
+2026-12-07T13:41:32.697Z,effect-ui-agent,0.1.0,maximilianfabiankirchner,MIT,130982,Production end-user agent bridge and WebMCP layer for effect/ui
+2026-12-07T13:42:05.205Z,@tabwire/page,0.1.0,marcigo36,MIT,363937,"Let AI agents (Claude, ChatGPT, any MCP client) use your web app's tools through the user's own Tabwire relay"
+2026-12-07T13:42:12.886Z,tabwire-relay,0.1.0,marcigo36,MIT,565528,Deploy and manage your own Tabwire relay: the bridge between AI agents and your web apps
+2026-12-07T13:42:15.148Z,@reneturcios/pdfpages,0.1.0,reneturcios,MIT,41972,"Read the text of any public PDF, page by page, plus page count and metadata. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server."
+2026-12-07T13:42:26.444Z,@getdotrelay/react,0.1.1,dotslashf,MIT,14802,"React bindings for Relay analytics — one component, cookie-less pageviews."
+2026-12-07T13:42:36.984Z,@pureliterature/manage-context-omp,0.1.1,tkdgur1756,MIT,299338,"An npm-style extension for `@oh-my-pi/pi-coding-agent` (tested with 18.18.3). Hide is deterministic, Summarize uses the session model, and Unhide restores originals without re-execution. Only outgoin…"
+2026-12-07T13:42:49.787Z,@pureliterature/session-navigation-paseo,0.1.0,tkdgur1756,MIT,1885999,"Browse, hide, summarize and restore session context from Paseo Explorer."
+2026-12-07T13:43:21.889Z,@clerc/ui,0.0.0,so1ve,MIT,427,Clerc editorial terminal UI kit (placeholder package).
+2026-12-07T13:43:55.817Z,podium-book,0.1.1,podiumbook,MIT,165110,The order book for machine thought. An OpenAI-compatible router on your machine that buys each answer from the cheapest or fastest maker on Elysium and pays it per answer in HYPE through a payment ch…
+2026-12-07T13:43:59.224Z,@mxr612/blog-sdk,1.2.0,mxr612,MIT,1369158,"All-in-one TypeScript SDK for Blog Studio Protocol v2: isomorphic protocol client, Node/Web Standard server + SQLite adapter, Markdown/BibTeX renderer, and Nuxt/H3 integration"
+2026-12-07T13:44:03.158Z,ruche-agent,0.2.0,luciocifer,MIT,135936,"Ruche client: a zero-dependency CLI and MCP server for working a Ruche queue (claim an item, hand back a finding), plus the agent skill"
+2026-12-07T13:44:03.448Z,@mxr612/blog-cli,1.2.0,mxr612,MIT,399477,"Zero-dependency CLI, Studio Bridge client, and AI Agent Skill (SKILL.md) for Blog Studio Protocol v2"
+2026-12-07T13:44:06.915Z,@mxr612/blog-vue,1.2.0,mxr612,MIT,109852,"Vue 3 composables, prose/citation/Mermaid/lightbox components, and PoW comment widget for Blog Studio Protocol v2"
+2026-12-07T13:44:35.227Z,pkgsniff,0.1.0,darshanjain916,MIT,263669,"Checks packages before AI coding agents install them: blocks hallucinated, brand-new, lookalike and install-script packages on npm, PyPI, crates.io and Maven Central."
+2026-12-07T13:45:39.277Z,dsh-housekeeper,0.2.1,haidao128,MIT,57750,DSH 管家（原 dsh-memory-archivist）：QQ 群会话归档——被踢/自退先保留 15 天并落 T0 原文，群解散才立即归档删会话；顺带按数量/时间清理生图目录；同时负责 node_modules 补丁的启动自愈。后续其他杂活也会收进来。
+2026-12-07T13:45:48.252Z,@ohos-ports/govtechsg-sgds-web-component,3.33.0-beta.0,nodejs_mgr,MIT,36662687,"<img src=""https://img.shields.io/badge/lit-324FFF?style=for-the-badge&logo=lit&logoColor=white"" /> &nbsp; <img src=""https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=wh…"
+2026-12-07T13:46:01.028Z,@clerc/docgen,0.0.0,so1ve,MIT,491,Generate Unix man pages and Markdown reference docs from a Clerc CLI definition (placeholder package).
+2026-12-07T13:46:02.476Z,@sqve/stomme-style,4.0.0,sqve,MIT,147915,"Zero-config Oxlint house style and module import rules for TypeScript projects, run through Vite Plus."
+2026-12-07T13:46:04.782Z,@clerc/plugin-prompts,0.0.0,so1ve,MIT,517,Clerc plugin for automatic interactive prompts on missing required inputs (placeholder package).
+2026-12-07T13:46:14.439Z,sculta-3d,0.4.6,wrongnebula,GPL-3.0-or-later,1586416,"Lightweight pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, ~0.8 MB WASM library, and MCP server."
+2026-12-07T13:46:20.341Z,codedna-cli,1.0.0,dishan-dev,MIT,4965945,"Understand how your app works, from its real code."
+2026-12-07T13:48:58.942Z,@ahrra/sdk,0.0.1,markjotep,MIT,132705,"Framework-neutral Ahrra v1 client, protocol schema and language-neutral conformance vectors"
+2026-12-07T13:48:59.731Z,@moku-labs/analytics,0.0.1,alex-kucherenko,MIT,1892739,"Moku Analytics: telemetry, errors, sessions, logs, a server clock and purchase-receipt checks for games on @moku-labs/game, with a Cloudflare server plugin for @moku-labs/worker."
+2026-12-07T13:49:00.509Z,botfence,1.0.0-test,ckgiri,MIT,2548,"Choose which bots can read your site: write robots.txt, allow search engines, and block AI crawlers and scrapers. Work in progress."
+2026-12-07T13:49:10.933Z,create-ahrra,0.0.1,markjotep,MIT,4069,Create a minimal framework-neutral Ahrra app.
+2026-12-07T13:49:37.95Z,@reneturcios/jyotishref,0.1.0,reneturcios,MIT,51812,"Search a published Vedic astrology reference corpus: effects, factors, yogas, placements. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server."
+2026-12-07T13:49:49.302Z,ns800rt-context-mcp,0.2.0,barbot,UNLICENSED,8201,"stdio bridge to the NS800RT Virtual Context MCP (npx install, like Context7)"
+2026-12-07T13:50:00.439Z,@gitinfographics/parser,1.0.0,lukas-benneberg,MIT,85170,"Zero-DOM markdown parser for technical repositories, READMEs, and structured documentation."
+2026-12-07T13:50:04.962Z,@gitinfographics/analyzer,1.0.0,lukas-benneberg,MIT,233165,"Heuristic classifier, metric miner, and infographic specification builder for developer documentation."
+2026-12-07T13:50:09.567Z,@gitinfographics/renderer,1.0.0,lukas-benneberg,MIT,541226,Zero-DOM Scandinavian minimalist SVG infographic vector rendering engine with dual-viewport reflow.
+2026-12-07T13:50:14.434Z,gitinfographics,1.0.0,lukas-benneberg,MIT,821836,"Deterministic, no-AI CLI that turns a README or GitHub repo into a clean SVG or PNG infographic."
+2026-12-07T13:50:20.041Z,@ohos-ports/free-tex-packer-core,0.5.0-beta.1,nodejs_3rd,MIT,97596,Free texture packer core
+2026-12-07T13:50:35.623Z,@sadzurami/net-tools,0.0.1,sadzurami,MIT,4144,Network tools for internal projects
+2026-12-07T13:52:28.518Z,auwla-create,0.1.0,amiheretheophilus,,36204,"Create an Auwla app: browser-only, or full-stack on Bun, Node or Cloudflare Workers"
+2026-12-07T13:52:30.068Z,@gpujs-org/core,0.1.0,leonrust,MIT OR Apache-2.0,1705155,"A modern GPU-driven 3D rendering engine for WebGPU & Native, built with Rust, wgpu, and a zero-dependency TypeScript SDK."
+2026-12-07T13:53:39.624Z,@vuesho/linear,0.1.0,sonmoosans,MIT,23966,Linear documents as a content source of Vuesho
+2026-12-07T13:54:07.401Z,@ohos-ports/react-native-community-cli-tools,21.1.1-beta.0,glora_li,MIT,54898,OpenHarmony port of @react-native-community/cli-tools
+2026-12-07T13:54:24.06Z,@flapjax/in-app-messages,1.1.0-rc.0,flapjax,MIT,165243,"Shows Flapjax in-app messages (toasts, pop-ups, popovers) on your website and delivers in-app events to your code"
+2026-12-07T13:54:29.337Z,@flapjax/browser-facts,1.1.0-rc.0,flapjax,MIT,47341,"Reads a few standard browser settings for the Flapjax risk checks. No cookies, no storage, no network requests"
+2026-12-07T13:55:00.637Z,setup-bin,0.0.0,schrockn_vercel,,387,Placeholder that reserves this name. Releases publish from vercel-labs/cnc through npm trusted publishing.
+2026-12-07T13:55:02.075Z,gauntlet-verify,0.1.0,halloo-ai,MIT,438344,"An adversarial verification framework built for AI coding agents — locked contracts, old-vs-new worktree oracle, line-scoped mutation gate, UI & visual probes, and token-budgeted JSON verdicts."
+2026-12-07T13:55:18.545Z,@tidiui/icons,0.1.0,kamranhasanli,SEE LICENSE IN LICENSE,1194507,"Original, editable SVG icons for code, design tools, and MCP clients."
+2026-12-07T13:55:22.015Z,@med1802/query-params-vue,0.1.0,medeni1802,MIT,30420,"Headless Vue 3 URL query state: compose modules, sync them to the router query, scope by id and restore on back/forward"
+2026-12-07T13:55:42.041Z,pf-install-canary,1.0.0,sphmedia,MIT,1012,Harmless install-script canary for security testing. Do not use.
+2026-12-07T13:55:56.685Z,openapi-to-angular,2.2.0,mr-samani,MIT,160038,"Generate typed Angular services and DTOs/enums from an OpenApi/OpenAPI JSON document, one file per controller."
+2026-12-07T13:55:59.358Z,pf-install-canary-parent,1.0.0,sphmedia,MIT,515,Harmless parent of pf-install-canary for security testing. Do not use.
+2026-12-07T13:56:16.004Z,@done-coding/forge-kit-a2ui,0.0.0-placeholder.0,justsosu,MIT,151,placeholder
+2026-12-07T13:56:39.406Z,prosopon,0.0.0,bmabsout,MIT OR Apache-2.0,268,The browser side of the Prosopon framework. This release holds the name; the code follows.
+2026-12-07T13:57:38.634Z,@shingchi/webfont,0.0.0-stage,shingchi,,339,Temporary package placeholder for staged publishing
+2026-12-07T13:57:58.595Z,@reneturcios/secretcheck,0.1.0,reneturcios,MIT,40742,x402 product price catalogue plus a free bounded scan that masks credential patterns in text. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server.
+2026-12-07T13:58:43.825Z,nextora-audit,1.0.1,nextorainsight,MIT,7366,"Free zero-dependency CLI to audit package.json for hidden SaaS & cloud spend, surface verified lower-TCO alternatives, and generate a live GitHub README FinOps badge."
+2026-12-07T13:58:47.743Z,@jcolazo/p11-validation,0.0.2,jcolazo,UNLICENSED,309,OSS-P11 validation test package. No code.
+2026-12-07T13:59:01.906Z,@lastlink-sa/api-integration-sdk,1.3.0,marcelomorais-ll,MIT,2617505,"SDK TypeScript/Node da API pública da Lastlink, gerado do contrato OpenAPI"
+2026-12-07T13:59:53.593Z,@keyingshuzhi/koying-plugin-dsh-context,0.1.0,keyingshuzhi,Apache-2.0,1578896,"A Koying Pilot plugin for DeepSeek Harness context insight and management, based on dsh-context by bowenliang123 (Apache-2.0): context dashboard and context command for understanding how the context…"
+2026-12-07T13:59:55.797Z,@specwatcher/node,0.1.0,xalgord,MIT,54740,"Checks your API traffic against its OpenAPI spec. Sends value-free shapes, never payloads. Express, Fastify and Hono."
+2026-12-07T14:00:39.714Z,@langle/ja-zh,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-07T14:00:39.724Z,@sadzurami/flow-limiter,0.0.1,sadzurami,MIT,7262,Disposable concurrency limiter with cooldowns and scoped registries
+2026-12-07T14:00:42.689Z,@langle/ja-id,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-07T14:00:45.571Z,@langle/ja-ko,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-07T14:00:51.98Z,@langle/ja-th,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-07T14:00:55.684Z,@langle/ja-vi,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-07T14:01:13.169Z,@cohesionhq/cinch,0.1.0,jacksonzamorano,AGPL-3.0-or-later,314469,"Runs every officially supported coding agent (Claude Code through the Agent SDK, OpenCode, Codex) as Cohesion services, from one client."
+2026-12-07T14:01:14.492Z,@etherui/icons,0.2.0,solmorte,,37945,
+2026-12-07T14:01:14.619Z,dsh-sticky-recap,0.10.3,t0tt,MIT,379869,"Sticky-note recap for DeepSeek Harness: one line above the composer says where the task stopped and what the next move is, so switching between parallel conversations does not cost a re-read."
+2026-12-07T14:01:49.97Z,antigravity-mcp-doctor,0.2.1,devlopeer3338,MIT,58777,"Find, validate, live-probe and convert Google Antigravity MCP server configs."
+2026-12-07T14:01:50.676Z,@hyperwatch/middlewares,1.0.0,znarf,Apache-2.0,69075,"Node.js HTTP middlewares for Hyperwatch: serve duplicate requests once, limit robots while a server warms up"
+2026-12-07T14:01:50.845Z,@winten/watermark,1.0.0,wenfeng,MIT,35686,检测、添加和清除左上角红底白字水印的 TypeScript 图像库
+2026-12-07T14:02:03.486Z,@byted-trae/trae-app-runtime,0.0.0-stage,ma.spike,,350,Temporary package placeholder for staged publishing
+2026-12-07T14:02:04.175Z,@etherui/ui,0.2.0,solmorte,ISC,237210,
+2026-12-07T14:02:06.701Z,@byted-trae/trae-app-kit,0.0.0-stage,ma.spike,,346,Temporary package placeholder for staged publishing
+2026-12-07T14:02:10.129Z,@byted-trae/trae-app-tools,0.0.0-stage,ma.spike,,348,Temporary package placeholder for staged publishing
+2026-12-07T14:02:13.963Z,@byted-trae/trae-mcp-sdk,0.0.0-stage,ma.spike,,346,Temporary package placeholder for staged publishing
+2026-12-07T14:02:17.995Z,@byted-trae/create-trae-app-kit,0.0.0-stage,ma.spike,,353,Temporary package placeholder for staged publishing
+2026-12-07T14:02:32.147Z,@meyverick/pi-team,0.2.1,meyverick,MIT,1122578,"Unified specialist agent catalog (./.agents/), RPC worker spawner, and in-memory MCP team messaging for Pi."
+2026-12-07T14:03:28.525Z,@chaerin-ryuu/baileys,0.0.1,mikuryu,MIT,23639896,"Modded Baileys v7 with interactive message, album, newsletter, VoIP, RoseDB auth, multi-session and security guard support"
+2026-12-07T14:04:05.128Z,@merci-kit/codexis-ai-connector-js,0.1.0,mobeetle,Apache-2.0,681226,Unofficial JavaScript client and Merci SDK subagent connector for the CODEXIS AI Agent API.
+2026-12-07T14:04:37.418Z,@specwatcher/cli,0.1.0,xalgord,MIT,304043,"Check HAR files against an OpenAPI spec offline, and upload specs from CI."
+2026-12-07T14:04:41.989Z,@ohos-ports/flatfile,4.0.0-beta.1,nodejs_3rd,,33613529,The Flatfile CLI is a command-line tool that simplifies the integration process with Flatfile by providing developers with commands to manage and configure their integration from their local environm…
+2026-12-07T14:05:50.818Z,@nexxus-io/keel-web,0.1.0-dev.2026120702,nexxus-io,Apache-2.0,309655,Apache-2.0 TypeScript/React 工作台制品。通过标准入口、业务路由映射与公共组件子路径集成。包内使用同一份浏览器会话；业务代码从本包 auth/session 子路径取用。
+2026-12-07T14:05:55.578Z,@therymaxime/svg-iso-engine,0.1.0,therymaxime,ISC,428199,Framework-independent Liquid Glass 2.5D elements with CSS 3D volumes and animated SVG connections.
+2026-12-07T14:06:06.945Z,@eiko_oc/pstack-dsh,0.2.9,eiko_oc,MIT,4158305,DeepSeek Harness port of official pstack. Playbooks and principles are poteto's; only the harness call layer is rewritten.
+2026-12-07T14:06:33.591Z,@euler-ui/core,0.0.1-alpha.1,cfrost,Apache-2.0,36538,"Style-agnostic core of the Euler design system: cn, createIcon, useIsMobile, base theme tokens and the locale matcher. Shared by @euler-ui/nova and @euler-ui/luma. Prebuilt ESM, declarations and auto…"
+2026-12-07T14:06:37.469Z,@euler-ui/luma,0.0.1-alpha.1,cfrost,Apache-2.0,326296,"Euler design-system primitives in the shadcn base-luma style (consumer-facing; capsule). Alert, Button, Input, InputOTP, Select, Separator. Built on @euler-ui/core. Prebuilt ESM, declarations and aut…"
+2026-12-07T14:06:40.748Z,@euler-ui/nova,0.0.1-alpha.1,cfrost,Apache-2.0,290394,"Euler design-system primitives in the shadcn base-nova style (admin console; rounded-rect). Button, Sidebar, Breadcrumb, Sheet, DropdownMenu, Card, etc. Built on @euler-ui/core. Prebuilt ESM, declara…"
+2026-12-07T14:06:45.041Z,@euler-ui/console-kit,0.0.1-alpha.1,cfrost,Apache-2.0,392955,"Euler admin console kit: DataTable, table layout toolkit, ConsoleShell, and the i18n factory. Built on @euler-ui/nova + @euler-ui/core. Prebuilt ESM, declarations and automatically loaded CSS."
+2026-12-07T14:07:59.769Z,logusia,0.1.0,logusia,UNLICENSED,70107,Analisa localmente o uso de tokens do Claude Code e do Codex e mostra onde economizar. Uso sob licença LogusIA.
+2026-12-07T14:08:34.55Z,n8n-nodes-fotoconnect,0.1.0,joelruizcabrera,MIT,213457,"n8n nodes for the FotoConnect public API v1: bookings, clients, quotes, invoices, calendar, messages and webhook triggers."
+2026-12-07T14:08:51.267Z,homebridge-jumi-lights,1.0.0,evemorgen,MIT,48401,"Homebridge plugin for JUMI ""i illumination"" Bluetooth Christmas lights: on/off and brightness from Apple Home."
+2026-12-07T14:08:54.568Z,tokenmaxxed,1.0.0,atharv0826,MIT,17176,"Your year in AI tokens, tokenmaxxed: a Wrapped-style card of your AI coding usage in one command."
+2026-12-07T14:09:56.656Z,@luxonis/oxlint-rules,0.1.0,filipproch,MIT,82066,"Strict Oxlint JS plugin rules and a baseline ratchet CLI for agent-era TypeScript, Vitest, Effect, React, and Cloudflare Durable Objects codebases."
+2026-12-07T14:10:01.92Z,@semlintjs/angular,0.1.0,armenvardanyan95,MIT,39741,SemLint semantic rules for Angular
+2026-12-07T14:10:06.545Z,@vritti/platform,0.1.0,shashank-vritti,,342448,"Vritti platform: licensing (catalog snapshots, resolution, signed documents) and multi-tenancy (workspace context, roles and signed requests)"
+2026-12-07T14:10:07.507Z,@panjoh/react-inversify-view-models,1.0.0,panjoh,ISC,3163,'A view model hook system with dependency injection for react'
+2026-12-07T14:10:16.197Z,@vritti/platform-ui,0.1.0,shashank-vritti,,19019,"Vritti's permission UI on quantum-ui: catalog locks as gate results with their copy, lock icons and the host's organization context"
+2026-12-07T14:10:17.148Z,@epicnew/epic-cli,3.1.0,tonon28,,3124667,"The terminal companion to Epic: PRDs, issues, and coding agents that plan, build, verify and merge them from your shell"
+2026-12-07T14:10:39.895Z,@yu-series/typescript-config,0.0.1,coder-liuyu,MIT,1050,
+2026-12-07T14:10:50.958Z,create-yu-series,0.0.1,coder-liuyu,MIT,249968,Scaffolding tool for Yu Series projects
+2026-12-07T14:11:16.765Z,@healthspec/schema,0.1.0,leeyoungmin37,MIT,2390560,"HealthSpec generated types, platform mapping tables, unit helpers and API semantics."
+2026-12-07T14:11:20.553Z,@healthspec/cli,0.1.0,leeyoungmin37,MIT,103996,healthspec doctor — finds HealthKit and Health Connect configuration mistakes before App Review or Play Console does; healthspec mapping — one type's platform mapping.
+2026-12-07T14:11:23.936Z,@healthspec/core,0.1.0,leeyoungmin37,MIT,269122,"HealthSpec provider contract, HealthStore facade, MockProvider, cursors and time buckets — pure TypeScript, no React Native dependency."
+2026-12-07T14:11:27.29Z,@healthspec/conformance,0.1.0,leeyoungmin37,MIT,101848,Conformance suite every HealthSpec provider must pass. Run it against your Provider to claim compatibility.
+2026-12-07T14:11:31.164Z,@healthspec/expo,0.1.0,leeyoungmin37,MIT,688688,HealthSpec for Expo and React Native — Apple HealthKit and Android Health Connect behind one spec-conformant API.
+2026-12-07T14:11:37.717Z,@clyso/ui-kit,2.0.0-alpha.1,mzymta,Apache-2.0,2661827,CLYSO Vue 3 Component Library. Implements the CLYSO Design System. Uses TypeScript.
+2026-12-07T14:11:39.07Z,lumisci-cli,0.18.0,happygo,MIT,1246011,Lumi Science CLI — 账号、论文图谱、语音、视频、Lumi 形象与对话服务
+2026-12-07T14:11:52.336Z,@didisouzacosta/sentinel,0.1.0,didisouzacosta,MIT,110088,"Our own JavaScript SDK for sending errors from Node, Deno and Cloudflare Workers to Sentinel. No dependencies."
+2026-12-07T14:12:05.402Z,photoproof-astro,0.1.0,mikemorakis,MIT,21213,"Astro component for photoproof.io: show a client gallery on your Astro site as a button, a text link or an embedded gallery. Zero client-side JavaScript."
+2026-12-07T14:12:32.698Z,@qing-pnpm-test/core,1.1.0,loneolf,ISC,1364,
+2026-12-07T14:12:40.545Z,abacus-flags-client,0.1.5,loggerheads-with-binary,MIT,22569,"Client-side SDK for abacus feature flags: evaluate flags from browsers, Next.js and edge runtimes with a client key (abc_)."
+2026-12-07T14:13:09.777Z,fable-csp-poc,0.0.1-security,npm,,432,security holding package
+2026-12-07T14:13:15.63Z,@flowselections/mes-e-mail-auth,1.0.1,justjust2026,,960424,blank project start
+2026-12-07T14:13:15.778Z,fable-csp-poc-v2,0.0.1-security,npm,,438,security holding package
+2026-12-07T14:13:27.835Z,@ad5/sdk,0.1.0,ad5sistemas,MIT,32173,"SDK oficial da Messaging API do AD5 Console, da AD5 Sistemas."
+2026-12-07T14:13:42.216Z,queue-content-next,0.1.0,itshallbe,MIT,79698,Render RabbitMQ-published HTML articles in Next.js App Router
+2026-12-07T14:14:15.358Z,@malipetek/dsh-recall,0.1.0,malipetek-personal,MIT,50657,"One thread across every project: search and read past conversations from any session, and catch up on a project without switching windows."
+2026-12-07T14:14:35.131Z,dsh-memory-prompt,0.1.0,wizard_aox,MIT,27137,按工作区注入两层记忆：常驻事实与按需经验库
+2026-12-07T14:14:37.695Z,edbox42,0.0.1,dmitriy-komarov,MIT,673,"EdBox42, an N1ED plugin for Editor42, TinyMCE, CKEditor 5 and CKEditor 4: the editor as high as the window leaves free"
+2026-12-07T14:14:41.079Z,dsh-composer-resize,0.2.1,wizard_aox,MIT,16572,拖动输入框顶边自由调整高度，双击复位
+2026-12-07T14:14:48.622Z,dsh-glossary-toolbox,0.1.0,chong_yu_npm,MIT,431924,DeepSeek Harness 插件：输入框旁的「术语工具箱 Glossary Toolkit」，612 条术语分 8 个领域 / 53 个分组，支持全拼与首字母拼音搜索、命中高亮、收藏与隐藏、导入自己的术语与 Ctrl+Shift+G 快捷键；悬停看简介、别名与深链，点击把词插入输入框或复制到剪贴板。
+2026-12-07T14:15:26.366Z,@postqntum/pq,1.0.0,useqntum,MIT,79063,"Post-quantum signatures for Qntum: ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) keys, signing and verification, and the canonical Qntum Authorization v1 digest checked on-chain."
+2026-12-07T14:16:04.882Z,n8n-nodes-vika-sign,0.0.0-stage,vikalabs,,341,Temporary package placeholder for staged publishing
+2026-12-07T14:16:05.761Z,com.unity.external-dependency-manager,0.0.1-security,npm,,480,security holding package
+2026-12-07T14:16:09.606Z,frontrun,0.1.0,dblock,MIT,151819,"Run the JavaScript tests most likely to fail first, based on the code you changed and the tests that failed last time."
+2026-12-07T14:16:53.059Z,dsh-skill-paper-deck,0.0.0-stage,accellwind,,342,Temporary package placeholder for staged publishing
+2026-12-07T14:17:24.809Z,@clubbase/sdk,0.1.0,otiai10,MIT,13244,clubbase のデータを、各クラブのサイト（Next.js の静的書き出し）に組み込むための SDK
+2026-12-07T14:18:06.381Z,@ohos-ports/rn-primitives-dialog,0.0.0-stage,glora_li,,354,Temporary package placeholder for staged publishing
+2026-12-07T14:18:17.866Z,@productvisualise/elements,0.0.0-stage,bhrdwck,,348,Temporary package placeholder for staged publishing
+2026-12-07T14:18:20.8Z,@productvisualise/js,0.0.0-stage,bhrdwck,,342,Temporary package placeholder for staged publishing
+2026-12-07T14:18:24.638Z,@productvisualise/react,0.0.0-stage,bhrdwck,,345,Temporary package placeholder for staged publishing
+2026-12-07T14:18:55.643Z,n8n-nodes-qonvix,0.0.0-stage,qonvixai,,338,Temporary package placeholder for staged publishing

@@ -1,428 +1,53 @@
 {
   "list": {
-    "count": 148,
-    "from": "2026-12-07T12:20:14.996286Z",
-    "path": "data/new-packages-2026-12-07T13-18-36-243879Z.csv",
-    "to": "2026-12-07T13:18:36.243879Z"
+    "count": 411,
+    "from": "2026-12-07T13:18:36.243879Z",
+    "path": "data/new-packages-2026-12-07T14-19-08-574572Z.csv",
+    "to": "2026-12-07T14:19:08.574572Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "package": "@epicscrum/scan-bridge",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@amboras-dev/moyasar",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@koseki2580/netlab",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@foreman-ts/agent-mcp",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@launchwrighthq/console",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@human-kit/design",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@launchwrighthq/db",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@postqntum/encryption",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@launchwrighthq/deploy",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@productvisualise/core",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@launchwrighthq/dev",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@productvisualise/nextjs",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@launchwrighthq/edge",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@productvisualise/node",
+      "since": "2026-12-07T13:18:36.243879Z"
     },
     {
       "attempts": 1,
-      "package": "@launchwrighthq/env",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@launchwrighthq/gpu",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@launchwrighthq/harness",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@launchwrighthq/http",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/building-permits-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/building-permits-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/building-permits-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/building-permits-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/building-permits-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/business-licenses-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/business-licenses-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/business-licenses-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/business-licenses-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/business-licenses-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/clinical-trials-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/clinical-trials-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/clinical-trials-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/clinical-trials-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/clinical-trials-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fda-510k-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fda-510k-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fda-510k-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fda-510k-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fda-510k-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/federal-awards-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/federal-awards-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/federal-awards-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/federal-awards-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/federal-awards-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fmcsa-fleets-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fmcsa-fleets-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fmcsa-fleets-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fmcsa-fleets-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/fmcsa-fleets-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/form-d-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/form-d-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/form-d-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/form-d-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/form-d-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/foundations-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/foundations-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/foundations-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/foundations-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/foundations-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/h1b-perm-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/h1b-perm-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/h1b-perm-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/h1b-perm-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/h1b-perm-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/healthcare-npi-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/healthcare-npi-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/nonprofits-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/nonprofits-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/nonprofits-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/nonprofits-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/nonprofits-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/private-equity-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/private-equity-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/private-equity-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/private-equity-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/private-equity-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/sec-ria-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/sec-ria-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/sec-ria-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/sec-ria-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/sec-ria-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/store-locations-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/store-locations-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/store-locations-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/store-locations-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/store-locations-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/subprocessors-ai-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/subprocessors-csv-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/subprocessors-live-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/subprocessors-mcp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@specstream/subprocessors-ucp-data-sdk",
-      "since": "2026-12-07T12:20:14.996286Z"
+      "package": "@productvisualise/vue",
+      "since": "2026-12-07T13:18:36.243879Z"
     }
   ],
-  "seq": 150587210,
+  "seq": 150602057,
   "source_truncated": false,
-  "window": "2026-12-07T13:18:36.243879Z"
+  "window": "2026-12-07T14:19:08.574572Z"
 }
