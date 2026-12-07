@@ -1,0 +1,296 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-07T14:14:43.161Z,@human-kit/design,0.1.0,agustindelgado,MIT,20021,"Copies styled, accessible Svelte 5 components into your project. The components are built on @human-kit/ui."
+2026-12-07T14:16:13.209Z,@postqntum/encryption,1.0.0,useqntum,MIT,79817,"Password encryption for Qntum post-quantum keys: the qntum-pqkey-v1 key file format (scrypt + AES-256-GCM) shared by the Qntum console, SDK and CLI, plus a generic password envelope."
+2026-12-07T14:16:58.49Z,@foreman-ts/agent-mcp,0.0.0,joseph.gaudet,MIT,485,Reserved for joegaudet/foreman. The first real version publishes from GitHub Actions.
+2026-12-07T14:18:14.365Z,@productvisualise/core,0.1.0,bhrdwck,MIT,2463158,"Framework-free core of Product Visualise: the typed API client and the widget state machine shared by the loader, the Lit element and headless mode."
+2026-12-07T14:18:22.886Z,@amboras-dev/moyasar,0.1.0,syazah,,3661,Moyasar payment provider types for Amboras storefronts
+2026-12-07T14:18:27.699Z,@productvisualise/vue,0.1.0,bhrdwck,MIT,87192,"Vue 3 bindings for Product Visualise: a provider, the <Visualiser> component and the useVisualiser composable. SSR-safe for Nuxt."
+2026-12-07T14:18:30.575Z,@productvisualise/nextjs,0.1.0,bhrdwck,MIT,30523,"Next.js bindings for Product Visualise: a client component over @productvisualise/react for the App Router and the Pages Router, the publishable key from the environment, and withProductVisualise for…"
+2026-12-07T14:18:40.474Z,@productvisualise/node,0.2.0,bhrdwck,MIT,800715,"Product Visualise server SDK for Node.js: a typed client for the API, generated from api/openapi.yaml, and webhook signature verification."
+2026-12-07T14:19:30.296Z,@kamubase/core,0.1.0,vepsala,MIT,851418,"A small Node + TypeScript backend library: SQLite with migrations, accounts and roles, an admin panel, mail, files, scheduled jobs and an MCP endpoint for agents."
+2026-12-07T14:19:30.298Z,templint,0.1.0,wighawag,AGPL-3.0-only,166019,"Checks a template's dev stack conventions: every dev port declared once in dev/ports.env (localup, ldenv), every zellij pane run through grun with no pnpm left alive"
+2026-12-07T14:19:33.045Z,@digitalvision/deepframe-hero,1.1.0,allthewaylive,SEE LICENSE IN LICENSE,169413,"DeepFrame cinematic 3D hero section for React / Wix Headless sites. Real, indexable HTML text over a WebGL scene."
+2026-12-07T14:19:39.865Z,@kamubase/comments,0.1.0,vepsala,MIT,143318,"Comment sections for a website, as a backend on @kamubase/core."
+2026-12-07T14:19:55.94Z,@kamubase/courses,0.1.0,vepsala,MIT,388656,"A small course platform (LMS) backend on @kamubase/core, with optional enrolment from shop orders."
+2026-12-07T14:19:59.751Z,@kamubase/newsletter,0.1.0,vepsala,MIT,4850502,"A newsletter for one organisation (double opt-in, campaigns, unsubscribe), as a backend on @kamubase/core."
+2026-12-07T14:20:11.805Z,voo-create,0.2.2,umaxzhao,MIT,161147,"Connect AI agents to the editable VOO Create design canvas with MCP, /voo, and seven Design Bot presets."
+2026-12-07T14:20:17.741Z,@corsair-dev/cohere,0.1.0,corsair.dev,Apache-2.0,33128,Cohere plugin for Corsair
+2026-12-07T14:20:22.773Z,@polycentric/js-wasm,2.26.2,markharding,,4403408,uniffi-bindgen-react-native bindings for rs-core: the shared TypeScript API plus a wasm build for web and Node.
+2026-12-07T14:20:49.735Z,@polycentric/js-sdk,2.26.2,markharding,,3020789,"TypeScript client for the Polycentric protocol. This wraps around the Rust core `@polycentric/rs-core`, which handles protocol work (Event signing, validation, identity resolution, queries, gRPC tran…"
+2026-12-07T14:20:51.923Z,@zued/cli,0.1.0,noord,MIT,18663,zued's API from the shell: every route of api.zued.ai/v1 as a command that prints its JSON.
+2026-12-07T14:20:52.185Z,@polycentric/js-datastore-sqlite,2.26.2,markharding,,36280,"A SQLite implementation of `@polycentric/js-sdk`'s `IStorageDriver`, written against Drizzle ORM so it works with any Drizzle SQLite backend. It is shared by:"
+2026-12-07T14:20:55.261Z,@polycentric/js-datastore-postgres,2.26.2,markharding,,38208,"A Postgres implementation of `@polycentric/js-sdk`'s `IStorageDriver`, built on Drizzle ORM's `node-postgres` driver. It mirrors `@polycentric/js-datastore-sqlite`."
+2026-12-07T14:20:57.916Z,@polycentric/js-datastore-indexeddb,2.26.2,markharding,,76748,"`IndexedDBStorageDriver`: a browser storage driver (`IStorageDriver` implementer) for `@polycentric/js-sdk`, backed by IndexedDB."
+2026-12-07T14:21:00.635Z,@polycentric/js-filestore-opfs,2.26.2,markharding,,16107,`OpfsFileStoreDriver`: a browser blob store (`IFileStoreDriver` implementer) for `@polycentric/js-sdk` backed by the Origin Private File System (OPFS).
+2026-12-07T14:21:04.612Z,@polycentric/node-sdk,2.26.2,markharding,,15462,Polycentric SDK for Node.js applications
+2026-12-07T14:21:18.881Z,@polycentric/react-native-sdk,2.26.2,markharding,MIT,411294113,Polycentric SDK for react native applications
+2026-12-07T14:21:27.163Z,@augustodmo/br-validators,0.1.0,augustodmo,MIT,83720,"Validação e formatação de documentos e dados brasileiros: CPF, CNPJ (incluindo o novo alfanumérico), CEP, telefone e chaves Pix."
+2026-12-07T14:22:08.349Z,agentickit-cli,1.2.0,rakshityadavddawd,SEE LICENSE IN LICENSE,174734,"AgenticKit, engineering and marketing agent team for solo founders shipping SaaS, for Cursor and Claude Code"
+2026-12-07T14:22:10.239Z,@beyondmarks/academy-codex,0.1.0,beyondmarks,Apache-2.0,20777,Codex CLI for Beyond Marks Academy accounts and credits
+2026-12-07T14:22:31.03Z,gograft,0.1.0,mohammedrefat,Apache-2.0,20544,Cross-platform npm installer for gograft migration engine
+2026-12-07T14:22:34.649Z,ipaidthat-mcp,0.1.1,valentin-auclerc,MIT,89596,"MCP server for the iPaidThat API v5: purchase and sales documents, expense reports, suppliers, categories, tags and accounting exports. Read-only by default."
+2026-12-07T14:22:42.312Z,@qoloa/cli,1.0.0,qoloa,MIT,363620,"MIT open-core CLI and local stdio MCP for English product copy checks, LANGUAGE.md enforcement, lossless patching, and Qoloa Cloud workflows."
+2026-12-07T14:22:48.212Z,@tushardev01/filekit,1.0.4,tushardev01,ISC,136904,"A command-line utility for inspecting, searching, and managing files and directories."
+2026-12-07T14:23:17.981Z,afterlight-sdk,1.0.0,femtech-web,MIT,124278,"Blockchain recovery that outlives the app: discover, prove, prepare and preserve claims from Afterlight recovery packages. No backend."
+2026-12-07T14:23:38.834Z,vreldev,0.1.0,southforgeai,MIT,742605,"The debugger for coding agent sessions: why the prompt cache broke, which command keeps failing and where the context went. Claude Code, Codex, Antigravity and Gemini CLI."
+2026-12-07T14:23:39.631Z,@macle-community/uni-mp,1.0.1-beta.0,ng-nati,,384822,Direct Uni-App to Macle Mini Program compiler plugin & CLI
+2026-12-07T14:24:05.574Z,opencode-humanize-korean,2.4.8-2,ludensk,MIT,857920,OpenCode port of the humanize-korean skill: remove Korean AI-writing tells with the upstream light/standard/heavy pipeline.
+2026-12-07T14:24:27.809Z,@qoloa/skill,1.0.0,qoloa,MIT,166239,"Portable MIT product copy & voice skill for AI agents. Unpack stacked AI spec-speak, enforce LANGUAGE.md, and patch copy losslessly with Qoloa."
+2026-12-07T14:25:31.342Z,@futo-org/squint,0.1.0,jrasm91,SEE LICENSE IN LICENSE,41776,Publish screenshots to Squint for visual regression review
+2026-12-07T14:25:55.104Z,mongoose-atomic-counter,1.0.0,maku85,MIT,60209,"Mongoose plugin for atomic auto-increment and sequence fields: scoped counters, periodic reset, formatted numbers, insertMany and transactions. A maintained mongoose-sequence alternative for Mongoose…"
+2026-12-07T14:26:29.453Z,@xiangyang9999/folib-server-sync-6d38ca985b33,1.0.0,xiangyang9999,UNLICENSED,64388,Exact offline source sync for Git commit 6d38ca985b33
+2026-12-07T14:26:40.38Z,@macle-community/macle-to-web,1.0.1,ng-nati,MIT,110208,"Convert Macle DSL Mini Programs (.maml, .mass, .js, .sjs, app.json) into standalone HTML/CSS/JS web apps and Macle H5 bundles."
+2026-12-07T14:27:06.004Z,@tacman1123/otio-player,0.1.0,tacman1123,MIT,599738,"Browser player for OpenTimelineIO playback projections (photos, narration, captions, speed control), built on Remotion; plus an otio-render CLI that renders the same composition to MP4."
+2026-12-07T14:27:22.179Z,@casl/playground,0.0.2,stalniy,MIT,1705179,An interactive CASL authorization playground
+2026-12-07T14:28:31.815Z,n8n-nodes-compressor,0.1.0,getcompressor,MIT,190224,"n8n community node for Compressor: compress, convert and resize images, video, audio and documents"
+2026-12-07T14:28:35.585Z,@qing-pnpm-test/cli,1.2.0,loneolf,ISC,2557,
+2026-12-07T14:28:54.441Z,@macle-community/uniapp-macle-web,1.0.0,ng-nati,MIT,8438,All-in-one CLI & package to compile Uni-App (Vue 3) -> Macle DSL -> standalone HTML/CSS/JS Web App (+ optional Macle H5 bundle).
+2026-12-07T14:28:55.661Z,prettier-android,1.0.0,resi_the_golden,GPL-3.0-only,39478,A Kotlin and XML (Android) Plugin for Prettier.
+2026-12-07T14:29:38.587Z,dsh-unified-cleaner,0.8.0,wlei0214,MIT,117666,DeepSeek Harness 一体化清理：会话深度清理（连带缓存与索引）、带过期判断的磁盘缓存回收、工作区临时文件卫生。删除默认进系统回收站。
+2026-12-07T14:29:52.662Z,dsh-qx-purge,2.2.1,qingxuan_1,AGPL-3.0-only,1706694,通用、零依赖的 LLM 红队请求变换内核：全任务 system-only 注入，保留宿主采样、工具、思考设置与用户格式；支持四种请求协议及可选轻量 HTTP 代理。旧 20 类策略保留为显式实验臂，历史结果不作为新内核效果声明。
+2026-12-07T14:30:31.313Z,@corsair-dev/coingecko,0.1.0,corsair.dev,Apache-2.0,533853,"Read prices, market charts, exchanges, NFT collections, and onchain pool data from the CoinGecko Demo API."
+2026-12-07T14:30:36.063Z,@corsair-dev/companieshouse,0.1.0,corsair.dev,Apache-2.0,599199,"Search the UK company register and retrieve company profiles, officers, filing histories, charges, and people with significant control."
+2026-12-07T14:30:36.675Z,@kne/fastify-gateway,0.1.1,lingtong,MIT,216802,Fastify 网关库：维护一份转发规则（唯一事实源），同时投影到 Kong 入口与应用内 http-proxy 入口，支持服务自注册、健康检查摘除、两阶段同步与多副本抢占
+2026-12-07T14:30:40.365Z,@corsair-dev/infisical,0.1.0,corsair.dev,Apache-2.0,960998,Infisical plugin for Corsair
+2026-12-07T14:30:43.676Z,@open-mercato/cezar-extension-sdk,0.21.0,pat-lewczuk,MIT,60032,Public schemas and lifecycle API for cezar extensions
+2026-12-07T14:30:44.776Z,@corsair-dev/ipinfo,0.1.0,corsair.dev,Apache-2.0,124309,"IPinfo API plugin for Corsair for IP geolocation, ASN intelligence, batch enrichment, hosted domains, IP ranges, residential proxy detection, and token quota lookups"
+2026-12-07T14:30:49.232Z,@open-mercato/cezar-chat-telegram,0.1.0,pat-lewczuk,MIT,1900386,Standalone Telegram chat provider for cezar
+2026-12-07T14:30:49.338Z,@corsair-dev/jina,0.1.0,corsair.dev,Apache-2.0,44635,Jina plugin for Corsair
+2026-12-07T14:30:49.571Z,ep_nxs25843,0.0.1-security,npm,,428,security holding package
+2026-12-07T14:30:54.432Z,@open-mercato/cezar-chat-slack,0.1.0,pat-lewczuk,MIT,2058455,Standalone Slack chat provider for cezar
+2026-12-07T14:30:56.399Z,ep_nxs77178,0.0.1-security,npm,,428,security holding package
+2026-12-07T14:30:56.974Z,uikit-65-2,0.0.1,eldiyarchess,,4985,This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+2026-12-07T14:30:59.676Z,@open-mercato/cezar-chat-discord,0.1.0,pat-lewczuk,MIT,2096937,Standalone Discord chat provider for cezar
+2026-12-07T14:31:09.671Z,emet-sdk,0.1.0,bhdn8,Apache-2.0,125496,Send your AI agent's turns to Emet from the OpenTelemetry GenAI spans it already emits
+2026-12-07T14:31:10.036Z,@corsair-dev/serper,0.1.0,corsair.dev,Apache-2.0,39218,Serper plugin for Corsair
+2026-12-07T14:31:20.617Z,@deslop/lint,0.1.2251,matteo_paludgnach,,4442550,```bash vp add -D @deslop/lint@latest vite-plus@latest @effect/tsgo@latest tsrs@latest ```
+2026-12-07T14:31:25.618Z,@corsair-dev/upstash,0.1.0,corsair.dev,Apache-2.0,352433,"Manage Redis databases and backups, Vector and Search indexes, QStash accounts and teams with the Upstash Developer API."
+2026-12-07T14:31:30.706Z,@corsair-dev/voyage,0.1.0,corsair.dev,Apache-2.0,31974,Voyage plugin for Corsair
+2026-12-07T14:32:11.233Z,perceptloom,0.0.1,ali-rt,SEE LICENSE IN LICENSE,1274,PerceptLoom: DataOps and MLOps for perception data (name reservation; functional release to follow)
+2026-12-07T14:32:35.123Z,1rmscore,0.1.0,agoes,MIT,5300,Estimate one-rep max from completed lifting sets using seven formulas.
+2026-12-07T14:32:36.292Z,mosaic-work-skill,0.3.1,danloeppky,UNLICENSED,33157,Installs and updates the Claude Code skill for Mosaic Work (SKILL.md and admin.md) in ~/.claude/skills or a project's .claude/skills.
+2026-12-07T14:33:15.362Z,@neuralgtr/ngtr,0.1.0,neuralgtr-dev,AGPL-3.0-only,4915510,"NeuralGTR Code in a terminal: the coding agent of the NeuralGTR app, in the folder you start it in"
+2026-12-07T14:34:48.397Z,@defra/waste-movement-reference-data,0.0.0,davidkelley87,OGL-UK-3.0,334582,"Reference data for the Waste Movement services: waste codes, value lists, regexes and their lookup helpers"
+2026-12-07T14:34:50.498Z,tastelens,0.1.0,amiduai,MIT,8005,Mobile App & MiniProgram DESIGN.md design systems and 4px anti-slop audit CLI for AI coding.
+2026-12-07T14:34:54.528Z,pi-ssh-remote-native,0.1.0,dobriclilujun,MIT,94338,"Whole-file transfer between the machine pi runs on and the SSH workspace pi-ssh-remote connects to: /ssh-push, /ssh-pull, /ssh-files and a remote_files tool. System ssh, no ssh2. Works in the pi CLI…"
+2026-12-07T14:34:55.424Z,@hushsend/sdk,0.1.0,jkvt11,MIT,167205,Non-custodial Solana claim-link and gasless payout SDK
+2026-12-07T14:34:59.053Z,bufepevor,0.0.1-security,npm,,424,security holding package
+2026-12-07T14:35:00.232Z,@sincerity711/dsh-reflex,0.1.8,sincerity711,MIT,2451546,"Turn macOS UI events into DSH actions: a native Accessibility helper, ReflexKit Swift programs, and a DSH plugin with rules."
+2026-12-07T14:35:19.514Z,hctest1794516986,0.0.1-security,npm,,438,security holding package
+2026-12-07T14:35:30.227Z,stageprobe,0.0.1-security,npm,,426,security holding package
+2026-12-07T14:35:36.848Z,tanutodun,0.0.1-security,npm,,424,security holding package
+2026-12-07T14:35:39.346Z,@hushsend/mcp-server,0.1.0,jkvt11,MIT,87494,MCP server for non-custodial Solana USDC claim links with atomic SQLite SpendGuard
+2026-12-07T14:35:46.714Z,xoqajunix,0.0.1-security,npm,,424,security holding package
+2026-12-07T14:35:51.103Z,zovowodun,0.0.1-security,npm,,424,security holding package
+2026-12-07T14:35:54.652Z,@exige/expo-scanner,0.1.1,jettblackexige,MIT,26181882,"On-device document, vehicle, and plate scanning for Expo. iOS and Android native modules. No browser runtime."
+2026-12-07T14:36:08.492Z,@rljson/access-db,0.0.1,akraft-carat,MIT,33405,Hooks the access check of @rljson/access-control into the event model of @rljson/db
+2026-12-07T14:36:19.208Z,@elmotion/react,0.15.0,qutek,MIT,10656,"The <ElmotionPlayer> React component: Elmotion films in React apps, rendered on a server or in the browser"
+2026-12-07T14:36:35.133Z,@relioptic/bside,0.2.0,relioptic,Apache-2.0,553763,"Bside: an open-source browser for AI agents. Remote MCP server with task-level tools (read, search, shot, brand, layout) and a passkey-locked vault for your logged-in sites."
+2026-12-07T14:37:52.24Z,@erden-sh/semver-e,0.0.0,cbnsndwch,Apache-2.0,12250,"Reserved. Semantic Versioning with Erden's +erden.N revision ordering, as a thin layer over semver. Not yet released."
+2026-12-07T14:38:10.52Z,@ohos-ports/get-down,1.2.0-beta.1,nodejs_3rd,MIT,35020,Download and optionally extract files
+2026-12-07T14:38:40.137Z,@srinixrao/agenthandoff,0.1.0,srinixrao,MIT,55180,"Hit a rate limit? Hand your coding session to another AI agent (Claude Code, Codex, Cursor) without re-explaining anything. Zero dependencies, zero API keys."
+2026-12-07T14:38:43.957Z,@schollz/pqpake,0.1.0,schollz,BSD-3-Clause,978488,Experimental native TypeScript symmetric PQ-PAKE pinned to draft-vos-cfrg-pqpake-04
+2026-12-07T14:39:32.912Z,@liwen-ai/forja,0.1.0,liwen-ai,MIT,431198,"Installs and maintains a governed agentic development framework (specs, least-privilege subagents, quality gates, evidence) for Claude Code, OpenCode and Codex."
+2026-12-07T14:40:00.252Z,@orbit-labs-ai/pi-rich-content,0.0.19,fhxgs,MIT,607066,"Rich Content for Pi: rich rendering of Markdown, LaTeX, HTML, Mermaid and images, copy-friendly code and tables, and [Image #N] / [PDF #N] attachments with smart image compression — with per-feature…"
+2026-12-07T14:40:14.792Z,@maxhub/max-web-app-types,0.0.0-stage,vigos12,,347,Temporary package placeholder for staged publishing
+2026-12-07T14:40:40.681Z,@corsair-dev/zernio,0.1.0,corsair.dev,Apache-2.0,624724,"Schedule and manage social posts, validate media, inspect connected profiles and accounts, and track delivery with webhooks."
+2026-12-07T14:41:34.416Z,@onwrite/quadro-core,0.1.0,rogmxp,MIT,69792,"Quadro's framework-independent image documents, geometry, and transform planning."
+2026-12-07T14:41:39.185Z,@incorta/incorta-data-engineer,0.11.1,abdullahfouad204,UNLICENSED,497008,"The judgment a data or BI engineer applies to Incorta, over the tenant's core MCP server: what the platform is, what its query engine guarantees that SQL does not, and how to survey a tenant, trace a…"
+2026-12-07T14:41:46.438Z,@incorta/incorta-load-optimizer,0.5.2,abdullahfouad204,UNLICENSED,368625,"Why an Incorta schema load or load-plan run takes as long as it does, and what to change first: ranked actions with low-high savings and the evidence each needs, computed on your machine from the cor…"
+2026-12-07T14:41:51.645Z,@incorta/incorta-mv-migration,0.1.1,abdullahfouad204,UNLICENSED,13308,"Move Spark SQL and PySpark materialized views to Incorta SQL (Apache DataFusion) in place, each one only after the cluster proves its output identical: one view, whole schemas or a load plan, with th…"
+2026-12-07T14:41:56.864Z,@incorta/incorta-schema-migration,0.1.1,abdullahfouad204,UNLICENSED,20927,"Bulk update the data sets of physical schemas, table by table through the core's update_data_set: validate them against their sources, move Fusion data sets to Incorta- or BICC-triggered jobs, move C…"
+2026-12-07T14:42:06.172Z,@unified-content-model/umbraco-starter-listings,0.1.0-next.4,mads.stoumann,ISC,64460,"The Listings module of a UCM Umbraco project: its models, words and scripts."
+2026-12-07T14:42:15.121Z,@arco-themes/vue-yezimain,0.0.1,arcodesign-bot,MIT,713557,Powered By [ArcoDesign](https://arco.design/)
+2026-12-07T14:42:30.915Z,@onwrite/quadro-browser,0.1.0,rogmxp,MIT,174659,"Quadro's Canvas 2D rendering, PNG export, and browser editor controller."
+2026-12-07T14:43:02.049Z,@onwrite/quadro,0.1.0,rogmxp,MIT,347956,"Quadro by Onwrite: an embeddable, framework-independent image editor."
+2026-12-07T14:43:32.139Z,@todoist/sdk-core,0.1.0,scottatdoist,MIT,225585,Shared core for the Doist TypeScript SDKs
+2026-12-07T14:43:34.951Z,broker-api,3.0.0,modern-solutions2005,ISC,76430,Broker API client
+2026-12-07T14:43:41.485Z,@specstream/pg243-ats-hiring-tech-01,1.0.0,specstream,MIT,1912,"Live ATS Hiring Intent and Tech Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:43:45.059Z,@specstream/pg243-podcast-sponsors-02,1.0.0,specstream,MIT,1926,"Active Podcast Sponsors and Corporate Booking Email Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:43:48.704Z,@specstream/pg243-app-publishers-03,1.0.0,specstream,MIT,1950,"App Marketplace Publishers and Micro PE Acquisition Targets index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:43:53.618Z,@specstream/pg243-enterprise-dns-stack-04,1.0.0,specstream,MIT,2063,"Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:43:59.923Z,@specstream/pg243-verified-shopify-05,1.0.0,specstream,MIT,2010,"Verified Shopify Stores and Installed Ecommerce App Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:04.198Z,@specstream/pg243-sec-formd-startups-06,1.0.0,specstream,MIT,1951,"SEC Form D Funded Startups and Private Capital Filings Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:07.881Z,@specstream/pg243-authority-publishers-07,1.0.0,specstream,MIT,2004,"High Authority Publishers and PR Link Prospecting Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:07.96Z,@doublecrawl/sdk,0.1.0,doubledata,MIT,145396,Node.js client for the DoubleCrawl fetch and Billing APIs.
+2026-12-07T14:44:11.69Z,@specstream/pg243-retail-store-locations-08,1.0.0,specstream,MIT,2135,"Retail Store Locations and Franchise Multi Unit Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:16.109Z,@specstream/pg243-us-nonprofit-grants-09,1.0.0,specstream,MIT,2036,"US Nonprofit Grants and Form 990 Foundation Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:20.935Z,@specstream/pg243-fda-medical-devices-10,1.0.0,specstream,MIT,2196,"FDA Medical Devices and GUDID Clearances Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:25.401Z,@specstream/pg243-ats-hiring-tech-11,1.0.0,specstream,MIT,1912,"Live ATS Hiring Intent and Tech Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:29.151Z,@specstream/pg243-podcast-sponsors-12,1.0.0,specstream,MIT,1926,"Active Podcast Sponsors and Corporate Booking Email Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:32.832Z,@specstream/pg243-app-publishers-13,1.0.0,specstream,MIT,1950,"App Marketplace Publishers and Micro PE Acquisition Targets index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:36.017Z,@reneturcios/env-doctor,1.0.0,reneturcios,MIT,28406,"Audit .env files against .env.example and your code: missing vars, leaked public secrets, vars used but never defined. Zero dependencies, works with Claude Code, Cursor and any JS/TS repo."
+2026-12-07T14:44:36.17Z,@specstream/pg243-enterprise-dns-stack-14,1.0.0,specstream,MIT,2063,"Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:41.618Z,@specstream/pg243-verified-shopify-15,1.0.0,specstream,MIT,2010,"Verified Shopify Stores and Installed Ecommerce App Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:45.913Z,@specstream/pg243-sec-formd-startups-16,1.0.0,specstream,MIT,1951,"SEC Form D Funded Startups and Private Capital Filings Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:50.679Z,@specstream/pg243-authority-publishers-17,1.0.0,specstream,MIT,2004,"High Authority Publishers and PR Link Prospecting Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:54.797Z,@specstream/pg243-retail-store-locations-18,1.0.0,specstream,MIT,2135,"Retail Store Locations and Franchise Multi Unit Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:58.368Z,@specstream/pg243-us-nonprofit-grants-19,1.0.0,specstream,MIT,2036,"US Nonprofit Grants and Form 990 Foundation Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:44:58.628Z,@snappa.dev/react-widget,0.1.0,snappamike,,34280,React component and hook for the Snappa feedback widget
+2026-12-07T14:45:01.981Z,@specstream/pg243-fda-medical-devices-20,1.0.0,specstream,MIT,2196,"FDA Medical Devices and GUDID Clearances Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:06.243Z,@specstream/pg243-ats-hiring-tech-21,1.0.0,specstream,MIT,1912,"Live ATS Hiring Intent and Tech Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:09.856Z,@specstream/pg243-podcast-sponsors-22,1.0.0,specstream,MIT,1926,"Active Podcast Sponsors and Corporate Booking Email Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:13.704Z,@specstream/pg243-app-publishers-23,1.0.0,specstream,MIT,1950,"App Marketplace Publishers and Micro PE Acquisition Targets index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:18.365Z,@specstream/pg243-enterprise-dns-stack-24,1.0.0,specstream,MIT,2063,"Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:21.68Z,@specstream/pg243-verified-shopify-25,1.0.0,specstream,MIT,2010,"Verified Shopify Stores and Installed Ecommerce App Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:25.304Z,@specstream/pg243-sec-formd-startups-26,1.0.0,specstream,MIT,1951,"SEC Form D Funded Startups and Private Capital Filings Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:25.791Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-1,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:45:28.591Z,@specstream/pg243-authority-publishers-27,1.0.0,specstream,MIT,2004,"High Authority Publishers and PR Link Prospecting Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:32.266Z,@specstream/pg243-retail-store-locations-28,1.0.0,specstream,MIT,2135,"Retail Store Locations and Franchise Multi Unit Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:35.472Z,@aiwan-games/server,1.1.0,aiwan-games-admin,MIT,19715,"AIWAN Partner API client for game servers: request signing, callbacks and order recovery."
+2026-12-07T14:45:36.021Z,@specstream/pg243-us-nonprofit-grants-29,1.0.0,specstream,MIT,2036,"US Nonprofit Grants and Form 990 Foundation Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:40.403Z,@specstream/pg243-fda-medical-devices-30,1.0.0,specstream,MIT,2196,"FDA Medical Devices and GUDID Clearances Deep Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:43.834Z,@specstream/pg243-ats-hiring-tech-31,1.0.0,specstream,MIT,1912,"Live ATS Hiring Intent and Tech Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:47.82Z,@specstream/pg243-podcast-sponsors-32,1.0.0,specstream,MIT,1926,"Active Podcast Sponsors and Corporate Booking Email Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:51.887Z,@specstream/pg243-app-publishers-33,1.0.0,specstream,MIT,1950,"App Marketplace Publishers and Micro PE Acquisition Targets index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:45:56.324Z,@specstream/pg243-enterprise-dns-stack-34,1.0.0,specstream,MIT,2063,"Enterprise DNS Verified Tech Stack and Cloud Infrastructure Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:46:00.405Z,@specstream/pg243-verified-shopify-35,1.0.0,specstream,MIT,2010,"Verified Shopify Stores and Installed Ecommerce App Stack Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:46:04.133Z,@specstream/pg243-sec-formd-startups-36,1.0.0,specstream,MIT,1951,"SEC Form D Funded Startups and Private Capital Filings Lists index client for SpecStream (498,878,809+ live verified CSV datasets, $15 to $99 one time download)."
+2026-12-07T14:47:10.678Z,peellib,0.3.1,takeshiue,MIT,113346,Browser library for peeling and restoring corners of HTML pages
+2026-12-07T14:47:24.535Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-2,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:47:32.975Z,@teneff/eslint-config,1.1.0,teneff,MIT,18916,"Shared ESLint flat config and Prettier config for TypeScript, Node and React projects"
+2026-12-07T14:47:48.954Z,@dsh-plugin/dsh-nexus,0.1.0,gugle2308,MIT,513370,DSH 平级网状多 Agent 编排器：以原生运行时协同驱动 DeepSeek、Codex、Antigravity 与 Claude Code，统一调度与分叉并在原生对话中完整呈现。
+2026-12-07T14:47:57.382Z,@aiwan-games/sdk,1.1.0,aiwan-games-admin,MIT,55213,AIWAN browser SDK for games running on the AIWAN platform.
+2026-12-07T14:47:57.956Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-3,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:48:22.934Z,@aiwan-games/cli,1.1.0,aiwan-games-admin,MIT,152355,"AIWAN command line tool for local Play, platform verification and AI agent instructions."
+2026-12-07T14:48:30.48Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-4,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:48:38.389Z,@austinrt/resume-agent,0.1.1,austinrt,MIT,106235,"An agent layer for building truthful, tailored resumes: skills, agents and an MCP server with a searchable experience library."
+2026-12-07T14:48:59.17Z,@vnejs/contracts.views.canvas.layers.bl,0.2.1,vnejs,ISC,1694,View contract for canvas layer bl
+2026-12-07T14:49:04.958Z,@vnejs/contracts.views.canvas.layers.fl,0.2.1,vnejs,ISC,1694,View contract for canvas layer fl
+2026-12-07T14:49:05.068Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-5,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:49:10.924Z,@vnejs/contracts.views.canvas.layers.ml,0.2.1,vnejs,ISC,1694,View contract for canvas layer ml
+2026-12-07T14:49:17.306Z,@vnejs/contracts.views.canvas.layers.ul,0.2.1,vnejs,ISC,1694,View contract for canvas layer ul
+2026-12-07T14:49:24.876Z,@extensiohub/idp-cli,0.1.0,extensiohub,UNLICENSED,8351,Terminal client for the Image Downloader Pro API
+2026-12-07T14:49:34.976Z,balls-in-the-air,1.0.0,kristiandupont,MIT,89468,Recurring tasks drawn as balls that grow until you bump them. Crank components and the logic behind them.
+2026-12-07T14:49:36.04Z,@vnejs/bundles.canvas,0.2.3,vnejs,ISC,3842,
+2026-12-07T14:49:42.01Z,@vnejs/bundles.checkers.react,0.2.1,vnejs,ISC,2001,React views for the checkers bundle
+2026-12-07T14:49:48.136Z,@vnejs/module.layer.view.react,0.2.1,vnejs,ISC,11448,React view base for canvas layers
+2026-12-07T14:49:50.526Z,@satin-glass/a2ui,0.8.1-nightly.20261207.g6cc47b5c9768,webispy,Apache-2.0,316598,"Renders A2UI agent surfaces (protocol v1.0 and v0.9.1, the basic catalog) with Satin Glass controls."
+2026-12-07T14:49:53.7Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-6,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:50:14.788Z,@will2zhaoyc/dsh-hooks,0.1.0-alpha.3,will2zhaoyc,MIT,53260,"Native DeepSeek Harness hooks engine with a Claude Code-compatible config, matchers, commands, and decisions."
+2026-12-07T14:50:18.377Z,lucky-web-monitor,0.1.0,mingle998,ISC,1453005,框架无关的前端监控 SDK：错误 / 性能 / 行为 / 白屏，一次接入，使用 uid + ColaKey
+2026-12-07T14:50:19.786Z,@chihaiyagna/dsh-claude-desktop-win-x64-part-7,0.0.0-stage,chihaiyagna,,368,Temporary package placeholder for staged publishing
+2026-12-07T14:50:23.151Z,@vnejs/plugins.views.react.canvas.layers.bl,0.2.1,vnejs,ISC,4776,
+2026-12-07T14:50:29.212Z,@vnejs/plugins.views.react.canvas.layers.fl,0.2.1,vnejs,ISC,4776,
+2026-12-07T14:50:31.397Z,dsh-claude-desktop-setup,0.0.0-stage,chihaiyagna,,346,Temporary package placeholder for staged publishing
+2026-12-07T14:50:35.088Z,@vnejs/plugins.views.react.canvas.layers.ml,0.2.1,vnejs,ISC,4776,
+2026-12-07T14:50:41.259Z,@vnejs/plugins.views.react.canvas.layers.ul,0.2.1,vnejs,ISC,4776,
+2026-12-07T14:50:52.487Z,@vnejs/bundles.vn.skeleton.react,0.2.1,vnejs,ISC,2654,
+2026-12-07T14:50:59.004Z,@vnejs/bundles.vn.base.react,0.2.1,vnejs,ISC,8102,
+2026-12-07T14:51:43.436Z,@zelviora/grid-sheet,0.0.1,vantieu,MIT,2731648,"zelviora headless spreadsheet engine & calculation core (.xlsx, CSV/TSV, formulas, tables, print layout, commands, MCP) — the spreadsheet sibling of @zelviora/word."
+2026-12-07T14:51:59.212Z,@zelviora/grid-sheet-render,0.0.1,vantieu,MIT,420850,"Read-only spreadsheet viewer Web Components: <grid-sheet-view> (virtualised grid + sheet tabs) and <grid-sheet-grid>, driven by @zelviora/grid-sheet."
+2026-12-07T14:51:59.355Z,@reneturcios/llms-txt-gen,1.0.0,reneturcios,MIT,24748,"Generate llms.txt and AGENTS.md for any repo from its README and package.json, so AI agents can read your project. Zero dependencies, one npx command."
+2026-12-07T14:52:34.947Z,@dahawa/hawa-ssh,0.1.0,icewaterpp,MIT,350912,Hawa SSH MCP Server：安全的远程 SSH 能力（listHost/execute/transfer），密码不进入对话、命令参数与日志
+2026-12-07T14:53:04.472Z,temir-receipt,0.2.0,timedot,MIT,31823,"Create and verify Temir receipts: Ed25519-signed, JCS-canonical, hash-chained records of what an AI agent did and what it cost. Zero dependencies, runs anywhere WebCrypto does."
+2026-12-07T14:54:10.249Z,@plusguard/promo,0.2.0,plusguard,MIT,56515,"Campaign formats for a store — a wheel, scratch cards, sign-up codes, exit and back-button offers, corner cards and side tabs — with a table of when to show each."
+2026-12-07T14:54:44.147Z,jquanui,4.72.0,jquan,MIT,4066966,JquanUI runtime atomic CSS engine with build-time extraction tools.
+2026-12-07T14:54:50.323Z,@newheap/platform-media-editor,0.1.0,ph_lars,Apache-2.0,780166,"NewHeap media editor for images and video, with a Rust WebAssembly engine."
+2026-12-07T14:55:12.779Z,jaiph-factory,0.0.1,dzikowski,Apache-2.0,621,This package name is reserved. Jaiph Factory is published as @jaiph/factory.
+2026-12-07T14:55:16.389Z,@jaiph/factory,0.0.0,dzikowski,Apache-2.0,457,Placeholder that creates the package so CI can publish it with trusted publishing. Install 0.1.0 or later.
+2026-12-07T14:56:01.954Z,@appinitdev/vue,6.0.0,appinitdev,MIT,2956,AppInitDev vue library candidate
+2026-12-07T14:56:26.261Z,@bitefoundry/docx-win32-x64,0.6.2,shinick,MIT,8229823,Prebuilt docx binary for Windows x64
+2026-12-07T14:56:30.164Z,@appinitdev/workflows,8.0.0,appinitdev,MIT,265259,Automatización de imágenes por lotes
+2026-12-07T14:56:32.211Z,@tefip/sdk,1.0.0,djsystem,MIT,324715,JavaScript/TypeScript SDK for TEF IP payment terminal integration
+2026-12-07T14:57:01.542Z,@bitefoundry/docx-win32-arm64,0.6.2,shinick,MIT,7279047,Prebuilt docx binary for Windows arm64
+2026-12-07T14:57:03.469Z,sandprint,0.0.0,sandprint,,25269,Remove a user's digital footprint from your app
+2026-12-07T14:57:03.989Z,@foreman-ts/agent-sdk,0.0.0,joseph.gaudet,MIT,485,Reserved for joegaudet/foreman. The first real version publishes from GitHub Actions.
+2026-12-07T14:57:06.552Z,@bitefoundry/docx-darwin-x64,0.6.2,shinick,MIT,8393175,Prebuilt docx binary for macOS x64
+2026-12-07T14:57:11.858Z,@bitefoundry/docx-darwin-arm64,0.6.2,shinick,MIT,7365039,Prebuilt docx binary for macOS arm64
+2026-12-07T14:57:17.732Z,@bitefoundry/docx-linux-x64,0.6.2,shinick,MIT,9523265,Prebuilt docx binary for Linux x64
+2026-12-07T14:57:22.474Z,@bitefoundry/docx-linux-arm64,0.6.2,shinick,MIT,8440153,Prebuilt docx binary for Linux arm64
+2026-12-07T14:57:26.967Z,@bitefoundry/docx,0.6.2,shinick,MIT,27060,"ISO/IEC 29500 (.docx/.docm) terminal document workspace & AI agent toolkit — tracked changes, comments and split-run template fill via CLI, TUI, HTTP API & MCP"
+2026-12-07T14:57:31.947Z,@bitefoundry/xlsx-win32-x64,0.1.0,shinick,MIT,5956543,Prebuilt xlsx binary for Windows x64
+2026-12-07T14:57:36.845Z,@bitefoundry/xlsx-win32-arm64,0.1.0,shinick,MIT,5481415,Prebuilt xlsx binary for Windows arm64
+2026-12-07T14:57:41.358Z,@bitefoundry/xlsx-darwin-x64,0.1.0,shinick,MIT,6049319,Prebuilt xlsx binary for macOS x64
+2026-12-07T14:57:46.292Z,@bitefoundry/xlsx-darwin-arm64,0.1.0,shinick,MIT,5539407,Prebuilt xlsx binary for macOS arm64
+2026-12-07T14:57:51.539Z,@bitefoundry/xlsx-linux-x64,0.1.0,shinick,MIT,7369129,Prebuilt xlsx binary for Linux x64
+2026-12-07T14:57:52.567Z,@ohos-ports/go-npm-next,1.1.0-beta.1,nodejs_3rd,Apache-2.0,42359,Distribute and install Go binaries via NPM
+2026-12-07T14:57:56.376Z,@bitefoundry/xlsx-linux-arm64,0.1.0,shinick,MIT,6801529,Prebuilt xlsx binary for Linux arm64
+2026-12-07T14:58:00.146Z,@bitefoundry/xlsx,0.1.0,shinick,MIT,15552,"ISO/IEC 29500 (.xlsx/.xlsm) terminal spreadsheet workspace — lossless cell edits with formula recalculation via CLI, TUI, HTTP API & MCP"
+2026-12-07T14:58:09.385Z,dsh-control-workbench,1.0.1,shalockcurry,MIT,706024,DSH 学习工作台通用版（包名保留以兼容旧安装）：任意专业可用的右侧栏学习面板、每日闭环、间隔复习、错题队列、笔记、网课与 AI 家教入口；专业内容以 packs 形式替换。
+2026-12-07T14:58:48.385Z,@yotajs/core,1.0.0,kelue,MIT,135203,"Runtime-agnostic Expo Updates protocol server: request handling, signing, Publisher and Store contract"
+2026-12-07T14:58:51.207Z,@yotajs/store-s3,1.0.0,kelue,MIT,26549,"A yota Store for AWS S3 and S3-compatible services, over SigV4-signed fetch"
+2026-12-07T14:58:52.012Z,@yotajs/store-fs,1.0.0,kelue,MIT,11330,A yota Store that keeps Updates on local disk (Node only)
+2026-12-07T14:58:54.917Z,@yotajs/host-lambda,1.0.0,kelue,MIT,14425,"Runs the yota server on AWS Lambda, behind API Gateway HTTP API or a Function URL"
+2026-12-07T14:58:54.958Z,@yotajs/host-node,1.0.0,kelue,MIT,11283,"Runs the yota server on Node, over node:http"
+2026-12-07T14:58:55.021Z,@yotajs/store-r2,1.0.0,kelue,MIT,9098,"A yota Store on a Cloudflare R2 binding, for the Worker Host"
+2026-12-07T14:58:57.833Z,@yotajs/cli,1.0.0,kelue,MIT,35743,The yota command
+2026-12-07T14:58:58.428Z,@yotajs/host-worker,1.0.0,kelue,MIT,8145,"Runs the yota server as a Cloudflare Worker, with an R2 binding or S3-compatible Store"
+2026-12-07T15:00:08.918Z,@reneturcios/agent-rules-lint,1.0.0,reneturcios,MIT,23658,"Lint AGENTS.md, CLAUDE.md and .cursorrules: stale file paths, duplicated rules, token bloat. Keep your agent instruction files honest. Zero dependencies."
+2026-12-07T15:00:34.688Z,@officeview/omml,0.1.0,jlnshen,(MIT AND OFL-1.1),1066623,"Office Math (OMML) parser, TeX-quality layout and canvas renderer, with no dependencies; runs in browsers, workers and Node."
+2026-12-07T15:01:28.227Z,@fettstorch/mustard-notes,0.1.0,fettstorch,AGPL-3.0-only,948759,"Read-only Mustard notes for any webpage, using the extension's renderer"
+2026-12-07T15:01:52.306Z,expo-cable,0.0.0,mafintosh,,39,
+2026-12-07T15:02:01.047Z,terminal9,2.8.8,0hex01,MIT,621522,A security-hardened Linux terminal emulator
+2026-12-07T15:02:03.189Z,textmate-tptp,0.2.0,jcschuster,MIT,9749,"TPTP TextMate grammar, generated from the TPTP SyntaxBNF"
+2026-12-07T15:02:31.363Z,react-native-add-to-calendar,0.1.0,yanioulhadj,MIT,32548,Add events to the native calendar on iOS and Android
+2026-12-07T15:02:32.396Z,@reneturcios/mcp-token-audit,1.0.0,reneturcios,MIT,26241,"Audit the context-token cost of MCP server tools: per-tool token estimates, bloated descriptions, budget warnings for Claude Code, Cursor and Codex setups. Zero dependencies."
+2026-12-07T15:02:34.289Z,@bodash-app/sdk,1.2.0,szymkiewicz.radoslaw,Apache-2.0,107026,"The public contract for BoDash connectors and blocks. Own semver: the Portal's internals may change, this does not (without a major)."
+2026-12-07T15:02:53.551Z,@ohos-ports/gmsmith,1.4.0-beta.1,nodejs_3rd,MIT,18432,GM engine for spritesmith
+2026-12-07T15:03:37.167Z,korean-ecommerce-registration,1.0.1,codelineinc,MIT,21360,쇼핑몰·온라인 판매자의 통신판매업 신고 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean online seller has a mail-order (e-commerce) business registration.
+2026-12-07T15:03:57.557Z,korean-debarred-company,1.0.1,codelineinc,MIT,20728,거래·계약 전에 부정당제재(입찰 참가 제한) 업체인지 확인하는 Node.js 라이브러리 | Check whether a Korean company is on the debarment (bid restriction) list before contracting.
+2026-12-07T15:04:00.004Z,dsh-free-buddy-fix,0.3.0,ningqi24,MIT,38763,Fix Tencent buddy/workbuddy channels in DSH: rewrites the domestic buddy prompt fingerprint and injects the WorkBuddy international channel-identity headers plus a leading system message.
+2026-12-07T15:04:16.784Z,korean-corp-disclosure,1.0.1,codelineinc,MIT,23531,"상장·외감 기업의 기업 스냅샷, 공시 이벤트, 재무 건전성을 분석하는 Node.js 라이브러리 | Corporate snapshot, disclosure events and financial health analysis for Korean companies."
+2026-12-07T15:04:41.208Z,korean-bid-notice,1.0.0,codelineinc,MIT,26817,공공 입찰 기회와 낙찰 경쟁 상황을 분석하는 Node.js 라이브러리 | Analyze Korean public bidding opportunities and award competition.
+2026-12-07T15:05:02.847Z,korean-vehicle-recall,1.0.0,codelineinc,MIT,21373,차량의 리콜 대상 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean vehicle is subject to a manufacturer recall.
+2026-12-07T15:05:06.731Z,@appinitdev/workspace,8.0.0,appinitdev,MIT,264296,Almacenamiento local de proyectos
+2026-12-07T15:05:12.419Z,@culmjs/core,0.0.1-beta.0,yazdanimehdi,MIT,1653323,"Culm core: the document model, validation, layout, style and compiler for sites made of JSON."
+2026-12-07T15:05:20.693Z,@culmjs/tools,0.0.1-beta.0,yazdanimehdi,MIT,965093,"The culm command line and tools: dev server, build, check, MCP server for Culm sites."
+2026-12-07T15:05:23.925Z,korean-vehicle-tax-calc,1.0.0,codelineinc,MIT,23490,배기량과 차령으로 자동차세를 계산하는 Node.js 라이브러리 | Calculate Korean annual vehicle tax from engine displacement and vehicle age.
+2026-12-07T15:05:26.349Z,tf-apply,0.0.0,mafintosh,,37,
+2026-12-07T15:05:28.159Z,@culmjs/surface,0.0.1-beta.0,yazdanimehdi,MIT,542484,Culm surfaces: render a Culm document inside a host app or an MCP Apps view.
+2026-12-07T15:05:32.599Z,@culmjs/webmcp,0.0.1-beta.0,yazdanimehdi,MIT,18723,Culm WebMCP: expose a Culm site's declared tools to browser agents.
+2026-12-07T15:05:43.125Z,korean-car-flooding-check,1.0.0,codelineinc,MIT,23065,차량의 침수차 여부와 폐차·사고 처리 여부를 확인하는 Node.js 라이브러리 | Check whether a Korean vehicle has flood damage or scrapping records.
+2026-12-07T15:05:53.485Z,@vpnscouting/mcp,1.0.0,vpsscouter,MIT,27372,"Zero-dependency MCP stdio bridge and CLI for VPN Scouting — query weekly-checked VPN prices, 2-year renewal costs, 14-Eyes jurisdiction, port forwarding and provider comparisons."
+2026-12-07T15:05:59.705Z,@skillset/legend,0.0.0-bootstrap.0,galligan,MIT,305,Placeholder that reserves the package name. The first release follows.
+2026-12-07T15:06:02.062Z,korean-vehicle-data,1.0.0,codelineinc,MIT,33142,"차량 목록, 차종별 정보, 배출가스 인증, 부품 품번을 조회하는 Node.js 라이브러리 | Korean vehicle catalog, model info, emission certification and parts number lookup."
+2026-12-07T15:06:16.215Z,@qunyao/elpis,1.0.0,qunyao,ISC,1033677,基于 Koa 和 Vue 3 的全栈应用框架，支持配置驱动后台和业务扩展。
+2026-12-07T15:06:20.628Z,korean-real-estate-trade,1.0.0,codelineinc,MIT,28207,부동산 매매 실거래가와 전월세 시장을 분석하는 Node.js 라이브러리 | Korean real-estate transaction prices and rent market analysis.
+2026-12-07T15:06:39.955Z,korean-public-price,1.0.0,codelineinc,MIT,23436,공시가격 추이와 상가·오피스텔 기준시가를 조회하는 Node.js 라이브러리 | Korean official property price trends and commercial-property standard prices.
+2026-12-07T15:07:18.068Z,lunabox,1.0.0,lunarain079,AGPL-3.0-only,129479,"LunaBox Plugin SDK, TypeScript types, JSX runtime, and CLI"
+2026-12-07T15:07:22.657Z,dorca-js-sdk,2.2.1812,atagon,,46324,This is the official js sdk
+2026-12-07T15:07:31.038Z,@eiko_oc/dsh-chrome-devtools,0.1.2,eiko_oc,MIT,25961,"DeepSeek Harness bundle: Chrome DevTools MCP bridge (based on yuzi-ska/DSH-Chrome-devtools, MIT). Intranet low-resource preset: pinned chrome-devtools-mcp@1.15.0, headless Edge, no telemetry/CrUX cal…"
+2026-12-07T15:07:35.243Z,dsh-unearthed-favorites,0.7.0,yottachiu,SEE LICENSE IN LICENSE,455543,收藏出土 · 抖音收藏自动转妙记，也能把飞书妙记整理成会议纪要
+2026-12-07T15:08:10.773Z,@vpnscouting/cli,1.0.0,vpsscouter,MIT,6768,"Search and compare VPN prices, 2-year renewal costs, 14-Eyes jurisdiction and port forwarding from your terminal."
+2026-12-07T15:08:14.982Z,moada-ui,0.1.0,sora-bebe,MIT,37470,Headless UI library for motion-adaptive web interfaces
+2026-12-07T15:08:20.584Z,@softwareimprovementgroup/axis,1.0.0,kacper-machaj-sig,Apache-2.0,66710,CLI for Sigrid Axis by Software Improvement Group
+2026-12-07T15:08:52.071Z,@react-agent-runtime/core,0.1.0,deep_dev_09,MIT,25417,
+2026-12-07T15:09:08.045Z,@react-agent-runtime/generative-ui,0.1.0,deep_dev_09,MIT,49108,
+2026-12-07T15:09:24.577Z,@react-agent-runtime/memory,0.1.0,deep_dev_09,MIT,30525,
+2026-12-07T15:09:37.235Z,@react-agent-runtime/streaming,0.1.0,deep_dev_09,MIT,46089,
+2026-12-07T15:09:49.979Z,@react-agent-runtime/tools,0.1.0,deep_dev_09,MIT,37792,
+2026-12-07T15:10:02.444Z,@react-agent-runtime/a2a,0.1.0,deep_dev_09,MIT,5923,
+2026-12-07T15:10:10.47Z,@omnidataeditor/host-bootstrap-table,0.2.0,bensitu,MIT,44161,Bootstrap Table integration for OmniDataEditor
+2026-12-07T15:10:15.267Z,@react-agent-runtime/form-studio,0.1.0,deep_dev_09,MIT,8861,
+2026-12-07T15:10:31.417Z,@react-agent-runtime/mcp,0.1.0,deep_dev_09,MIT,14696,
+2026-12-07T15:10:41.256Z,@contextscope/cli,0.0.1,chrismackie,MIT,310,See which instruction files your AI coding agents load. Coming soon: https://contextscope.dev
+2026-12-07T15:10:43.849Z,@react-agent-runtime/context,0.1.0,deep_dev_09,MIT,22844,
+2026-12-07T15:10:45.297Z,opencode-before-after,0.1.1,dbpolito,MIT,136163,Save and compare before/after screenshots beside an OpenCode session.
+2026-12-07T15:10:56.425Z,@react-agent-runtime/guardrails,0.1.0,deep_dev_09,MIT,25984,
+2026-12-07T15:11:09.308Z,@react-agent-runtime/providers,0.1.0,deep_dev_09,MIT,30007,
+2026-12-07T15:11:18.831Z,@uppercut-labs/aideas,1.0.0,uppercut-labs,MIT,59397,"The aideas command: sign in to AIdeas with AgentID, then list, add and update your ideas from a terminal."
+2026-12-07T15:11:22.362Z,@react-agent-runtime/state,0.1.0,deep_dev_09,MIT,42364,
+2026-12-07T15:11:36.842Z,@react-agent-runtime/workflow,0.1.0,deep_dev_09,MIT,39697,
+2026-12-07T15:11:50.136Z,@react-agent-runtime/ag-ui,0.1.0,deep_dev_09,MIT,19950,
+2026-12-07T15:12:01.907Z,mex-agent-graph-win32-arm64,0.0.0,bernthal1129,MIT,955,Placeholder for the MEX code graph engine for win32 arm64.
+2026-12-07T15:12:02.888Z,@react-agent-runtime/ai-sdk,0.1.0,deep_dev_09,MIT,24511,
+2026-12-07T15:12:15.147Z,@react-agent-runtime/langgraph,0.1.0,deep_dev_09,MIT,6202,
+2026-12-07T15:12:27.044Z,condemnedforcenew-bayiless,2.3.1,jokoxyz443,MIT,9977762,"baileys modifikasi by jojo — stable lane, anti-overhit, fast replies, no dropped messages"
+2026-12-07T15:12:27.833Z,@react-agent-runtime/statelane,0.1.0,deep_dev_09,MIT,5202,
+2026-12-07T15:12:40.727Z,@react-agent-runtime/devtools,0.1.0,deep_dev_09,MIT,90574,
+2026-12-07T15:12:53.498Z,@react-agent-runtime/retrieval,0.1.0,deep_dev_09,MIT,30253,
+2026-12-07T15:12:58.543Z,chaintrend-data,1.0.2,kukonce,MIT,5252885,A股产业链领涨统计报告数据（自动发布）
+2026-12-07T15:13:07.014Z,@react-agent-runtime/markdown-rag,0.1.0,deep_dev_09,MIT,11064,
+2026-12-07T15:13:52.712Z,@thenickfer/setup-tool,0.0.0,thenickfer,MIT,84778,"Create new repositories locally, for single projects and monorepos, from pluggable modules"
+2026-12-07T15:13:54.818Z,nutuq,0.1.0,khaledelansari,Apache-2.0 AND GPL-3.0-or-later AND CC-BY-NC-4.0,3480447,"Arabic text-to-speech in the browser, on the user's device, with word timings."
+2026-12-07T15:13:57.485Z,@react-agent-runtime/react,0.1.0,deep_dev_09,MIT,30387,
+2026-12-07T15:15:04.922Z,@entuma/api,1.0.0,entuma,,1123,
+2026-12-07T15:15:50.602Z,rullm-prices,1.0.1,modelseed,MIT,112269,"CLI для сравнения цен 17 AI API-шлюзов (GPT-6.2, Claude Opus 5.5, DeepSeek V4.1, Gemini 4) и официальных подписок ChatGPT, Claude, Gemini, Grok в рублях и тенге — live данные rullm.org"
+2026-12-07T15:16:05.14Z,memory-core,0.0.0-stage,hatsuki009,,333,Temporary package placeholder for staged publishing
+2026-12-07T15:17:18.745Z,@reneturcios/dep-replace,1.0.0,reneturcios,MIT,21840,"Scan your dependencies for bloat: e18e-style replacements (moment, lodash, chalk and ponyfills) with modern native or smaller swaps. Zero dependencies."
+2026-12-07T15:17:38.769Z,@zargaryasir/unpiece,0.1.0,zargaryasir,Apache-2.0,76481,"Find private details in text before it goes to an AI model, swap them for labels, and put the real values back in the answer. Runs locally, no network."
+2026-12-07T15:18:49.751Z,@figurine/core,0.1.0,swoth,MIT,303914,"Compose layered 2D people from a plain spec: skeleton, body types, a parts registry and SVG output."
+2026-12-07T15:18:52.678Z,@aitheris/webcross-connector,0.0.0-stage,aitheris,,350,Temporary package placeholder for staged publishing
+2026-12-07T15:19:19.695Z,m0603-volov,1.0.0,sosamba,ISC,1082,Module for sending mails with Nodemailer
+2026-12-07T15:19:22.715Z,@figurine/parts,0.0.0-stage,swoth,,337,Temporary package placeholder for staged publishing
+2026-12-07T15:19:43.41Z,@figurine/export,0.0.0-stage,swoth,,338,Temporary package placeholder for staged publishing
+2026-12-07T15:21:02.871Z,@reneturcios/lockfile-explain,0.0.0-stage,reneturcios,,351,Temporary package placeholder for staged publishing
