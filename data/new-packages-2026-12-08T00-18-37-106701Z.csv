@@ -1,0 +1,163 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-07T23:17:26.81Z,@axle-rs/plugin-prisma,0.1.1,aliraees,MIT OR Apache-2.0,25092,Axle plugin for Prisma: adds a generate task to packages with a Prisma schema
+2026-12-07T23:17:36.228Z,@axle-rs/plugin-react-router,0.1.1,aliraees,MIT OR Apache-2.0,24252,"Axle plugin for React Router: adds build, dev, start and typecheck tasks to React Router apps"
+2026-12-07T23:17:38.771Z,@axle-rs/plugin-rollup,0.1.1,aliraees,MIT OR Apache-2.0,25157,Axle plugin for Rollup: adds a build task to packages with a Rollup config
+2026-12-07T23:17:41.896Z,@axle-rs/plugin-rsbuild,0.1.1,aliraees,MIT OR Apache-2.0,25824,"Axle plugin for Rsbuild: adds build, dev and preview tasks to packages with an Rsbuild config"
+2026-12-07T23:17:50.169Z,@axle-rs/plugin-stylelint,0.1.1,aliraees,MIT OR Apache-2.0,23826,Axle plugin for Stylelint: adds a lint:css task to packages with a Stylelint config
+2026-12-07T23:17:58.661Z,@axle-rs/plugin-typescript,0.1.1,aliraees,MIT OR Apache-2.0,25049,Axle plugin for TypeScript: adds a typecheck task to packages with a tsconfig.json
+2026-12-07T23:18:07.343Z,@axle-rs/plugin-webpack,0.1.1,aliraees,MIT OR Apache-2.0,25230,Axle plugin for webpack: adds build and dev tasks to packages with a webpack config
+2026-12-07T23:18:10.842Z,@nativesheet/react,0.1.0,nativesheet,MIT,4797,React component for NativeSheet.
+2026-12-07T23:19:53.893Z,libocto,0.0.0-stage,reissbaker,,329,Temporary package placeholder for staged publishing
+2026-12-07T23:20:59.775Z,@alprouter/amem,0.4.0,elastic7327,Apache-2.0,37206,Server-side client and AI SDK tools for AlpRouter Amem
+2026-12-07T23:21:12.82Z,@maskrail/image-redactor-core,0.2.1,seakee,AGPL-3.0-only,66450,"Local-first, zero-dependency pixel and canvas image redaction engine for MaskRail."
+2026-12-07T23:21:45.317Z,@survero/web,0.2.0,survero,MIT,353675,"Survero for the web: product events, identity and in-app micro-surveys. Works with any framework."
+2026-12-07T23:21:53.77Z,@decaf-ts/harness,0.1.0,tvenceslau,MPL-2.0,7626249,Client-server AI harness built on decaf-ts
+2026-12-07T23:22:00.001Z,dsh-plugin-quick-launch,0.2.1,blagonravovsl,MIT,114437,"Quick launch buttons for the DeepSeek Harness Web UI: a sidebar page whose buttons start local programs from an editable JSON file, with built-in buttons for Windows, macOS and Linux."
+2026-12-07T23:22:08.62Z,@survero/react,0.2.0,survero,MIT,6885,"Survero for React and Next.js: product events, identity and in-app micro-surveys."
+2026-12-07T23:22:31.138Z,@survero/vue,0.2.0,survero,MIT,5969,"Survero for Vue 3 and Nuxt: product events, identity and in-app micro-surveys."
+2026-12-07T23:22:33.55Z,@survero/svelte,0.2.0,survero,MIT,4165,"Survero for Svelte 5 and SvelteKit: product events, identity and in-app micro-surveys."
+2026-12-07T23:22:35.918Z,@survero/angular,0.2.0,survero,MIT,4446,"Survero for Angular (standalone, SSR): product events, identity and in-app micro-surveys."
+2026-12-07T23:23:57.769Z,@decaf-ts/harness-plugin-sdk,0.3.0,tvenceslau,MPL-2.0,375308,"Thin harness adapter over @decaf-ts/integrations/plugins/sdk: re-exports the generic authoring SDK and adds only the harness BundleContext test mock, endpoint-shaped catalog re-exports, and harness a…"
+2026-12-07T23:24:56.06Z,@decaf-ts/harness-creator,0.2.0,tvenceslau,MPL-2.0,952625,"Creator-mode plugin for the decaf harness: the five first-party creator skills, the creator theme, and an optional gated decaf-ts skill subset. @decaf-ts/with-ai is a build-time devDependency only."
+2026-12-07T23:24:59.298Z,@decaf-ts/harness-files,0.1.0,tvenceslau,MPL-2.0,1221358,Codex-style @path workspace references for the decaf harness: bounded workspace path search without injecting file content
+2026-12-07T23:25:04.221Z,@decaf-ts/harness-genui,0.1.0,tvenceslau,MPL-2.0,7087594,"GenUI for the decaf harness: declarative inline UI through the ```dsh-ui fence, interactive components, an action loop back to the model, and the genui skill"
+2026-12-07T23:25:07.599Z,@decaf-ts/harness-memory,0.1.0,tvenceslau,MPL-2.0,2566624,"Composable, layered memory for the decaf harness: working, project and cross-session layers, a provider registry, View/Route/Action receipts, prompt assembly and memory-backed skills"
+2026-12-07T23:25:11.631Z,@decaf-ts/harness-modlens,0.1.0,tvenceslau,MPL-2.0,2215750,"Vision bridge for the decaf harness: typed image evidence from local files and SSRF-guarded remote URLs through inline API providers or agent CLIs, plus the modlens skill"
+2026-12-07T23:25:15.138Z,@decaf-ts/harness-office,0.1.0,tvenceslau,MPL-2.0,1327778,"Sandboxed Office document tools for the decaf harness: render, convert and recalculate Word, Excel and PowerPoint files without writing the workspace"
+2026-12-07T23:25:18.498Z,@luckylillia-dev/plugin-webqq-official,1.0.0,lin.yuchen,GPL-2.0,37926511,官方 QQ 机器人版 WebQQ 聊天客户端，支持群聊、私聊、频道消息收发、Markdown 与被动回复窗口提示
+2026-12-07T23:25:18.801Z,@decaf-ts/harness-terminal,0.1.0,tvenceslau,MPL-2.0,1399718,"Terminal front-door surface for the decaf harness: model-facing user questions, interactive approvals, and the web terminal surface"
+2026-12-07T23:25:21.785Z,@atmo-dev/local-atproto,0.1.0,flo-bit128,MIT,353383,Local-first private ATProto records in many member-list spaces per account
+2026-12-07T23:25:22.611Z,@decaf-ts/harness-workflow,0.1.0,tvenceslau,MPL-2.0,2592132,"Rigorous agent workflows for the decaf harness: bundled skill filesystems, model routes, roles, subagents, presets, and read-only mode"
+2026-12-07T23:25:27.352Z,@svelte-atproto/local,0.1.0,flo-bit128,MIT,35387,Svelte stores and browser OAuth lifecycle for local-first private ATProto spaces
+2026-12-07T23:26:28.814Z,@fibre-dev/sdk,0.1.1,fibre-dot-dev,MIT,212635,TypeScript SDK for Fibre: sandboxes for agents that sleep with their memory and wake on the next call
+2026-12-07T23:26:35.717Z,@ohos-ports/exiftool.pl,10.53.0-beta.0,glora_li,Artistic-2.0,12439927,A distribution of exiftool perl executable (HarmonyOS/OpenHarmony port). Runtime prerequisite: a perl interpreter must be resolvable via PATH.
+2026-12-07T23:26:51.555Z,@ohos-ports/node-screenshots-openharmony-arm64,0.2.8-beta.1,nodejs_3rd,Apache-2.0,822077,Zero-dependent. A native nodejs screenshots library for Mac、Windows、Linux、OpenHarmony.
+2026-12-07T23:27:30.038Z,@arvoos/agent,0.1.0,founder_arvo,UNLICENSED,28440,arvo agent wallet: pairs an AI agent with its arvo agent wallet and serves it as a local MCP server. The agent's key stays on this computer.
+2026-12-07T23:27:55.84Z,futra,0.1.0,mshojaei,Apache-2.0,967933,"Fork live Solana markets into an in-process SVM and run their original programs: Jupiter Perps and World prediction markets, with provenance, snapshots, scenarios and backtests."
+2026-12-07T23:28:10.104Z,@agentregistrar/gateway-sidecar,0.1.0,sdairs,Apache-2.0,207261,Optional self-hostable in-VPC policy-sync sidecar and Envoy v3 extAuthz gRPC/HTTP PDP for Agent Registrar
+2026-12-07T23:29:39.856Z,@x12i/viz-theme,0.1.0,x12i,,31215,"Shared theme, color tokens, and data-loading frame for @x12i chart packages."
+2026-12-07T23:29:42.702Z,@x12i/diverging-bar,0.1.0,x12i,,14954,Zero-centered bars for signed values such as projected change.
+2026-12-07T23:29:44.939Z,@x12i/hub-diagram,0.1.0,x12i,,27371,Center node with left and right columns and curved links.
+2026-12-07T23:29:47.313Z,@x12i/island-map,0.1.0,x12i,,42201,"Force-directed map. Groups settle into islands, with typed nodes, links, zoom, and selection dimming."
+2026-12-07T23:29:47.524Z,@mxr612/blog-php-sdk,1.2.1,mxr612,MIT,278207,"Zero-Node standalone PHP SDK (REST router, SQLite store, Markdown/BibTeX renderer, PoW anti-spam, AI enrichment, and view helpers) for Blog Studio Protocol v2."
+2026-12-07T23:29:49.384Z,@x12i/level-meter,0.1.0,x12i,,9788,Ordered level meter. One active step fills every step up to it.
+2026-12-07T23:29:52.538Z,nedo-web-sim,0.1.0,scottstts,Apache-2.0,2599453,"WebGPU-native deformable physics simulation library powered by the Neural Deformable Optimizer (NeDO) for Three.js, WebGPU, and WebGL."
+2026-12-07T23:29:52.546Z,@x12i/matrix-chart,0.1.0,x12i,,23191,"Row by column matrix. Cells carry a short value, a color, and optional items."
+2026-12-07T23:29:54.492Z,@x12i/radial-map,0.1.0,x12i,,42594,"Concentric rings of nodes, group arcs, and curved links. Pan, zoom, and light up a selection's chain."
+2026-12-07T23:29:56.88Z,@x12i/stacked-bar,0.1.0,x12i,,13925,Horizontal stacked proportion bar. Segments come from JSON and colors come from the theme.
+2026-12-07T23:29:58.44Z,@x12i/step-path,0.1.0,x12i,,11676,Ordered steps with connectors for trajectories and routes.
+2026-12-07T23:30:00.191Z,@x12i/strip-chart,0.1.0,x12i,,21368,"One row per group, with dots placed on a shared numeric axis."
+2026-12-07T23:30:01.987Z,@x12i/timeline-chart,0.1.0,x12i,,22798,"Gantt-style rows of dated marks, optional spans, and a today marker."
+2026-12-07T23:30:04.441Z,@x12i/waffle-chart,0.1.0,x12i,,16452,"Grouped squares, one per item, colored from the data."
+2026-12-07T23:30:38.111Z,@sdxc/desktop,0.0.0-pre.1,sergiodxa,MIT,2070734,"Run a Remix fetch router as a native macOS app inside WebKit, with no third-party shell"
+2026-12-07T23:31:04.325Z,@ohernandezdev/ytm,0.3.0,ohernandezdev,MIT,1192645,"YouTube Music in the terminal: a player daemon, a TUI, a CLI and an MCP server so coding agents can DJ for you."
+2026-12-07T23:31:17.543Z,roman-asdf,0.1.0,chrisjwalk,MIT,95760,"Lightweight, zero-bloat TypeScript parser for ASDF files from NASA's Nancy Grace Roman Space Telescope, with an optional MAST REST client"
+2026-12-07T23:31:29.972Z,@agenticuix/tokens,0.2.0,agenticuix,MIT,398907,Design tokens (DTCG JSON) built to CSS custom properties and flat JSON.
+2026-12-07T23:31:32.226Z,@agenticuix/styles,0.2.0,agenticuix,MIT,116298,"Base CSS, the Tailwind v4 bridge (@theme inline) and shared CSS utilities."
+2026-12-07T23:32:11.769Z,@agenticuix/react,0.2.0,agenticuix,MIT,16416330,"Accessible React components on React Aria, styled through Windesign design tokens and Tailwind CSS v4."
+2026-12-07T23:32:28.43Z,agenticuix,0.2.1,agenticuix,MIT,8356198,Add Windesign design-system components to your project as source: npx agenticuix@latest add <component>.
+2026-12-07T23:32:39.039Z,@agenticuix/mcp,0.2.1,agenticuix,MIT,889894,"MCP server for the Windesign design system: lets AI coding tools find components, read their props and examples, and follow the design rules."
+2026-12-07T23:32:54.104Z,@fibre-dev/cli,0.1.1,fibre-dot-dev,MIT,115499,"The Fibre command line and MCP server: start sandboxes, run commands in them, open a shell, copy files, and give coding agents the same tools."
+2026-12-07T23:33:18.3Z,srdproject,0.1.0,joaovjo,MIT,386385,Bun-native TypeScript web framework with modular subpath exports
+2026-12-07T23:33:37.391Z,@luce-ui/shimmer-text,0.1.0,jagstudio,MIT,15949,"""Thinking…"" with a band of light sweeping across it: the waiting state of an AI app, for React Native and Expo."
+2026-12-07T23:35:12.002Z,eslint-plugin-mission-adjacent,0.0.0,daresthedevil,MIT,591,Not on npm. Install mission-adjacent from its GitHub releases.
+2026-12-07T23:35:24.186Z,eslint-config-mission-adjacent,0.0.0,daresthedevil,MIT,591,Not on npm. Install mission-adjacent from its GitHub releases.
+2026-12-07T23:37:46.803Z,@jo-hoe/mcp-websearch,0.1.0,jo-hoe,MIT,68681,Generic stdio MCP server exposing a web_search tool backed by any OpenAI-compatible /chat/completions endpoint.
+2026-12-07T23:38:59.056Z,@ninelives/azure-devops-mcp,2.4.400-onprem.1,ninelives,MIT,285840,MCP server for interacting with Azure DevOps (on-premises fork with PAT-aware auth)
+2026-12-07T23:40:09.059Z,openflow3d,1.0.0-rc.2,davidscotttufts,Apache-2.0,3992810,"Deterministic, interactive 3D material-flow simulation for the browser: conveyors, storage aisles, shuttles, lifts and workstations."
+2026-12-07T23:40:10.86Z,@avarin/dependency-injection,0.0.0,revensky,MIT,998,Dependency Injection Container for Avarin.
+2026-12-07T23:41:32.665Z,@luce-ui/stream-text,0.1.0,jagstudio,MIT,8815,"An AI answer landing word by word as it streams, for React Native and Expo."
+2026-12-07T23:41:41.781Z,@luce-ui/live-caret,0.1.0,jagstudio,MIT,9746,"The blinking caret at the end of an AI answer being written, for React Native and Expo."
+2026-12-07T23:41:44.521Z,@inkword/mcp,0.1.0,birdpaper,MIT,20722,Inkword MCP server — call Inkword /agent/v1 with a personal access token
+2026-12-07T23:41:57.356Z,@luce-ui/listening-wave,0.1.0,jagstudio,MIT,11831,"Bars rippling with the microphone while a voice AI listens, for React Native and Expo."
+2026-12-07T23:42:15.704Z,@luce-ui/working-glow,0.1.0,jagstudio,MIT,12806,"A light running round an input or card while an AI agent works, for React Native and Expo."
+2026-12-07T23:42:27.142Z,@cscec3b-skill/dop-plugin,0.3.1,zhangshichun,,1520202,DOP 项目产研全链路AI插件
+2026-12-07T23:43:41.75Z,mar-protocol,1.2.1,vilnod,AGPL-3.0-only OR LicenseRef-SCEAU-Commercial,137407,"MAR (Memory Absolute Recall) : mémoire vérifiable pour les IA, par checkpoints chaînés, arbres de Merkle et content store."
+2026-12-07T23:44:26.287Z,@osonai/web,0.1.0,outranker,MIT,25557,Osonai chat for websites: mount() shows the Osonai chat page in a frame and runs the website's own tool functions.
+2026-12-07T23:44:27.579Z,@guren/plugin-amplify,0.1.0,7nohe,MIT,38204,Deploy a Guren application to AWS Amplify hosting on the Node.js 24 runtime.
+2026-12-07T23:44:44.174Z,strata-sdk,0.4.0-dev.1,pmk744,,84274,"What Strata plugins are written against: events, the world, players and commands."
+2026-12-07T23:44:50.378Z,@ohos-ports/npm-programmatic,0.0.12-beta.1,nodejs_3rd,ISC,9662,Use NPM commands programmatically
+2026-12-07T23:46:29.516Z,@milkenjoyer/lint,0.1.0,milkenjoyer,,1187413,
+2026-12-07T23:46:47.743Z,@milkenjoyer/formal,0.1.0,milkenjoyer,,5031273,
+2026-12-07T23:46:52.303Z,@kinui/tokens,0.1.0,xkintaro,MIT,6545,"kinui design tokens as plain CSS variables: light/dark colors, fonts and base styles. Works without Tailwind or any framework."
+2026-12-07T23:47:03.218Z,@milkenjoyer/standard,0.1.0,milkenjoyer,,324541,
+2026-12-07T23:47:17.964Z,@eddym06/node-addon-system,0.1.2,eddym06,BSD-3-Clause,35370,Prebuilt system primitives: a Linux Landlock launcher and asynchronous POSIX flock through stable Node-API
+2026-12-07T23:47:22.171Z,@milkenjoyer/ci-runtime,0.1.0,milkenjoyer,,979393,
+2026-12-07T23:47:23.105Z,lokalized-compiler,0.0.0-stage,revetware,,340,Temporary package placeholder for staged publishing
+2026-12-07T23:47:25.269Z,@kinui/tailwind,0.1.0,xkintaro,MIT,5731,kinui adapter for Tailwind CSS v4 and shadcn/ui: maps @kinui/tokens to Tailwind theme utilities.
+2026-12-07T23:48:28.101Z,@waggle-hive/config,0.1.0,dedulo970,MIT,4038,Shared configuration for Hive apps: the strict tsconfig and the Biome preset.
+2026-12-07T23:48:30.487Z,@waggle-hive/ui,0.1.0,dedulo970,MIT,181859,"Hive's design system: tokens, the app shell (rail, sidebar, side pane), dialogs, menus and form parts, on Radix and Tailwind."
+2026-12-07T23:49:31.915Z,deez-tui,1.0.1,louislefo,MIT,216035,deez_ - Modern retro terminal client (TUI) for Deezer Desktop
+2026-12-07T23:49:32.022Z,dynamocore,0.0.0-stage,dynamoveto,,332,Temporary package placeholder for staged publishing
+2026-12-07T23:49:39.65Z,@verdictgrades/cli,0.1.0,verdict_,MIT,32806,"VERDICT — the first live post-quantum stamp on-chain. Grade any agent, chain, or project from your terminal, or add VERDICT as an MCP tool."
+2026-12-07T23:49:46.551Z,@noctcore/auth-nextjs,0.13.0,shironex,MIT,217599,"Next.js App Router helpers for @noctcore/auth: sessions in Server Components, guarded Server Actions and Route Handlers with CSRF, cookie writes and a presence-only proxy."
+2026-12-07T23:49:48.945Z,@noctcore/auth-drizzle,0.13.0,shironex,MIT,700240,"Drizzle ORM user and token stores for @noctcore/auth, and PostgreSQL session and counter stores."
+2026-12-07T23:50:45.948Z,mad-check-mcp,0.0.0-stage,mad__,,335,Temporary package placeholder for staged publishing
+2026-12-07T23:52:33.557Z,@sirmacik/pi-acp-harness,0.2.0,sirmacik,Apache-2.0,312218,"The all-access ACP harness for Pi: orchestrate Claude Code, Codex, Antigravity (agy), Mistral Vibe, Pi, and Goose over ACP using your existing CLI subscriptions."
+2026-12-07T23:52:52.893Z,@themose/agentsandbox,0.5.0,themose,MIT,64863,"Dependency-free MCP server that gives an agent a controlled shell and a rooted file API, with a self-built environment so it never depends on the host PATH."
+2026-12-07T23:52:59.156Z,@eddym06/node-addon-system-darwin-arm64,0.1.2,eddym06,BSD-3-Clause,55897,Prebuilt POSIX flock Node-API binding for macOS arm64
+2026-12-07T23:53:04.087Z,@eddym06/node-addon-system-darwin-x64,0.1.2,eddym06,BSD-3-Clause,18485,Prebuilt POSIX flock Node-API binding for macOS x64
+2026-12-07T23:53:09.107Z,@eddym06/node-addon-system-linux-arm64,0.1.2,eddym06,BSD-3-Clause,215540,Linux arm64 system binaries: static Landlock launcher and glibc/musl Node-API flock addons
+2026-12-07T23:53:13.954Z,@eddym06/node-addon-system-linux-x64,0.1.2,eddym06,BSD-3-Clause,78410,Linux x64 system binaries: static Landlock launcher and glibc/musl Node-API flock addons
+2026-12-07T23:53:27.722Z,twinfork,0.1.0-beta.1,dmtrvoid,PolyForm-Noncommercial-1.0.0,4465783,"Local acceptance tool for AI-agent branches: base and branch side by side, element-level review."
+2026-12-07T23:54:00.911Z,torreo,0.1.0,prmgrammer,MIT,88717,"Light and dark themes with no flash on load, and transitions between them"
+2026-12-07T23:54:03.337Z,minimal-docs,0.1.1,chloevpin,MIT,21009,"A minimal README standard, and the skill that teaches every AI agent to follow it."
+2026-12-07T23:54:34.448Z,n8n-nodes-fulfillbot,0.1.0,fulfillbot,MIT,143526,"n8n nodes for Fulfillbot: source products from China, create dropship orders, ship stock and react to order, shipment and quote updates"
+2026-12-07T23:55:46.385Z,quantumsafe,0.1.0,fguerreir0,MIT,155282,"Finds the cryptography in your code that quantum computers will break (RSA, ECDSA, ECDH, Ed25519, X25519, DH), ranks it by urgency, and tells you what to move to: ML-KEM, ML-DSA, hybrid TLS. CLI with…"
+2026-12-07T23:56:17.247Z,@chrisdeso/postdeck,0.1.0,chrisdeso,MIT,105623,Show a blog post as a slideshow.
+2026-12-07T23:57:18.987Z,pro-tool-call,0.6.0,kelemen-marton,MIT,587049,"Local agentic gateway: one connection from your MCP client to every site, agent and protocol (many tenants per server, A2A agents as tools), with a built-in Atlassian Rovo preset"
+2026-12-07T23:57:38.935Z,claude-yearbook,1.0.0,albertvalleeduval,MIT,2083690,"An unofficial, Wrapped-style year in review for Claude Code. Reads your local logs, computes everything on your machine and plays it back as a story in your browser. Not affiliated with Anthropic."
+2026-12-07T23:57:49.908Z,scuba-test-npm-ext-child,1.0.1,seaoxwi4pg,MIT,457,Scuba test fixture: benign child for external-dep test
+2026-12-07T23:57:54.195Z,scuba-test-npm-nosemgrep,1.0.1,seaoxwi4pg,MIT,728,Scuba test fixture: nosemgrep evasion (VULN-001)
+2026-12-07T23:57:56.573Z,scuba-test-npm-semgrepignore,1.0.1,seaoxwi4pg,MIT,857,Scuba test fixture: .semgrepignore evasion (FINDING-2)
+2026-12-07T23:58:10.825Z,nerve-xray,2.0.0,mido.exe,MIT,1365492,Live Runtime X-Ray & AI-Native Performance Instrument for Node.js & TypeScript
+2026-12-07T23:59:26.092Z,dust3d-web-mcp,0.1.1,tarwin,MIT,883160,"MCP server that lets AI agents (Claude Code and others) build, check and export 3D models in Dust3D Web, the browser build of Dust3D"
+2026-12-08T00:01:30.693Z,n8n-nodes-adploria,0.1.0,idigbe,MIT,33738,"n8n nodes for AdPloria: generate on-brand ad images and videos, build template videos and schedule social posts."
+2026-12-08T00:01:38.682Z,@lyqan/cli-darwin-arm64,1.0.1,golyqan,UNLICENSED,6855696,"The lyqan CLI for darwin arm64, installed by @lyqan/cli."
+2026-12-08T00:01:43.638Z,@lyqan/cli-darwin-x64,1.0.1,golyqan,UNLICENSED,7310568,"The lyqan CLI for darwin x64, installed by @lyqan/cli."
+2026-12-08T00:01:48.351Z,@lyqan/cli-linux-arm64,1.0.1,golyqan,UNLICENSED,6750659,"The lyqan CLI for linux arm64, installed by @lyqan/cli."
+2026-12-08T00:01:53.889Z,@lyqan/cli-linux-x64,1.0.1,golyqan,UNLICENSED,7147965,"The lyqan CLI for linux x64, installed by @lyqan/cli."
+2026-12-08T00:01:59.525Z,@lyqan/cli-win32-arm64,1.0.1,golyqan,UNLICENSED,6749963,"The lyqan CLI for win32 arm64, installed by @lyqan/cli."
+2026-12-08T00:02:04.807Z,@lyqan/cli-win32-x64,1.0.1,golyqan,UNLICENSED,7343365,"The lyqan CLI for win32 x64, installed by @lyqan/cli."
+2026-12-08T00:02:06.494Z,spammy-agent,0.259.0,grainboxlimited,MIT,81782547,Answer Claude Code questions from a browser tab.
+2026-12-08T00:02:13.982Z,@luckylillia-dev/plugin-poke-back,1.0.0,lin.yuchen,MIT,17729,收到目标为自己的戳一戳时自动戳回去，支持群聊与私聊，仅限 NTQQ 协议
+2026-12-08T00:02:40.67Z,simple-timer-util,1.0.0,dsfgdfg234234,MIT,246,utility
+2026-12-08T00:02:46.257Z,chromestaff-baileys,0.0.1-security,npm,,444,security holding package
+2026-12-08T00:02:46.823Z,tiny-json-format,1.0.0,dsfgdfg234234,MIT,245,utility
+2026-12-08T00:04:17.946Z,mpc-remote,1.0.0,dsfgdfg234234,MIT,239,utility
+2026-12-08T00:04:23.925Z,mpc-handler,1.0.0,dsfgdfg234234,MIT,240,utility
+2026-12-08T00:04:29.673Z,chrome-devtoosl-mcp,1.0.0,dsfgdfg234234,MIT,248,utility
+2026-12-08T00:04:53.409Z,@medkl/designdna,0.1.2,medkl,MIT,141118,"Design DNA format, schema and CLI for AI coding agents."
+2026-12-08T00:05:06.319Z,hrome-devtools-mcp,1.0.0,dsfgdfg234234,MIT,247,utility
+2026-12-08T00:05:11.998Z,chrome-dvtools-mcp,1.0.0,dsfgdfg234234,MIT,247,utility
+2026-12-08T00:05:17.608Z,chrrome-devtools-mcp,1.0.0,dsfgdfg234234,MIT,249,utility
+2026-12-08T00:05:27.212Z,eleventy-plugin-freeimagetovideo,0.1.0,kavel,MIT,11266,"Eleventy (11ty) plugin for Free Image to Video: MiniMax H3 video cards, photo-to-GIF spec embeds, Bearer API helpers, and Remote MCP config."
+2026-12-08T00:05:29.857Z,chrome-devtools-mp,1.0.0,dsfgdfg234234,MIT,247,utility
+2026-12-08T00:05:35.085Z,chroe-devtools-mcp,1.0.0,dsfgdfg234234,MIT,247,utility
+2026-12-08T00:06:09.323Z,cortana-md-engine,0.0.1-security,npm,,440,security holding package
+2026-12-08T00:06:41.178Z,@terreno/cli,58.4.0,servercobra,MIT,307788,"Terreno CLI for docs, codegen, app scaffolding, and OpenAPI-driven REST clients"
+2026-12-08T00:06:54.559Z,vesyx,0.1.0,rifer,,2627081,"Vesyx — instant, isolated Linux execution over WebAssembly with copy-on-write filesystem and sandboxed application SDK"
+2026-12-08T00:08:21.694Z,@eliteprotech/libsignal-node,0.0.1-security,npm,,466,security holding package
+2026-12-08T00:09:34.981Z,@shivaedev/command,0.0.0,shivaefrost,MIT,266,Placeholder; real versions are published from ShivaeDev/platform CI.
+2026-12-08T00:09:42.124Z,@shivaedev/environment,0.0.0,shivaefrost,MIT,270,Placeholder; real versions are published from ShivaeDev/platform CI.
+2026-12-08T00:09:45.836Z,@lyqan/cli,1.0.1,golyqan,UNLICENSED,1465,"Deploy your app on Lyqan, hosted in Europe."
+2026-12-08T00:09:58.624Z,@danielsreichenbach/mcp-taiga,1.0.0,danielsreichenbach,ISC,398120,"Full-featured MCP server for Taiga project management with advanced sprint and issue tracking. Based on mcpTAIGA by adriapedralbes, enhanced with substantial modifications. Developed collaboratively…"
+2026-12-08T00:10:06.685Z,@valorite/vcode,0.0.0-stage,cemal,,337,Temporary package placeholder for staged publishing
+2026-12-08T00:10:53.858Z,@aimail/agent-aimail-linux-x64,0.0.1,meterwei,GPL-3.0-or-later,315,Placeholder that reserves the name; the real artifact is published by the aimail release workflow.
+2026-12-08T00:11:03.744Z,@aimail/agent-aimail-linux-arm64,0.0.1,meterwei,GPL-3.0-or-later,317,Placeholder that reserves the name; the real artifact is published by the aimail release workflow.
+2026-12-08T00:11:07.984Z,@aimail/agent-aimail-darwin-arm64,0.0.1,meterwei,GPL-3.0-or-later,318,Placeholder that reserves the name; the real artifact is published by the aimail release workflow.
+2026-12-08T00:11:12.956Z,@aimail/agent-aimail-win32-x64,0.0.1,meterwei,GPL-3.0-or-later,315,Placeholder that reserves the name; the real artifact is published by the aimail release workflow.
+2026-12-08T00:11:20.58Z,@google-cloud/agentregistryendpoint,0.1.0,google-wombot,Apache-2.0,1292364,Agentregistryendpoint client for Node.js
+2026-12-08T00:13:45.126Z,@vladbutacu/agentkit-control,0.27.0,vladbutacu,MIT,59677,Set up Agentkit Control from an official Agentkit release
+2026-12-08T00:13:49.126Z,rafael-bails,0.0.1-security,npm,,430,security holding package
+2026-12-08T00:13:56.246Z,@rafaellxd/cfsolve,0.0.1-security,npm,,446,security holding package
+2026-12-08T00:14:02.259Z,r-security,0.0.1-security,npm,,426,security holding package
+2026-12-08T00:14:06.866Z,zyphraxd-features,0.0.1-security,npm,,440,security holding package
+2026-12-08T00:14:18.921Z,@atmo-dev/contrail-spaces,0.1.0-alpha.1,flo-bit128,MIT,781640,Experimental AT Protocol Spaces synchronization and private projections for Contrail
+2026-12-08T00:14:30.916Z,x402-token-risk-oracle,1.9.0,baseguard1324,,1495092,"Autonomous AI-agent pay-per-call on-chain token & smart contract risk oracle powered by x402 (USDC on Base), Bazaar discovery, ERC-8004 agent card, and MCP."
+2026-12-08T00:15:43.548Z,cheesex-cli,0.1.0,atdev-dev,MIT,10471,Official command-line interface for the CheeseX distributed cloud infrastructure
+2026-12-08T00:16:03.644Z,kurobails,0.0.1-security,npm,,424,security holding package
+2026-12-08T00:17:38.486Z,lily-baileys,0.0.0-stage,npm,,334,Temporary package placeholder for staged publishing
+2026-12-08T00:17:43.102Z,lilys-baileys,0.0.0-stage,npm,,335,Temporary package placeholder for staged publishing
+2026-12-08T00:17:47.372Z,lilys-builder,0.0.0-stage,npm,,335,Temporary package placeholder for staged publishing
+2026-12-08T00:18:02.542Z,vuetify-design-system,0.0.0-stage,jenngoesgreen,,343,Temporary package placeholder for staged publishing
