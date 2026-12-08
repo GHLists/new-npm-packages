@@ -1,0 +1,330 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-08T14:16:02.034Z,@poruka/publisher,0.1.0,porukapublisher,MIT,13393,"Publish events over one long-lived, signed WebSocket, with an acknowledgement for every event."
+2026-12-08T14:17:23.316Z,@nexifuse/sdk,1.0.0,daiki_fujii,Apache-2.0,626572,"NexiFuse engine: mint and verify PHI-blind Attestations. Safe by default, fail-closed, local-first."
+2026-12-08T14:17:26.987Z,@nexifuse/cli,1.0.0,daiki_fujii,Apache-2.0,98676,"nxf - NexiFuse command line. A thin adapter over @nexifuse/sdk for ops, CI/CD, and security reviewers."
+2026-12-08T14:17:55.424Z,@moeinmnia/ui,0.1.0,moeinmnia,MIT,682348,"Zero-dependency, copy-in React UI components. Native-first, CSS-skinnable, accessible."
+2026-12-08T14:21:41.618Z,pi-shylock-distro,0.1.0,shylock-bot,,229450,"Pi menu navigation, reasoning effort picker, and Modelflare provider"
+2026-12-08T14:22:37.025Z,@automate-now/typescript,0.0.1,mdirshadengineer,Apache-2.0,14999,Shared TypeScript config for the automate-now monorepo.
+2026-12-08T14:23:17.571Z,@angler-network/charts,0.1.0,mrmirhan,SEE LICENSE IN LICENSE,648454,"Angler's financial charting library: WebGL2 candles, indicators, drawings and order flow."
+2026-12-08T14:23:18.467Z,@corsair-dev/auth0,0.1.0,corsair.dev,Apache-2.0,3344875,"Manage Auth0 users, applications, organizations, connections, roles and tenant settings with the Management API v2."
+2026-12-08T14:23:22.697Z,@corsair-dev/bamboohr,0.1.0,corsair.dev,Apache-2.0,1582042,"Manage employees, records, time off, hiring, benefits, and more in BambooHR (249 operations)."
+2026-12-08T14:23:29.436Z,@corsair-dev/bigcommerce,0.1.0,corsair.dev,Apache-2.0,3986803,Manage a BigCommerce store through 630 REST operations and receive signed HTTPS events.
+2026-12-08T14:23:46.308Z,@corsair-dev/clover,0.1.0,corsair.dev,Apache-2.0,13934135,Manage Clover merchants through 231 operations and receive merchant notifications.
+2026-12-08T14:23:49.875Z,@corsair-dev/dynatrace,0.1.0,corsair.dev,Apache-2.0,503096,"Investigate Dynatrace problems and query logs, metrics, events, and monitored entities. Manage settings, tags, and network zones."
+2026-12-08T14:23:51.419Z,justhanz-discord,1.5.0,justhanz,MIT,1068219,A small Discord API wrapper for Node.js with a built-in JSON database
+2026-12-08T14:23:54.418Z,@corsair-dev/financialdatasets,0.1.0,corsair.dev,Apache-2.0,728728,"Financial Datasets market prices, financial statements, filings, ownership, news and macro data (85 operations)."
+2026-12-08T14:23:55.479Z,@pi-dstools/tts,0.1.1,yogiliu,BSD-3-Clause,26999,DeepSeek TTS API tool for Pi coding agent
+2026-12-08T14:23:58.826Z,@corsair-dev/front,0.1.0,corsair.dev,Apache-2.0,839851,"Work with Front conversations, contacts, inboxes, and teammates (236 operations)."
+2026-12-08T14:24:02.325Z,@corsair-dev/googleadsense,0.1.0,corsair.dev,Apache-2.0,156043,"Read publisher accounts, inventory, channels, and reports through the AdSense Management API."
+2026-12-08T14:24:05.935Z,@corsair-dev/googleforms,0.1.0,corsair.dev,Apache-2.0,138823,"Create and update forms, read responses, and receive form change notifications."
+2026-12-08T14:24:11.113Z,@corsair-dev/greenhouse,0.1.0,corsair.dev,Apache-2.0,1889286,"Work with Greenhouse Harvest v3, read job boards, and receive signed Recruiting webhooks (204 operations)."
+2026-12-08T14:24:14.48Z,@corsair-dev/lookerstudio,0.1.0,corsair.dev,Apache-2.0,56495,"Search Data Studio reports and data sources, manage access, and restore or delete assets."
+2026-12-08T14:24:23.29Z,pipeline-agile-gitlab,0.1.0,medsomai,MIT,88101,"Pipeline agile pour OpenCode + GitLab : 6 agents, 7 commandes et 6 skills (capture -> spec -> decoupage -> dev -> review -> fix) avec gates humains."
+2026-12-08T14:24:32.068Z,@corsair-dev/microsoftbookings,0.1.0,corsair.dev,Apache-2.0,299814,Connect Microsoft Bookings to Corsair with 34 operations.
+2026-12-08T14:24:36.254Z,@corsair-dev/microsoftplanner,0.1.0,corsair.dev,Apache-2.0,188952,Connect Microsoft Planner to Corsair with 30 operations.
+2026-12-08T14:24:39.772Z,@corsair-dev/onenote,0.1.0,corsair.dev,Apache-2.0,422561,Connect OneNote to Corsair with 116 operations.
+2026-12-08T14:24:44.013Z,@corsair-dev/personio,0.1.0,corsair.dev,Apache-2.0,587266,"Work with Personio employees, absences, attendance, and recruiting (73 operations)."
+2026-12-08T14:24:47.855Z,@corsair-dev/printful,0.1.0,corsair.dev,Apache-2.0,905964,Connect to Printful through 107 operations and receive signed v2 webhooks.
+2026-12-08T14:24:51.627Z,@corsair-dev/squarespace,0.1.0,corsair.dev,Apache-2.0,371648,Manage a Squarespace store through 45 site-key operations and receive signed webhooks.
+2026-12-08T14:24:59.564Z,@corsair-dev/twitch,0.1.0,corsair.dev,Apache-2.0,798952,"Use the Twitch Helix API to manage channels, streams, videos, chat moderation and EventSub subscriptions across 137 operations."
+2026-12-08T14:25:06.379Z,@corsair-dev/zohosign,0.1.0,corsair.dev,Apache-2.0,273246,Zoho Sign API integration for Corsair
+2026-12-08T14:25:08.476Z,@lanedev/lane-protocol,0.1.0,changrui,MIT,31915,Lane 内核与客户端共享的 v1 HTTP 协议：zod schema、请求/响应 DTO、AI SDK `UIMessage` 类型，以及通用视图描述（`ViewDescriptor` / `ViewAction` / `ViewSurface`）。
+2026-12-08T14:25:46.313Z,jonas-topic-search,0.1.0,bootscity,MIT,95460,"Your coding agent explains how it built your code; this adds where Jonas Schmedtmann explains each idea in his courses, with the exact minute. It also runs the Agentic Exercises of the courses. One c…"
+2026-12-08T14:26:06.099Z,@incorta/incorta-data-engineering-toolkit,0.1.0,abdullahfouad204,UNLICENSED,863356,"The data engineering toolkit for Incorta, over the tenant's core MCP server: what the platform is and what its query engine guarantees, how to survey a tenant, trace a dashboard, run a load, change a…"
+2026-12-08T14:26:10.32Z,@pi-dstools/asr,0.1.0,yogiliu,BSD-3-Clause,25044,DeepSeek ASR API tool for Pi coding agent
+2026-12-08T14:26:12.776Z,@tzam-org/access,0.1.0,carlosocarvalho,MIT,92306,"Acesso por aplicação, sem framework: decisão de entrada (todos ou restrito, por pessoa ou grupo), nível de acesso pelo grupo, regras de concessão por nível, chave e alias de grupo por app, regras de…"
+2026-12-08T14:26:19.905Z,@lanedev/sdk,0.1.0,changrui,MIT,25733,Lane 内核的 TypeScript HTTP 客户端，Node >= 18 和浏览器都能用。配合 [`@lanedev/cli`](https://www.npmjs.com/package/@lanedev/cli) 使用：先用 `lane serve` 启动内核，再把地址和 token 传给客户端。
+2026-12-08T14:26:25.137Z,@cite42/langchain,0.1.0,zenpre,MIT,104569,"LangChain.js tools for the Cite42 API: brand mentions and citations in ChatGPT, Google AI Overviews, Claude, Gemini and Perplexity answers, plus Google rankings, keyword data, Google Trends, Reddit a…"
+2026-12-08T14:26:51.556Z,persi,0.0.1,aabyzov,MIT,1502,Persi by the makers of SpecWithCode. https://persi.dev
+2026-12-08T14:26:55.508Z,@lanedev/cli,0.1.0,changrui,MIT,8269419,启动 Lane 内核的命令行程序。要求 Node >= 22.5（内核用 `node:sqlite`）。
+2026-12-08T14:27:37.443Z,@aghsan/editor,0.0.0-stage,fadisuleiman,,336,Temporary package placeholder for staged publishing
+2026-12-08T14:27:37.616Z,free-search-core,0.1.0,terry2010,MIT,208148,"Host-agnostic keyless multi-engine web search with failure-aware fallback (ported from dsh-free-search, MIT)"
+2026-12-08T14:27:44.787Z,opencode-free-search,0.1.0,terry2010,MIT,11022,Keyless multi-engine web search provider for OpenCode v2 with failure-aware fallback
+2026-12-08T14:27:47.436Z,@aghsan/tree-editor,0.0.0-stage,fadisuleiman,,341,Temporary package placeholder for staged publishing
+2026-12-08T14:28:15.931Z,mirror-switcher,0.1.1,hoseininjast,MIT,90086,"Switch npm, yarn, pnpm, pip, composer, docker and apt to working mirrors (built for developers in Iran)."
+2026-12-08T14:28:46.898Z,wooti,0.0.1,bernardobuschle,UNLICENSED,402,Wooti: o time que trabalha com agents. O CLI sai aqui quando o Wooti abrir.
+2026-12-08T14:29:01.785Z,ledgergrid-ui,0.1.0,chiranjib47,,27213,"Custom reusable React + TypeScript UI component library (DataGrid, MetricCard, ChartCard)."
+2026-12-08T14:29:08.718Z,@ohos-ports/v-lazy-image,2.1.2-beta.1,glora_li,,15687,[![npm](https://img.shields.io/npm/v/v-lazy-image.svg)](https://www.npmjs.com/package/v-lazy-image) [![npm](https://img.shields.io/npm/dm/v-lazy-image.svg)](https://www.npmjs.com/package/v-lazy-image…
+2026-12-08T14:29:44.799Z,@bunnery/contract,4.0.0,kingsloob1,MIT,264203,"The transport-agnostic contract core of the bun-* packages, with no dependencies and safe in a browser: transports and contracts over any Standard Schema, guards that check what a side sends or recei…"
+2026-12-08T14:29:50.428Z,@bunnery/client,4.0.0,kingsloob1,MIT,1313572,"A typed, dependency-free HTTP client for the bunnery servers: one call per verb keyed by the server's own path literal, named operations, typed params, query and body, results discriminated by status…"
+2026-12-08T14:29:57.056Z,@bunnery/common,4.0.0,kingsloob1,MIT,4024388,"An Express-like HTTP layer for Bun.serve: BunRouter with Express 5 semantics, BunHttpAdapter, BunRequest/BunResponse, Standard Schema validation, CORS, static files, compression, multipart uploads, W…"
+2026-12-08T14:30:03.185Z,@bunnery/auth,4.0.0,kingsloob1,MIT,409477,"better-auth on bunnery: mount an app's own betterAuth() instance on @bunnery/common or a plain Bun.serve with the request body and the resolved client address handed over intact, the session typed fr…"
+2026-12-08T14:30:10.422Z,@bunnery/nest,4.0.0,kingsloob1,MIT,1849569,"NestJS on Bun: an HTTP adapter matching @nestjs/platform-express, multer-style file upload interceptors, a WebSocket adapter for @WebSocketGateway, and caching modules and decorators over @bunnery/ca…"
+2026-12-08T14:30:14.699Z,@bunnery/sql,4.0.0,kingsloob1,MIT,261562,"The SQL layer @bunnery/jobs, @bunnery/cache and @bunnery/security share: one dialect per engine (Postgres, MySQL, MariaDB, SQLite) answering what each does its own way, table and index definitions re…"
+2026-12-08T14:30:21.077Z,@bunnery/cache,4.0.0,kingsloob1,MIT,1992827,"Caching over pluggable drivers for Bun: one typed API (TTLs, tags, single-flight, stale-while-revalidate, counters, an L1 memory tier kept coherent by a bus) over memory, file, SQLite, Postgres, MySQ…"
+2026-12-08T14:30:31.414Z,@bunnery/jobs,4.0.0,kingsloob1,MIT,9171111,"Background work for Bun: run JS/TS files on a schedule or on demand (child process, Worker or in-process) and queue/process jobs across processes and services, over memory, file, Redis, SQL (postgres…"
+2026-12-08T14:30:39.011Z,@bunnery/security,4.0.0,kingsloob1,MIT,3536109,"A request-defence engine for Bun services: a policy compiled once and decided locally per request, client identity on @bunnery/common's trusted-proxy foundation (IPv6 keyed by /64, service identities…"
+2026-12-08T14:31:10.435Z,codex-baili-background-plugins-macos,1.0.0,runlang-publish,MIT,9005,下载并校验 Codex Background（白璃）macOS 安装包：点 GPT 原生图标即可加载开场动画、动态壁纸与输入框外观，菜单栏月亮图标调整设置。非官方工具，不改动官方客户端。
+2026-12-08T14:31:11.321Z,@aethern/runner,0.1.0,kevinilpazzo,UNLICENSED,2333135,"The AETHERN AI runner: started by the OS scheduler, it picks up one Hand to AI work item at a time and lets Claude Code work on it headless in a git worktree."
+2026-12-08T14:31:24.623Z,mqtt-dashboard,1.0.0,jiaxiaohao,,158883,基于 Node.js 的 MQTT 网页仪表盘
+2026-12-08T14:31:38.329Z,@grafana/mcp-shell,0.0.0,grafanabot,Apache-2.0,11914,React shell for Grafana MCP Apps
+2026-12-08T14:31:53.005Z,@bunnery/ui,4.0.0,kingsloob1,MIT,25760797,"Every bunnery browser UI in one package, one subpath each: the @bunnery/jobs management UI (./jobs, jobsUi()), the @bunnery/security control plane's management UI (./security, securityUi()) and the O…"
+2026-12-08T14:32:24.422Z,@parabolic-technologies/demio-ui,0.0.1,vlysytsia.banzai,PolyForm-Noncommercial-1.0.0,3391663,React components and themes for the Demio applications
+2026-12-08T14:32:35.123Z,@geexcode/geex-extensions-favorites,10.1.1,snys98,,93845,Shared personal favorites service and components for Geex Angular apps.
+2026-12-08T14:32:47.468Z,@ohos-ports/vite-plugin-biome,1.2.0-beta.1,nodejs_3rd,MIT,14552,"Run Biome in the Vite dev loop for fast linting, formatting, and checks."
+2026-12-08T14:33:15.432Z,@digitalmoves/focus-carousel,0.1.1,digitalmoves,UNLICENSED,18705,
+2026-12-08T14:34:22.254Z,docpresenter,0.1.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,7912007,"Export, check, format and import DocPresenter design documents — Markdown with diagrams (.dgm) and tables (.table) — from the command line: HTML, PDF, PowerPoint, SVG, PNG, JSON, CSV and Excel."
+2026-12-08T14:34:48.339Z,docpresenter-dgm,0.1.0,rintaro-sugishita,SEE LICENSE IN LICENSE.md,439159,"Export, check and format DocPresenter .dgm drawings from the command line: SVG and PNG."
+2026-12-08T14:35:29.892Z,@fire-spark/payments-clc-cash,0.59.0,nicolasjimeneza,,45162,"Fire Spark CLC (CDM) cash recycler adapter. Local REST charge with change, cancel, polling and cash operations."
+2026-12-08T14:37:21.838Z,spektros,1.1.0,datagoboom,MIT,469906,Security analysis and injection tool for Electron applications
+2026-12-08T14:38:20.196Z,dunarc,0.1.0,emmanuelizzy,MIT,707099,"Flat, themeable Vue components you add to your project and own."
+2026-12-08T14:38:30.972Z,skill-budget,0.2.0,frisson-lodes8q,MIT,16070,"npm launcher for the skill-budget Python CLI (bundles the source, needs Python 3.9+, no pip install required)"
+2026-12-08T14:38:33.77Z,skillmd-check,0.3.0,frisson-lodes8q,MIT,17857,"npm launcher for the skillmd-check Python CLI (bundles the source, needs Python 3.11+, no pip install required)"
+2026-12-08T14:38:36.182Z,skill-overlap,0.2.0,frisson-lodes8q,MIT,14147,"npm launcher for the skill-overlap Python CLI (bundles the source, needs Python 3.9+, no pip install required)"
+2026-12-08T14:38:38.587Z,llm-log-scrub,0.1.1,frisson-lodes8q,MIT,53213,"npm launcher for the llm-log-scrub Python CLI (bundles the source, needs Python 3.9+, no pip install required)"
+2026-12-08T14:38:40.965Z,eval-diff,0.1.3,frisson-lodes8q,MIT,104742,"npm launcher for the eval-diff Python CLI (bundles the source, needs Python 3.9+, no pip install required)"
+2026-12-08T14:38:43.664Z,@626labs/code-wrap,0.1.0,esthernandez,MIT,810618,"Your year in code, Wrapped style: agent logs and git history as shareable story cards. Runs on your machine; nothing is uploaded."
+2026-12-08T14:38:55.839Z,@dominevo/addon-provider-personal-devices,0.1.1,apocaliss92,MIT,1037052,"Personal devices (phone, tablet, e-reader, watch) reported by the Dominevo app: the app registers its own device as the signed-in user and sends its position, battery and network"
+2026-12-08T14:39:12.486Z,@edifice.io/exercices-client-rest,0.1.0-develop.0.20261208143905,wsejenkins,GNU Affero General Public License v3.0,451356,Typed REST client for the Exercices application
+2026-12-08T14:39:16.472Z,@edifice.io/exercices-client-rest-rn,0.1.0-develop.0.20261208143914,wsejenkins,GNU Affero General Public License v3.0,351674,React Native compatible version of exercices-client-rest
+2026-12-08T14:39:18.539Z,@corsair-dev/addressfinder,0.1.0,corsair.dev,Apache-2.0,225991,"Autocomplete, look up, and verify addresses, locations, phone numbers, and email addresses."
+2026-12-08T14:39:23.61Z,@corsair-dev/adyen,0.1.0,corsair.dev,Apache-2.0,2104695,"Use Adyen Checkout and Management to manage payment flows, merchants, terminals, API credentials and webhook configurations."
+2026-12-08T14:39:28.545Z,@corsair-dev/aha,0.1.0,corsair.dev,Apache-2.0,2686627,"Manage Aha! features, ideas, epics, roadmaps, releases, and related records."
+2026-12-08T14:39:32.719Z,@corsair-dev/aircall,0.1.0,corsair.dev,Apache-2.0,351974,"Manage Aircall calls, contacts, messages, and users (86 operations)."
+2026-12-08T14:39:33.971Z,@ohos-ports/usearch,2.26.5-beta.1,nodejs_3rd,Apache 2.0,27343797,Smaller & Faster Single-File Vector Search Engine from Unum
+2026-12-08T14:39:39.129Z,@corsair-dev/avoma,0.1.0,corsair.dev,Apache-2.0,410760,"Manage Avoma calls, meetings, scorecards, templates, and webhooks (54 operations)."
+2026-12-08T14:39:42.746Z,@edifice.io/exercices-frontend,0.1.0-develop.0.20261208143931,wsejenkins,GNU Affero General Public License v3.0,281554,
+2026-12-08T14:39:44.797Z,@corsair-dev/beehiiv,0.1.0,corsair.dev,Apache-2.0,1092519,"Manage beehiiv publications, newsletter subscriptions, posts, automations, and audience analytics."
+2026-12-08T14:39:44.864Z,@nexcinema/common,1.0.1,maksimuald,,3908,Core shared components for NexCinema microservices ecosystem
+2026-12-08T14:39:50.326Z,@corsair-dev/bird,0.1.0,corsair.dev,Apache-2.0,6231263,"Manage Bird email, SMS, WhatsApp, voice, webhooks, and platform resources (597 operations)."
+2026-12-08T14:39:54.852Z,@corsair-dev/braze,0.1.0,corsair.dev,Apache-2.0,844752,"Manage Braze users, campaigns, messages, catalogs, and exports across 142 operations."
+2026-12-08T14:39:59.298Z,@corsair-dev/breezyhr,0.1.0,corsair.dev,Apache-2.0,488672,"Manage Breezy HR positions, candidates, and hiring workflows (67 operations)."
+2026-12-08T14:40:04.199Z,@corsair-dev/businesscentral,0.1.0,corsair.dev,Apache-2.0,279309,Connect Business Central to Corsair with 36 operations.
+2026-12-08T14:40:08.898Z,@corsair-dev/callrail,0.1.0,corsair.dev,Apache-2.0,384631,"Manage CallRail calls, trackers, companies, messages, and forms (70 operations)."
+2026-12-08T14:40:13.931Z,@corsair-dev/censusbureau,0.1.0,corsair.dev,Apache-2.0,73458,"Discover and query US Census Bureau datasets, variables, groups, and geographies."
+2026-12-08T14:40:19.454Z,@corsair-dev/coinranking,0.1.0,corsair.dev,Apache-2.0,423865,"Look up cryptocurrency prices, asset metadata, markets, exchanges, and historical data."
+2026-12-08T14:40:25.253Z,@corsair-dev/constantcontact,0.1.0,corsair.dev,Apache-2.0,871382,"Manage Constant Contact contacts, lists, events, email campaigns and reports."
+2026-12-08T14:40:25.7Z,@reneturcios/evidenceforum,0.1.0,reneturcios,MIT,43070,Read a moderated evidence-checked forum and its passage library. Reading only; no posting. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server.
+2026-12-08T14:40:29.435Z,@corsair-dev/copper,0.1.0,corsair.dev,Apache-2.0,311100,"Work with Copper leads, people, companies, opportunities, and tasks (76 operations)."
+2026-12-08T14:40:33.639Z,@corsair-dev/crisp,0.1.0,corsair.dev,Apache-2.0,816174,"Manage Crisp inboxes, conversations, messages, contacts, and helpdesk articles."
+2026-12-08T14:40:33.656Z,@generalcompute/abliterated,0.1.0,generalcompute_admin,UNLICENSED,613217,Abliterated is a zero-data-retention agent harness for red and blue security teams. Inference and model discovery use the configured gateway.
+2026-12-08T14:40:37.262Z,@corsair-dev/currencyapi,0.1.0,corsair.dev,Apache-2.0,188416,"Retrieve market and central bank exchange rates, convert currencies, and check available currencies and quota."
+2026-12-08T14:40:41.653Z,@corsair-dev/daily,0.1.0,corsair.dev,Apache-2.0,538714,"Manage Daily video rooms, meetings, recordings, and webhooks (78 operations)."
+2026-12-08T14:40:46.255Z,@corsair-dev/deepl,0.1.0,corsair.dev,Apache-2.0,607156,"Translate text and documents, manage glossaries and translation memories, and inspect DeepL usage across 68 operations."
+2026-12-08T14:40:50.588Z,@corsair-dev/ebay,0.1.0,corsair.dev,Apache-2.0,2640902,Manage an eBay seller through 217 operations and validate eBay notifications.
+2026-12-08T14:40:55.206Z,@corsair-dev/egnyte,0.1.0,corsair.dev,Apache-2.0,585397,"Manage Egnyte files, folders, links, metadata, users, and workflows."
+2026-12-08T14:41:00.07Z,@corsair-dev/highlevel,0.1.0,corsair.dev,Apache-2.0,4751943,"Manage HighLevel CRM contacts, opportunities, conversations, calendars, and business operations."
+2026-12-08T14:41:04.502Z,@corsair-dev/incidentio,0.1.0,corsair.dev,Apache-2.0,1569479,"Manage incident.io incidents, catalog entries, alerts, schedules, escalation paths, and status pages."
+2026-12-08T14:41:08.84Z,@corsair-dev/iplocate,0.1.0,corsair.dev,Apache-2.0,85327,"Look up geographic, network, and privacy data about IPv4 and IPv6 addresses."
+2026-12-08T14:41:13.506Z,@corsair-dev/kroger,0.1.0,corsair.dev,Apache-2.0,119453,"Search Kroger products and stores, read a shopper profile, and add products to a connected Kroger cart."
+2026-12-08T14:41:18.775Z,@corsair-dev/lightspeedretail,0.1.0,corsair.dev,Apache-2.0,1956686,Manage a Lightspeed Retail X-Series store through 214 operations.
+2026-12-08T14:41:24.617Z,@dogesploitdev/chemistry-education,1.1.4,dogesploitdev,,51179680,GN-Math chemistry education bootstrapper
+2026-12-08T14:41:25.254Z,@corsair-dev/lucid,0.1.0,corsair.dev,Apache-2.0,570835,"Manage Lucid documents, folders, diagrams, users, and data sources."
+2026-12-08T14:41:30.425Z,@corsair-dev/mercury,0.1.0,corsair.dev,Apache-2.0,2013544,Manage a Mercury organization through 145 account and spend operations.
+2026-12-08T14:41:37.059Z,@corsair-dev/okta,0.1.0,corsair.dev,Apache-2.0,3241269,"Manage Okta users, groups, applications, policies and other organization resources through the Okta Management API."
+2026-12-08T14:41:41.959Z,@corsair-dev/plaid,0.1.0,corsair.dev,Apache-2.0,2558181,"Connect to Plaid to manage Items, retrieve financial data, and use Plaid products in the configured API environment."
+2026-12-08T14:41:47.635Z,@corsair-dev/planetscale,0.1.0,corsair.dev,Apache-2.0,3308254,"Manage PlanetScale organizations, databases, branches, backups, deploy requests and webhooks through the PlanetScale API."
+2026-12-08T14:41:52.616Z,@corsair-dev/smartlead,0.1.0,corsair.dev,Apache-2.0,989512,"Manage Smartlead campaigns, leads, email accounts and webhooks (210 operations)."
+2026-12-08T14:41:57.2Z,@corsair-dev/splunk,0.1.0,corsair.dev,Apache-2.0,205650,"Run searches and manage indexes, saved searches, dashboards and alerts on Splunk Enterprise and supported Splunk Cloud management endpoints."
+2026-12-08T14:42:02.742Z,@corsair-dev/tableau,0.1.0,corsair.dev,Apache-2.0,899977,"Manage Tableau Cloud or Server workbooks, data sources, projects, users, flows, collections, and Tableau Pulse with 191 documented operations."
+2026-12-08T14:42:06.914Z,@corsair-dev/vivaengage,0.1.0,corsair.dev,Apache-2.0,157413,Connect Viva Engage to Corsair with 29 operations.
+2026-12-08T14:42:11.708Z,@corsair-dev/wise,0.1.0,corsair.dev,Apache-2.0,418829,Manage a Wise account through 47 personal-token operations and receive signed webhooks.
+2026-12-08T14:42:15.544Z,@corsair-dev/yelp,0.1.0,corsair.dev,Apache-2.0,218883,"Search Yelp businesses and read their details, review excerpts, events, and categories with 13 Places API operations."
+2026-12-08T14:42:39.964Z,harness-mgr,2.7.0,7gartner,MIT,2891884,"Terminal TUI and CLI to inspect, update, deduplicate, and discover AI coding harnesses on Windows, macOS, WSL, and Linux."
+2026-12-08T14:42:40.846Z,useloupe-sdk,0.1.0-beta.1,kabenari,SEE LICENSE IN LICENSE,5772108,"Point at it, an agent fixes it, you confirm it: Loupe's review overlay for any web app (React, Next.js, Vue, Svelte, Angular, plain HTML)."
+2026-12-08T14:42:51.502Z,@agent-workspace-kit/core,0.1.0,snowboardtechie,MIT OR Apache-2.0,136123,
+2026-12-08T14:43:12.031Z,@agent-workspace-kit/terminal-hooks,0.1.0,snowboardtechie,MIT OR Apache-2.0,35843,"Thin terminal session hook wrapper supporting Rex, Herdr, and plain terminal fallback"
+2026-12-08T14:43:12.864Z,@stardeck-customer-apps/site-client,0.1.0,jennmueng,MIT,20967,"Typed client for an app's v1 API, called from its website's server"
+2026-12-08T14:43:14.112Z,@agent-workspace-kit/model-proxy,0.1.0,snowboardtechie,MIT OR Apache-2.0,79012,Credential-isolating loopback HTTP model proxy for agent-workspace-kit
+2026-12-08T14:43:30.256Z,@silinx/xc16,0.1.0,pmnmalo,AGPL-3.0-only AND GPL-3.0-or-later AND GPL-2.0-or-later AND MIT AND BSD-3-Clause AND BSD-2-Clause,12182292,"Microchip's XC16 v2.10 compiler (GCC 4.5.1's pic30 back end and the pic30 binutils, from its GPL source) compiled to WebAssembly, with Silinx's own runtime (crt0, linker script, device header) and no…"
+2026-12-08T14:44:00.736Z,voynich-x402-mcp,1.0.0,voynich-x402,MIT,1369,MCP stdio bridge for Voynich-Bayes dual-chain (Base + Solana USDC) x402 v2 APIs
+2026-12-08T14:44:00.937Z,@eloqnt/icu-minify,4.16.1,amann,MIT,20156,ICU message format compiler with a <1KB runtime bundle footprint
+2026-12-08T14:44:02.883Z,@native-biometrics/binding-darwin-universal,0.0.0-reserved.0,omarobaji,MIT,790,Placeholder: the macOS binary of native-biometrics. Reserved so npm trusted publishing can be configured; contains no code.
+2026-12-08T14:44:04.011Z,@qrawall/feedback,0.1.0,qrawall-gmbh,UNLICENSED,45625,"Feedback aus jeder Web-App direkt in qFinix Projekte: ⌥⇧F, Element oder Bereich markieren, Notiz schreiben."
+2026-12-08T14:44:05.913Z,@_pagepass/mcp,0.1.0,_pagepass,MIT,634595,"PagePass for AI agents: share files behind passwords, email gates and expiry, create request pages, and download what people send you. Files are encrypted on your computer before upload."
+2026-12-08T14:44:17.33Z,exolve-api-mcp,0.2.0,donedron,MIT,54485,"Unofficial MCP server for the MTS Exolve public API with pinned zone/customer profiles, paid-action guards and synced API docs"
+2026-12-08T14:44:24.949Z,shotshine,0.0.1,sewawy,MIT,2747,CLI for Shotshine: create Google Play screenshots and feature graphics with real device frames from any AI agent.
+2026-12-08T14:44:54.023Z,@eloqnt/swc-plugin-extractor,4.15.3,amann,MIT,1268960,SWC plugin for extracting inline messages.
+2026-12-08T14:45:09.283Z,@gmacko/agent-feedback,0.1.0,gmackie,MIT,33445,"The provide_feedback MCP tool for any MCP server: agents report problems, each call files an issue in the app's Kanbanger project."
+2026-12-08T14:45:10.755Z,@pdfjet/core,1.0.3,edragoev,MIT,4185259,"Accessible PDFs from JSON, in WebAssembly: PDF/UA-1 and PDF/A-3a, tagged for screen readers. Node, Cloudflare Workers and browsers; for JavaScript and TypeScript, types included."
+2026-12-08T14:45:40.206Z,@objectif-lune/node-red-contrib-jdf,1.3.0,barbeaujol,MIT,131104,Node-RED nodes to perform JDF (Job Definition Format) related operations
+2026-12-08T14:46:33.458Z,arabic-matchkey,0.2.0,skanderkaroui,MIT,53329,"Tiny zero-dependency comparison keys for Arabic text: search, contains / starts-with / equals, and a stored SQL key column."
+2026-12-08T14:46:37.795Z,@objectif-lune/node-red-contrib-olca-env,1.3.0,barbeaujol,MIT,36870,Node-RED settings tab for managing OLCA environment variables
+2026-12-08T14:46:39.472Z,csos-net,0.2.1,calong,MIT,41623,"Send real broadcast ARP requests and list network interfaces from the terminal, written in TypeScript"
+2026-12-08T14:46:47.783Z,hanpann-mcp,0.2.0,fallwind365,MIT,80930,"Local MCP tools to create, validate, preview, test and package Hanpann browser games."
+2026-12-08T14:47:01.323Z,@objectif-lune/node-red-contrib-pdf-a3-attachment,1.3.0,barbeaujol,MIT,61672,Node-RED nodes to add attachments to and embed XMP metadata into PDF/A-3 documents
+2026-12-08T14:48:03.33Z,@reneturcios/ouiregister,0.1.0,reneturcios,MIT,39795,Resolve a MAC address or OUI prefix to its registered organization in the IEEE registries. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server.
+2026-12-08T14:48:10.91Z,dsh-files-workbench,0.8.3,laraveladmin.cn,MIT,2158524,"DSH right-sidebar “Workspace Files” workbench: one header icon opens a menu to pin the tree, switch between new-tab and in-place preview, and open about & support. Opening the tree pins it and splits…"
+2026-12-08T14:48:13.63Z,@evigauge_ai/cli,1.0.0,evigauge_org,Apache-2.0,16832,"npm installer for the Evigauge CLI (evigauge, pxcore-mcp, pxcore-proxy) — no Python or pip required; a managed runtime is fetched once on first run."
+2026-12-08T14:48:27.773Z,smsonayservisi,2.0.0,sametsale,MIT,6386,Official Node.js / TypeScript SDK for SMS Onay Servisi REST API v2
+2026-12-08T14:48:29.536Z,@formless63/invoice-ninja-client,0.1.0,formless63,MIT,117793,Read clients and invoices with exact monetary amounts.
+2026-12-08T14:48:35.197Z,@formless63/s3-storage,0.1.0,formless63,MIT,314330,Private S3 object storage with bounded presigning and multipart uploads.
+2026-12-08T14:48:36.285Z,@pablo-v/pixel-matrix,0.1.0,pablo-dev,MIT,12650,Declarative LED dot-matrix display
+2026-12-08T14:48:40.997Z,@formless63/smtp-email,0.1.0,formless63,MIT,111714,Bounded transactional SMTP delivery using explicit TLS and one attempt.
+2026-12-08T14:48:57.281Z,approval-capsule,1.1.1,shmindmaster,Apache-2.0,98972,Bind a person's approval to the exact change they reviewed: an agent that edits the payload afterwards is refused. Includes hash-chained receipts.
+2026-12-08T14:49:00.729Z,@pablo-v/pixel-qr,0.1.0,pablo-dev,MIT,38431,Lightweight SVG QR code generator
+2026-12-08T14:49:20.607Z,@bevel-software/acp,0.1.0,razvan.radulescu,SEE LICENSE IN LICENSE,35833,"The Agent Client Protocol as the Bevel platform speaks it: one end of a JSON-RPC connection, a session's timeline by the protocol's receiver rules, and the two directions between protocol versions 1…"
+2026-12-08T14:49:24.292Z,@bevel-software/acp-bridge,0.1.0,razvan.radulescu,SEE LICENSE IN LICENSE,19930,"Your sessions on a Bevel platform in your own agent app (Zed, T3 Code, anything that speaks the Agent Client Protocol): the command the app starts, which connects to the platform as you."
+2026-12-08T14:49:28.886Z,@onehardnex/oxe-cli,1.4.1,onehardnex,MIT,594799,"OXE CLI — Unified Terminal User Interface, Built-in Git & Modular Command Translation Engine for multi-runtime projects"
+2026-12-08T14:49:43.943Z,mapled-cli,0.0.1,antnvslv,MIT,926,Placeholder held by Mapled. Use @mapled/cli instead.
+2026-12-08T14:49:47.308Z,mapled-mcp,0.0.1,antnvslv,MIT,922,Placeholder held by Mapled. Use @mapled/mcp instead.
+2026-12-08T14:49:50.305Z,create-mapled,0.0.1,antnvslv,MIT,938,Placeholder held by Mapled. Use @mapled/cli instead.
+2026-12-08T14:50:01.665Z,create-baori,0.0.1,haiderlasani,MIT,310,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:50:21.365Z,@ohos-ports/vite-plugin-elm,4.0.0-beta.1,nodejs_3rd,MIT,84576,Compile Elm with vite (OpenHarmony port)
+2026-12-08T14:50:28.809Z,dsh-tianji,1.0.1,sydridgm,MIT,282953,"Tianji Pavilion — a paper-reproduction research team for the DeepSeek Harness: reproduce fast, escalate blockers to the human immediately, and keep every problem on the record"
+2026-12-08T14:50:38.201Z,@ritualdev-lab/promptshield,0.1.3,ritual_dev,Proprietary,134016,"In-browser AI Data Loss Prevention (DLP) & prompt firewall SDK, CLI & extension for LLMs."
+2026-12-08T14:51:20.206Z,@terra-symposium/cloud-runtime,0.1.0,kaimacann,Apache-2.0,10302,Pinned Infisical CLI installation and runtime helpers for Terra Cloud environments
+2026-12-08T14:51:36.944Z,codex-baili-backgroud-plugin-macos,1.0.0,runlang-publish,MIT,8976,下载并校验 Codex 插件（白璃）macOS 安装包：给 GPT 原生图标加开场动画、动态壁纸与输入框外观，菜单栏月亮图标调整设置。非官方工具，不改动官方客户端。
+2026-12-08T14:51:45.841Z,hosait,0.0.0,bjornstafset,MIT,141,Publish a folder to Hosait from the terminal (coming soon).
+2026-12-08T14:52:16.832Z,hostenberg,0.1.0,ahp001,MIT,23589,"Hostenberg auf der Kommandozeile: anmelden, deployen, Variablen von Railway/Vercel/Heroku übernehmen, MCP-Server für Claude Code. Hosting in Deutschland."
+2026-12-08T14:52:21.786Z,pixocraft,0.0.1,cemkone,UNLICENSED,414,"An isometric pixel-art game engine for the web, by Funrika Games. In development."
+2026-12-08T14:52:58.184Z,@goszczu/oclean,0.1.0-alpha.1,goszczu,GPL-3.0-only,3329458,"Alpha: a consent-first disk cleanup for macOS developers (idle repos, worktrees, unused apps, caches), as a CLI and an OpenCode Desktop plugin"
+2026-12-08T14:53:13.551Z,@parallax-ai/icons,0.1.0,graygate,MIT,678004,"Parallax Icons: one drawing per icon on a 24px grid, cut into stroke, layer, duotone and fill styles with rounded or sharp corners and optional square or circle containers. Framework-free core, React…"
+2026-12-08T14:54:23.006Z,qoder-admin-doubao-cloud,0.1.4,pming1,,27417293,Read-only Qoder connector for Doubao cloud
+2026-12-08T14:55:44.729Z,@reneturcios/truckstock,0.1.0,reneturcios,MIT,46782,"Search live Japanese truck inventory, estimate ocean freight, and read import guides. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server."
+2026-12-08T14:55:47.44Z,@commontool/sshx,0.1.0,commonrom,ISC,213149,多服务器 SSH CLI，支持持久任务、一次性命令和本地审计
+2026-12-08T14:56:13.757Z,dsh-bpm,0.1.0,qiyao2023,MIT,217366,"Tempo inspector for DeepSeek Harness: measures BPM, detects tempo changes, and renders a standalone HTML report"
+2026-12-08T14:56:36.318Z,@lumo-app/git-workspace,0.1.8,chensir725,MIT,464037,打开项目 Git 工作区，查看提交图与差异、管理分支和合并请求，并为 Agent 提供仓库工具与执行记录。
+2026-12-08T14:56:50.75Z,codev2.0-code-linux-x64,0.0.1-security,npm,,155,security holding package
+2026-12-08T14:56:58.737Z,@kpikit/site,0.1.0,kpikit,MIT,68083,"KPIKit site add-on: applies the search fixes you approved in KPIKit to your site's pages, from a local copy on your own server."
+2026-12-08T14:57:15.772Z,@topo-js/medusa-plugin-new-order-notifications,0.1.0,sfblaauw,MIT,76250,Medusa 2 plugin that tells the shop about every new order: a notification in the admin's notification bell (Notification Module feed) and an optional desktop notification while an admin tab is open.…
+2026-12-08T14:57:34.883Z,a11y-agent-mcp,0.1.1,mauro.a,MIT,51282,"MCP server that lets AI coding agents audit and fix web accessibility: axe-core (WCAG 2.2), keyboard-only walk and screen reader transcript."
+2026-12-08T14:57:58.434Z,@corsair-dev/accuweather,0.1.0,corsair.dev,Apache-2.0,737840,"AccuWeather location search, forecasts, conditions, alerts and lightning (117 operations)."
+2026-12-08T14:58:08.985Z,@corsair-dev/assemblyai,0.1.0,corsair.dev,Apache-2.0,433685,"Transcribe recordings, search transcripts, generate speech, and use the AssemblyAI LLM Gateway across 28 operations."
+2026-12-08T14:58:16.501Z,@corsair-dev/braintree,0.1.0,corsair.dev,Apache-2.0,1264460,Manage Braintree payments and customers through the Braintree GraphQL API.
+2026-12-08T14:58:26.162Z,@corsair-dev/chartmogul,0.1.0,corsair.dev,Apache-2.0,463704,Read ChartMogul metrics and manage customers and billing data through 79 operations.
+2026-12-08T14:58:45.86Z,@zem-sh/ui,0.1.0,erfan-ee,MIT,188652,"Zem UI - the shared components (buttons, inputs, dialogs, menus, panes shells) used by the host app and every pane"
+2026-12-08T14:58:46.745Z,@corsair-dev/eodhd,0.1.0,corsair.dev,Apache-2.0,407450,"EODHD prices, fundamentals, market calendars and economic data (63 operations)."
+2026-12-08T14:58:52.084Z,@corsair-dev/float,0.1.0,corsair.dev,Apache-2.0,511884,"Manage Float scheduling, people, projects, allocations, and logged time."
+2026-12-08T14:58:56.138Z,@corsair-dev/freshsales,0.1.0,corsair.dev,Apache-2.0,237809,Work with Freshsales through its documented REST API (52 operations).
+2026-12-08T14:58:56.732Z,baori,0.0.1,haiderlasani,MIT,296,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:58:59.804Z,@corsair-dev/googleappsscript,0.1.0,corsair.dev,Apache-2.0,108966,"Manage Apps Script projects, deployment versions, and executions through the Apps Script API."
+2026-12-08T14:59:00.218Z,@baori/brain,0.0.1,haiderlasani,MIT,310,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:04.339Z,@corsair-dev/googledriveactivity,0.1.0,corsair.dev,Apache-2.0,84026,"Query recent Drive activity for a file or folder with time and action filters, consolidation, and pagination."
+2026-12-08T14:59:04.596Z,@baori/connector-airtable,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:08.008Z,@baori/connector-calendly,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:08.517Z,@corsair-dev/googletagmanager,0.1.0,corsair.dev,Apache-2.0,461391,"Manage Tag Manager accounts and containers, edit workspace resources, and publish container versions."
+2026-12-08T14:59:12.056Z,@baori/connector-confluence,0.0.1,haiderlasani,MIT,340,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:13.804Z,@corsair-dev/icypeas,0.1.0,corsair.dev,Apache-2.0,261102,"Icypeas searches and verifies email addresses, finds phone numbers, enriches companies and retrieves bulk results (21 operations)."
+2026-12-08T14:59:15.667Z,@baori/connector-email,0.0.1,haiderlasani,MIT,330,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:18.34Z,@corsair-dev/judgeme,0.1.0,corsair.dev,Apache-2.0,154480,Manage a Judge.me store through 33 operations and receive signed webhooks.
+2026-12-08T14:59:20.45Z,@baori/connector-github,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:22.811Z,@corsair-dev/kick,0.1.0,corsair.dev,Apache-2.0,181494,"Manage Kick channels, rewards, chat, livestreams, and event subscriptions with 26 operations."
+2026-12-08T14:59:24.166Z,@baori/connector-gohighlevel,0.0.1,haiderlasani,MIT,342,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:27.255Z,@corsair-dev/langfuse,0.1.0,corsair.dev,Apache-2.0,608049,"Manage Langfuse prompts, traces, scores, datasets, annotation queues, and projects."
+2026-12-08T14:59:27.835Z,@baori/connector-google-drive,0.0.1,haiderlasani,MIT,344,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:32.272Z,@baori/connector-google-workspace,0.0.1,haiderlasani,MIT,352,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:32.938Z,@corsair-dev/leadmagic,0.1.0,corsair.dev,Apache-2.0,425557,"LeadMagic contact and company data, job search, ads, and bulk enrichment (92 operations)."
+2026-12-08T14:59:35.651Z,@baori/connector-hubspot,0.0.1,haiderlasani,MIT,334,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:37.085Z,@corsair-dev/mailgun,0.1.0,corsair.dev,Apache-2.0,886498,"Send email and manage Mailgun domains, templates, lists, and delivery settings."
+2026-12-08T14:59:39.278Z,@baori/connector-intercom,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:42.562Z,@baori/connector-jira,0.0.1,haiderlasani,MIT,328,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:46.699Z,@baori/connector-linear,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:47.783Z,@vida5/phone-os,0.2.2,xsubject,UNLICENSED,1609868,"Phone OS for Vida: system shell, apps as single Lua files and an in-browser simulator"
+2026-12-08T14:59:50.069Z,@baori/connector-mailchimp,0.0.1,haiderlasani,MIT,338,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:53.573Z,@baori/connector-microsoft-365,0.0.1,haiderlasani,MIT,346,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:55.394Z,@corsair-dev/microsoftentraid,0.1.0,corsair.dev,Apache-2.0,561043,Connect Microsoft Entra ID to Corsair with 55 operations.
+2026-12-08T14:59:57.198Z,@baori/connector-mollie,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T14:59:59.479Z,@corsair-dev/microsofttodo,0.1.0,corsair.dev,Apache-2.0,296245,Connect Microsoft To Do to Corsair with 56 operations.
+2026-12-08T15:00:02.329Z,@baori/connector-mysql,0.0.1,haiderlasani,MIT,330,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:05.947Z,@corsair-dev/mux,0.1.0,corsair.dev,Apache-2.0,1072080,"Manage Mux video assets, live streams, uploads, analytics, AI jobs, and webhooks across 142 operations."
+2026-12-08T15:00:08.418Z,@baori/connector-notion,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:10.929Z,@corsair-dev/powerbi,0.1.0,corsair.dev,Apache-2.0,290057,Connect Power BI to Corsair with 68 operations.
+2026-12-08T15:00:14.737Z,@baori/connector-perspective,0.0.1,haiderlasani,MIT,342,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:18.454Z,@corsair-dev/prospeo,0.1.0,corsair.dev,Apache-2.0,149640,"Prospeo person and company enrichment, search, filter suggestions and account credits (8 operations)."
+2026-12-08T15:00:19.421Z,@baori/connector-postgres,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:23.226Z,@corsair-dev/signnow,0.1.0,corsair.dev,Apache-2.0,2397260,"Manage SignNow documents, templates, signature requests, and event subscriptions."
+2026-12-08T15:00:24.066Z,@baori/connector-s3,0.0.1,haiderlasani,MIT,324,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:28.196Z,@corsair-dev/statsig,0.1.0,corsair.dev,Apache-2.0,2335988,"Manage feature gates, experiments, dynamic configs, metrics, and project settings through the Statsig Console API."
+2026-12-08T15:00:29.662Z,@baori/connector-sharepoint,0.0.1,haiderlasani,MIT,340,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:33.449Z,@baori/connector-shopify,0.0.1,haiderlasani,MIT,334,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:36.748Z,@corsair-dev/theirstack,0.1.0,corsair.dev,Apache-2.0,979500,"TheirStack jobs, company searches, technographics, lists and notifications (50 operations)."
+2026-12-08T15:00:37.082Z,@baori/connector-slack,0.0.1,haiderlasani,MIT,330,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:40.704Z,@baori/connector-stripe,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:41.839Z,@corsair-dev/tiingo,0.1.0,corsair.dev,Apache-2.0,173687,"Tiingo prices, company and fund fundamentals, financial news, and corporate actions (40 operations)."
+2026-12-08T15:00:44.015Z,@baori/connector-teams,0.0.1,haiderlasani,MIT,330,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:48.038Z,@baori/connector-telegram,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:49.888Z,@corsair-dev/vimeo,0.1.0,corsair.dev,Apache-2.0,1363551,"Manage Vimeo videos, folders, showcases, users, and app webhooks across 323 API operations."
+2026-12-08T15:00:51.719Z,@baori/connector-twilio,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:54.399Z,@corsair-dev/wistia,0.1.0,corsair.dev,Apache-2.0,1449712,"Manage Wistia media, folders, captions, channels, and webinars across 163 Data API operations."
+2026-12-08T15:00:56.125Z,@baori/connector-whatsapp,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:00:59.435Z,@corsair-dev/workos,0.1.0,corsair.dev,Apache-2.0,1807163,"Manage WorkOS users, organizations, directories, authorization resources, audit logs and webhook endpoints."
+2026-12-08T15:01:00.841Z,@baori/connector-woocommerce,0.0.1,haiderlasani,MIT,342,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:03.627Z,@corsair-dev/zohoanalytics,0.1.0,corsair.dev,Apache-2.0,1562354,Zoho Analytics API integration for Corsair
+2026-12-08T15:01:05.632Z,@baori/connector-zendesk,0.0.1,haiderlasani,MIT,334,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:08.503Z,@corsair-dev/zohobookings,0.1.0,corsair.dev,Apache-2.0,161981,Zoho Bookings API integration for Corsair
+2026-12-08T15:01:09.13Z,@baori/knowledge-postgres,0.0.1,haiderlasani,MIT,336,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:12.267Z,walletauth-cli,0.0.0-stage,walletauthdev,,336,Temporary package placeholder for staged publishing
+2026-12-08T15:01:13.562Z,@corsair-dev/zohoexpense,0.1.0,corsair.dev,Apache-2.0,1068293,"Zoho Expense v1 expenses, reports, receipts, trips, advances, and organization settings."
+2026-12-08T15:01:14.759Z,@baori/mcp,0.0.1,haiderlasani,MIT,306,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:20.367Z,@baori/memory-postgres,0.0.1,haiderlasani,MIT,330,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:21.859Z,@corsair-dev/zohopeople,0.1.0,corsair.dev,Apache-2.0,241346,Zoho People API integration for Corsair
+2026-12-08T15:01:25.113Z,@baori/model-anthropic,0.0.1,haiderlasani,MIT,330,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:26.519Z,@corsair-dev/zohoworkdrive,0.1.0,corsair.dev,Apache-2.0,1154010,"Zoho WorkDrive v1 file, folder, sharing, and team operations."
+2026-12-08T15:01:30.106Z,@baori/model-compatible,0.0.1,haiderlasani,MIT,332,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:35.624Z,@baori/model-local,0.0.1,haiderlasani,MIT,322,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:40.055Z,@baori/model-openai,0.0.1,haiderlasani,MIT,324,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:46.433Z,@baori/signer,0.0.1,haiderlasani,MIT,312,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:01:53.574Z,@baori/stream-client,0.0.1,haiderlasani,MIT,326,Placeholder. Real releases of Baori publish from CI.
+2026-12-08T15:02:05.876Z,@dotbyapp/cli-darwin-arm64,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,8902740,The dotby CLI binary for darwin arm64. Installed automatically by @dotbyapp/cli.
+2026-12-08T15:02:22.793Z,n8n-nodes-sendi,0.1.0,sendi.mn,MIT,87827,"Sendi email API community node for n8n (Send Email, Send Batch, Get Email)"
+2026-12-08T15:02:41.303Z,@dotbyapp/cli-darwin-x64,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,9637180,The dotby CLI binary for darwin x64. Installed automatically by @dotbyapp/cli.
+2026-12-08T15:02:55.692Z,@dotbyapp/cli-linux-arm64,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,9080335,The dotby CLI binary for linux arm64. Installed automatically by @dotbyapp/cli.
+2026-12-08T15:03:05.945Z,@dotbyapp/cli-linux-x64,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,9793033,The dotby CLI binary for linux x64. Installed automatically by @dotbyapp/cli.
+2026-12-08T15:03:11.826Z,@dotbyapp/cli-win32-arm64,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,8815471,The dotby CLI binary for win32 arm64. Installed automatically by @dotbyapp/cli.
+2026-12-08T15:03:17.115Z,@reneturcios/essayfolio,0.1.0,reneturcios,MIT,46076,"Read a published profile and essays, the meeting types offered, and live call availability. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server."
+2026-12-08T15:03:21.312Z,@dotbyapp/cli-win32-x64,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,9731945,The dotby CLI binary for win32 x64. Installed automatically by @dotbyapp/cli.
+2026-12-08T15:03:35.965Z,nsdub-sdk,0.1.0,alifarooq9,,32492,JavaScript SDK for nsdub: call its tools over HTTPS.
+2026-12-08T15:03:39.176Z,nsdub-cli,0.1.0,alifarooq9,,31055,"Command line for nsdub: sign in by code, call its tools, read its pages."
+2026-12-08T15:03:42.857Z,nsdub-mcp,0.1.0,alifarooq9,,31389,"MCP server for nsdub, over STDIO: its tools with your own sign-in."
+2026-12-08T15:04:07.299Z,workpill-chat,1.2.0,workpill,MIT,39374036,打工药丸英语陪练，安装到 Dot 云电脑或桌面 Codex 并初始化学习档案
+2026-12-08T15:04:07.938Z,sidereal-mcp,0.0.1,zacheryglass,SEE LICENSE IN LICENSE.txt,2333,"Sidereal for AI agents: the Git graph, log and history of your repositories, shown in the conversation. Coming soon."
+2026-12-08T15:04:48.606Z,dsh-session-workspaces,0.1.0,bluingstar,MIT,116837,"Per-session date folders inside each workspace, plus a recoverable DSH-internal trash that removes the session log and its folder together."
+2026-12-08T15:05:05.954Z,@eiko_oc/dsh-design,0.2.1,eiko_oc,MIT,13527093,"Intranet-ready build of dsh-design (Viger1, MIT): design-system skill + design_audit numeric page measurement (WCAG contrast, type scale, spacing grid, palette drift). playwright-core 1.62.1 vendored…"
+2026-12-08T15:05:20.69Z,@realitorg/claude-sync,1.17.2,loicbtd,MIT,246117815,Sync Claude Code sessions across devices with encrypted cloud storage
+2026-12-08T15:05:29.433Z,@lumyn/core,0.1.0,laerteneto,MIT,590892,"Lumyn: the test report that explains why tests fail. Core package with the results format, the report generator, the HTML report and the CLI. Use it with cypress-lumyn-reporter, playwright-lumyn-repo…"
+2026-12-08T15:06:57.123Z,@topo-js/medusa-plugin-payment-surcharge,0.1.0,sfblaauw,MIT,218090,"Payment method surcharges for Medusa 2: a percentage, a fixed amount or both per payment provider (and currency), managed in the admin, added to the cart as a line when the shopper picks the method,…"
+2026-12-08T15:07:09.461Z,react-supply-chain-map,1.0.0,marlonfp,MIT,252744,React component for visualizing supply chain networks on interactive maps with Leaflet
+2026-12-08T15:07:19.765Z,dsh-chihou,1.0.0,sydridgm,MIT,425937,"斥候 — a scouting radar for AI news, papers and repos across three tracks: AI model releases, world models, and 3D Gaussian Splatting."
+2026-12-08T15:07:51.679Z,dsh-skillgarden,0.1.0,keluoxiluo,MIT,45128,"DeepSeek Harness 的技能花园：一次任务换了路线才跑通时，把那条经验并进对应的主题 skill（而不是每次存一个新文件），写盘前先问你保不保留。A topic-skill garden for DeepSeek Harness: fold hard-won route changes into growing topic skills, with a merge guard and…"
+2026-12-08T15:07:57.588Z,@doublecrawl/n8n-nodes-doublecrawl,0.1.0,doubledata,MIT,51465,"n8n community node for DoubleCrawl: fetch web pages through the DoubleCrawl router, also usable as an AI Agent tool"
+2026-12-08T15:08:03.483Z,@dotbyapp/cli,0.1.12,dotbyapp,SEE LICENSE IN LICENSE,41040,The official CLI for the dotby project tracker (npm wrapper — the real binary ships in per-platform optional dependencies).
+2026-12-08T15:08:20.477Z,streamflow-mcp,0.1.0,bharathshetty,MIT,101956,"MCP server that lets AI agents create and manage Streamflow vesting, token locks and airdrops on Solana."
+2026-12-08T15:08:23.306Z,@asteros/kernel-abi,0.1.0,shezw,BSD-3-Clause,19708,"Aster Kernel SLOT ABI v1 constants, TypeScript definitions, and .astb binary blueprint codec"
+2026-12-08T15:08:38.846Z,@altimist/app-kit,0.1.0,altimistdev,Apache-2.0,2344690,"Build a web App or a game for Altimist: the page build, its Content Security Policy and headers, the head, manifest, icons and link card, the checks, and a game shell with a themeable look and a 3D b…"
+2026-12-08T15:08:47.926Z,@km-design-system/tokens,0.1.1,fykomerce,MIT,424973,"Komerce Design System semantic tokens (CSS variables, Tailwind v4 theme, TypeScript constants)"
+2026-12-08T15:08:53.03Z,@km-design-system/react,0.1.1,fykomerce,MIT,1170364,Komerce Design System — React components
+2026-12-08T15:08:58.667Z,@km-design-system/vue3,0.1.1,fykomerce,MIT,1373893,Komerce Design System — Vue 3 components
+2026-12-08T15:09:05.631Z,@km-design-system/svelte,0.1.1,fykomerce,MIT,1260613,Komerce Design System — Svelte components
+2026-12-08T15:09:10.951Z,@km-design-system/vue2,0.1.1,fykomerce,MIT,1418016,Komerce Design System — Vue 2 components
+2026-12-08T15:09:16.594Z,@km-design-system/angular,0.1.1,fykomerce,MIT,2534845,Komerce Design System — Angular components
+2026-12-08T15:09:17.852Z,codex-baili-background-plugin-macos,1.0.0,runlang-publish,MIT,8994,下载并校验 Codex Background（白璃）macOS 安装包：点 GPT 原生图标即可加载开场动画、动态壁纸与输入框外观，菜单栏月亮图标调整设置。非官方工具，不改动官方客户端。
+2026-12-08T15:09:36.604Z,tomeum,0.1.0-rc.1,do-anh-thong,Apache-2.0,7800822,Database views over a repo of markdown + YAML frontmatter
+2026-12-08T15:10:37.809Z,@asteros/compiler-core,0.1.0,shezw,BSD-3-Clause,23571,"Framework-agnostic Aster SLOT IR, .astb blueprint builder, diagnostics, and zero-wrapper commit runtime"
+2026-12-08T15:10:38.922Z,@mortz.prk/opencode-dynamic-mcp,0.1.0,mortz.prk,MIT,39005,On-demand MCP server instructions for OpenCode V2 Code Mode.
+2026-12-08T15:10:42.145Z,@asteros/optimizer,0.1.0,shezw,BSD-3-Clause,42953,"Aster offline JS -O2/-Os closed-world static optimizer, CSS minifier/diagnostics, and esbuild/Vite plugins"
+2026-12-08T15:10:47.921Z,@asteros/plugin-vue,0.1.0,shezw,BSD-3-Clause,40484,Compile Vue 3 SFC templates to Aster Kernel SLOT ABI v1 (.astb blueprints + fine-grained reactivity)
+2026-12-08T15:10:49.81Z,@reneturcios/pagefolio,0.1.0,reneturcios,MIT,47883,"Read published essays and editorials, passage highlights and an author identity card. Forwarded from the hosted upstream MCP service. One bin serves a small CLI and the MCP server."
+2026-12-08T15:10:52.387Z,@asteros/plugin-react,0.1.0,shezw,BSD-3-Clause,62637,React TSX/JSX to Aster Kernel SLOT ABI v1 compiler plugin and zero-VDOM SLOT hook runtime
+2026-12-08T15:10:58.412Z,create-aster-app,0.1.0,shezw,BSD-3-Clause,36604,"Project scaffold and build/optimize/inspect CLI for Aster embedded Web apps (Vue 3, React, Vanilla JS/CSS) — works with npm, pnpm, and bun"
+2026-12-08T15:11:24.427Z,thecardapi,0.1.0,thecardapi,MIT,11975,Official client for The Card API: sports and trading card sales and Catalog data.
+2026-12-08T15:12:16.579Z,dsa-templates,0.1.0,daksh10107,MIT,1257003,"Zero-dependency CLI & VS Code snippet installer for battle-tested DSA & Competitive Programming templates (Python, C++20, Java)."
+2026-12-08T15:12:30.579Z,corpforge,0.0.1,enriko,MIT,332,Corpforge: a control plane for AI-agent companies. The first release is in preparation.
+2026-12-08T15:12:46.43Z,@bangzi-dev/plugin-dingtalk,1.0.1,isaced,Apache-2.0,8194,Bangzi notifier plugin for DingTalk group robots (signing and custom-keyword security modes)
+2026-12-08T15:12:56.432Z,@jlbadano/ig-mcp,1.0.0,jlbadano,MIT,234079,Instagram Graph API MCP server — thin npm launcher for the Python runtime (hybrid Facebook Login + Instagram Login)
+2026-12-08T15:13:10.311Z,openworld-viewer,0.1.0,gavrilo-bozovic,MIT,764372,"Embeddable viewer for OpenWorld Format (.owf) tabletop RPG worlds: floor plans, hexcrawls, passages, NPCs, mobs and quests, with play state kept by the host page."
+2026-12-08T15:13:40.367Z,@lumyn/cypress,0.1.0,laerteneto,MIT,60830,"Cypress adapter for Lumyn, a test report anyone on the team can read: steps, errors with code frames, screenshots, app console and flaky tests in a single HTML file."
+2026-12-08T15:13:42.599Z,@lumyn/jest,0.1.0,laerteneto,MIT,33798,"Jest adapter for Lumyn, a test report anyone on the team can read: errors with code frames, retries, flaky tests, steps and metadata in a single HTML file."
+2026-12-08T15:13:45.674Z,@lumyn/playwright,0.1.0,laerteneto,MIT,41679,"Playwright adapter for Lumyn, a test report anyone on the team can read: steps, errors with code frames, screenshots, videos, traces and flaky tests in a single HTML file."
+2026-12-08T15:13:48.05Z,@lumyn/vitest,0.1.0,laerteneto,MIT,32566,"Vitest adapter for Lumyn, a test report anyone on the team can read: errors with code frames, retries, flaky tests, console, steps and metadata in a single HTML file."
+2026-12-08T15:13:55.606Z,ultraceo,0.1.0,moinnaik06,MIT,706383,"Your question, incorporated. UltraCEO turns one prompt into a self-organising AI company that runs on your machine, as a CLI and MCP server."
+2026-12-08T15:14:19.291Z,liquid-glass-for-vue,0.1.0,yatsumi,MIT,1879835,Apple-inspired Liquid Glass components for Vue 3.
+2026-12-08T15:14:26.339Z,liquid-glass-for-angular,0.1.0,yatsumi,MIT,837487,Apple-inspired Liquid Glass components for Angular.
+2026-12-08T15:14:32.622Z,@data-fair/app-gbfs-map,0.1.0,bonnel-n,MIT,2465543,A map application for data-fair: GBFS shared mobility stations and vehicles
+2026-12-08T15:14:45.826Z,@opendesignai/game-sdk,0.0.0-stage,leafarcen,,344,Temporary package placeholder for staged publishing
+2026-12-08T15:15:36.195Z,@boxmetrix/hot-updater-plugin,0.0.0-stage,vsen.ai,,351,Temporary package placeholder for staged publishing
+2026-12-08T15:15:39.757Z,@boxmetrix/ota-react-native,0.1.0,vsen.ai,MIT,9157,Over-the-air updates for React Native from BoxMetrix OTA (ota.boxmetrix.app).
+2026-12-08T15:16:27.469Z,@masterafk/agent-voice,0.0.0-stage,masterafk,,344,Temporary package placeholder for staged publishing
+2026-12-08T15:16:31.043Z,@processhub-lib/northstar-table,0.0.0-stage,luissilvah,,353,Temporary package placeholder for staged publishing
+2026-12-08T15:16:31.064Z,@processhub-lib/northstar-access,0.0.0-stage,luissilvah,,354,Temporary package placeholder for staged publishing
+2026-12-08T15:16:31.083Z,@processhub-lib/northstar-tokens,0.0.1,luissilvah,MIT,282051,"Design tokens do Nortyn: fonte única (tokens.json) → CSS vars, preset Tailwind e tokens nativos."
+2026-12-08T15:16:31.293Z,@processhub-lib/northstar-hooks,0.0.0-stage,luissilvah,,353,Temporary package placeholder for staged publishing
+2026-12-08T15:16:31.329Z,@processhub-lib/northstar,0.0.0-stage,luissilvah,,347,Temporary package placeholder for staged publishing
+2026-12-08T15:16:31.641Z,@processhub-lib/northstar-charts,0.0.0-stage,luissilvah,,354,Temporary package placeholder for staged publishing
+2026-12-08T15:16:31.717Z,@processhub-lib/northstar-ui,0.0.1,luissilvah,MIT,2893544,Componentes React do Northstar (web).
+2026-12-08T15:17:12.623Z,iconforge-mcp,0.0.0-stage,tndyd1749,,335,Temporary package placeholder for staged publishing
+2026-12-08T15:17:16.225Z,@corsair-dev/zohobilling,0.0.0-stage,corsair.dev,,346,Temporary package placeholder for staged publishing
+2026-12-08T15:17:20.101Z,@corsair-dev/zohocampaigns,0.1.0,corsair.dev,Apache-2.0,169289,Zoho Campaigns API integration for Corsair
+2026-12-08T15:17:24.654Z,@corsair-dev/zohoforms,0.1.0,corsair.dev,Apache-2.0,186351,"Zoho Forms v1 forms, submissions, reports, and file attachments."
+2026-12-08T15:17:28.791Z,@corsair-dev/zohomeeting,0.0.0-stage,corsair.dev,,346,Temporary package placeholder for staged publishing
+2026-12-08T15:18:13.575Z,@gwynnnplaine/pi-rex,0.0.0-stage,gwynnnplaine,,342,Temporary package placeholder for staged publishing
