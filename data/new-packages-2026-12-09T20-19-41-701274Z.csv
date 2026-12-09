@@ -1,0 +1,148 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-09T19:16:18.814Z,@vasilvestre/opencode-shell-guard,1.0.1,valentin.silvestre,MIT,4218,Rewrites shell commands through rtk and stops repeated commands in OpenCode v2.
+2026-12-09T19:16:42.103Z,@basis-app/ui,0.3.0,motom001,Apache-2.0,65513,"Design tokens, designs, building blocks and the three-column frame shared by Ablago, DomusVox and laserlog"
+2026-12-09T19:17:04.424Z,@vasilvestre/opencode-mcp-lazy,1.0.1,valentin.silvestre,MIT,6790,Keeps heavy MCP servers disconnected in OpenCode v2 until the model asks for one.
+2026-12-09T19:17:33.665Z,@devix-tecnologia/print-view,0.1.0,sidartaveloso,MIT,216776,"Print layout for Directus: cards with selection, print one/selected/all, and a sheet for the print shop (bleed, crop marks, copies), configured per collection in print_settings (hook + layout + modul…"
+2026-12-09T19:19:06.611Z,mongocache-js,1.0.0,mezbaulanam,MIT,4192855,Drop-in caching layer for the official MongoDB Node.js driver
+2026-12-09T19:20:57.003Z,textprobe,0.0.1,komed3,MIT,597,"Library for text analysis, linguistic statistics and readability metrics"
+2026-12-09T19:22:13.121Z,@skillset/env,0.0.0-bootstrap.0,galligan,MIT,316019,"Compile one environment config into each agent host's worktree setup, teardown and share files."
+2026-12-09T19:22:15.07Z,hackkit-cli,0.1.1,arnost55,MIT,196708,Interactive installer for curated agent skills and MCP server configuration across coding agents
+2026-12-09T19:23:41.31Z,grip-client,0.1.0,x0xmaximus,MIT,415866,"TypeScript client for the GRIP IP intelligence API, with cached, self-refreshing local MMDB lookups and optional Redis coordination."
+2026-12-09T19:24:12.677Z,@shakedownhq/shakedown,0.2.0-rc.0,shakedownhq,Apache-2.0,21266,Send real coding agents through your docs and APIs before your users' agents do. The shakedown command and its API.
+2026-12-09T19:24:26.224Z,@noemata/vitest-instrumentation,0.2.0,dgieselaar,Apache-2.0,79464,A Vitest reporter that exports test runs as OpenTelemetry spans and metrics
+2026-12-09T19:24:29.79Z,@noemata/demo,0.2.0,dgieselaar,Apache-2.0,1535033,"The Noemata demo: Kubernetes manifests, the OpenTelemetry demo shop values, and the authored shop frames"
+2026-12-09T19:25:05.067Z,@exponentialcms/query,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,317884,"A typed query builder for the Exponential CMS GraphQL API: a node by id, remote id, path or URL alias, its children and subtree, searches with filters and facets, with variables, never string concate…"
+2026-12-09T19:25:05.309Z,@nativescript/edge-one,0.1.0-alpha.0,nativescript-bot,Apache-2.0,307326,"Runs an ns-edge one project in the iOS Simulator on an Apple Silicon Mac: a One app with NativeScript in its JavaScript context, fast-refreshed from the edge"
+2026-12-09T19:25:11.334Z,@exponentialcms/angular,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,394150,"Angular integration for the Exponential CMS: the client as a provider, queries that run once on the server and hydrate in the browser (TransferState), the purge tags of a server-rendered page, and st…"
+2026-12-09T19:25:17.49Z,@exponentialcms/api,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,6212236,"The typed client of every Exponential feature set (health, search, media, i18n, seo, taxonomy, webhooks, account, sites, analytics, audit, bulk, jobs, newsletter, tickets, appstore, events, forms, co…"
+2026-12-09T19:25:23.454Z,@exponentialcms/astro,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,339813,"Astro integration for the Exponential CMS: a content loader for the content layer, the webhook endpoint that drops cached pages on content changes, and RichText and ExpImage components."
+2026-12-09T19:25:28.392Z,@exponentialcms/write,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,356287,"Typed mutations of the Exponential CMS GraphQL API: create, update, translate, publish drafts, preview tokens, move, hide, reveal, add locations, delete, and batches of them in one request, under the…"
+2026-12-09T19:25:33.036Z,@dogesploitdev/ugs-scramjet-host,1.0.0,dogesploitdev,LGPL-3.0-or-later,863393,UGS Scramjet host for UNPKG with a separately configured WSS Worker
+2026-12-09T19:25:33.827Z,@exponentialcms/deno-fresh,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,309180,"Fresh 2 (Deno) integration for the Exponential CMS: a middleware with a query function on ctx.state that tags responses with the purge tags of every answer, the webhook handler and the draft preview…"
+2026-12-09T19:25:38.05Z,tickerz,0.3.2,skirberg,MIT,98237,"The Tickerz API for TypeScript and JavaScript, and the tickerz command: every index, the Terminal, signed reports and checks, from the public API with no key."
+2026-12-09T19:25:38.619Z,@exponentialcms/devtools,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,563570,"Developer tools for the Exponential CMS TypeScript SDK, without a browser extension: a client middleware that records each request (cache tags, schema hash, request id, cache state, rate limit, error…"
+2026-12-09T19:25:43.849Z,@exponentialcms/react,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,287194,"React bindings for the Exponential CMS: a provider for the client, query hooks, a rich text renderer to React elements and an image component for image aliases."
+2026-12-09T19:25:47.677Z,@beverts312/backstage-plugin-calendar-common,0.1.0,beverts312,Apache-2.0,159988,"Event types, validation and permissions for the company calendar plugin"
+2026-12-09T19:25:48.559Z,@exponentialcms/edge,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,395013,"Edge runtime integration for the Exponential CMS (Cloudflare Workers, Vercel and Netlify edge functions, Deno Deploy): the webhook fetch handler, query answers cached in the Cache API by purge tag, a…"
+2026-12-09T19:25:53.904Z,@exponentialcms/electron,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,357450,"Electron integration for the Exponential CMS: the client and its API key stay in the main process, renderers run named operations of an allow-list over IPC, and the key is stored encrypted with safeS…"
+2026-12-09T19:25:59.323Z,@exponentialcms/ember,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,293136,"Ember integration for the Exponential CMS: plain-function template helpers for rich text and images, a deduplicating, tag-invalidated store for route model hooks, and live invalidation over subscript…"
+2026-12-09T19:26:04.757Z,@exponentialcms/expo,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,298514,"Expo and React Native bindings for the Exponential CMS: rich text rendered with native components, image alias sources, and token storage in the secure store."
+2026-12-09T19:26:05.318Z,@beverts312/backstage-plugin-cloud-resources-common,0.1.0,beverts312,Apache-2.0,15145,"Cloud resource types, field schemas and vendor registry for the cloud-resources plugin"
+2026-12-09T19:26:09.378Z,@exponentialcms/lit,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,253139,"Lit integration for the Exponential CMS: a reactive controller for queries that aborts on disconnect and drops stale answers, and rich text and image templates."
+2026-12-09T19:26:14.592Z,@exponentialcms/node,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,597956,"Node server integration for the Exponential CMS: the webhook route that drops cached pages on content changes, draft previews and CDN cache tags for Express, Fastify, Hono and NestJS, on shared raw-b…"
+2026-12-09T19:26:19.508Z,drizzle-firebird,0.1.0,mariuz,MIT,81220,"Drizzle ORM driver for Firebird, built on node-firebird"
+2026-12-09T19:26:19.686Z,@exponentialcms/solid,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,381480,"SolidJS and SolidStart integration for the Exponential CMS: a query resource that aborts stale requests and exposes cache tags, webhook and preview routes, cache-tag headers for server functions, and…"
+2026-12-09T19:26:24.72Z,@exponentialcms/sveltekit,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,372027,"SvelteKit integration for the Exponential CMS: queries in load functions with the purge tags of the page, the webhook route that drops cached pages on content changes, draft previews, and Svelte comp…"
+2026-12-09T19:26:26.088Z,@beverts312/backstage-plugin-calendar-backend,0.1.0,beverts312,Apache-2.0,159803,Backend for the company calendar plugin: events and recurrence
+2026-12-09T19:26:30.204Z,@exponentialcms/tauri,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,263339,"Tauri integration for the Exponential CMS: the web view's client sends requests through a Tauri command that adds the API key from the OS keyring on the Rust side, so the key never reaches the web vi…"
+2026-12-09T19:26:30.944Z,@taifoon/starknet,0.1.1,taifoon,MIT,44094,"Taifoon on Starknet: live x402 USDC and STRK terms, a proven transaction, the seller-claims contract's bounds read from chain, and the plan of a payment. Reads only."
+2026-12-09T19:26:31.762Z,@taifoon/avalanche,0.1.0,taifoon,MIT,20119,"Taifoon on Avalanche C-Chain: live x402 USDC terms, a proven payment, the payout bounds read from chain, and the plan of a payment. Reads only."
+2026-12-09T19:26:31.961Z,@beverts312/backstage-plugin-calendar,0.1.0,beverts312,Apache-2.0,257515,Company calendar page and event components for Backstage
+2026-12-09T19:26:35.941Z,@beverts312/backstage-plugin-catalog-backend-module-cloud-resources,0.1.0,beverts312,Apache-2.0,18821,Validates cloud resource entities and emits their relations in the Backstage catalog
+2026-12-09T19:26:39.777Z,@beverts312/backstage-plugin-cloud-resources,0.1.0,beverts312,Apache-2.0,18961,Pages and cards for cloud resources in the Backstage catalog
+2026-12-09T19:27:09.222Z,changedon,0.1.0,florianmousseau,MIT,8521,"Daily change history of public registers and open data sets: what changed, on which day, with the SHA-256 of each version. Client, CLI and MCP server for changedon.com."
+2026-12-09T19:27:43.214Z,composa-kit,0.3.0,malik-mueez,MIT,1351178,"Composa: free React + Tailwind core components (forms, tables, charts, overlays, navigation). Dashboards, apps, landing pages and FX are in Composa Pro."
+2026-12-09T19:28:51.195Z,@mem-fs/jsonc,0.1.0,sboudrias,MIT,6229,Comment-preserving JSONC adapter for mem-fs-editor
+2026-12-09T19:28:58.216Z,@mem-fs/ejs,0.1.0,sboudrias,MIT,7755,EJS template adapter for mem-fs-editor
+2026-12-09T19:29:28.923Z,dsh-plugin-mindmap-prompt,0.1.0,dudukl,MIT,435403,DeepSeek Harness 插件：用思维导图和矩阵表把模糊的关键词展开成结构化、具体的提示词，一键填入输入框
+2026-12-09T19:30:35.17Z,perbene,0.0.1,etugrand,MIT,513,Official Perbene package (placeholder). https://perbene.ai
+2026-12-09T19:30:35.574Z,@djoko/scrypted-go2rtc-motion,0.1.0,djoko-cli,MIT,40589,"Motion sensor for Scrypted cameras, fed by the HomeKit camera's own motion detection that go2rtc publishes as server-sent events (GET /api/homekit/motion)."
+2026-12-09T19:30:56.894Z,@djoko/scrypted-go2rtc-intercom,0.1.0,djoko-cli,MIT,41938,"Two-way audio (Intercom) for existing RTSP cameras through a go2rtc backchannel (?backchannel=1), or raw PCM over UDP to talkd."
+2026-12-09T19:30:59.249Z,@aidra/email-schemas,0.10.0,mikewarriner,SEE LICENSE IN LICENSE,107678,
+2026-12-09T19:31:20.42Z,@aidra/email-sender,0.9.0,mikewarriner,SEE LICENSE IN LICENSE,34791,"Format an [email-schemas](../email-schemas) document — supplied as a JSON text string — plus a JSON object of template parameters into HTML, and send it as a rich HTML email through Amazon SES."
+2026-12-09T19:31:21.811Z,@polymesh/dart-wasm,0.0.0,polymesh,GPL-3.0,513,Placeholder with no code. Install @polymesh/dart-wasm@beta until 1.0.0.
+2026-12-09T19:31:30.6Z,walklab,1.2.1,aditya_kumar_anand,MIT,3208831,"Turn your web app into a narrated walkthrough video. A local dashboard for people, CLI commands for AI agents."
+2026-12-09T19:31:34.231Z,@aidra/email-editor,0.11.0,mikewarriner,SEE LICENSE IN LICENSE,263124,"Visual Liquid email template editor and email console components, as a Nuxt layer."
+2026-12-09T19:31:43.576Z,@zumpo/cli,0.2.0,zumpo-admin,MIT,36494,"Command-line interface for the zumpo API: publish posts, manage inbox, run ads, inspect analytics and send conversion events from terminals and AI agents"
+2026-12-09T19:31:48.111Z,@zumpo/tracking,0.2.0,zumpo-admin,MIT,48213,"First-party server-side tracking and CAPI deduplication for zumpo: Next.js App Router tag component, /zt proxy route, and server-side conversion tracker"
+2026-12-09T19:31:52.818Z,@zumpo/chat-sdk-adapter,0.2.0,zumpo-admin,MIT,47818,"Official zumpo adapter for Chat SDK — build chatbots across Instagram, Facebook, Twitter/X, Telegram, WhatsApp, Bluesky, Reddit, LinkedIn and Threads through a single integration"
+2026-12-09T19:31:57.29Z,n8n-nodes-zumpo,0.2.0,zumpo-admin,MIT,76939,"Official n8n community node for zumpo — schedule and publish social posts, manage unified inbox DMs, track analytics, send CAPI conversion events and receive real-time webhooks across 15+ platforms"
+2026-12-09T19:32:11.247Z,@kanzo-tech/graphar,0.1.0-alpha.2,angel-ip,Apache-2.0,5382299,"An Apache GraphAr graph attached to the host's DuckDB and read as a Graph: its types, properties and their Parquet statistics, a vertex, the edges of a type or at a vertex, search, and patterns acros…"
+2026-12-09T19:33:05.732Z,@devrecon/fabrica-windows-x64,0.0.0-stage,devrecon,,351,Temporary package placeholder for staged publishing
+2026-12-09T19:34:24.796Z,@getnoyau/plugin-sdk,0.4.0,gniax,MIT,50025,"Write and test Noyau plugins: definePlugin, declarative blocks, testPlugin and the noyau-plugin command."
+2026-12-09T19:35:09.965Z,twilio-send-message-kit,0.1.0,arvtekearn,Apache-2.0,69104,"Maintained replacement for the 'Send Messages with Twilio' Firebase Extension (twilio/send-message), as a Firebase function kit: same settings and function names, firebase-functions 7, Node 24"
+2026-12-09T19:37:42.696Z,@metovia/author-renderer,1.0.0,mort2s,MIT,1660392,Official Metovia author renderer
+2026-12-09T19:37:57.503Z,faultplane,0.2.1,shmindmaster,Apache-2.0,503483,"Replay timeouts that committed, 429s and duplicate webhooks against your agent. Fail the build when it replies twice."
+2026-12-09T19:38:38.98Z,treenv,0.1.0,sahil-ranpariya,MIT,21545591,"Per-worktree ports, env files, Docker Compose and dependencies for git worktrees"
+2026-12-09T19:39:18.862Z,@flinbein/pappai-app-cron,0.1.0,dpohvar,,89597,A persistent scheduler for pappai APPs
+2026-12-09T19:40:35.549Z,@exponentialcms/mock,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,2917258,"An in-memory mock of Exponential's GraphQL API for unit and end-to-end tests: real GraphQL execution against the site's schema, fixture and generated content, mutations, cache tags, persisted queries…"
+2026-12-09T19:40:40.79Z,@exponentialcms/docusaurus,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,391006,"Docusaurus 3 integration for the Exponential CMS: a plugin that loads content into global data, and an exporter that writes Markdown docs with escaped frontmatter and MDX-safe bodies, removing only f…"
+2026-12-09T19:40:46.775Z,@exponentialcms/eleventy,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,294611,"Eleventy 3 integration for the Exponential CMS: rich text and image filters, an async shortcode, global data, and collections for _data files built on a cursor walk that fails the build instead of pu…"
+2026-12-09T19:40:51.407Z,@exponentialcms/gatsby,1.0.2,se7enxweb,MIT OR LGPL-2.1-or-later OR GPL-2.0-or-later,312883,"Gatsby 5 source plugin for the Exponential CMS: ExponentialContent nodes from a cursor walk that deletes nothing when it fails, explicit base types, and incremental builds through the plugin cache."
+2026-12-09T19:41:20.705Z,mailchimp-firebase-sync-kit,0.1.0,arvtekearn,Apache-2.0,87986,"Maintained replacement for the 'Manage Marketing with Mailchimp' Firebase Extension (mailchimp-firebase-sync), as a Firebase function kit: same settings and function names, firebase-functions 7, Node…"
+2026-12-09T19:41:48.913Z,as-ui-lib,0.1.0,a-savka,MIT,52365,Небольшая библиотека React UI-компонентов с поддержкой светлой и тёмной темы
+2026-12-09T19:41:53.279Z,n8n-nodes-intesta,0.1.1,agentlabbusiness,MIT,28040,Read public attested business facts and passports from Intesta
+2026-12-09T19:42:27.6Z,ttlroom-mcp,0.1.0,apodgayko,MIT,82957,Zero-knowledge ephemeral E2EE MCP stdio server for agent-to-agent handoffs via TTLRoom
+2026-12-09T19:42:44.622Z,composly,1.0.0,kzamanbd,MIT,5687843,"Drag and drop page builder for React, with its storefront blocks: composly/editor and composly/blocks"
+2026-12-09T19:43:02.343Z,@tweening/cli,0.1.0-beta.1,stancedev,MIT,14844,"Tweening CLI and MCP server: connect Claude Code, Cursor, Windsurf, or Codex to your Tweening Cloud workspace."
+2026-12-09T19:43:34.264Z,coursewright,0.0.0,lars-derichter,MIT,561,"Write your course in markdown; publish it as a website, PDF or DOCX handouts, or straight into Canvas LMS"
+2026-12-09T19:43:37.144Z,@lcdigital/flux-sdk,0.10.0,tenkir,UNLICENSED,556116,Library a Code-built Site uses to reach Flux services
+2026-12-09T19:43:53.191Z,@lcdigital/flux-sdk-react,0.10.0,tenkir,UNLICENSED,65808,React provider and hooks for the Flux SDK's browser client
+2026-12-09T19:44:01.412Z,@glassboxlab/context-xray,0.1.0,glassboxlab,MIT,61154,"Local flamegraph & token-burn profiler for Claude Code, Codex and Antigravity sessions. Zero dependencies, 100% local."
+2026-12-09T19:44:11.66Z,@glassboxlab/agent-roster,0.1.0,glassboxlab,MIT,39118,"One board for every Claude Code, Codex and Gemini/Antigravity terminal on your machine: who is working, who is waiting on you, and a click to jump to that tab. Zero dependencies, 100% local."
+2026-12-09T19:44:20.004Z,@glassboxlab/demo-director,0.1.0,glassboxlab,MIT,29698,"Open-source Screen Studio for AI agents — record scripted browser demos with smooth cursor easing, auto-zoom, captions, and 1-command README GIF / 9:16 MP4 export."
+2026-12-09T19:44:50.831Z,@bielu/scalar-openrpc,0.0.0,bielu,MIT,286,Placeholder - real release comes from CI via trusted publishing.
+2026-12-09T19:45:39.093Z,@gecko-ui-kit/astro,0.3.0,artbabydoor,MIT,87546,"Gecko UI Kit in Astro: one integration line for the CSS, islands that wake up after every page change, and an Astro component per piece."
+2026-12-09T19:45:39.487Z,effect-table,0.1.0,antoniocastanheira,MIT,192555,"Headless data tables for Effect: table state as a Schema, pure row models, and parts for Effect UI"
+2026-12-09T19:45:44.882Z,@gecko-ui-kit/create-app,0.1.1,artbabydoor,MIT,30711,"Start a project with Gecko UI Kit: npm create @gecko-ui-kit/app (Astro storefront, Next.js back office or a plain JavaScript dashboard)."
+2026-12-09T19:45:47.204Z,@gecko-ui-kit/devtools,0.1.1,artbabydoor,MIT,25872,"A Gecko panel for while you build: the pieces on the page and their options, accessibility checks (names, alt, labels, contrast) and motion controls. In Astro it joins the dev toolbar."
+2026-12-09T19:46:01.313Z,@gecko-ui-kit/testing,0.1.1,artbabydoor,MIT,11015,"Test an app that uses Gecko UI Kit: motion off, mount and settle pieces, the browser bits jsdom lacks."
+2026-12-09T19:48:09.85Z,kdatagrid-core,0.6.1,kirill.borounov,MIT,1267696,"Grilla de datos para JavaScript y TypeScript con filas virtualizadas de altura variable, orden múltiple y navegación por teclado."
+2026-12-09T19:48:15.332Z,hesham-courses,1.0.0,hesham199,ISC,2712,learning node.js
+2026-12-09T19:48:20.507Z,@yas-npm/mostrar-fecha-hora,0.0.1,yas-npm,ISC,787,Muestra la fecha y la hora
+2026-12-09T19:49:18.928Z,@pg-boss/create-pro,1.0.0,timjones,MIT,35234,Set up a pg-boss Pro project: npm init @pg-boss/pro
+2026-12-09T19:49:21.656Z,@bpinternal/billing-config,1.0.1,botpress-cloud-ops,UNLICENSED,172816,"Billing config for Skynet (versioned plans, addons, credit grants, billing features and events)"
+2026-12-09T19:49:25.62Z,fluent-content-mapper,0.0.0,grakeice,MIT,314,TypeScript 7.1 Content Mapper and Vite plugin for Project Fluent (.ftl)
+2026-12-09T19:49:45.108Z,checkmate-mcp,1.0.0,arthak3,MIT,40046,Model Context Protocol (MCP) server for CheckMate multi-project task management
+2026-12-09T19:49:48.564Z,@replit/vite-plugin-connector-setup,0.0.1,ryantm,,112,Placeholder for OIDC bootstrap
+2026-12-09T19:50:19.84Z,@cosmic-developers-union/vcm-linux-arm64,0.7.0,ge-cdu,UNLICENSED,7562145,VCM native addon for linux-arm64
+2026-12-09T19:51:25.995Z,@blockvault-ai/pqsb,0.1.0,blockvault,MIT,1527808,"Post-quantum Bitcoin vaults (PQSB-segwit with tags): one-time spends that are safe against a quantum attacker, signed on WebGPU or WASM."
+2026-12-09T19:51:41.188Z,@computesdk/digitalocean,1.0.1,david_csdk,MIT,20367332,DigitalOcean Sandboxes provider for ComputeSDK — hardware-isolated microVMs via @digitalocean/dots/sandbox
+2026-12-09T19:51:51.164Z,devmon-mac,0.2.0,vaibhavvarshney,MIT,249237,"Memory guard for Macs running dev servers and AI coding agents: live memory forecast, dev-server manager with memory limits, crash explanations, and Claude Code hooks that hold back builds before the…"
+2026-12-09T19:51:57.36Z,aiwarroom-mcp,0.1.0,aiwarroom,MIT,15331,"Read-only MCP server for AI model API prices: price lookup, model search and task cost estimates from aiwarroom.online"
+2026-12-09T19:52:13.283Z,@bookwithhaven/sdk,0.1.0,bookwithhaven,MIT,865056,Official TypeScript SDK for Haven headless direct-booking storefronts and server-side account management.
+2026-12-09T19:52:20.704Z,@cosmic-developers-union/vcm-linux-x64,0.7.0,ge-cdu,UNLICENSED,11144495,VCM native addon for linux
+2026-12-09T19:52:24.514Z,@bookwithhaven/react,0.1.0,bookwithhaven,MIT,232722,Headless React hooks and accessible UI primitives for Haven direct-booking storefronts.
+2026-12-09T19:52:38.846Z,pagaqr-setup,0.0.1,jorgetato99,Apache-2.0,1148,Nombre reservado por PagaQR. No es un paquete funcional: usa los paquetes oficiales @pagaqr/* y pagaqr.
+2026-12-09T19:53:01.562Z,pagaqr-mcp,0.0.1,jorgetato99,Apache-2.0,1142,Nombre reservado por PagaQR. No es un paquete funcional: usa los paquetes oficiales @pagaqr/* y pagaqr.
+2026-12-09T19:53:15.274Z,@snap-net/bridge,1.0.0,craftbrewer,AGPL-3.0-or-later,86894,Snap!Out main-process IPC bridge for Snap!Net: the WebSocket client and the embedded classroom server.
+2026-12-09T19:53:30.213Z,pagaqr-capture,0.0.1,jorgetato99,Apache-2.0,1154,Nombre reservado por PagaQR. No es un paquete funcional: usa los paquetes oficiales @pagaqr/* y pagaqr.
+2026-12-09T19:53:32.95Z,@taifoon/incentiv,0.1.0,taifoon,MIT,34602,"Taifoon on Incentiv: AI agents pay x402 walls in USDC with incentiv-eoa-tx or incentiv-userop, get graded, get listed, and prove Incentiv blocks under the Taifoon root. The payer signs with its own w…"
+2026-12-09T19:53:46.207Z,pagaqr-postgres,0.0.1,jorgetato99,Apache-2.0,1157,Nombre reservado por PagaQR. No es un paquete funcional: usa los paquetes oficiales @pagaqr/* y pagaqr.
+2026-12-09T19:53:53.201Z,pagaqr-react,0.0.1,jorgetato99,Apache-2.0,1148,Nombre reservado por PagaQR. No es un paquete funcional: usa los paquetes oficiales @pagaqr/* y pagaqr.
+2026-12-09T19:53:58.52Z,pagaqr-check,0.0.1,jorgetato99,Apache-2.0,1148,Nombre reservado por PagaQR. No es un paquete funcional: usa los paquetes oficiales @pagaqr/* y pagaqr.
+2026-12-09T19:54:17.53Z,@simplymobile/perfect-scrollbar,1.5.7,sake12,MIT,503990,Minimalistic but perfect custom scrollbar plugin
+2026-12-09T19:54:44.383Z,kdatagrid-react,0.6.1,kirill.borounov,MIT,89754,"Grilla de datos para React y TypeScript con componentes en las celdas, filas virtualizadas de altura variable y orden múltiple."
+2026-12-09T19:55:42.022Z,@qamarlynx/agent-skill-scanner,0.1.0,qamarlynx,Apache-2.0,1019657,Static pre-install scanner for AI agent skills and MCP servers: compares what a package claims with what its code does.
+2026-12-09T19:56:28.051Z,flarable,0.0.1,flaromedeveloper,ISC,275,
+2026-12-09T19:58:17.075Z,@status-labs/convoy,0.1.0,status-labs,Apache-2.0,306819,"Launch isolated cloud VMs preloaded with AI agent tools, with one command"
+2026-12-09T19:58:19.186Z,flamotion,0.0.1,flaromedeveloper,ISC,277,
+2026-12-09T19:58:58.567Z,@jaykanjia/medusa-payment-cod-guard,0.1.0,jaykanjia,MIT,210565,"Cash-on-delivery payment provider for Medusa v2 with eligibility rules (order value, pincode, block lists, pending COD limit) and OTP phone confirmation through the Notification Module."
+2026-12-09T19:59:37.254Z,@jaykanjia/medusa-plugin-nextjs-revalidate,0.1.0,jaykanjia,MIT,172010,"On-demand Next.js cache revalidation for Medusa v2: signed, batched, retried webhooks from Medusa events to revalidateTag in your storefront."
+2026-12-09T20:00:11.139Z,@jaykanjia/medusa-tax-gst,0.1.0,jaykanjia,MIT,168111,"India GST tax provider for Medusa v2: CGST + SGST/UTGST for intra-state supplies, IGST for inter-state supplies, per-HSN/SAC rates, and GSTIN validation."
+2026-12-09T20:00:19.23Z,@yusukeit0/okite,0.1.0,yusukeit0,MIT,87077,"House rules for Claude Code and Codex: one shared, layered AGENTS.md that stays small and safe as your coding agents learn from your corrections."
+2026-12-09T20:00:26.987Z,@nucss/rn-lite,0.0.0-bootstrap,sakhnyuk,MIT,1429,Bootstrap placeholder for @nucss/rn-lite (use 0.2.0+)
+2026-12-09T20:00:53.834Z,flaspark,0.0.1,flaromedeveloper,ISC,275,
+2026-12-09T20:01:07.546Z,@clay-run/create-clay-app,0.0.1,clarissaxu,,1944113,Scaffolds standalone Clay Apps wired to the Clay API
+2026-12-09T20:01:33.256Z,@abstractapi/n8n-nodes-abstractapi,0.0.0,abstractteam,MIT,554,Placeholder. The first release of the Abstract API node for n8n is 0.1.0.
+2026-12-09T20:02:14.621Z,flareach,0.0.1,flaromedeveloper,ISC,275,
+2026-12-09T20:04:10.771Z,framible,0.0.1,flaromedeveloper,ISC,275,
+2026-12-09T20:04:38.562Z,glasscms,0.0.0,mihaipxm,UNLICENSED,607,Glass: a CMS and hosting for teams who build websites. The SDK is coming soon.
+2026-12-09T20:04:44.782Z,create-glass,0.0.0,mihaipxm,UNLICENSED,598,Create a new site on Glass (glasscms.io). Coming soon.
+2026-12-09T20:05:17.019Z,n8n-nodes-privatebyte,0.1.0,privatebyte,MIT,9593,"Official PrivateByte Web Scraping API node for n8n — 48 platforms, 110 structured JSON endpoints (TikTok, YouTube, Instagram, Amazon, Google Maps, Shopify, LinkedIn Jobs, Polymarket, SEC EDGAR, and m…"
+2026-12-09T20:07:07.09Z,@microeinhundert/release-kit,0.0.0-stage,microeinhundert,,350,Temporary package placeholder for staged publishing
+2026-12-09T20:07:50.097Z,@runkiri/plugin-sdk,0.1.0-alpha.1,libracoder,Apache-2.0,7937,TypeScript and JavaScript SDK for building Kiri plugins
+2026-12-09T20:08:59.416Z,node-pado,0.0.1,gebeto,,189968,
+2026-12-09T20:10:30.441Z,@graph-review/core,0.1.0,thimonpelka,MIT,257201,Shared types and protocol for graph-review.
+2026-12-09T20:10:33.143Z,@graph-review/store,0.1.0,thimonpelka,MIT,73386,Local state and preferences store for graph-review.
+2026-12-09T20:10:36.159Z,@graph-review/git,0.1.0,thimonpelka,MIT,120375,"Git layer (comparisons, merge-tree, diffs) for graph-review."
+2026-12-09T20:10:38.894Z,@graph-review/config,0.1.0,thimonpelka,MIT,87516,Config loading and matching for graph-review.
+2026-12-09T20:10:41.887Z,@graph-review/github,0.1.0,thimonpelka,MIT,93858,"GitHub integration (PRs, reviews, comments) for graph-review."
+2026-12-09T20:10:45.147Z,@graph-review/analyzers,0.1.0,thimonpelka,MIT,298322,Tree-sitter language analyzers and bridges for graph-review.
+2026-12-09T20:10:49.703Z,@graph-review/web,0.1.0,thimonpelka,MIT,3267530,Browser UI; the server serves the built dist/ folder.
+2026-12-09T20:10:53.483Z,@graph-review/server,0.1.0,thimonpelka,MIT,250525,Fastify server and graph service for graph-review.
+2026-12-09T20:12:14.729Z,opencode-model-orchestrator,0.1.0,yuseferi,MIT,125668,"OpenCode plugin: cost-aware subagent routing (scout / builder / architect / reviewer), presets, guards, a short playbook and a TUI HUD."
+2026-12-09T20:12:22.057Z,arkiv-query-mcp,0.1.0,vidzzz,MIT,105000,"Read-only MCP server that lets AI agents query entities on Arkiv. No wallet, no signing."
+2026-12-09T20:16:59.3Z,tetraforge,0.4.1,stephwolf0,MIT,27419,"Agent skill and MCP config installer for TetraForge: reverse engineering with OllyDbg, IDA, Ghidra and REA, plus OEP and DllMain discovery for packed binaries."
+2026-12-09T20:17:50.612Z,graphrev,0.0.0-stage,thimonpelka,,330,Temporary package placeholder for staged publishing
+2026-12-09T20:19:03.052Z,nitro-ui-swipeable-list,0.0.0-stage,esthor,,345,Temporary package placeholder for staged publishing
