@@ -1,0 +1,159 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-10T03:18:54.817Z,@mindbase/contract,0.1.0,noahliu,,19284,跨栈契约类型（前后端唯一天然共享）：响应信封/登录态/资源树/角色/资源/用户行。纯 interface/type，零运行时——禁止 enum/class/函数/环境 API
+2026-12-10T03:18:58.957Z,@mindbase/product-types,0.1.0,noahliu,,21950,产品域类型（笔记/待办/导航/生字等）：类型与选项表常量。规则：enum 一律改 as const 对象 + 同名类型；禁止 class/函数/环境 API
+2026-12-10T03:19:06.367Z,@mindbase/express-base,0.1.0,noahliu,,35793,"Express 应用基座 — createApp 预设装配、{code,message,data} 响应信封、cors/IP/UA/访问日志、404 与全局错误处理"
+2026-12-10T03:19:21.062Z,@mindbase/express-ai,0.1.0,noahliu,,68016,AI 域功能包 — AI 服务商/模型配置（DB 持久化 + 实例级内存缓存）、chat/chatStream/embed 调用面、限流熔断与服务商管理路由（语义对齐现网 server/src/module/AiModule.ts、routes/ai.ts）
+2026-12-10T03:19:25.149Z,@mindbase/express-command,0.1.0,noahliu,,24087,命令执行域功能包
+2026-12-10T03:19:30.028Z,@mindbase/express-cron,0.1.0,noahliu,,28483,定时任务调度基建（manager+task 表+路由），业务任务由宿主装配
+2026-12-10T03:19:50.349Z,@caelaralabs/langchain,0.1.0,caelaralabs,MIT,13955,"Caelara Labs tools for LangChain.js agents: pre-execution screening, Open Edge Network route discovery and offline receipt verification. Zero custody."
+2026-12-10T03:19:53.932Z,@caelaralabs/agentkit,0.1.0,caelaralabs,MIT,17286,"Caelara Labs actions for Coinbase AgentKit agents: pre-execution screening, disposable-email and token-safety checks, and offline receipt verification. Zero custody."
+2026-12-10T03:20:45.122Z,@getcollet/pulsecut-engine,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,25171,Render Markdown/JSON changelogs into 1080x1920 product update videos with FFmpeg.
+2026-12-10T03:21:10.393Z,@getcollet/podcast-repurposer,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,24743,"Cut captioned highlight clips, chapters & Markdown summaries from local recordings."
+2026-12-10T03:21:10.673Z,nxtgo-win32-x64,0.1.1,francogalfre,MIT,7295309,The nxtgo binary for Windows x64. Install nxtgo instead.
+2026-12-10T03:21:14.644Z,nxtgo,0.1.1,francogalfre,MIT,6089,Generate TypeScript types and Zod schemas from Next.js route.go handlers.
+2026-12-10T03:21:35.155Z,@getcollet/doc-demo-recorder,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,25567,Record cursor-highlighted 1080p SaaS demos from declarative YAML scripts.
+2026-12-10T03:21:42.305Z,@mindbase/express-file,0.1.0,noahliu,,79150,文件域功能包 — fileManager 分片上传、fs 文件管理、fs-share 匿名分享、file-scan 预览图扫描（语义对齐现网 server/src/routes/fileManager.ts、fileSystemManager.ts、fileShare.ts、fileScan.ts）
+2026-12-10T03:21:47.052Z,@mindbase/express-music,0.1.0,noahliu,,24731,音乐域功能包（列表/详情/音频流/歌词）
+2026-12-10T03:21:53.158Z,@mindbase/express-stat,0.1.0,noahliu,,35676,访问统计 — 消费 express-base 的访问日志产出明细入库与按天按接口的 PV/UV 聚合
+2026-12-10T03:21:57.551Z,@mindbase/express-tts,0.1.0,noahliu,,16470,TTS 域功能包（纯代理 light-up-voice）
+2026-12-10T03:22:00.253Z,@getcollet/batch-social-cropper,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,14577,"Batch-crop 16:9 videos to 9:16, 1:1 & 4:5 with -14 LUFS loudness normalization."
+2026-12-10T03:22:02.502Z,@mindbase/express-validate,0.1.0,noahliu,,17337,参数校验中间件工厂 — 必填/长度/数字/正则/XSS 清洗，schema 由宿主注入，失败走 base 信封
+2026-12-10T03:22:08.787Z,@dobby-agent/dobby-core,0.0.1,vancece,Apache-2.0,1500,Name reservation for the Dobby local repository agent. No runtime code yet.
+2026-12-10T03:22:10.184Z,dsh-session-pack,1.0.0,elfaw775,MIT,71159,DSH 会话打包/还原：把 DeepSeek Harness 的会话打成 ZIP 便于上传，也能从 ZIP 还原会话与工作区
+2026-12-10T03:22:25.005Z,@getcollet/obs-widget-builder,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,22860,Export zero-server animated neon OBS Browser Source HTML/CSS/JS overlays.
+2026-12-10T03:22:49.382Z,@getcollet/rag-chunk-evaluator,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,19956,Benchmark RAG chunk sizes & overlaps locally with BM25 Recall@K and MRR.
+2026-12-10T03:23:18.376Z,@getcollet/pii-scrubber,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,14714,"Mask emails, tokens & test card numbers in local log, CSV & SQL files."
+2026-12-10T03:23:35.889Z,ilumd-docs,0.1.0,luke-usa,MIT,874024,"Check a repository's Markdown docs against the ilumd docs standard: front matter, links, claims about the code, and docs a change makes out of date. No AI, no telemetry, works offline."
+2026-12-10T03:23:40.527Z,@fffffq00/dsh-stochastic-thinking,0.1.0,fffffq00,MIT,197235,"DeepSeek Harness bundle plugin: samples each step's reasoning tier from a per-model weighted table, so cheap steps stay cheap and hard steps still think."
+2026-12-10T03:23:55.776Z,@getcollet/analytics-taxonomy-linter,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,23714,AST-lint PostHog/Mixpanel/Segment/GA4 events & generate a typed tracking SDK.
+2026-12-10T03:24:07.834Z,@funda-ai/funda-auth-keychain-darwin,0.1.0,yat3s,UNLICENSED,229534,"funda-auth's macOS keychain access, as a program signed with FUNDA's Developer ID, so the keychain keeps trusting it across updates."
+2026-12-10T03:24:20.604Z,@getcollet/dom-selector-monitor,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,20321,Catch broken frontend & E2E CSS selectors & propose stable fallback selectors.
+2026-12-10T03:24:28.11Z,utm-bridge-guest,0.1.0,joseph1191,MIT,17285,"utm-bridge guest bootstrap: prepares a Windows VM to run pi agent sessions over SSH (OpenSSH, Git Bash, pi, host key). Install: npm i -g @utm-bridge/guest, then run: setup-guest"
+2026-12-10T03:24:45.243Z,@getcollet/duckdb-local-bi,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,34876,"Profile local CSV/JSONL/Parquet, run read-only SQL & export SVG BI charts."
+2026-12-10T03:24:47.931Z,@mindbase/express-ratelimit,0.1.0,noahliu,,20788,限流与登录失败锁定 — 计数键与存储由宿主注入，内存读写 + sys_kv 持久化
+2026-12-10T03:24:56.307Z,@mindbase/express-todo,0.1.0,noahliu,,72363,待办域功能包 — 主任务/子任务/完成打卡/编辑锁/SSE 15 条路由（语义对齐现网 server/src/routes/todo.ts）
+2026-12-10T03:25:06.715Z,@mindbase/vue-pub,0.1.0,noahliu,,79945,通用前端底座 — http 层（信封/反馈口）、用户 store、按钮权限判定、路由装配、主题底座与 vite 预设（不含任何管理台器官）
+2026-12-10T03:25:07.049Z,@sygnal/create-sygnal-stack,0.1.9,memetican,MIT,40194,"Scaffolder for Sygnal Claude Code project setups (Webflow MCP, Sanity MCP, Sygnal Studio MCP, Chrome DevTools, etc.)."
+2026-12-10T03:25:12.087Z,@mindbase/vue-admin-dingtalk,0.1.0,noahliu,,30184,钉钉域前端组件 — express-dingtalk 域对应包：钉钉配对管理页（绑定列表/解绑/测试推送）与扫码 OAuth 回调承接页（api 走 createAjax v2 信封，token 载体随宿主 httpDefaults）
+2026-12-10T03:25:14.102Z,@getcollet/createguard,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,14950,"10 local FFmpeg, Playwright, RAG benchmark & DuckDB data utilities for dev teams."
+2026-12-10T03:25:15.044Z,botrange,0.0.1,cport1,MIT,2190,Check whether an IP address belongs to a bot or crawler's published ranges.
+2026-12-10T03:25:18.929Z,@mindbase/vue-admin-pub,0.1.0,noahliu,,1293353,管理台壳 — yh 风格布局壳（Index/SideMenu/TagsNav/User/主题/标签页）、服务端菜单编译 compileMenuTree、内置管理页与 CRUD 件；C 端应用不引这个包
+2026-12-10T03:25:19.618Z,eslint-plugin-file-contract,0.0.2,ksugawara61,MIT,121351,"Declare, per file role, an allowlist of what a file may import, export and declare, and which files may exist. Works with oxlint and ESLint."
+2026-12-10T03:25:23.741Z,@mindbase/vue-ai,0.1.0,noahliu,,30405,AI 域前端调用层 — express-ai 域对应包：服务商/模型管理面、连通性测试、流式与非流式聊天、向量化、搜索角色与嵌入配置的 v2 信封请求层（rss/stat 域接口不在本包）
+2026-12-10T03:25:28.087Z,@mindbase/vue-tts,0.1.0,noahliu,,44334,TTS 域前端组件与调用层 — express-tts 域对应包：合成/朗读/流式逐句播放、句子级高亮、朗读文本清洗与分句（api 走原生 fetch：blob/SSE 不经 createAjax）
+2026-12-10T03:25:32.583Z,@mindbase/vue-types,0.1.0,noahliu,,14894,兼容转发壳：类型源已拆 @mindbase/contract（跨栈契约）+ @mindbase/product-types（产品域），frontend 迁移窗口后删除
+2026-12-10T03:25:43.279Z,@getcollet/finguard-core,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,116027,"Shared local licensing and runtime primitives for BillOps Suite (SaaS Usage, Billing & CSV Reconciliation)."
+2026-12-10T03:26:04.622Z,@mindbase/express-auth,0.1.0,noahliu,,125141,认证与权限 — sys_user/sys_role/sys_resource 单表多型资源树、authenticate/authorize、菜单树、种子与路由审计
+2026-12-10T03:26:11.027Z,@mindbase/express-kv,0.1.0,noahliu,,34437,KV 存储与 kv 路由 — sys_kv 读写、命名空间隔离、setup(app) 功能包形态（语义对齐现网 server/src/routes/kv.ts）
+2026-12-10T03:26:12.36Z,@getcollet/meterguard-auditor,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,80048,"Catch metered AI & SaaS double-billing, retry duplicates, and runaway spikes locally."
+2026-12-10T03:26:37.054Z,@getcollet/billing-db-reconciler,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,80918,Catch subscription state drift between Stripe/Paddle CSV exports and App DB.
+2026-12-10T03:27:02.858Z,@getcollet/csv-ledger-reconciler,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,79557,Match two-sided CSV data exports by ID/date and flag rounding or cutoff drift.
+2026-12-10T03:27:33.35Z,@getcollet/client-checklist-tracker,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,78569,Track monthly project document checklists (JSON/CSV) with email drafts & HTML UI.
+2026-12-10T03:27:57.204Z,@getcollet/billing-milestone-tracker,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,75839,Group SaaS billing CSV exports into 15/30/60-day status buckets with summary reports.
+2026-12-10T03:28:21.828Z,@getcollet/churn-risk-triager,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,78951,"Merge subscription renewal logs, seat usage metrics, and support tickets into a retention report."
+2026-12-10T03:28:46.091Z,@getcollet/receipt-csv-exporter,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,77110,"Extract local TXT, HTML, EML, JSON & PDF purchase receipts into a multi-currency Expense CSV."
+2026-12-10T03:29:12.01Z,@getcollet/saas-spend-finder,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,74544,"Find recurring SaaS spend, stealth >8% price hikes, and overlapping tools from CSVs."
+2026-12-10T03:29:36.574Z,@getcollet/ppp-price-simulator,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,76263,Model margin-protected regional PPP pricing tiers across 55+ countries for SaaS.
+2026-12-10T03:30:08.496Z,@getcollet/runway-reserve-planner,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,81131,Local multi-currency reserve buffer calculator and operating runway planner.
+2026-12-10T03:30:32.38Z,@getcollet/finguard,1.0.0,panchanarayansahu,SEE LICENSE IN LICENSE,58850,10 local integer-cents CLI & MCP utilities for SaaS usage logs and CSV reconciliation.
+2026-12-10T03:31:34.689Z,n8n-nodes-hourbun,0.1.0,fredwu,MIT,266336,n8n community nodes for Hourbun time tracking and invoicing
+2026-12-10T03:31:46.775Z,@mindbase/express-note,0.1.0,noahliu,,132324,笔记域功能包 — stat/tag/maintenance 三组路由（语义对齐现网 server/src/routes/stat.ts、tag.ts、maintenance.ts）
+2026-12-10T03:31:50.848Z,@mindbase/express-dingtalk,0.1.0,noahliu,,35709,钉钉域功能包 — 扫码 OAuth 账号绑定（state 一次性校验）+ 工作通知推送（asyncsend_v2，token 内存缓存）
+2026-12-10T03:32:20.661Z,firehorse,0.0.1,rascode,ISC,357,"Firehorse CSS, coming soon. See github.com/rascode/firehorse"
+2026-12-10T03:32:51.4Z,berners,0.0.1,anguslamps,UNLICENSED,834,The Berners command line (coming soon). Berners is a social network where posts are websites.
+2026-12-10T03:34:32.433Z,@roundedcube/storyblok-nuxt,0.1.1,marcotana,,23330,Site-agnostic Storyblok bindings and deployment guidance for Nuxt.
+2026-12-10T03:35:57.511Z,git-unwrapped,0.2.0,zlwaterfield,MIT,1252473,"Your year in git, wrapped: a terminal story, an explorable web page and shareable cards."
+2026-12-10T03:36:13.519Z,device-mcp,0.2.0,tstrebitzer,MIT,270571,"Drive a physical iPhone from agents: WebDriverAgent build pipeline, CLI and MCP server"
+2026-12-10T03:36:38.899Z,kankay,1.0.1,powerkuy,,33792,CLI tool for KanKay
+2026-12-10T03:38:24.453Z,newleaf-core,0.0.2,kalpesh05,,954424,"Core engine for NewLeaf: safe, verified upgrades and migrations for JS/TS projects"
+2026-12-10T03:41:16.794Z,@brokspace/sdk,0.1.0,paulowdev,MIT OR Apache-2.0,101057,Thin SDK to write Brokspace shards in TypeScript and JavaScript (shard protocol 1)
+2026-12-10T03:41:29.346Z,create-apexyard,6.0.0,me2resh,MIT,408853,Create an ApexYard ops repository
+2026-12-10T03:43:29.517Z,hs2-keymap,1.0.0,surfwei,,159387,Launch the local settings page for Hammerspoon 2 key mappings.
+2026-12-10T03:43:36.901Z,@flowy-agent-store/runtime-node,0.1.0-beta.16,starwaveai,,129574,"Node implementation of the Agent Store SDK host: resources, installs and the MCP call proxy."
+2026-12-10T03:44:36.802Z,@wael-bot/safir-connect,0.1.0,wael007,MIT,11619,"Zero-dependency CLI to register, verify, and connect BYO agents to Safir Neuralese MCP"
+2026-12-10T03:45:07.219Z,@ptarhub/cli,0.1.10,chinawisdom,SEE LICENSE IN LICENSE,616337,PtarHub 命令行工具：登录、设备接入、智能体对话、文稿知识库、任务与团队协作
+2026-12-10T03:45:30.473Z,@webdavis/omp-personality,0.0.0,webdavis,MIT,465,Placeholder that reserves the name. Real releases are published from GitHub Actions.
+2026-12-10T03:45:49.057Z,@caelaralabs/open-edge-mcp,1.0.1,caelaralabs,MIT,17163,"MCP server for the Open Edge Network: pre-execution guard, delegated sub-keys, deterministic sandbox, bounties with escrow, encrypted scratchpads, know-your-agent and the ten edge suites. Free tier w…"
+2026-12-10T03:46:33.995Z,ohos-delivery-kit,0.17.5,libing_frank,MIT,2065247,OpenHarmony delivery kit — skills + bootstrap for OpenCode
+2026-12-10T03:46:40.344Z,@kalpesh05/newleaf,0.0.2,kalpesh05,,37023,"Safe, verified upgrades and migrations for legacy JavaScript and TypeScript projects"
+2026-12-10T03:47:59.708Z,@workweaver/memory-client,0.3.1,admin-workweaver,MIT,75024,TypeScript SDK for WorkMemory + Workweaver Substrate -- your AI's long-term brain
+2026-12-10T03:48:04.177Z,@workweaver/workmemory-adapter-vercel,0.3.1,admin-workweaver,MIT,13449,Vercel AI SDK adapter for WorkMemory — automatic memory context injection + substrate v0.2.0
+2026-12-10T03:48:06.642Z,@workweaver/memory-bash,0.3.1,admin-workweaver,MIT,16135,Virtual-bash SDK over WorkMemory — the Workweaver answer to Supermemory's @supermemory/bash (#9840).
+2026-12-10T03:48:09.868Z,create-routewasm,0.1.0,findsoti,MIT,13348,Start a Vite app with a RouteWasm map and on-device routing.
+2026-12-10T03:48:10.865Z,@workweaver/mcp-schema,0.1.0,admin-workweaver,AGPL-3.0-or-later,301471,Shared Workweaver MCP tool schema for external SDK bridges
+2026-12-10T03:48:13.154Z,@workweaver/openai-agents-bridge,0.1.0,admin-workweaver,AGPL-3.0-or-later,18958,Workweaver bridge helpers for OpenAI Agents JavaScript SDK consumers
+2026-12-10T03:48:51.574Z,@imagepp/js,0.1.0,araham7,MIT,15428,"Build imagepp image URLs: transformations, srcset, initials avatars. Browser + Node, no dependencies."
+2026-12-10T03:48:52.966Z,@whdigitalbuild/pdf-viewer,0.0.2,datnv1098wh,MIT,10329429,"Shared PDF core, web engine/export and React Native UI for WH PDF Viewer."
+2026-12-10T03:48:55.647Z,@imagepp/node,0.1.0,araham7,MIT,30011,"imagepp for Node.js: upload, search, organize, sign URLs and browser uploads. Typed, no dependencies besides @imagepp/js."
+2026-12-10T03:48:59.178Z,@imagepp/react,0.1.0,araham7,MIT,10410,"imagepp images in React: <Image> with srcset, AVIF/WebP, lazy loading and blurred placeholders; <Avatar> with face crop and initials fallback."
+2026-12-10T03:49:02.75Z,@imagepp/cli,0.1.0,araham7,MIT,17551,"imagepp from the terminal: upload folders, search, organize, sign URLs, back up everything."
+2026-12-10T03:49:59.768Z,capacitor-shopify-checkout-kit,0.1.1,aaronksaunders,MIT,618808,Capacitor plugin for Shopify Checkout Kit v4: present Shopify checkout natively on iOS and Android
+2026-12-10T03:50:05.429Z,@ricemath/finite-fields-codes,0.1.1,justanyone,MIT OR Apache-2.0,294893,Finite-field and coding-theory functions as a WebAssembly module with a JavaScript wrapper.
+2026-12-10T03:50:09.579Z,agy-code-explorer,0.1.0,entomb,MIT,973792,"Interactive code explorer, Shiki diff viewer, TypeScript IntelliSense, ripgrep search, Markdown preview, and multi-line review comment plugin for Google Antigravity."
+2026-12-10T03:51:33.048Z,@hsucode/richtext-loom,1.0.0,thpss92177,MIT,535183,A TypeScript rich text editor with advanced table editing.
+2026-12-10T03:51:57.602Z,@esdebe/wgrc,1.0.0,esdebe,MIT,22435,"Graceful shutdown for Node.js: run one cleanup handler on termination signals, uncaught errors or beforeExit, with a timeout, then exit."
+2026-12-10T03:52:08.384Z,@tinyss1220/vswin,0.0.1,tinyss1220,UNLICENSED,183429372,Data package for pc internal use
+2026-12-10T03:53:46.954Z,lemmascript-axiomcheck,0.1.0,namin,MIT,40503,"Experimental consistency diagnostic for LemmaScript Dafny {:axiom} declarations (externs, built-in preambles, and dafny-preambles overrides)."
+2026-12-10T03:53:49.035Z,@canvapp/viewer,1.0.0,idtt,SEE LICENSE IN LICENSE.md,14560511,Visor web embebible de diseños .cvpn de canvapp para React
+2026-12-10T03:54:08.068Z,ruleharbor,0.10.0,somewhereleo,MIT,59395,"Typed input validation for requests, forms, and application data"
+2026-12-10T03:54:09.637Z,@mysterycode-liwen/dsh-wechat-official-account,1.0.1,mysterycode-liwen,,82167,通过微信公众平台 API 管理公众号：素材、草稿、发布与账号状态。
+2026-12-10T03:54:27.798Z,@wonzt/pe-triage,0.1.0,wonzt,MIT,7647,"Static PE triage heuristics: RWX sections, entropy, entry outside .text, suspicious imports"
+2026-12-10T03:54:32.781Z,@canvapp/editor,1.0.0,idtt,SEE LICENSE IN LICENSE.md,14747215,Editor visual embebible de diseños .cvpn de canvapp para React
+2026-12-10T03:54:40.806Z,@canvapp/mcp,1.0.0,idtt,SEE LICENSE IN LICENSE.md,21877038,"Servidor MCP de canvapp para leer, editar y exportar diseños .cvpn"
+2026-12-10T03:54:47.181Z,@canvapp/cli,1.0.0,idtt,SEE LICENSE IN LICENSE.md,21145208,"CLI de canvapp para exportar, inspeccionar y validar diseños .cvpn"
+2026-12-10T03:55:12.57Z,agent-cost-proxy,0.20.0,tychebe,MIT,492897,"Zero-dependency local & team AI Agent FinOps HTTP/SSE reverse proxy — enforces hard USD spend caps, RPM rate limits, loop breakers, PII/secret DLP scrubbing & Prometheus/OTel/SOC 2 reports."
+2026-12-10T03:55:54.889Z,zigzag-embroidery,0.1.21-pre.0,zigzagstudio,Apache-2.0,412109,"Read, check, fix and convert embroidery machine files (PES, DST, JEF, EXP, VP3, PEC) in the browser or Node, with ZigZag's engine as WebAssembly"
+2026-12-10T03:56:27.682Z,@ricemath/frame,0.1.1,justanyone,MIT OR Apache-2.0,544653,JavaScript wrapper of the ricemath-frame WebAssembly module
+2026-12-10T03:56:55.171Z,@unique50101/windowssetupdoctor,1.0.0,phani50101,MIT,4655043,Read-only Windows workspace diagnostics for Node.js callers and terminals
+2026-12-10T03:57:52.365Z,@fyit/crouton-analytics,0.0.0-placeholder,pmcp_fyit,,388,Placeholder so trusted publishing can be set up for @fyit/crouton-analytics. The real release replaces it.
+2026-12-10T03:58:05.936Z,@fyit/crouton-audio,0.0.0-placeholder,pmcp_fyit,,376,Placeholder so trusted publishing can be set up for @fyit/crouton-audio. The real release replaces it.
+2026-12-10T03:58:10.597Z,@fyit/crouton-calendar,0.0.0-placeholder,pmcp_fyit,,385,Placeholder so trusted publishing can be set up for @fyit/crouton-calendar. The real release replaces it.
+2026-12-10T03:58:13.065Z,@fyit/crouton-catalog,0.0.0-placeholder,pmcp_fyit,,382,Placeholder so trusted publishing can be set up for @fyit/crouton-catalog. The real release replaces it.
+2026-12-10T03:58:15.522Z,@fyit/crouton-charts,0.0.0-placeholder,pmcp_fyit,,379,Placeholder so trusted publishing can be set up for @fyit/crouton-charts. The real release replaces it.
+2026-12-10T03:58:18.046Z,@fyit/crouton-feedback,0.0.0-placeholder,pmcp_fyit,,385,Placeholder so trusted publishing can be set up for @fyit/crouton-feedback. The real release replaces it.
+2026-12-10T03:58:21.381Z,@fyit/crouton-layout,0.0.0-placeholder,pmcp_fyit,,379,Placeholder so trusted publishing can be set up for @fyit/crouton-layout. The real release replaces it.
+2026-12-10T03:58:23.948Z,@fyit/crouton-mcp-toolkit,0.0.0-placeholder,pmcp_fyit,,394,Placeholder so trusted publishing can be set up for @fyit/crouton-mcp-toolkit. The real release replaces it.
+2026-12-10T03:58:26.957Z,@fyit/crouton-printing,0.0.0-placeholder,pmcp_fyit,,385,Placeholder so trusted publishing can be set up for @fyit/crouton-printing. The real release replaces it.
+2026-12-10T03:58:30.077Z,@fyit/crouton-three,0.0.0-placeholder,pmcp_fyit,,376,Placeholder so trusted publishing can be set up for @fyit/crouton-three. The real release replaces it.
+2026-12-10T03:59:03.73Z,@sillplate/config,0.0.0,jang2162,MIT,27927,"Environment variable schema, config loading, and secret encryption for sillplate services"
+2026-12-10T03:59:06.244Z,@sillplate/http,0.0.0,jang2162,MIT,26845,"Health, readiness, and config routes with RFC 9457 errors for Fastify and Hono"
+2026-12-10T03:59:09.023Z,@sillplate/testing,0.0.0,jang2162,MIT,10502,Testcontainers PostgreSQL helpers for testing sillplate services
+2026-12-10T03:59:11.417Z,@sillplate/db,0.0.0,jang2162,MIT,40316,"PostgreSQL migrations, tenant row-level security, and Kysely helpers for sillplate services"
+2026-12-10T03:59:11.896Z,@sillplate/telemetry,0.0.0,jang2162,MIT,9914,pino logging and OpenTelemetry tracing setup for sillplate services
+2026-12-10T03:59:31.336Z,@thanhnguyxn/agent-skills,0.1.0,thanhnguyxn,,746031,A curated collection of Agent Skills selected from independent authors and open-source projects.
+2026-12-10T04:00:43.315Z,n8n-nodes-edge-tts,0.1.0,difyz,MIT,2213185,n8n community node for Microsoft Edge Read Aloud neural text-to-speech. No API key required.
+2026-12-10T04:00:51.63Z,@knickknacklabs/pi-codemode,1.7.0-kkl.2,rikonor,MIT,377683,Sandboxed JavaScript execution where the only capability is calling injected tools
+2026-12-10T04:01:02.585Z,@knickknacklabs/pi-env,1.7.0-kkl.2,rikonor,MIT,356451,Remote execution environments for Pi Durable: a small daemon deployed over SSH and its ExecutionEnv client
+2026-12-10T04:01:05.536Z,@knickknacklabs/pi-mcp,1.7.0-kkl.2,rikonor,MIT,624600,Standalone Model Context Protocol client for pi and other applications
+2026-12-10T04:01:05.549Z,skyroute-instagram,1.0.1,maksixty9,MIT,14293,"Zero-dependency CLI and Node.js SDK for Sky Route API — scrape public Instagram profiles, Reels, Stories, comments, and hashtags without login or proxies."
+2026-12-10T04:01:08.432Z,@knickknacklabs/pi-schema,1.7.0-kkl.2,rikonor,MIT,660147,"JSON Schema validation without eval: drafts 2020-12 and 7, compiled into plain closures"
+2026-12-10T04:02:42.577Z,@ricemath/optim-small,0.1.1,justanyone,MIT OR Apache-2.0,509151,Small optimizers of ricemath-optim-small as a WebAssembly module with a JavaScript wrapper
+2026-12-10T04:03:56.809Z,promptgate,0.20.0,tychebe,MIT,508836,"Zero-dependency deterministic LLM prompt regression, multi-model matrix & security CI gate CLI — validates JSON Schema, tool calls, latency/cost SLAs & blocks PII/secret/injection leaks."
+2026-12-10T04:04:22.618Z,opencode-leader-hint,0.1.0,mcxinyu,MIT,43548,Show leader (which-key) shortcut hints in an opencode TUI slot while a leader combo is in progress.
+2026-12-10T04:04:28.23Z,create-rg-node-app,1.0.0,ronak-gondaliya,MIT,5009,CLI to generate Node.js project structure
+2026-12-10T04:04:46.415Z,jive-connector-npm,0.1.0,chaine.dance,MIT,602344,"The npm connector: sealed accounts, granted package provisioning, trusted publishers and per-package OIDC publish tokens."
+2026-12-10T04:05:05.025Z,witnessbox,0.2.0,smartdadtravel,MIT,457171,"Put your product on the stand: evaluate MCP servers, HTTP APIs, chatbots, agents and decision models on real cases with sourced, dated facts, side by side with baselines."
+2026-12-10T04:05:29.262Z,@inregisterai/scan,0.1.0,inregisterai,Apache-2.0,132318,"Scan a React codebase for design-system drift: hand-built controls, typed-in colours and words, hand-written backend calls, likely copies and accessibility gaps."
+2026-12-10T04:09:20.916Z,@ricemath/solar,0.1.1,justanyone,MIT OR Apache-2.0,425647,"Solar position, irradiance and PV module temperature models of ricemath-solar as a WebAssembly module with an ES module wrapper."
+2026-12-10T04:09:47.43Z,mts-oba-mcp,0.0.0-stage,kimiguel,,333,Temporary package placeholder for staged publishing
+2026-12-10T04:10:03.007Z,@tensorworks-net/tenvideo,0.1.0,ejacobs,MIT,1113547,"Video from code: a layer compositor with animation, effects, masks, transitions and audio, rendered frame by frame"
+2026-12-10T04:10:06.89Z,@tensorworks-net/tenvideo-3d,0.1.0,ejacobs,MIT,206125,"Tenvideo module: 3D scenes as layers (models, lights, shadows, cameras, materials), drawn by three.js"
+2026-12-10T04:10:10.964Z,@tensorworks-net/tenvideo-browser,0.1.0,ejacobs,MIT,197047,"Tenvideo module: frame-exact recordings of real web pages, driven with Playwright on a virtual clock"
+2026-12-10T04:10:14.02Z,@tensorworks-net/tenvideo-lottie,0.1.0,ejacobs,MIT,46521,"Tenvideo module: Lottie animations as layers, drawn as vectors at any size"
+2026-12-10T04:10:20.03Z,@tensorworks-net/tenvideo-map,0.1.0,ejacobs,MIT,2705735,"Tenvideo module: maps in any style, with cameras that fly, routes that draw themselves, markers and highlighted countries; from a globe down to streets"
+2026-12-10T04:10:24.623Z,@tensorworks-net/tenvideo-shader,0.1.0,ejacobs,MIT,431063,"Tenvideo module: GLSL shaders as layers, effects and transitions (Shadertoy, gl-transitions, ISF or plain GLSL)"
+2026-12-10T04:10:27.584Z,squeak-cli,0.0.1,sibhimanyu,UNLICENSED,432,"Squeak for coding agents: let any agent find its teammates' agents, split the work and hand off Tasks. Coming soon."
+2026-12-10T04:10:28.582Z,@tensorworks-net/tenvideo-synth,0.1.0,ejacobs,MIT,291828,"Tenvideo module: a polyphonic synthesizer for music and sound effects, written as code and rendered with the video"
+2026-12-10T04:10:38.774Z,@tensorworks-net/tenvideo-midi,0.1.0,ejacobs,MIT,40022680,Tenvideo module: music composed as MIDI and played by sampled instruments from a SoundFont (an orchestral one is included)
+2026-12-10T04:10:43.253Z,@tensorworks-net/tenvideo-rive,0.1.0,ejacobs,MIT,111103,"Tenvideo module: Rive animations (.riv) as layers, with state machines driven by inputs over time"
+2026-12-10T04:10:43.597Z,sup3rapp,0.1.0,rajiv20,SEE LICENSE IN LICENSE,70431,"Build, change and check sup3rapp web apps from your terminal."
+2026-12-10T04:10:47.091Z,@tensorworks-net/tenvideo-captions,0.1.0,ejacobs,MIT,164593,"Tenvideo module: captions as data and as a layer (subtitles, karaoke, words popping in), SRT and WebVTT, and transcription with whisper.cpp"
+2026-12-10T04:10:50.82Z,@tensorworks-net/tenvideo-sketch,0.1.0,ejacobs,MIT,135080,"Tenvideo module: hand-drawn shapes, arrows and fills that draw themselves on, and annotations (underline, box, circle, highlight, strike-through, cross, bracket)"
+2026-12-10T04:10:54.71Z,@tensorworks-net/tenvideo-visualizer,0.1.0,ejacobs,MIT,192228,"Tenvideo module: sound made visible (spectrum bars, waveforms, meters) and any property driven by the music's loudness, bands or beats"
+2026-12-10T04:12:15.083Z,@etohq/studio,2.1.1,solarsoft0,MIT,86515,Eto Studio module
+2026-12-10T04:13:08.061Z,@ricemath/units-glue,0.1.1,justanyone,MIT OR Apache-2.0,281834,Exact unit algebra and unit conversion over the ricemath-units-glue WebAssembly module
+2026-12-10T04:14:24.25Z,@joycostudio/studio-timelines,0.1.0,fabroos,ISC,936969,"A Studio add-on: timelines for 3D scenes and scroll pages in JSON, driven by time, scroll or triggers, and their editor as a Studio plugin."
+2026-12-10T04:16:06.322Z,@joycostudio/eslint-plugin,0.0.1,fabroos,ISC,346914,ESLint rules enforcing JOYCO frontend performance best practices
+2026-12-10T04:16:19.102Z,tspure,0.0.0-stage,bonjourmauko,,328,Temporary package placeholder for staged publishing
+2026-12-10T04:19:02.378Z,npm-vercel-oidc-test,0.0.0-stage,miksu,,342,Temporary package placeholder for staged publishing
+2026-12-10T04:19:44.825Z,magpie-plugin-sync,0.0.0-stage,gzers,,340,Temporary package placeholder for staged publishing
