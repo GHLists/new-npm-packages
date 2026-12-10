@@ -1,0 +1,141 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-10T07:14:18.517Z,@x-otto/workbench,0.5.0-beta.0,aniwei,,906262,Web 工作台宿主（React DOM）：五区外壳、令牌样式与共享 React 模块，供 plugin-workbench 托管
+2026-12-10T07:14:26.654Z,@x-otto/plugin-workbench,0.5.0-beta.0,aniwei,,987635,Web 工作台宿主适配：槽位声明接线、插件资产托管（realpath 校验、按 revision 不可变缓存）、/workbench 命令
+2026-12-10T07:17:03.315Z,@hyperii/client,3.0.0-rc.1,nimnaofficial,Apache-2.0 OR MIT,349679,"Official Browser WebAssembly & TypeScript SDK for HyperII v3.0 (X-Wing Post-Quantum KEM, ChaCha20-Poly1305 AEAD, HES-Aligned Zero-Copy, CPCP, FLIP, HCapTokenV3 & Human Enclave HITL)"
+2026-12-10T07:17:13.067Z,@globalpayments-private/uds-sandbox-app,0.1.0-alpha.2,janey.ding1,UNLICENSED,1146678,Pre-built UDS Sandbox SPA — an in-browser editor + WebContainer preview for UDS component examples. Ships the built assets so consumers (e.g. v2docs-app) can self-host under any URL prefix.
+2026-12-10T07:17:43.168Z,@hunter2030zero/weber-runtime-linux-x64,0.6.0-alpha.5,hunter2030zero,,176303469,Weber JIT runtime for desktop applications
+2026-12-10T07:17:49.292Z,@hunter2030zero/create-weber-app,0.6.0-alpha.5,hunter2030zero,Apache-2.0,12034,Create an application with the Weber SDK
+2026-12-10T07:18:47.825Z,@hunter2030zero/weber-sdk,0.6.0-alpha.5,hunter2030zero,Apache-2.0,169731,"The SDK is an npm development dependency. Vite compiles the HTML/CSS/JS UI; the separate native runtime embeds Servo and SpiderMonkey. Node/npm are build tools, not prerequisites for the packaged JIT…"
+2026-12-10T07:19:07.538Z,@gagandeep023/audio-enhancer,0.1.0,gagandeepbh023,MIT,556693,"Remove background noise from speech and lift quiet recordings to a real loudness target. RNNoise via WebAssembly, plus an ITU-R BS.1770-4 loudness meter, compressor and zero-latency limiter. Runs in…"
+2026-12-10T07:20:39.613Z,bug-ledger-mcp,0.3.0,alex-r-a,Apache-2.0,48405730,"A shared, evidence-checked bug ledger for AI coding agents, served over MCP"
+2026-12-10T07:21:15.778Z,quorumchamber,0.1.0,quorumchamber,Apache-2.0,189054,"The quorum command line: claim seats in a mixture-of-experts model on Solana, serve them from your machine and get paid in USDC for every expert call."
+2026-12-10T07:21:45.057Z,@vrsi/vrsi,0.1.0-alpha.2,gausstang,Apache-2.0,30654,"vRSI (Visible and Verifiable Recursive Self-Improvement) for Node.js: read and verify vRSI hash-chained logs, and run the Python vRSI CLI."
+2026-12-10T07:22:22.271Z,n8n-nodes-hintdata,0.1.0,hintdata,MIT,109069,"n8n node for hintdata.ru: Russian address autocomplete and standardization (FIAS), companies by INN or OGRN, banks by BIC, phone checks, names, emails, real estate by cadastral number, reference dict…"
+2026-12-10T07:23:41.707Z,lumen-gaming,0.5.1,etredal,UNLICENSED,66250,"Publish web games to Lumen Gaming: CLI, MCP server for coding agents, and the game SDK."
+2026-12-10T07:24:08.896Z,@hostfn/cloudflare,0.1.0,21native,MIT,10434,Synchronize Cloudflare Workers zone routes
+2026-12-10T07:24:59.962Z,@agents-config/mcp,0.3.0,alexbruno,MIT,181816,One .agents/mcp.json to rule them all. A tool-agnostic specification and CLI compiler for managing Model Context Protocol (MCP) servers across any AI agent.
+2026-12-10T07:25:57.975Z,@almaxcloud/core-x,0.1.0,almaxcloud,MIT,160840,Core-X terminal CLI and JavaScript engine SDK
+2026-12-10T07:26:15.58Z,@colspan/vue-email-components,0.3.0,antonreshetov,MIT,25661,All vue email components
+2026-12-10T07:26:22.697Z,@tellassistant/sdk,0.1.0,telasistan,MIT,1418541,"The TellAssistant API from TypeScript and JavaScript: agents, calls, phone numbers, knowledge bases, webhooks"
+2026-12-10T07:26:45.689Z,post-quantum-ready,1.1.1,nirholas,MIT,1651968,"Post-quantum TLS scanner and MCP server. Check any website for ML-KEM (X25519MLKEM768) key exchange, audit its X.509 certificate chain, and grade it against CNSA 2.0 from your terminal, CI, or an AI…"
+2026-12-10T07:26:54.691Z,@skorp-cli/skorp,0.0.1,hbauer,MIT,1471,"Find unused files, exports and dependencies in JavaScript and TypeScript projects. Placeholder until the first release."
+2026-12-10T07:26:58.7Z,@skorp-cli/darwin-arm64,0.0.1,hbauer,MIT,1433,Skorp binary for darwin-arm64. Placeholder until the first release.
+2026-12-10T07:27:02.323Z,@skorp-cli/darwin-x64,0.0.1,hbauer,MIT,1427,Skorp binary for darwin-x64. Placeholder until the first release.
+2026-12-10T07:27:05.843Z,@skorp-cli/linux-x64,0.0.1,hbauer,MIT,1424,Skorp binary for linux-x64. Placeholder until the first release.
+2026-12-10T07:27:09.083Z,@skorp-cli/linux-arm64,0.0.1,hbauer,MIT,1430,Skorp binary for linux-arm64. Placeholder until the first release.
+2026-12-10T07:27:25.989Z,@skorp-cli/linux-x64-musl,0.0.1,hbauer,MIT,1439,Skorp binary for linux-x64-musl. Placeholder until the first release.
+2026-12-10T07:27:28.07Z,@skorp-cli/linux-arm64-musl,0.0.1,hbauer,MIT,1445,Skorp binary for linux-arm64-musl. Placeholder until the first release.
+2026-12-10T07:27:30.283Z,@skorp-cli/win32-x64,0.0.1,hbauer,MIT,1424,Skorp binary for win32-x64. Placeholder until the first release.
+2026-12-10T07:27:32.457Z,@skorp-cli/win32-arm64,0.0.1,hbauer,MIT,1430,Skorp binary for win32-arm64. Placeholder until the first release.
+2026-12-10T07:28:44.854Z,@flintt/react-flint,0.0.0-stage,ui.numen,,341,Temporary package placeholder for staged publishing
+2026-12-10T07:29:09.708Z,dsh-xiang-memory,1.0.1,chengxinshenqing,MIT,40561,让 AI 看见「象」。每条记忆带一张八位座位表，位码一样的记忆自动归成同一个象；记忆是纯文本，你能看懂、能改、能搬走。
+2026-12-10T07:30:07.028Z,@veritable/vhs,0.0.2,heyanay2105,MIT,173365,"Vue, Hono and Swift on Cloudflare: one toolkit for web, API and iOS apps."
+2026-12-10T07:30:13.583Z,noui-video-editor,0.1.0,mrieck,UNLICENSED,803985,NoUI Video Editor: edit the videos on your own computer by chatting with Claude or ChatGPT.
+2026-12-10T07:30:29.434Z,@timeqx/blindspot,0.6.0,timeqx,MIT,23751102,Find behavior changes your tests miss and verify what a new test detects.
+2026-12-10T07:31:10.301Z,@alxbiermann/fctry,0.1.1,alxbiermann,Apache-2.0,6846057,"Local software factory: daemon, web UI, MCP server and CLI"
+2026-12-10T07:32:05.122Z,create-wardstack,0.1.1,ockersz,MIT,776974,"Scaffold a full-stack app with auth, permission-based access control, admin pages and single-file branding."
+2026-12-10T07:33:09.403Z,dsh-magpie-models,2.0.0,minefujiko9293,MIT,57818,Sync a provider route's model capabilities (input types and reasoning levels) from its own model listing into the DSH profile.
+2026-12-10T07:33:15.992Z,@sendmq/cli,0.1.0,antihero,MIT,51963,"Official CLI for SendMQ — manage HTTP jobs, webhooks, schedules, and declarative sendmq.yaml sync from your terminal, AI coding tools, or CI/CD"
+2026-12-10T07:33:18.552Z,dsh-active-compression,0.3.2,xys159753,MIT,963125,Model-driven two-zone incremental context compaction with prefix-stable summary nodes
+2026-12-10T07:33:56.477Z,vibe-themes,1.0.14,_lenik,GPL,2784437,"Shared color themes in three groups: Persona, Vibe (atmosphere), and Country (cultural palettes)."
+2026-12-10T07:34:40.8Z,asr-thai-js,0.1.2,riwara,Apache-2.0,20826237,"Thai speech-to-text for the browser (WASM) and Node, with subtitles (SRT/VTT): Typhoon ASR Edge and Paxa PoopeyASR-50M on ONNX Runtime, in JavaScript"
+2026-12-10T07:35:41.194Z,@xjaistore/aistore-skillmarket,1.0.2,xjaistore,MIT,29246,AiStore Skill 广场官方 CLI 工具，通过 HTTP 直接浏览、搜索并安装 Skill
+2026-12-10T07:36:32.272Z,@gopaycz/gopay-react-native-sdk,1.0.0,GitHub Actions,MIT,458642,GoPay SDK for React Native (Expo module over the native iOS and Android SDKs)
+2026-12-10T07:37:08.364Z,@ved_palm/hr-core,0.1.0,ved_palm,UNLICENSED,179464,"HR core (engine, identity, audit, organization, employees). Runs inside your project against your own MySQL database. Add module packages such as @ved_palm/hr-attendance and @ved_palm/hr-payroll."
+2026-12-10T07:37:34.853Z,@ved_palm/hr-attendance,0.1.0,ved_palm,UNLICENSED,62002,"Attendance module for @ved_palm/hr-core: clock in/out, daily logs, working hours, late marks, overtime, admin regularization."
+2026-12-10T07:37:53.853Z,@ved_palm/hr-payroll,0.1.0,ved_palm,UNLICENSED,51809,"Payroll module for @ved_palm/hr-core: attendance-driven LOP, salary structure, PF, professional tax, overtime, draft/finalize runs."
+2026-12-10T07:40:03.828Z,@curet/icons,0.1.0,curet,,110303,"Curet Icons: stroke and solid icons as React components, SVG files and an icon font."
+2026-12-10T07:40:06.011Z,hres-mcp,1.0.0,hresyurii,MIT,27284,"MCP server for the HRES API: remove backgrounds, white-background product photos and AI product scenes."
+2026-12-10T07:40:42.41Z,hres-background-removal,1.0.0,hresyurii,MIT,28665,"HRES API client and CLI: background removal, white-background product photos and AI scenes. Compatible with the remove.bg API."
+2026-12-10T07:40:47.405Z,topaz-video-mcp,0.1.1,riffster21,MIT,64997,Unofficial MCP server and CLI for the Topaz Labs Video API: upscale and enhance video with Astra 2 and other Topaz video models from Claude or the command line.
+2026-12-10T07:42:19.649Z,dsh-session-prompt-override,0.1.0,kht174,MIT,49793,"Rule-driven, per-session override of DeepSeek Harness system- and user-level prompts"
+2026-12-10T07:43:13.913Z,he-math-editor,0.2.0,hkcsc,SEE LICENSE IN LICENSE,2883808,heMathEditor - 基于 MathLive + MathJax 的数学公式编辑器（Markdown 编辑 + 公式原子化 + 所见即所得公式输入）
+2026-12-10T07:44:50.027Z,@delthin/dsh-gen-card,0.2.1,delthin,Apache-2.0,1212499,"Nineteen interactive conversation cards for choices, plans, evidence, data and change review in DSH"
+2026-12-10T07:45:06.505Z,get-hatchling,0.1.0,darshankrishna_dk,MIT,18960,"Hatchling: original 3D brand mascots for your site. CLI, MCP server for coding agents, and a React component."
+2026-12-10T07:45:11.092Z,@celljs/ta-software,4.61.0,muxiangqiu,MIT,227192,"A pi package for Ta: software, an assistant for developers, product managers, testers, SREs and tech leads, with test coverage, incident timings and delivery metrics worked out, requirements checked…"
+2026-12-10T07:45:18.209Z,@celljs/ta-edu-college,4.61.0,muxiangqiu,MIT,139576,"A pi package for Ta: universities, an assistant for undergraduates, graduates, teachers, supervisors and counsellors, with rubrics worked out, references checked, dates kept, never writing work in a…"
+2026-12-10T07:45:19.139Z,cewoo-cli-workbuddy,1.0.0,xu-7,UNLICENSED,8257257,"Cewoo platform CLI for WorkBuddy connector - query learning progress, submit homework, track courses."
+2026-12-10T07:45:19.974Z,@celljs/ta-science,4.61.0,muxiangqiu,MIT,195785,"A pi package for Ta: research, an assistant for graduate students, researchers, group leaders and research offices, with references looked up, statistics worked out again, text checked for integrity…"
+2026-12-10T07:45:22.908Z,@celljs/ta-analytics,4.61.0,muxiangqiu,MIT,242964,"A pi package for Ta: data analytics, an assistant each for people in the business asking of data, analysts, experiments and data engineering, with one dictionary of metrics, changes and A/B tests wor…"
+2026-12-10T07:45:24.785Z,@celljs/ta-accounting,4.61.0,muxiangqiu,MIT,240931,"A pi package for Ta: accounting, an assistant for accountants, cashiers, tax, financial analysis and audit, with entries, reconciliations, invoices and budgets checked by code, claims and requests to…"
+2026-12-10T07:45:25.203Z,@celljs/ta-game-industry,4.61.0,muxiangqiu,MIT,213362,"A pi package for Ta: the game industry, an assistant for designers, live ops, marketing, QA and indie developers, with the odds of draws and campaigns worked out, words for players checked against th…"
+2026-12-10T07:45:25.343Z,@celljs/ta-gov,4.61.0,muxiangqiu,MIT,169508,"A pi package for Ta: government offices, an assistant for the office, policy research, public service, communities and follow-up, with official documents checked against the rules of format, policies…"
+2026-12-10T07:45:29.482Z,@celljs/ta-aivideo,4.61.0,muxiangqiu,MIT,204786,"A pi package for Ta: AI short video (AI dramas, animated series, ads), a writer, director, generation artist, editor and producer each with an assistant, shot lists and take ledgers worked out by cod…"
+2026-12-10T07:45:30.426Z,@celljs/ta-product-ops,4.61.0,muxiangqiu,MIT,201956,"A pi package for Ta: product operations, an assistant for growth, campaign, content, user operations and data, with funnels, experiments, budgets and metrics worked out and checked here, and a schedu…"
+2026-12-10T07:45:30.766Z,@celljs/ta-game-kernels,4.61.0,muxiangqiu,MIT,487621,"The kernels of the games of Ta: classic kinds of games (a story with choices, a party game of who is the spy, merging tiles, a deck-building battle, a world of blocks) made and tuned once, which a mo…"
+2026-12-10T07:46:30.758Z,wson-stock-mcp,0.1.0,gaoshanyeleng,MIT,10114,"Wson A-share review MCP server: market snapshot, model watch-record performance, trading calendar, quotes, and content brief."
+2026-12-10T07:46:36.194Z,wson-dsh-stock-mcp,0.1.0,gaoshanyeleng,MIT,11022,"DSH plugin for Wson A-share review data: market snapshot, model watch-record performance, trading calendar, quotes, and content brief."
+2026-12-10T07:46:49.227Z,huchaowang-mvvm-toolkit,1.0.0,huchaowang,MIT,5968,A small CommonJS toolkit with string and number helper modules for the MVVM experiment.
+2026-12-10T07:46:51.027Z,specpulse-oracle,1.0.1,specpulse-ai,MIT,58174,"Zero-dependency MCP & AI Agent Pre-Flight SLA Oracle, canonical SHA-256 Rug-Pull pin lock, offline WebCrypto ES256 JWS verifier, stdio MCP server, and GitHub Action."
+2026-12-10T07:47:25.279Z,inertia-table-react,0.1.0,colerobertson,MIT,593686,Open-source full-featured data table for Inertia.js + React (works with Rails inertia_table and Laravel Rust laravel-table)
+2026-12-10T07:47:28.076Z,inertia-table-ui-sdk,0.1.0,colerobertson,MIT,211616,shadcn + @ui-sdk/react & WebMCP/agent adapter for inertia-table-react
+2026-12-10T07:49:30.088Z,datajack,0.0.0,wighawag,AGPL-3.0-only,386,Name reservation for datajack. A real release follows; this 0.0.0 holds the name and contains no code.
+2026-12-10T07:50:11.105Z,myflare,0.3.0,fengmk2,MIT,43784,Self-host your Workers and Durable Objects on one machine with workerd.
+2026-12-10T07:50:19.239Z,@benchdog-ts/skills,0.7.0,joseph.gaudet,MIT,13941,Installs the Benchdog agent skill into the .claude/ directory of a repo.
+2026-12-10T07:50:22.482Z,@kasitek/evals-ui,0.2.0,iamenochchirima,Apache-2.0,266991,
+2026-12-10T07:51:02.13Z,@ahmettkuurt/ui-kit,1.3.0,ahmettkuurt,MIT,783850,"UI kit for React Native: colors, themes, design tokens, icons, gradients and fonts."
+2026-12-10T07:51:31.449Z,@khelias/house3d,0.1.0,khelias,MIT,11447478,"KHE house 3D engine: JSON Schema, framework-free domain and geometry core, the scene compiler, its themes, the three.js viewer runtime and the house3d CLI"
+2026-12-10T07:51:31.998Z,@data-screen/vue3,1.0.0,lanzny,MIT,1050973,Vue 3 数据大屏组件库：边框、装饰、数据组件、图表、标题栏、弹窗、地标、指标卡与整屏布局，参照 DataV 设计。
+2026-12-10T07:51:38.171Z,version-history,0.1.0,anoopsethu,MIT,2529121,"Your year of designing with AI, packed into fun story cards. Installs the Version History skill for any AI coding agent, made on your own computer."
+2026-12-10T07:52:21.192Z,tinh-thanh-vn-34,1.0.0,cuongct87,MIT,25159,"Vietnam's 34 province-level units, with a lookup from the pre-merger 63"
+2026-12-10T07:52:55.495Z,dsh-motai,0.2.0,pengwow,MIT,1808175,MoTai — a narrative creation workbench for DeepSeek Harness
+2026-12-10T07:53:47.279Z,@monei-js/dynamodb-orm-codemod,0.1.1,dmitriy.nevzorov,MIT,252042,Codemod that migrates dynamoose code and schemas to dynamodb-orm and Zod.
+2026-12-10T07:53:47.802Z,@sajeetharan/agent-brain-starter,0.1.0,sajeetharan,MIT,44820,"A local, profession-based starter kit for AI agents."
+2026-12-10T07:54:41.112Z,@ohos-ports/codeceptjs-shared,6.0.2-beta.1,nodejs_mgr,MIT,14962,Shared Configurations and Helpers for CodeceptJS
+2026-12-10T07:55:18.666Z,@mtgkit/keyrune,0.1.0,saeris,MIT,1826988,"Magic: The Gathering set symbols from Keyrune as SVG: icon data, sprite sheet, stylesheet and metadata."
+2026-12-10T07:55:26.093Z,@mtgkit/mana,0.1.0,saeris,MIT,2525082,"Magic: The Gathering mana and card symbols from Mana as SVG: icon data, sprite sheet, stylesheet and metadata."
+2026-12-10T07:55:32.995Z,@mtgkit/react,0.1.0,saeris,MIT,37891,"React components for Magic: The Gathering set symbols (Keyrune) and mana and card symbols (Mana), rendered as SVG."
+2026-12-10T07:55:40.472Z,@mtgkit/vue,0.1.0,saeris,MIT,33789,"Vue components for Magic: The Gathering set symbols (Keyrune) and mana and card symbols (Mana), rendered as SVG."
+2026-12-10T07:55:47.577Z,@mtgkit/svelte,0.1.0,saeris,MIT,32906,"Svelte components for Magic: The Gathering set symbols (Keyrune) and mana and card symbols (Mana), rendered as SVG."
+2026-12-10T07:55:55.036Z,@mtgkit/astro,0.1.0,saeris,MIT,34483,"Astro components for Magic: The Gathering set symbols (Keyrune) and mana and card symbols (Mana), rendered as SVG."
+2026-12-10T07:56:02.335Z,@mtgkit/beleren,0.1.0,saeris,SEE LICENSE IN LICENSE.md,300475,"Self-host Beleren, the Magic: The Gathering typeface, laid out like a Fontsource package."
+2026-12-10T07:56:02.807Z,fairroster,1.0.0,janegil-staff,MIT,162575,"Fair rosters for households and volunteers: points that carry over between seasons, swaps, and a reason for every shift."
+2026-12-10T07:56:19.882Z,dsh-nc-workspace-fs,0.2.3-alpha.4-20261210.1,jackyanjiaqi,MIT,30023,"Night Cruising workspace filesystem bridge: loopback-only list / mkdir / remove routes for the sidebar directory tree, filling the directory-listing and directory-removal verbs DSH does not expose to…"
+2026-12-10T07:56:31.136Z,@xylink/rtc-skills,0.0.1,phoebe_cheng,,639967,小鱼易连 Web SDK 与 MeetingKit 的 AI 编程助手技能及安装工具
+2026-12-10T07:56:33.011Z,dsh-mesh-safe-command,0.2.3-alpha.4-20261210.1,jackyanjiaqi,MIT,206300,"Remote-invocable local command library over the mesh: pre-embedded policy gates, messageid one-time codes, invocation audit, draft area. Read-only mesh stays read-only; this plugin adds explicitly-ga…"
+2026-12-10T07:56:41.104Z,@batakostudio/passkey-vault-sdk,0.1.0,batako,MIT,18013,"Browser-side field encryption, passkey key protection and a client for Passkey Vault Relay"
+2026-12-10T07:56:47.936Z,dsh-phone-subaccount-mesh,0.2.3-alpha.4-20261210.1,jackyanjiaqi,MIT,189074,"Independent DSH subaccount identity, peer discovery and encrypted messaging"
+2026-12-10T07:57:19.691Z,chrome-local-tools,0.0.1,unfetteredman,,9429,Inspect authorized Chrome sessions using only the official chrome-devtools CLI.
+2026-12-10T07:57:21.068Z,pinia-sync,0.1.0,afenghy,MIT,41441,Pinia 持久化 + 跨端同步插件。为浏览器扩展设计：popup、sidepanel、扩展页、content script 之间实时同步同一份状态。
+2026-12-10T07:57:33.523Z,agent-brain-starter,0.1.0,sajeetharan,MIT,44788,"A local, profession-based starter kit for AI agents."
+2026-12-10T07:58:23.33Z,@eudotta/sdk,0.1.0,jbaca303.dev,MIT,13951,"JavaScript client for the Eudotta icon API: search icons, browse collections and fetch colourable SVGs."
+2026-12-10T08:01:13.377Z,@openkora/plugin-sdk,0.2.0,aris90,MIT,28539,"TypeScript and React SDK for building OpenKora EMR frontend plugins, UI slot widgets, event listeners, and capability bridges."
+2026-12-10T08:01:38.851Z,@openkora/ui,0.1.0,aris90,MIT,704305,"OpenKora EMR React design system, clinical composite inputs, Form Studio renderer, BI chart kit, and PluginSlot primitives."
+2026-12-10T08:02:27.671Z,@moh-sso/partners-portal,1.0.0,benzidarwin,,20509525,
+2026-12-10T08:03:04.35Z,dsh-plugin-batch-updater,1.1.0,znovadev,MIT,39654,Bulk plugin updates for DeepSeek Harness: one Updates tab on the Plugins page checks every installed registry plugin and updates all of them in one go through DSH's own plugin updater.
+2026-12-10T08:03:28.548Z,@morlay/dsh-subprocess,0.2.0-alpha.1,morlay_null,,9709,子进程运行时：把上游 `LocalSubprocessRuntime` 装进本装配，发布 `subprocess` 服务（起进程的能力都从这里走）。
+2026-12-10T08:03:31.502Z,@morlay/zephyr-log,0.2.0-alpha.1,morlay_null,MIT,91134,日志出口的框架层语汇：自己的 LogRecord / LogExporter / LogSink 一行不缺，OTLP 序列化与 sdk-logs 的装配留在实现里。
+2026-12-10T08:04:14.219Z,@hebilicious/acidcat-nuxt,0.1.0,hebilicious,MIT,93430,Serve AcidCat catalogs in Nuxt 4.7 and Nuxt 5 apps.
+2026-12-10T08:04:15.687Z,@kanutocd/gotg-web,0.1.1,kanutocd,MIT,401946,WebAssembly client library for Game of the Generals
+2026-12-10T08:04:18.459Z,luroa-skill,0.1.0,kavel,MIT,6375,"Zero-dependency CLI to install Luroa's dual-engine AI image & native-audio video Agent Skill (SKILL.md) into Claude Code, Cursor, Windsurf, and Codex."
+2026-12-10T08:04:29.322Z,@kairosdb/core,0.1.0,goku223344,Apache-2.0,69361,"KairosDB schema, query builder and live query connection, shared by @kairosdb/node and @kairosdb/react"
+2026-12-10T08:04:50.552Z,@kairosdb/node,0.1.0,goku223344,Apache-2.0,17296,"KairosDB for Node.js: a typed query builder, writes, transactions and live queries"
+2026-12-10T08:05:15.52Z,@kairosdb/react,0.1.0,goku223344,Apache-2.0,20858,"KairosDB for React: live queries, sign-up and sign-in"
+2026-12-10T08:05:36.345Z,@credentials-one/sdk,1.0.7,credentials-one,Apache-2.0,135802,Official JavaScript/TypeScript SDK for Credentials.one zero-knowledge vault (/api/v1)
+2026-12-10T08:07:38.312Z,@ohos-ports/create-tauri-app,4.7.5-beta.1,nodejs_mgr,Apache-2.0 OR MIT,1164365,Rapidly scaffold out a new tauri app project. (HarmonyOS openharmony-arm64 port)
+2026-12-10T08:07:49.885Z,@trustloom/adapters,0.1.0-alpha.0,pandi2352,MIT,349052,"Swappable database, cache, and email adapters for Trustloom (MongoDB, Redis, Email/SMTP)"
+2026-12-10T08:08:30.433Z,@trustloom/auth,0.1.0-alpha.0,pandi2352,MIT,1198580,"Framework-independent email/password authentication for Trustloom: sign-up, email verification, sign-in with lockout, revocable sessions, password reset, and email invitations"
+2026-12-10T08:08:54.765Z,freeimagetovideo-shot,0.1.0,kavel,MIT,4617,"Zero-dependency shot pacing, camera-axis validator, and Streamable HTTP MCP helper for Free Image to Video."
+2026-12-10T08:08:58.008Z,@trustloom/core,0.1.0-alpha.0,pandi2352,MIT,503064,"Framework-independent core authentication engine, config resolver, plugin registry, event bus, and schema engine for Trustloom"
+2026-12-10T08:09:17.899Z,@trustloom/shared,0.0.0-stage,pandi2352,,339,Temporary package placeholder for staged publishing
+2026-12-10T08:09:38.038Z,@adres/upx-ui,0.0.2,adres_npm,,2630784,
+2026-12-10T08:09:39.748Z,vibeflex,0.1.0,rahulg123,MIT,16070803,Stretch breaks for AI coders: a pixel-art guru pops up while Claude Code works and gets you moving.
+2026-12-10T08:10:01.093Z,dsh-landscape-adaptation,1.0.0,nancao-aic,MIT,31153,"Landscape (横屏) adaptation playbook for mobile App / PWA / WebView shells: pick one of three mutually exclusive architectures, retrofit shell → layout → overlay → animation, and verify with pixel prob…"
+2026-12-10T08:10:03.952Z,@b-kali/ui-kit,1.30.2,shufladka,,11302,kali ui kit
+2026-12-10T08:10:18.7Z,@agent402-dev/check402,0.1.0,agent402-dev,Apache-2.0,829995,"Read a URL's x402 402 Payment Required answer the way a buyer's agent does: one request, no payment header, nothing signed or paid. Single file, no dependencies (the check from @agent402-dev/pay-serv…"
+2026-12-10T08:10:52.625Z,dsh-module-harness,0.1.0,kulin,MIT,419888,"Module mounting, workspace association and launch tools for DeepSeek Harness."
+2026-12-10T08:11:00.095Z,sandferry,0.1.0,zhzxang,Apache-2.0,53369359,在 sandbox 里跑起 sandferry.ts 描述的栈
+2026-12-10T08:11:10.056Z,glitchless-ui,0.1.0,banjtheman,MIT,308864,"A library of your games' screens: every screenshot with what it does, design notes and the code that draws it, browsable as a site and searchable by coding agents (CLI, MCP server and skill). No depe…"
+2026-12-10T08:11:15.281Z,@foxford/react-form,1.0.1-beta-764adb9-20261210,foxford-service,MIT,125584,Package react-form
+2026-12-10T08:11:41.348Z,@langle/zh-th,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-10T08:11:44.082Z,@langle/zh-ko,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-10T08:11:47.008Z,@langle/zh-ja,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-10T08:11:49.796Z,@langle/zh-vi,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-10T08:11:52.732Z,@langle/zh-ru,0.0.0,kskt.dev,CC-BY-SA-4.0,399,Placeholder
+2026-12-10T08:11:53.57Z,@vanilla-headless/modal,0.1.0,wangshai,ISC,25875,A headless modal for the browser built with vanilla JavaScript.
+2026-12-10T08:12:35.008Z,@ohos-ports/create-tauri-app-openharmony-arm64,4.7.5-beta.1,nodejs_mgr,Apache-2.0 OR MIT,1057256,"Native binding (self-signed, compiled from source for aarch64-unknown-linux-ohos) of create-tauri-app for openharmony arm64. (HarmonyOS port)"
+2026-12-10T08:13:21.136Z,mcpeer,0.0.1-beta.0,ikeq,MIT,318168,A CLI that turns the MCP servers listed in a YAML config into native command-line commands.
+2026-12-10T08:14:57.006Z,@ratel-ai/langgraph,0.1.0,mghiozzi-ratel,MIT,21423,"LangGraph / LangChain adapter for Ratel: serve(graph, { fakes }), withRatel(tools) and fake(tool, fn) run an agent on Ratel's evals, with the tool modes of each run (simulated, recorded, live)."
+2026-12-10T08:15:47.893Z,@ideaswork/apicenter-cli,2026.1210.160609,ideaswork,UNLICENSED,224926,API Center CLI; lightweight npm entry with verified native downloads.
+2026-12-10T08:16:27.021Z,pgsketch,0.1.1,pratik_dev,MIT,6747,"Run PGSketch, a visual Postgres schema editor, without installing it: npx pgsketch@latest"
+2026-12-10T08:18:27.172Z,colophon-debugger,0.0.0-stage,tulinmola,,339,Temporary package placeholder for staged publishing
