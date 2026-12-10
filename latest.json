@@ -1,153 +1,63 @@
 {
   "list": {
-    "count": 113,
-    "from": "2026-12-10T01:18:37.826015Z",
-    "path": "data/new-packages-2026-12-10T02-19-20-977153Z.csv",
-    "to": "2026-12-10T02:19:20.977153Z"
+    "count": 157,
+    "from": "2026-12-10T02:19:20.977153Z",
+    "path": "data/new-packages-2026-12-10T03-21-00-578074Z.csv",
+    "to": "2026-12-10T03:21:00.578074Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "package": "@gravus/commerce",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@caelaralabs/agentkit",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@gravus/mcp-gateway",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@caelaralabs/langchain",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@gravus/sdk",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@getcollet/pulsecut-engine",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-abstractions",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@mindbase/contract",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-cache",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@mindbase/express-ai",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-cache-awssecretsmanager",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@mindbase/express-base",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-cache-azurekeyvault",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@mindbase/express-command",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-cache-googlesecretmanager",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@mindbase/express-cron",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-cache-hashicorpvault",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@mindbase/product-types",
+      "since": "2026-12-10T02:19:20.977153Z"
     },
     {
       "attempts": 1,
-      "package": "@runsecure/hkdfguard-cache-jsonsecretsfile",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-cryptoprovider-aesgcm256",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-dek",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-diagnostics",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-encryptedconfig",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-integration-configurationresolver",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-integration-hashicorpvault",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-keywrapping-awskms",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-keywrapping-azurekeyvault",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-keywrapping-googlekms",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-keywrapping-hashicorpvault",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-keywrapping-native-v1",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-options-certificate",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-pipeline",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-pipeline-awssecretsmanager",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-pipeline-azurekeyvault",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-pipeline-googlesecretmanager",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-pipeline-hashicorpvault",
-      "since": "2026-12-10T01:18:37.826015Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@runsecure/hkdfguard-securefile",
-      "since": "2026-12-10T01:18:37.826015Z"
+      "package": "@zlwaterfield/git-wrapped",
+      "since": "2026-12-10T02:19:20.977153Z"
     }
   ],
-  "seq": 151371844,
+  "seq": 151379644,
   "source_truncated": false,
-  "window": "2026-12-10T02:19:20.977153Z"
+  "window": "2026-12-10T03:21:00.578074Z"
 }
