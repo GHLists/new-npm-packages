@@ -1,0 +1,198 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-12T15:16:34.188Z,@ccslabs/xtend-rmt-kernel,0.0.0-stage,ccsnetworks,,347,Temporary package placeholder for staged publishing
+2026-12-12T15:17:42.395Z,@hersecrets/media-base,0.8.0,xchanbik,MIT,26630,"What every HerSecrets image provider shares: the photo request a game sends, the prompt builders (prose for a model with an LLM text encoder, tags for a Stable Diffusion one) and the default prompt g…"
+2026-12-12T15:17:45.309Z,@hersecrets/comfy-base,0.8.0,xchanbik,MIT,136010,"Shared code of the HerSecrets ComfyUI image providers: a small ComfyUI client, discovery of the nodes of an API-format workflow, graph patching and the provider base class."
+2026-12-12T15:18:46.31Z,@da-vinci-noob/pi-advisor,0.1.0,da-vinci-noob,,57031,Get severity-ranked feedback from a second agent while you work in Pi.
+2026-12-12T15:18:49.244Z,@da-vinci-noob/pi-better-resume,0.1.0,da-vinci-noob,,71863,Find and resume saved Pi sessions with transcript previews and pinned sessions.
+2026-12-12T15:18:51.789Z,@da-vinci-noob/pi-better-rewind,0.1.0,da-vinci-noob,,44397,Browse earlier turns and fork a Pi session without losing the original conversation.
+2026-12-12T15:18:54.469Z,@da-vinci-noob/pi-extended-context,0.1.0,da-vinci-noob,,9550,Switch Pi models to their full known context window and check the compaction threshold.
+2026-12-12T15:18:57.254Z,@da-vinci-noob/pi-model-agents,0.1.0,da-vinci-noob,,11156,See which instructions Pi loaded and choose a different AGENTS.md for each model.
+2026-12-12T15:19:00.161Z,@da-vinci-noob/pi-model-picker-prices,0.1.0,da-vinci-noob,,64065,"Compare input, output, and cache prices directly in Pi’s model picker."
+2026-12-12T15:19:03.424Z,@da-vinci-noob/pi-prompt-history,0.1.0,da-vinci-noob,,23963,Press Ctrl+R to find and reuse prompts from past Pi sessions.
+2026-12-12T15:20:05.898Z,@loutres/dsh-plugin-advisor,0.16.0,loutres,MIT,45653,"Lets the DeepSeek Harness agent consult a stronger advisor model at key moments of a task, like the Claude Code advisor tool."
+2026-12-12T15:20:12.726Z,@loutres/dsh-plugin-claude-subscription,0.16.0,loutres,MIT,159541,Unofficial DeepSeek Harness model provider that uses your own Claude subscription through the official Claude Code CLI. Not affiliated with Anthropic.
+2026-12-12T15:20:24.104Z,@loutres/dsh-bot-core,0.5.0,loutres,MIT,9020441,"Bots for DeepSeek Harness: a Bots section above Workspaces in the sidebar, each bot with a name, an avatar and a Main session."
+2026-12-12T15:20:36.613Z,@loutres/dsh-plugin-mobile,0.16.0,loutres,MIT,98873,Adds phone refinements to the DeepSeek Harness Web UI and makes it an installable app with an offline page and push notifications.
+2026-12-12T15:20:39.942Z,@loutres/dsh-plugin-mode-memory,0.16.0,loutres,MIT,13831,Remembers the agent preset each project last used and gives it to new blank DeepSeek Harness sessions of that project.
+2026-12-12T15:20:40.535Z,@veken/dsh-plugin-openui,0.1.0,ronannnn,,784250,DSH 对话流式 OpenUI 看板与侧栏预览
+2026-12-12T15:20:58.235Z,@loutres/dsh-plugin-restart,0.16.0,loutres,MIT,24436,Restarts the DeepSeek Harness process from a Creator session and resumes that session when it is back.
+2026-12-12T15:21:11.475Z,@loutres/dsh-plugins,0.16.0,loutres,MIT,14757,Installs every plugin of the my-dsh-plugins collection into DeepSeek Harness at once.
+2026-12-12T15:21:34.939Z,postgres-protocol,0.1.0,lakehouse-typescript,Apache-2.0,643808,"PostgreSQL protocol clients, servers, connection pools, and replication for Node.js."
+2026-12-12T15:21:42.612Z,snowdust,0.1.0,neetikapaliwal,MIT,30559,"Turn any website into a snow globe. Tiny, dependency-free canvas snow that swirls when you shake the mouse, then settles and piles up. Under 5 KB."
+2026-12-12T15:21:43.623Z,@industria/core,0.0.1,fox1t,MIT,50380,"Core domain model (Commessa, RepoContract), convention-over-configuration loader, glob matcher, and doctor readiness audit for Industria."
+2026-12-12T15:21:59.249Z,@numiosoftware/n8n-nodes-numio,0.1.0,numiosoftware,MIT,17601,"Read financial summaries, indicators and profit and loss statements from Numio."
+2026-12-12T15:22:19.816Z,@industria/archivio,0.0.1,fox1t,MIT,24324,Completed runs and historical evidence department for Industria: Commessa JSON store and Pi session telemetry extension.
+2026-12-12T15:22:52.463Z,@industria/collaudo,0.0.1,fox1t,MIT,39813,"Automated verification department for Industria: feedforward guardrails, post-edit fast sensors, Default-FAIL verification contract, and Blueprint sensor runner."
+2026-12-12T15:23:01.648Z,@ai-digital-factory/trade-mania-cli,0.1.0,couple-adda-gaming,,55471,
+2026-12-12T15:23:07.005Z,@handijitcom/domain-custom-field,1.0.0,ahmetilhn,MIT,908600,"User-defined fields on any record of Han Dijit desktop programs: text, number, money, date, select, multi-select, yes/no and barcode fields with checks, order and list, print and export switches; val…"
+2026-12-12T15:23:09.671Z,linkrot-guard,1.0.0,apexhive.hq,MIT,77052,"Local-first CLI for checking links in HTML, Markdown, sitemaps, URL lists, and site trees. Detects dead links, status codes, broken anchors, and redirect loops."
+2026-12-12T15:23:21.124Z,@thomas-powers-jr/cadence-checkpoint,1.79.0,thomas-powers-jr,MIT,312615,"Handoff-before-reset checkpoint for Claude Code: a Stop hook that asks for a CADENCE session handoff before the context window fills, a SessionStart hook, and a statusline sensor that records context…"
+2026-12-12T15:23:26.167Z,@industria/officina,0.0.1,fox1t,MIT,231727,Implementation workshop department for Industria: isolated git worktree lifecycle and Generator /implement prompt.
+2026-12-12T15:23:51.401Z,n8n-nodes-papermill,0.0.0-stage,3115a083,,341,Temporary package placeholder for staged publishing
+2026-12-12T15:24:05.368Z,@industria/progettazione,0.0.1,fox1t,MIT,4519,"Architecture and planning department for Industria: read-only /plan prompt template, impact analysis, and slice planning."
+2026-12-12T15:24:38.009Z,@industria/revisione,0.0.1,fox1t,MIT,8010,"Independent evaluation department for Industria: fresh-context /evaluate prompt, holdout scenario loader, and fail-closed verdict parser."
+2026-12-12T15:25:20.464Z,@industria/direzione,0.0.1,fox1t,MIT,17440,Human-on-the-loop control room for Industria: /spec commissioning prompt and end-to-end Feature Blueprint orchestrator.
+2026-12-12T15:25:44.996Z,dsh-ctx-vm,0.0.2,carious,MIT,350034,"Virtual context memory for DeepSeek Harness: lossless CAS archive, prefix-stable 4-zone projection and cache-economy-gated folding"
+2026-12-12T15:25:59.071Z,konttabench,1.0.0,kontta-admin,Apache-2.0,8841179,"KonttaBench: open benchmark for AI systems on Spanish accounting, tax and finance work. Harness, scorers, company simulator and the public case set."
+2026-12-12T15:26:15.816Z,industria,0.0.1,fox1t,MIT,12552,"Industria — a modular, repo-agnostic AI software factory built on Pi."
+2026-12-12T15:26:20.147Z,@ohos-ports/open-browser-webpack-plugin,0.0.5-beta.1,nodejs_mgr,MIT,5901,Opens the browser when Webpack is ready serving your files. (HarmonyOS PC port @0.0.5-beta.1: opens the default Haitai browser via @ohos-ports/open)
+2026-12-12T15:27:02.735Z,@cldellow/places,0.1.0,cldellow,MIT,95123,"Query places in OpenStreetMap by name, OSM id or Wikidata id; export their properties, including boundary outlines."
+2026-12-12T15:28:05.479Z,dsh-amazon-research,0.12.0,qinshige,MIT,1261790,Amazon 选品研究：品类五维评分、单品十维体检、全成本净利（关税/FBA 尺寸/退货敏感性）、证据与采购闸门
+2026-12-12T15:28:27.73Z,dsh-deepseekfish,1.0.0,midroid,,108351,DeepSeek 鱼缸：空白新会话页养一群鲸鱼，支持自定义鱼图、游动姿态、背景、数量与大小、鼠标避让、喂食彩蛋，并在左栏附一个 fish setting✨ 设置页。
+2026-12-12T15:29:44.971Z,debezium,0.1.0,lakehouse-typescript,Apache-2.0,3482200,A standalone TypeScript implementation of Debezium connectors and change data capture APIs.
+2026-12-12T15:29:46.392Z,@loutres/dsh-bot-connector-browser,0.5.0,loutres,MIT,256342,"Gives each bot of DeepSeek Harness the Google Chrome on its VM's desktop as a browser it drives with Playwright MCP inside the VM (page snapshots, forms, screenshots), as a bot-core connector; a pers…"
+2026-12-12T15:30:01.376Z,@kobokit/narration-parser,0.0.0,okoliryan50,MIT,245045,"Rules-first parser for Nigerian-style bank transaction narrations, with an optional LLM fallback through a provider-neutral client."
+2026-12-12T15:30:09.239Z,@pontix/adapter-iryo,0.2.0,angeltonio,AGPL-3.0-only,98838,"Pontix connector for iryo, the Spanish high-speed train operator: station search and train journeys with fares for a date. Anonymous and read-only; it runs inside a real browser, which must be config…"
+2026-12-12T15:30:58.586Z,@cude/socket-pty-server,1.0.0,lanscod,,20014,基于 socket.io 与 node-pty 构建的后端伪终端 WebSocket 服务
+2026-12-12T15:31:34.658Z,@connecter/core,0.1.0,hamam32,MIT,6701,"Core client, DSN parser, PII scrubber and breadcrumbs buffer for Connecter Error Monitor"
+2026-12-12T15:31:34.967Z,@snaptel/webphone,0.1.1,jeffairson,,11703,"A JavaScript SDK for browser-based audio calls. It supports connecting to a phone system, incoming and outgoing calls, DTMF, microphone muting, hold, and blind transfer. Your phone system and carrier…"
+2026-12-12T15:31:38.033Z,@evative7/pi-autofill-model-metadata,0.2.5-fork.2,evative7,MIT,90035,Pi extension: auto-fill model metadata from models.dev for custom providers
+2026-12-12T15:32:00.749Z,loopin-cli,0.1.0,semistrict,BSD-3-Clause,659643,Open-source post-quantum end-to-end encrypted CLI and local stdio MCP bridge for loopin
+2026-12-12T15:32:12.956Z,@kobokit/statement-math,0.0.0,okoliryan50,MIT,84736,"Exact kobo-based money arithmetic for bank statements: parsing, rounding, allocation, ratios, reconciliation and monthly totals. No runtime dependencies."
+2026-12-12T15:32:32.087Z,@loutres/dsh-bot-connector-desktop,0.5.0,loutres,MIT,805421,"Gives each bot of DeepSeek Harness a desktop in its own VM (XFCE, LibreOffice, Google Chrome) that it reads through the accessibility tree and operates with input, as a bot-core connector."
+2026-12-12T15:33:05.331Z,@inth/solid,0.0.0-alpha.0,kayleew,Apache-2.0,452,Placeholder for the Inth Solid SDK. This version contains no runtime code.
+2026-12-12T15:33:36.101Z,dsh-temporal-memory,1.4.9,little_y_ai_2026,MIT,642679,"Temporal layered memory for DeepSeek-Harness (dsh): dual timestamps, day recall, corrections, and selective recall injection. / 为 DSH 提供带事件时间与有效期的分层记忆。"
+2026-12-12T15:33:49.687Z,@checkstack/backstage-plugin-common,0.1.0,enyineer,Elastic-2.0,284310,"Shared Checkstack Backstage plugin contracts: the vendored widget layout JSON Schema, the matching zod types, the annotations, entity refs and OAuth registration constants."
+2026-12-12T15:33:55.583Z,@checkstack/backstage-plugin-catalog-backend-module,0.1.0,enyineer,Elastic-2.0,11260,Checkstack catalog backend module for Backstage: a catalog processor that reads the checkstack.dev/system-id and checkstack.dev/import annotations and makes no external calls.
+2026-12-12T15:33:55.883Z,@checkstack/backstage-plugin-backend,0.1.0,enyineer,Elastic-2.0,179162,"Checkstack backend plugin for Backstage (new backend system): DCR confidential-client registration with a static fallback, a per-user encrypted token store in the shared database, an as-the-viewer em…"
+2026-12-12T15:33:58.015Z,@checkstack/backstage-plugin,0.1.0,enyineer,Elastic-2.0,351909,"Checkstack frontend plugin for Backstage (New Frontend System): the entity tab, the status card, home page widgets, the setup checker, the Connect Checkstack flow, the link review view and the BUI-on…"
+2026-12-12T15:34:16.999Z,@loutres/dsh-bot-connector-mcp,0.5.0,loutres,MIT,217064,"Gives the bots and Workspaces of DeepSeek Harness any MCP server the owner adds: its tools, their permissions, accounts with a token or a header and tools that change only after the owner accepts the…"
+2026-12-12T15:34:46.538Z,lyranim,1.0.0,parvardi,MIT,289333,"Seekable, selectable mathematical animation for the web."
+2026-12-12T15:34:55.413Z,@ccslabs/xtend-rmt,0.0.0-stage,ccsnetworks,,340,Temporary package placeholder for staged publishing
+2026-12-12T15:35:22.734Z,@agegr/pi-buddy,0.1.0,agegr,MIT,643808,A railway station companion for Pi Web that follows your agent's activity
+2026-12-12T15:35:59.002Z,@luce-ui/image-generator,0.1.0,jagstudio,MIT,41403,"A card of dots under drifting lights while an image is made, a pill counting the percentage, then the image opening out of the dots, for React Native and Expo."
+2026-12-12T15:36:07.037Z,@loutres/dsh-bot-discord,0.5.0,loutres,MIT,399447,"Connects each bot of DeepSeek Harness to its own Discord bot at one home (direct messages with its owner, or a server channel): messages there reach the bot's Main session, and its replies come back."
+2026-12-12T15:37:14.361Z,dsh-details,0.3.0,blake_john,MIT,94418,Control the expansion of thinking and tool-call rows in the DSH Web chat.
+2026-12-12T15:37:22.321Z,@xeplr/payments,0.1.0,xeppie,MIT,75617,"One contract for payment gateways, API only — PayU first: payment links, UPI intent, status, refunds and signed webhooks, every gateway answering in the same shapes"
+2026-12-12T15:37:45.849Z,rofast-modddel-web,0.1.0,heroshenyun,Apache-2.0,2002689,rofast-modddel 元数据驱动后端的 Vue 3 前端组件库：列表 / 表单 / 树 / 卡片 / 看板 / 甘特 / 流程设计器与字段渲染器
+2026-12-12T15:39:00.635Z,@steerwise/cli-darwin-arm64,0.1.0,sayansr26,,40523827,The Steerwise CLI binary for darwin arm64. Install the steerwise package instead.
+2026-12-12T15:39:03.314Z,dsh-codex-model-selector,1.0.0,alcatraz_zhang,MIT,1088144,在 DSH 模型菜单中独立调节推理强度和 GPT 请求速度。 / Adjust reasoning effort and GPT request speed independently in the DSH model menu.
+2026-12-12T15:39:08.584Z,@steerwise/cli-darwin-x64,0.1.0,sayansr26,,42819308,The Steerwise CLI binary for darwin x64. Install the steerwise package instead.
+2026-12-12T15:39:15.919Z,@steerwise/cli-linux-arm64,0.1.0,sayansr26,,39256561,The Steerwise CLI binary for linux arm64. Install the steerwise package instead.
+2026-12-12T15:39:24.047Z,@steerwise/cli-linux-x64,0.1.0,sayansr26,,41759211,The Steerwise CLI binary for linux x64. Install the steerwise package instead.
+2026-12-12T15:39:29.91Z,kekkai-ai,0.1.0,shineos,MIT,20286,"Thin client for Kekkai-AI, an on-premises AI guardrail engine"
+2026-12-12T15:39:32.042Z,@steerwise/cli-win32-arm64,0.1.0,sayansr26,,39406421,The Steerwise CLI binary for win32 arm64. Install the steerwise package instead.
+2026-12-12T15:39:39.275Z,@steerwise/cli-win32-x64,0.1.0,sayansr26,,42408783,The Steerwise CLI binary for win32 x64. Install the steerwise package instead.
+2026-12-12T15:39:42.377Z,steerwise,0.1.0,sayansr26,,2856,"Steerwise CLI, a terminal coding agent"
+2026-12-12T15:40:00.3Z,@mintplayer/preset-diff,1.0.0,pieterjandeclippel,Apache-2.0,37640,"A user's changes over a preset, for an ordered tree: windows with their buttons, a menu, a list of columns. Computes the shortest diff, and lays it over a later version of the preset."
+2026-12-12T15:40:16.747Z,@mintplayer/keymap,1.0.0,pieterjandeclippel,Apache-2.0,59451,"Keyboard shortcuts as a preset plus a user's own changes: keys, typed aliases and double clicks, matched per platform and keyboard layout, with clash and reserved-key checks, and labels."
+2026-12-12T15:40:21.913Z,@ccslabs/xtend-fabric,0.0.0-stage,ccsnetworks,,343,Temporary package placeholder for staged publishing
+2026-12-12T15:40:29.959Z,@mintplayer/webhooks-receiver,1.0.0,pieterjandeclippel,Apache-2.0,29675,Receive Standard Webhooks in Node and edge runtimes: signature verification on WebCrypto and typed dispatch over the events `spark webhooks generate --lang ts` writes.
+2026-12-12T15:41:44.858Z,gnani-agents,0.1.0,anamasgard,MIT,58521,Gnani AI integration for the OpenAI Agents SDK
+2026-12-12T15:41:46.062Z,@ccslabs/xtend-compiler,0.0.0-stage,ccsnetworks,,345,Temporary package placeholder for staged publishing
+2026-12-12T15:42:02.321Z,cdk-copytop-alerts,0.1.0,copytop,MIT,830509,"AWS CDK construct that sends copy.top smart money alerts to an SNS topic: several top crypto traders buying the same coin, or one large trade on fomo and pump.fun. No API key, no server."
+2026-12-12T15:42:53.786Z,@ccslabs/xtend-maraca,0.0.0-stage,ccsnetworks,,343,Temporary package placeholder for staged publishing
+2026-12-12T15:43:11.07Z,@ohos-ports/vue-confirm-dialog,1.1.0-beta.1,louzen,MIT,38176,simple action confirm
+2026-12-12T15:43:31.91Z,@archipelag/sdk,0.3.0,raskell,MIT,96151,Official JavaScript/TypeScript SDK for Archipelag.io
+2026-12-12T15:43:34.107Z,@archipelag/react,0.3.0,raskell,MIT,26115,React hooks and components for Archipelag.io
+2026-12-12T15:44:22.691Z,@handijitcom/access,1.0.0,ahmetilhn,MIT,1502151,"Local users, roles and permissions for Han Dijit desktop programs: a permission registry, channel rules with a completeness check, scrypt PIN and password hashes, sign-in throttling, the session with…"
+2026-12-12T15:44:46.212Z,@ccslabs/xtend-cli,0.0.0-stage,ccsnetworks,,340,Temporary package placeholder for staged publishing
+2026-12-12T15:44:50.298Z,@vnejs/contracts.bridges.plugins.logics.settings.default.plugins.logics.settings.tabs,0.2.1,vnejs,ISC,2133,Contract for @vnejs/plugins.bridges.plugins.logics.settings.default.plugins.logics.settings.tabs
+2026-12-12T15:44:51.84Z,geomacro-risk-gate-mcp,1.0.0,geomacro,MIT,4597,"MCP server for GeoMacro Live Ed25519-signed Geopolitics, Macro-FX, and Critical Minerals Risk Gate API (x402 USDC & API key)."
+2026-12-12T15:44:59.987Z,@vnejs/contracts.logics.settings.default,0.2.1,vnejs,ISC,9649,Contract for @vnejs/plugins.logics.settings.default
+2026-12-12T15:45:00.046Z,@vnejs/contracts.logics.settings.tabs,0.2.1,vnejs,ISC,10886,Contract for @vnejs/plugins.logics.settings.tabs
+2026-12-12T15:45:00.107Z,@vnejs/contracts.logics.settings.screen,0.2.1,vnejs,ISC,7296,Contract for @vnejs/plugins.logics.settings.screen
+2026-12-12T15:45:00.11Z,@vnejs/contracts.bridges.plugins.logics.settings.screen.plugins.logics.settings.tabs,0.2.1,vnejs,ISC,2120,Contract for @vnejs/plugins.bridges.plugins.logics.settings.screen.plugins.logics.settings.tabs
+2026-12-12T15:45:14.113Z,@vnejs/contracts.controllers.settings.tabs,0.2.1,vnejs,ISC,10458,Contract for @vnejs/plugins.controllers.settings.tabs
+2026-12-12T15:45:14.11Z,@vnejs/plugins.logics.settings.screen,0.2.1,vnejs,ISC,2238,
+2026-12-12T15:45:14.126Z,@vnejs/contracts.controllers.settings.screen,0.2.1,vnejs,ISC,8772,Contract for @vnejs/plugins.controllers.settings.screen
+2026-12-12T15:45:14.722Z,@vnejs/plugins.logics.settings.tabs,0.2.1,vnejs,ISC,2428,
+2026-12-12T15:45:14.809Z,@vnejs/plugins.bridges.plugins.logics.settings.default.plugins.logics.settings.tabs,0.2.1,vnejs,ISC,6083,
+2026-12-12T15:45:14.841Z,@vnejs/contracts.controllers.settings.default,0.2.1,vnejs,ISC,9773,Contract for @vnejs/plugins.controllers.settings.default
+2026-12-12T15:45:17.078Z,@graindocs/cli-linux-x64,0.2.0,suneettipirneni,MIT,19364919,Native Grain executable for linux-x64
+2026-12-12T15:45:19.486Z,@vnejs/shared.controllers.settings.tabs,0.2.1,vnejs,ISC,21153,Settings action factories for @vnejs/plugins.controllers.settings.tabs
+2026-12-12T15:45:21.807Z,@graindocs/cli-linux-arm64,0.2.0,suneettipirneni,MIT,18041149,Native Grain executable for linux-arm64
+2026-12-12T15:45:26.677Z,@graindocs/cli-darwin-x64,0.2.0,suneettipirneni,MIT,17161562,Native Grain executable for darwin-x64
+2026-12-12T15:45:30.969Z,@graindocs/cli-darwin-arm64,0.2.0,suneettipirneni,MIT,16233864,Native Grain executable for darwin-arm64
+2026-12-12T15:45:35.512Z,@graindocs/cli-win32-x64,0.2.0,suneettipirneni,MIT,14833071,Native Grain executable for win32-x64
+2026-12-12T15:45:40.215Z,@graindocs/cli-win32-arm64,0.2.0,suneettipirneni,MIT,12537781,Native Grain executable for win32-arm64
+2026-12-12T15:45:44.218Z,@graindocs/cli,0.1.0,suneettipirneni,MIT,3131,"Extract, link, and review portable API documentation with Grain"
+2026-12-12T15:45:49.749Z,@graindocs/model,0.2.0,suneettipirneni,MIT,64590,Read Grain API models in Node or a browser. The parser accepts a JSON string or an already-decoded value. It validates the wire format and rejects duplicate package and symbol identities.
+2026-12-12T15:45:53.378Z,@ccslabs/xtend-xsurface-shard,0.0.0-stage,ccsnetworks,,351,Temporary package placeholder for staged publishing
+2026-12-12T15:45:55.188Z,@graindocs/crawler,0.2.0,suneettipirneni,MIT,30721,Build a lookup index over a Grain API model. Use export paths for navigation and declaration IDs for cross-reference lookup.
+2026-12-12T15:46:00.604Z,@graindocs/client,0.1.1,suneettipirneni,MIT,27860,Open a hosted Grain model with its base URL. The client discovers fragments automatically and loads symbol chunks only when you open a declaration. It can also read a server's single `model.json`.
+2026-12-12T15:46:08.782Z,@graindocs/fumadocs,0.1.1,suneettipirneni,MIT,44630,Use Grain API documentation as a Fumadocs content source
+2026-12-12T15:46:14.259Z,@graindocs/react,0.2.0,suneettipirneni,MIT,33360,"With React 19, import from `@graindocs/react` and pass the URL where the server serves its artifacts. The hooks discover fragments and suspend while fetching the data required by the current view."
+2026-12-12T15:46:19.707Z,@graindocs/server,0.1.1,suneettipirneni,MIT,27039,"Serve generated Grain artifacts through a Web Fetch handler, with adapters for Next.js, Hono, and Cloudflare Workers. Mount the handler at a base URL and connect a Grain client to that same URL."
+2026-12-12T15:47:39.196Z,opencode-smooth-stream,1.1.0,yuxuemao,MIT,36068,Smooth OpenCode streaming output: re-slice bursty SSE deltas and release them at a steady cadence.
+2026-12-12T15:47:46.892Z,@ccslabs/xtend-mcp,0.0.0-stage,ccsnetworks,,340,Temporary package placeholder for staged publishing
+2026-12-12T15:48:15.886Z,@askiwi/embed,0.1.1,peterakajohn,MIT,16053,"The Askiwi chat on any website, from code: load it, open it, sign a shopper in, hear what it did."
+2026-12-12T15:48:34.331Z,@offerzy/capacitor,0.1.0,sara-khan-code,MIT,83082,Offerzy's native offerwall for Capacitor on Android and iOS
+2026-12-12T15:48:36.798Z,@askiwi/react,0.1.1,peterakajohn,MIT,9433,"The Askiwi chat in React, Next.js and Remix: one component, typed events, your router and your cart."
+2026-12-12T15:48:43.272Z,@alfabit-alura1226/input,1.0.3,brennoluan,,17485,This library was generated with [Nx](https://nx.dev).
+2026-12-12T15:50:28.278Z,fleetboard,0.1.0,ignito-dev,MIT,1610270,"A wall display for your T3 Code machines: what each one is doing, which agents need you, and how loaded it is."
+2026-12-12T15:50:38.597Z,@hitly/core,0.2.0,hitly_net,Apache-2.0,252322,"Canonical HITLy types: `ApprovalEnvelope`, plugin interface, and edition entitlements."
+2026-12-12T15:50:42.233Z,@hitly/plugin-mastra,0.2.0,hitly_net,Apache-2.0,47042,"Mastra adapter: ingest a suspend payload, resume the origin run after a HITLy decision."
+2026-12-12T15:50:45.773Z,@hitly/plugin-langgraph,0.1.1,hitly_net,Apache-2.0,26358,"LangGraph adapter: ingest a `HumanInterrupt`, resume the origin thread with `HumanResponse`."
+2026-12-12T15:50:49.492Z,@hitly/plugin-temporal,0.1.1,hitly_net,Apache-2.0,19765,"Temporal adapter for HITLy: an activity posts an approval, the workflow waits on `condition()`, and HITLy resumes it by signalling `hitly.decision`."
+2026-12-12T15:50:53.211Z,@hitly/plugin-http,0.2.0,hitly_net,Apache-2.0,121253,Generic HTTP pause/resume adapter. The origin supplies `resumeUrl`; on decide HITLy POSTs JSON back.
+2026-12-12T15:50:56.745Z,@vnejs/contracts.views.settings.default,0.2.1,vnejs,ISC,7131,Contract for @vnejs/plugins.views.settings.default
+2026-12-12T15:50:56.884Z,@hitly/plugin-hermes,0.2.0,hitly_net,Apache-2.0,16330,Hermes Agent adapter for HITLy: ingest command-approval or kanban block/review payloads with a `resumeUrl`. Resume POSTs the decision JSON to the origin's callback URL.
+2026-12-12T15:51:08.797Z,dsh-project-icons,0.1.1,afnath,MIT,95474,"Project icons, colors and images for every DeepSeek Harness workspace, without replacing the native sidebar."
+2026-12-12T15:51:10.121Z,@vnejs/plugins.bridges.plugins.logics.settings.screen.plugins.logics.settings.tabs,0.2.2,vnejs,ISC,7336,
+2026-12-12T15:51:10.13Z,@vnejs/plugins.logics.settings.default,0.2.2,vnejs,ISC,5320,
+2026-12-12T15:51:10.149Z,@vnejs/plugins.controllers.settings.default,0.2.1,vnejs,ISC,10894,
+2026-12-12T15:51:10.17Z,@vnejs/contracts.views.settings.screen,0.2.1,vnejs,ISC,7836,Contract for @vnejs/plugins.views.settings.screen
+2026-12-12T15:51:10.186Z,@vnejs/plugins.controllers.settings.tabs,0.2.1,vnejs,ISC,31032,
+2026-12-12T15:51:10.269Z,@vnejs/contracts.views.settings.tabs,0.2.1,vnejs,ISC,7970,Contract for @vnejs/plugins.views.settings.tabs
+2026-12-12T15:51:10.461Z,@vnejs/plugins.controllers.settings.screen,0.2.1,vnejs,ISC,16303,
+2026-12-12T15:51:15.308Z,cortico-world-generals,0.1.0-rc.4,lantichr,MIT,1301418,"Generals.io Bot Server World for Cortico with map tools, tactical play and a local viewer"
+2026-12-12T15:51:16.032Z,@open-mercato/scheduler-provider-bullmq,0.11.1-develop.9448.1.61e1ffec3b,piotrkarwatka,MIT,83969,BullMQ scheduler trigger provider for Open Mercato
+2026-12-12T15:51:20.42Z,@open-mercato/scheduler-provider-local,0.11.1-develop.9448.1.61e1ffec3b,piotrkarwatka,MIT,34305,Default local polling scheduler trigger provider for Open Mercato
+2026-12-12T15:51:24.773Z,@vnejs/plugins.views.react.settings.tabs,0.2.1,vnejs,ISC,18881,
+2026-12-12T15:51:24.844Z,@open-mercato/scheduler-provider-postgres,0.11.1-develop.9448.1.61e1ffec3b,piotrkarwatka,MIT,56797,PostgreSQL active-clock scheduler trigger provider for Open Mercato
+2026-12-12T15:51:24.919Z,@vnejs/plugins.views.react.settings.default,0.2.1,vnejs,ISC,7174,
+2026-12-12T15:51:25.061Z,@vnejs/plugins.views.react.settings.screen,0.2.1,vnejs,ISC,11280,
+2026-12-12T15:51:31.885Z,asdev-seal,1.1.1,ahmadsubadri,MIT,17736,"Zero-knowledge, zero-dependency authenticated encryption (HKDF-SHA256 + AES-256-GCM + AAD), UU PDP searchable blind indexing, and one-way secret hashing by ASDEV."
+2026-12-12T15:53:57.991Z,@loviusc/aicodeguard-java,0.1.0,loviusc,MIT,422093,"Zero-dependency Java/Spring security & availability compliance workbench with Git+SHA-256 incremental scanning, 0-token verification, 5-language i18n PDF reports, and Vibe Coding AGENTS.md guardrails."
+2026-12-12T15:55:26.07Z,@ifagian/gisbuilder-viewer,0.1.0,ifagian,AGPL-3.0-only,5557079,"Web map viewer for plain HTML pages, built on MapLibre GL."
+2026-12-12T15:55:37.313Z,@ftrdotdev/effect-conventions,0.1.0,felixnorden,MIT,792029,"Oxlint rules, presets, docs and a setup CLI for an opinionated set of Effect conventions on top of @effect/tsgo"
+2026-12-12T15:56:46.527Z,@linq.ts/google-sheets,0.1.0,eeddow,MIT,486557,"A Google Sheets provider for LINQ queries in TypeScript, with native table discovery, browser authentication, and data manipulation."
+2026-12-12T15:56:48.518Z,@pagepeeker/sdk,1.0.1,pagepeeker,MIT,22840,"PagePeeker's website screenshot API: screenshots of any web page in a real Chrome browser, thumbnails, full pages, signed image links. No dependencies."
+2026-12-12T15:56:50.027Z,dsh-web-health,0.1.0,watery3,MIT,385198,"Liveness endpoint for the DeepSeek Harness web UI: one /health route answering JSON that reports the running DSH web process, its listener and a live self-probe. 为 DSH Web 提供 /health 存活探针：返回进程、监听地址与自…"
+2026-12-12T15:57:43.702Z,@cifer-security/vault,0.1.0,mickal,UNLICENSED,46702,Connect an agent to approved CIFER Vault rooms and upload original files with browser consent.
+2026-12-12T15:58:48.837Z,fake-ff-v2,1.0.0,ditzzxxx,MIT,59368761,Fake Free Fire lobby card generator
+2026-12-12T15:58:51.87Z,holdspace,0.1.0,maoyeedy,MIT,296623,Walk-up voice feedback stand for playtests and demo days (Google Chrome on-device speech)
+2026-12-12T15:59:37.215Z,@pickforge/brontes,0.8.0,elberteplinio,MIT,5317860,Linux-only Xvfb desktop and Android APK/emulator lab with CLI and MCP for coding agents
+2026-12-12T16:00:04.71Z,@ohos-ports/pace-progressbar,1.0.10-beta.1,nodejs_mgr,MIT,905019,Automatic page load progress bar (HarmonyOS port: fixes upstream ESM default-export defect and adds a typeof-window guard for non-browser environments)
+2026-12-12T16:00:59.778Z,@spinyaff/theme-kit,5.0.1,seuntjie,Apache-2.0,737534,Create and build custom themes for SpinYaff without the forum source code
+2026-12-12T16:01:28.383Z,@ghita-m/agent-workflows,1.0.0,ghita-m,MIT,116360,Backend-independent project-local agent workflows for Node.js hosts
+2026-12-12T16:02:45.627Z,@outclerk/memory,0.1.0,sharnie,MIT,216074,Long-term memory for agents on Postgres and pgvector.
+2026-12-12T16:03:10.009Z,@industria/manutenzione,0.0.1,fox1t,MIT,25260,"Maintenance, failure retrospectives, and continuous improvement department for Industria: 5-Whys /retro prompt, ImprovementProposal lifecycle, and guardrail/escape health analyzer."
+2026-12-12T16:03:54.699Z,systrail,0.1.0,altxn,MIT,443724,"See changes git diff misses. Get a local receipt for project Git settings, hooks and changes elsewhere on your machine during a coding session."
+2026-12-12T16:04:18.869Z,vitepress-plugin-json5-diff,1.0.2,ktont,MIT,1120637,VitePress plugin: JSON5 preview with comment preservation + code-group diff popup
+2026-12-12T16:04:26.134Z,@michaelthielemann/kestrel-transfer-default,0.0.0,michaelthielemann,,170,Placeholder; the first release is 6.1.0
+2026-12-12T16:04:29.467Z,@michaelthielemann/kestrel-workflow-default,0.0.0,michaelthielemann,,170,Placeholder; the first release is 6.1.0
+2026-12-12T16:05:39.802Z,@mrclmrvn/homebridge-camera-ui-v2,6.0.1,mrclmrvn,MIT,986480,User Interface for RTSP capable cameras with HSV support.
+2026-12-12T16:05:47.415Z,@ohos-ports/vue-barcode-reader,1.0.3-beta.1,louzen,MIT,7130,Vue barcodes and QR codes scanner
+2026-12-12T16:05:50.018Z,@nzyme/fireflies-cli,0.21.0,kedrzu,MIT,90459,"Fireflies.ai meeting transcripts for agents: list your meetings, write one to a Markdown file, delete it"
+2026-12-12T16:05:59.479Z,magpie-routing-map,0.2.0-preview.4,ren2019,MIT,1347394,A read-only routing map for Magpie Web with page-plugin support. Tested on Magpie Web v0.1.6199.
+2026-12-12T16:07:00.622Z,pocketty,0.0.1,saras05,MIT,209,"Terminal games you can play anywhere, even from your phone. Coming soon."
+2026-12-12T16:07:10.274Z,@sieralabshandshake/sdk,0.1.0,sieralabs,,3916,Typed TypeScript client for the public Handshake API
+2026-12-12T16:07:12.858Z,@sieralabsbaserate/sdk,0.1.0,sieralabs,,3736,Typed TypeScript client for the public Base Rate API
+2026-12-12T16:07:19.881Z,@sieralabssteward/sdk,0.1.0,sieralabs,MIT,43715,Typed TypeScript client for the public Reference Steward API
+2026-12-12T16:07:27.681Z,@plusguard/fancybox,1.0.0,plusguard,MIT,122256,"Fancybox-style lightbox: images, videos, YouTube/Vimeo and page content open from HTML attributes. Galleries with thumbnails, a slideshow, swipe and pinch-zoom, each picture opening from where it was…"
+2026-12-12T16:07:46.032Z,zhoushang-error,1.2.1,churenyu,MIT,36487,网页 JS 错误自动采集与批量上报 SDK
+2026-12-12T16:08:09.879Z,@usine/plugin-webhook,0.0.0-next.0,phildl_,AGPL-3.0-only,50574,Deliver loop events to endpoints configured by the instance administrator.
+2026-12-12T16:08:44.798Z,@nzyme/whatsapp-cli,0.21.0,kedrzu,MIT,132445,"Read-only WhatsApp for agents: chats, messages and attachments from the macOS desktop app's database, as a CLI on Node (npx) and a typed library"
+2026-12-12T16:09:06.745Z,system-design-academy,0.1.0,divyanshsharma11,MIT,817728,System design lessons and quizzes. Study offline and save your progress in SQLite.
+2026-12-12T16:10:47.958Z,@luckylillia-dev/plugin-puppeteer,0.0.0-stage,linyuchen,,355,Temporary package placeholder for staged publishing
+2026-12-12T16:10:49.776Z,@luckylillia-dev/plugin-github-preview,0.0.0-stage,linyuchen,,360,Temporary package placeholder for staged publishing
+2026-12-12T16:11:10.357Z,@codechuman/tokens,0.1.0-alpha.1,bemulima,MIT,495364,Private design token foundation; five skins and two modes.
+2026-12-12T16:11:15.172Z,@praxem/bullmq,0.5.0,raphael-seraaai,Apache-2.0,232552,"BullMQ as a Praxem job runner: several queues, routed by action, declared by the plugins that own them."
+2026-12-12T16:11:15.522Z,@apprun/agent-cli,0.1.0,yysun,ISC,151725,"Run local agents in the terminal with workspace instructions, skills, and resumable chats."
+2026-12-12T16:11:17.408Z,@lyxiang/cfglib-core,0.1.0,ly-xiang,MIT,77803,Config contracts and merge engine for cfglib
+2026-12-12T16:11:21.554Z,@litz-sim/litz_easyeda_mcp,0.1.0,redelectricity,Apache-2.0,39005,Lightweight local MCP stdio-to-WebSocket bridge for Litz EasyEDA Pro extension
+2026-12-12T16:11:34.422Z,@lyxiang/cfglib-runtime,0.1.0,ly-xiang,MIT,59050,"Config providers, merger, combiners and constructs for cfglib"
+2026-12-12T16:11:36.248Z,@lyxiang/cfglib-source-node,0.1.0,ly-xiang,MIT,17423,Node.js config sources for cfglib
+2026-12-12T16:11:37.91Z,@lyxiang/cfglib,0.1.0,ly-xiang,MIT,2986,"Strongly typed, synchronous, micro-kernel config system"
+2026-12-12T16:11:44.717Z,@breakreach/youtube-mcp,0.2.0,samuelrondot,MIT,27843,"YouTube MCP server: upload and schedule videos and Shorts with a title, a thumbnail and a privacy setting, read their stats and comments, from Claude, ChatGPT or Cursor."
+2026-12-12T16:11:47.819Z,@breakreach/twitter-mcp,0.2.0,samuelrondot,MIT,26133,"X (Twitter) MCP server: post and schedule tweets with images, a GIF or a video, read the replies and answer them, read post metrics, from Claude, ChatGPT or Cursor."
+2026-12-12T16:11:50.953Z,@breakreach/facebook-mcp,0.2.0,samuelrondot,MIT,26432,"Facebook MCP server: post and schedule on a Facebook Page, read comments and reply, answer Messenger conversations, pull post insights, from Claude, ChatGPT or Cursor."
+2026-12-12T16:11:53.997Z,@breakreach/threads-mcp,0.2.0,samuelrondot,MIT,25683,"Threads MCP server: post and schedule text, a photo or a video, read the replies and answer them, pull post insights, from Claude, ChatGPT or Cursor."
+2026-12-12T16:11:57.161Z,@breakreach/pinterest-mcp,0.2.0,samuelrondot,MIT,26604,"Pinterest MCP server: create and schedule image and video pins on your boards, with a title and a destination link, from Claude, ChatGPT or Cursor."
+2026-12-12T16:12:40.312Z,@zclaudia/limen-protocol,0.3.0,zhvala,MIT,27360,"Canonical wire types and constants for Limen (Gateway Protocol v4): handshake, registry, heartbeat, control plane, channels, topics, streaming HTTP, plus auth/admin/notification service DTOs. Zero de…"
+2026-12-12T16:14:36.895Z,@vite-react-chrome-extension/template,0.0.1,wenqi42,MIT,31905,Create a React Chrome extension powered by Vite.
+2026-12-12T16:16:22.545Z,dsh-micromanage,0.1.0,penglinchina,MIT,254766,"Requirement gate for DeepSeek Harness: interrogate the task until the ledger closes, then let the agent work."
+2026-12-12T16:16:47.753Z,xuanseal-bazi-mcp,1.0.0,lumennestlabs,MIT,67504,"Local-only deterministic Chinese solar-term calendar, lunar conversion, and Four Pillars (BaZi) structural MCP server by XuanSeal."
+2026-12-12T16:17:53.021Z,open-points,0.0.0-stage,momentmaker,,333,Temporary package placeholder for staged publishing
