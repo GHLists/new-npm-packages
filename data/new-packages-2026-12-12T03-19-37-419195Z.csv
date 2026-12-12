@@ -1,0 +1,128 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-12T02:13:51.584Z,@orcheng/orcheng-bpmn-moddle,2026.12.1,anyilanxinmain,MIT,18242,Orcheng 自有 BPMN 2.0 扩展元模型描述（orcheng 命名空间；标准 BPMN 描述由 npm bpmn-moddle 资源提供）
+2026-12-12T02:14:14.854Z,@orcheng/orcheng-dmn-moddle,2026.12.1,anyilanxinmain,MIT,4274,Orcheng 自有 BPMN 2.0 扩展元模型描述（orcheng 命名空间；标准 BPMN 描述由 npm bpmn-moddle 资源提供）
+2026-12-12T02:15:10.991Z,@orcheng/dmn-js,2026.12.1,anyilanxinmain,GPL-2.0-only WITH CLASSPATH-EXCEPTION-2.0,8215052,DMN 1.3 命名空间域决策建模器组件（diagram-js 基座，DRD 决策需求图 / 决策表 / 表达式视图，orcheng 扩展命名空间内置）
+2026-12-12T02:16:22.059Z,@orcheng/expression-lint,2026.12.1,anyilanxinmain,MIT,18360,Linter for FEEL expressions.
+2026-12-12T02:16:46.626Z,@orcheng/form-js-react,2026.12.1,anyilanxinmain,GPL-2.0-only WITH Classpath-exception-2.0,183602,form-js 动态表单 React 渲染器（antd 直绑，校验单一事实源为 @orcheng/form-js 引擎）
+2026-12-12T02:16:47.978Z,@countroom/mcp-server,0.1.1,ace_counts,MIT,120596,"Model Context Protocol (MCP) server for Countroom — read-only cross-venue crypto arbitrage spreads, funding rates, margin borrow, L2 order books, transfer networks, and depegs across 59 CEX, DEX, and…"
+2026-12-12T02:17:10.363Z,@orcheng/form-js-vue,2026.12.1,anyilanxinmain,GPL-2.0-only WITH CLASSPATH-EXCEPTION-2.0,236393,form-js Vue 3 渲染器——消费统一设计协议，element-plus 直绑，FormEngine 为校验单一事实源
+2026-12-12T02:17:25.342Z,@mokenlogic/par-mcp,0.1.1,waylandzhang,MIT,7162,"MCP server for Par by MokenLogic: write notes, then verify facts with sources as of any time."
+2026-12-12T02:17:33.609Z,@orcheng/lang-expression,2026.12.1,anyilanxinmain,MIT,22227,FEEL language support for the CodeMirror code editor
+2026-12-12T02:17:56.975Z,@orcheng/bpmn-js-behaviors,2026.12.1,anyilanxinmain,MIT,52473,orcheng 扩展缺省行为集（XML 卫生/建形补缺省）for @orcheng/bpmn-js
+2026-12-12T02:18:23.302Z,@orcheng/bpmn-js-element-templates,2026.12.1,anyilanxinmain,MIT,1538363,Element templates for bpmn-js
+2026-12-12T02:18:47.239Z,@orcheng/bpmnlint-plugin-orcheng-compat,2026.12.1,anyilanxinmain,MIT,182601,A bpmnlint plug-in for orcheng compatibility
+2026-12-12T02:19:11.858Z,@orcheng/expression-editor,2026.12.1,anyilanxinmain,MIT,45567,Editor for FEEL expressions.
+2026-12-12T02:19:35.913Z,@orcheng/form-js-designer,2026.12.1,anyilanxinmain,GPL-2.0-only WITH Classpath-exception-2.0,448992,form-js 动态表单可视化设计器（拖拽编排 + 属性编辑 + 协议 Schema 产出）
+2026-12-12T02:20:01.552Z,@orcheng/linting,2026.12.1,anyilanxinmain,MIT,1656842,BPMN linting for @orcheng/bpmn-js（XML 驱动 Linter 核心 + 画布 linting 集成模块，规则=@orcheng/bpmnlint-plugin-orcheng-compat）
+2026-12-12T02:20:26.234Z,@orcheng/properties-panel,2026.12.1,anyilanxinmain,MIT,1006532,Library for creating bpmn-io properties panels.
+2026-12-12T02:20:52.167Z,@orcheng/bpmn-js-properties-panel,2026.12.1,anyilanxinmain,MIT,6106911,A simple properties panel for @orcheng/bpmn-js
+2026-12-12T02:21:10.497Z,@transglot/sanity-plugin,0.1.1,mustaphab,MIT,356786,Temporary package placeholder for staged publishing
+2026-12-12T02:21:15.808Z,@orcheng/dmn-js-properties-panel,2026.12.1,anyilanxinmain,MIT,212897,A properties panel for @orcheng/dmn-js
+2026-12-12T02:23:23.353Z,codo-cli-darwin-arm64,3.0.0,mosalah4351,MIT,243068652,
+2026-12-12T02:23:37.803Z,codo-cli-darwin-x64,3.0.0,mosalah4351,MIT,243380758,
+2026-12-12T02:24:15.375Z,@midasjs/core,0.1.0-beta.0,rngraff13,MIT,377266,"Midas.js runtime: decorators, dependency injection, views, and change detection."
+2026-12-12T02:24:27.966Z,codo-cli-linux-x64,3.0.0,mosalah4351,MIT,276883860,
+2026-12-12T02:24:34.285Z,@midasjs/compiler,0.1.0-beta.0,rngraff13,MIT,980479,"Midas.js compiler: source analysis, AOT templates, semantic model, and Vite plugin."
+2026-12-12T02:24:44.261Z,@midasjs/cli,0.1.0-beta.0,rngraff13,MIT,277854,"The Midas.js command line (mds): inspect, generate, verify, and repair Midas applications."
+2026-12-12T02:24:48.337Z,codo-cli-windows-x64,3.0.0,mosalah4351,MIT,280100582,
+2026-12-12T02:24:52.344Z,create-midas,0.1.0-beta.0,rngraff13,MIT,6422,Create a Midas.js project: npm create midas@beta my-app
+2026-12-12T02:25:04.466Z,codo-cli-linux-arm64,3.0.0,mosalah4351,MIT,271174880,
+2026-12-12T02:25:16.733Z,@astro-plugins/astro-typst,0.1.0,jenningsloy318,MIT,202417,"Astro 7 native Typst integration and Content Layer loader with zero-OOM paginated SVG/HTML rendering, persistent dependency-aware caching, and optional sharp image compression"
+2026-12-12T02:25:20.236Z,codo-cli-windows-arm64,3.0.0,mosalah4351,MIT,257264362,
+2026-12-12T02:25:51.709Z,post-yaps,0.1.0,richawo,MIT,273344,"Official TypeScript client and command-line tool for Post Yaps: draft, schedule and publish social posts to 11 networks from code or an AI agent."
+2026-12-12T02:25:54.269Z,n8n-nodes-post-yaps,0.1.0,richawo,MIT,134817,"n8n node for Post Yaps: draft, schedule and publish social posts to LinkedIn, X, TikTok, Instagram, Pinterest, YouTube and more."
+2026-12-12T02:27:39.788Z,mcp-escolanamao,0.1.0,deroldo,MIT,107859,Servidor MCP local (stdio) do Escola na Mão: leitura da plataforma e redes sociais pela chave de API da plataforma.
+2026-12-12T02:31:03.508Z,fons-mnemosyne,0.5.0,rtu70,AGPL-3.0-only,3794624,"Fons-Mnemosyne's: local-first AI agent memory for coding agents — event-sourced LLM long-term memory with a verifiable ledger, time × work-type catalog, reversible context compression, hybrid BM25 re…"
+2026-12-12T02:32:08.113Z,@trynabd/web,1.0.0,arayya,MIT,45856,"Web push notifications with Nabd: subscribe a browser, link it to your user, tags, delivery and open receipts."
+2026-12-12T02:32:11.387Z,@trynabd/react-native,1.0.0,arayya,MIT,177344,"Push notifications for React Native apps with Nabd: registration, identity-verified login, tags, notifications with pictures and buttons, taps, delivery and open receipts."
+2026-12-12T02:32:30.331Z,mcp-server-tg,0.1.0,krax1337,MIT,3587236,"Telegram MCP server for AI agents: your own account, read-only by default, every change behind its own switch. Read, search, catch up, draft, schedule, send files and export chats"
+2026-12-12T02:32:42.829Z,canvas-hires,0.1.1,undefined_user,MIT,72804,"Export any web canvas far beyond screen resolution. Canvas 2D, WebGL, three.js and shader art, redrawn at full size, tile by tile."
+2026-12-12T02:32:47.218Z,@aotus/cli,1.0.1,yorchperaza,MIT,17021635,Aotus CLI — standalone terminal coding agent. Works independently of the IDE and Agent Manager.
+2026-12-12T02:32:48.435Z,build-web-app,0.1.0,ishanz23,MIT,88726,Scaffold a full-stack Solid 2 web app with optional Tailwind CSS and UI SDK
+2026-12-12T02:33:09.319Z,@umadb/emmett,0.1.0,johnbywater,MIT OR Apache-2.0,42790,UmaDB EventStore adapter for Emmett with Dynamic Consistency Boundaries (DCB) support
+2026-12-12T02:33:26.946Z,@archwayai/cms-core,1.0.0,mweber82,Apache-2.0,1232155,"Design-free Apache-2.0 content core for Git-native MDX sites: pluggable content-type registry, Velite schemas, publish-gate linting, GEO/AEO & llms.txt builders, headless docs navigation, pure search…"
+2026-12-12T02:34:06.595Z,@astra-lab-group/astra-dsh-acp,0.1.0-alpha.1,alrcatraz,AGPL-3.0-or-later,132295,ACP protocol adapter over the protocol host
+2026-12-12T02:34:54.386Z,@awesamarth/pi-lean-web,0.1.0,awesamarth,MIT,42848,"web_search and web_fetch for Pi. No API keys, pages in one call, about 1% of pi-web-access's code."
+2026-12-12T02:34:56.174Z,@x01jin/dsh-auto-i18n,0.2.12,x01jin,MIT,55430,"Translates foreign interface text in DeepSeek Harness into English, with an optional Gemini quality pass and a dedicated settings page."
+2026-12-12T02:36:33.051Z,@astro-plugins/astro-marp,0.2.1,jenningsloy318,MIT,331064,Astro integration for Marp markdown presentations with content collections support
+2026-12-12T02:36:43.553Z,toybox-kit,0.2.1,undefined_user,MIT,238357,The shared toolbar for the toybox toys.
+2026-12-12T02:36:43.868Z,@origami-apps/client,5.0.0-dev.0,dennis0130,Apache-2.0,34114,Zero-dependency thin wire client (T1) for the Origami app protocol.
+2026-12-12T02:36:46.061Z,@origami-apps/kit,5.0.0-dev.0,dennis0130,Apache-2.0,104498,"Optional, strictly Origami-specific app-bundled helpers for Origami MCP Apps: server glue, page helpers, Feed-card lifecycle primitives, sound playback, and T3 testing."
+2026-12-12T02:36:52.868Z,@tesselane/react,1.0.0,hiro-web-studio,MIT,135476,React integration for the TESSELANE web framework.
+2026-12-12T02:37:31.708Z,@kmamal/audio,0.0.2,kmamal,MIT,560784,Web Audio for Node.js
+2026-12-12T02:37:52.486Z,@ohos-ports/speedtest-net,2.2.0-beta.0,louzen,MIT,29400,Speedtest.net client
+2026-12-12T02:38:04.033Z,poppom,0.1.0,nwpointer,MIT,111613,"Parallax occlusion mapping for three.js WebGPU / TSL: cone-stepped relief with self-shadowing, as a drop-in material."
+2026-12-12T02:40:19.61Z,@pptrunner/mcp,0.1.0,dqj1998,Apache-2.0,1121583,Local MCP bridge for PPTRunner: turn .pptx files into narrated MP4 videos offline.
+2026-12-12T02:41:53.452Z,@wowrouter/sdk,0.1.0,foisal,MIT,187897,Official TypeScript SDK for the WowRouter hosted AI gateway
+2026-12-12T02:42:16.217Z,lumoxtools,1.0.0,daheige,MIT,8410,LumoxTools 混合型应用服务端 SDK（Node.js）：用 app_secret 反向签名调用 sso/exchange、sso/refresh、deduct
+2026-12-12T02:43:28.198Z,luajit-wasm,0.1.0,jacul,MIT,368009,Portable C interpreter for LuaJIT 2.1 compiled to WebAssembly (MIT).
+2026-12-12T02:43:43.299Z,n8n-nodes-escolanamao,0.1.0,deroldo,MIT,141419,"Community node do n8n para a API da plataforma Escola na Mão (saúde, resumo, redes sociais, cursos e trilhas), usável como tool do AI Agent."
+2026-12-12T02:44:20.446Z,@wtfalch/workflow-strict,0.0.0,wtfalch,MIT,324,Placeholder that claims the name. Real releases start at 0.1.0.
+2026-12-12T02:45:10.498Z,@tessere/app,0.2.0,northern,Apache-2.0,84492,"Command-line apps for Tessere: the App root block, with its commands, arguments, options and outputs."
+2026-12-12T02:45:28.24Z,@vnejs/contracts.bridges.plugins.logics.common.video.plugins.logics.vn,0.2.1,vnejs,ISC,1871,Contract for @vnejs/plugins.bridges.plugins.logics.common.video.plugins.logics.vn
+2026-12-12T02:45:40.805Z,@biscuit-ts/core,0.1.0,joseph.gaudet,MIT,409867,"The connector SDK of Biscuit: actions, connectors, policy hooks and the runtime."
+2026-12-12T02:45:44.294Z,@biscuit-ts/benchdog,0.1.0,joseph.gaudet,MIT,453224,The Benchdog connector of Biscuit.
+2026-12-12T02:45:47.364Z,@biscuit-ts/codegen,0.1.0,joseph.gaudet,MIT,266949,Reads OpenAPI and GraphQL schemas and writes the actions of a Biscuit connector.
+2026-12-12T02:45:50.106Z,@biscuit-ts/dovetail,0.1.0,joseph.gaudet,MIT,82440,Live updates of the Biscuit mirror through Dovetail.
+2026-12-12T02:45:52.703Z,@biscuit-ts/tools,0.1.0,joseph.gaudet,MIT,144439,Biscuit actions and queries as tool definitions for agent SDKs.
+2026-12-12T02:45:55.122Z,@biscuit-ts/mcp,0.1.0,joseph.gaudet,MIT,29368,Serves the Biscuit tools as an MCP server.
+2026-12-12T02:45:57.761Z,@biscuit-ts/server,0.1.0,joseph.gaudet,MIT,357483,"The web process of Biscuit: OAuth, webhooks and the action and query API."
+2026-12-12T02:46:00.223Z,@vnejs/contracts.bridges.plugins.logics.text.meet.plugins.logics.vn,0.2.1,vnejs,ISC,2434,Contract for @vnejs/plugins.bridges.plugins.logics.text.meet.plugins.logics.vn
+2026-12-12T02:46:00.265Z,@biscuit-ts/worker,0.1.0,joseph.gaudet,MIT,177070,"The worker process of Biscuit: backfill, polling, refetch and the sync status."
+2026-12-12T02:46:00.464Z,@vnejs/contracts.bridges.plugins.logics.text.wall.plugins.logics.vn,0.2.1,vnejs,ISC,2589,Contract for @vnejs/plugins.bridges.plugins.logics.text.wall.plugins.logics.vn
+2026-12-12T02:46:00.658Z,@vnejs/contracts.bridges.plugins.logics.text.plugins.logics.vn,0.2.1,vnejs,ISC,2664,Contract for @vnejs/plugins.bridges.plugins.logics.text.plugins.logics.vn
+2026-12-12T02:46:00.745Z,@vnejs/plugins.bridges.plugins.logics.common.video.plugins.logics.vn,0.2.1,vnejs,ISC,4369,
+2026-12-12T02:46:03.148Z,@biscuit-ts/ember,0.1.0,joseph.gaudet,MIT,335892,"Biscuit in Ember: reactive resources, the connect flow, the sync status panel and the approval card."
+2026-12-12T02:46:05.977Z,@biscuit-ts/github,0.1.0,joseph.gaudet,MIT,6152408,The GitHub connector of Biscuit.
+2026-12-12T02:46:08.52Z,@biscuit-ts/ical,0.1.0,joseph.gaudet,MIT,126904,"iCalendar (RFC 5545) events for Biscuit: parse, write, and expand a recurrence in a time zone."
+2026-12-12T02:46:11.341Z,@biscuit-ts/kiln,0.1.0,joseph.gaudet,MIT,343041,The Kiln connector of Biscuit.
+2026-12-12T02:46:13.058Z,@vnejs/plugins.bridges.plugins.logics.text.plugins.logics.vn,0.2.1,vnejs,ISC,6187,
+2026-12-12T02:46:13.213Z,@vnejs/plugins.bridges.plugins.logics.text.meet.plugins.logics.vn,0.2.1,vnejs,ISC,7036,
+2026-12-12T02:46:13.362Z,@vnejs/plugins.bridges.plugins.logics.text.wall.plugins.logics.vn,0.2.1,vnejs,ISC,4976,
+2026-12-12T02:46:14.818Z,@biscuit-ts/linear,0.1.0,joseph.gaudet,MIT,11181765,The Linear connector of Biscuit.
+2026-12-12T02:46:17.4Z,@biscuit-ts/lumberyard,0.1.0,joseph.gaudet,MIT,124182,The Lumberyard connector of Biscuit.
+2026-12-12T02:46:20.192Z,@biscuit-ts/marquetry,0.1.0,joseph.gaudet,MIT,233786,"Biscuit in Marquetry: catalog entries for the shared types, the approval card for generated UI, and tool components for a chat."
+2026-12-12T02:46:22.858Z,@biscuit-ts/millwork,0.1.0,joseph.gaudet,MIT,159539,"Biscuit records as typed WarpDrive records, with Millwork codecs."
+2026-12-12T02:46:26.749Z,@biscuit-ts/notion,0.1.0,joseph.gaudet,MIT,5083075,The Notion connector of Biscuit.
+2026-12-12T02:46:30.59Z,gh-triage-brief,0.2.5,bingqilin0703,MIT,185992,Read-only GitHub issue and pull request triage CLI.
+2026-12-12T02:46:30.618Z,@biscuit-ts/slack,0.1.0,joseph.gaudet,MIT,7825373,The Slack connector of Biscuit.
+2026-12-12T02:46:33.514Z,@archwayai/docs-ui,1.0.0,mweber82,Apache-2.0,544309,"Scoped Apache-2.0 documentation, help center, changelog, and blog UI primitives with 8 built-in themes and custom theme contracts. Content and transports stay host-owned."
+2026-12-12T02:46:33.68Z,@biscuit-ts/store,0.1.0,joseph.gaudet,MIT,367973,"The Postgres mirror, the link tables, search and the encrypted token store of Biscuit."
+2026-12-12T02:46:36.585Z,@biscuit-ts/test-support,0.1.0,joseph.gaudet,MIT,398674,"Fake servers, fixtures and the conformance suite for Biscuit connectors."
+2026-12-12T02:46:52.965Z,@jetavie404/baileys,2.0.12,jetavie404,MIT,20605702,A WebSockets library for interacting with WhatsApp Web
+2026-12-12T02:48:12.757Z,@dprint/dlang,0.1.0,dsherret,MIT,556542,Wasm buffer for dprint-plugin-dlang.
+2026-12-12T02:48:59.941Z,luma-tui,2.0.0,wheatxie,MIT,383630,"Luma — A little universe for your time. A pixel-art terminal timer with living scenes, cozy companions, and multiple focus sessions."
+2026-12-12T02:51:31.909Z,@configg/oxlint-plugin,0.0.0,akellbl4,MIT,13338,Oxlint rules that keep types coming from inference
+2026-12-12T02:54:08.891Z,@trhieustudio/fca-unofficial,1.0.0,breezessvab,Apache-2.0,2864813,"TRHIEU STUDIO FCA - 2 lõi MQTT + DGW, hiệu ứng tin nhắn, license"
+2026-12-12T02:55:25.736Z,@tessere/tessere-cli,0.2.0,northern,Apache-2.0,162107,"Tessere for command-line apps: the tessere-cli command, with the components of the Standard Distribution and App as the root of its scripts."
+2026-12-12T02:57:06.72Z,verdettoqr-mcp,0.1.0,verdetto,MIT,6153829,"An MCP server that checks links, domains and addresses against Verdetto's listings and other sources, from signed local lists first."
+2026-12-12T02:57:58.441Z,@coolita-os/webos-focusable,0.0.1,coolita-os-developer,MIT,518,A fully-featured TV focus control library for webOS and other TV platforms
+2026-12-12T02:58:07.981Z,@softistx/sql,1.0.0,stevegires,MIT,835104,"A Bun-native, type-safe ORM for PostgreSQL, built on Bun.SQL"
+2026-12-12T02:59:55.017Z,nu-pi,2.0.3,victoria-rb,MIT,103244,Nushell for pi.
+2026-12-12T03:00:33.277Z,@agent-os-protocol/pq-crypto,3.7.0,vietrdigital,Apache-2.0,23521,"Optional NIST FIPS-203 (ML-KEM-768), FIPS-204 (ML-DSA-65), and FIPS-205 (SLH-DSA-SHA2-128s) Hybrid Post-Quantum Cryptography provider for Agent OS Open Protocol v1.2."
+2026-12-12T03:01:42.176Z,@nikeee/lrp,1.0.7,nikeee,MIT,11766,A pure Node.js implementation of Leakage Resilient Primitive (LRP) encryption according to AN12304.
+2026-12-12T03:02:21.759Z,sparkai-team-kit,0.1.0,itsadildev,MIT,2785260,"Spark AI boilerplate by Logical Adil: create a full-stack AI app in one step. Next.js or React frontend, NestJS backend, Flask AI backend, MySQL / PostgreSQL / MongoDB, Docker, from a few questions i…"
+2026-12-12T03:02:29.201Z,@surflane/lint,0.27.0,ashon,MIT OR Apache-2.0,29306,"Surflane's rules for application code: raw colors and lengths, styling a Surflane part from outside, and Tailwind classes off the token scale."
+2026-12-12T03:02:53.99Z,@jun-web/element-plus,0.1.0,jun8637,,4046,Vue 3 + Element Plus 组件与 hooks（自包含 UI 包）
+2026-12-12T03:03:17.443Z,@uiam/uiam-sdk-js,0.3.0,lanvige,Apache-2.0,760266,UIAM 官方 TypeScript/JavaScript SDK，与 uiam-sdk-go / uiam-sdk-kotlin 平级：受众包子路径（rest / authentication / account / management / platform / agent），三入口（createClient / createUserClient / createAdminClient），s…
+2026-12-12T03:03:43.629Z,@akiver/cs-spray-patterns,1.0.0,akiver,MIT,53524,Spray patterns and recoil model of CS2 and CS:GO weapons
+2026-12-12T03:04:36.276Z,@ohos-ports/space-ui-core-framework,7.3.2-beta.0,louzen,ISC,1904292,Core UI framework for Perazim SPACE Platform
+2026-12-12T03:04:40.683Z,@maxqdb/cli,0.1.0,max17190,UNLICENSED,16063,Command-line client and agent skill for MaxQ trajectories.
+2026-12-12T03:05:24.048Z,@evolvent-design/gearcalculators-mcp,0.1.0,aprestridge,MIT,86905,MCP server for the GearCalculators.com public REST API (v1).
+2026-12-12T03:06:16.13Z,@jun-web/logic,0.1.0,jun8637,,964,框架无关的通用逻辑与业务公共逻辑
+2026-12-12T03:07:12.752Z,mrce-dsh-plugin,0.1.0,sqwlly,MIT,41451,"Native DeepSeek Harness (Cordis) plugin for MRCE codebase retrieval, memory, Merkle delta-sync, and compaction lifecycle"
+2026-12-12T03:07:15.999Z,mrce-opencode-plugin,0.1.0,sqwlly,MIT,20119,"OpenCode lifecycle plugin for MRCE debounced Merkle delta-sync, pre-compaction durable context, and cross-process session epoch rotation"
+2026-12-12T03:07:32.907Z,@branded-types/lib,7.1.0,directive4837,MIT,4115,"Every @branded-types/lib-* package of TypeScript 7.1.1-rc, installed as @typescript/lib-*. Needs a package manager that hoists them, such as npm, or pnpm with publicHoistPattern."
+2026-12-12T03:07:49.587Z,@maxqdb/mcp,0.1.0,max17190,UNLICENSED,19218,"Local MCP server for MaxQ trajectories, usage and audit logs."
+2026-12-12T03:08:12.169Z,horrra-core,0.1.0,perogeremmer,MIT,206227,Horrra framework runtime: the pieces an application does not own.
+2026-12-12T03:08:21.78Z,midasloot-mcp,3.0.0,midasloot,MIT,23852,"Free Everyday US Price Checker, 30-Day Fake-Sale Detector & Side-by-Side Shopping Assistant MCP Server + CLI for AI Agents"
+2026-12-12T03:08:24.338Z,@binnitech-mx/calendar,0.1.0,omar2318,MIT,106950,"Headless React calendar: day, days, week, month and agenda views, drag/resize/create, mobile gestures, recurrence (RRULE) and time zones. Style it with Tailwind."
+2026-12-12T03:08:59.094Z,@all1ndev/strapi-provider-upload-router,0.1.0,directive4837,MIT,133278,"Strapi 5 upload provider that routes each file to exactly one of several upload providers (public/private buckets, local + S3, …)."
+2026-12-12T03:11:11.129Z,@aimarch/loom-studio,0.1.0,marchai,,23498,Server-only Loom Studio team workspace and course versions HTTP client
+2026-12-12T03:12:37.944Z,@horrra/core,0.1.0,perogeremmer,MIT,206306,Horrra framework runtime: the pieces an application does not own.
+2026-12-12T03:12:41.372Z,@verityqa/playwright,3.2.0,andrewegorov,MIT,712575,"Playwright reporter and SDK for Verity, the intelligent test analysis system: functional results, failure evidence and visual checks"
+2026-12-12T03:13:53.83Z,@kyan.31/dsh-task-board,0.5.0,kyan.31,Apache-2.0,4110361,"Host-authoritative task board for DeepSeek Harness (Web GUI): kanban cards, real session execution, cron scheduling, and idle-sleep protection. Includes desktop fixes (self-injected styles, no teleme…"
+2026-12-12T03:14:00.91Z,hyperion-ds,0.9.0,luuuster,MIT,3983473,"Design system em React 19 e Tailwind CSS 4, com marcas trocáveis por tema e WCAG 2.2 AA (React 19 and Tailwind CSS 4 design system, with theme-swappable brands and WCAG 2.2 AA)."
+2026-12-12T03:14:05.052Z,@ohos-ports/ketcher-standalone,3.21.0-beta.0,nodejs_mgr,Apache-2.0,111110286,Web-based molecule sketcher
+2026-12-12T03:14:18.434Z,mirrordl,1.0.4,mirrordownload,BSL-1.1,1481377,国内 AI 模型下载终极工具 —— 内置镜像源 + IDM 级自适应并发引擎，CDN 波动时动态新建连接，1000Mbps 带宽实测 500+ Mbps
+2026-12-12T03:17:50.764Z,@saltpub/local-share,0.0.0-stage,salt-pub,,342,Temporary package placeholder for staged publishing
