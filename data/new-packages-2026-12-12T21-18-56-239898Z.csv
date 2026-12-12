@@ -1,0 +1,131 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-12T20:15:40.66Z,@kilo-js/core,0.1.0,kilo-framework,MIT,294048,"KILO core: metadata, criteria language, Application Model, Controllers/Actions, Validation, Appearance, Security evaluation. Platform-neutral."
+2026-12-12T20:15:50.962Z,@kilo-js/data,0.1.0,kilo-framework,MIT,57625,"KILO data layer: Prisma schema generation from business classes, criteria-to-SQL compiler, Prisma data store, database updater."
+2026-12-12T20:15:54.206Z,@kilo-js/modules,0.1.0,kilo-framework,MIT,144019,"Built-in platform-neutral modules: Security, Audit Trail, File Attachments, Reports, Dashboards, State Machine, Office, Scheduler & Notifications, Multi-Tenancy, Business Class Library."
+2026-12-12T20:15:56.37Z,@kilo-js/server,0.1.1,kilo-framework,MIT,72175,"NestJS (on Bun) host for KILO applications: REST endpoints for views, actions, the Model Editor, Web API, reports, dashboards and authentication."
+2026-12-12T20:15:59.193Z,@kilo-js/web,0.1.0,kilo-framework,MIT,277938,"KILO web client for Next.js: app shell, List/Detail/Dashboard Views, Actions, and the no-code drag-and-drop Model Editor, report and dashboard designers."
+2026-12-12T20:16:30.241Z,@agent-ix/spec-objects-foundation,0.1.1,agent-ix,AGPL-3.0-or-later,55713,Filament Module: foundation ObjectTypes shared by every spec-objects module (value_type)
+2026-12-12T20:19:10.094Z,@xtandard/xoloist,0.1.1,xantiagoma,MIT,159634,"Unofficial, personal-use TypeScript client for the local WebSocket API of Spotify Soloist (the headless Spotify Connect receiver). Not affiliated with Spotify."
+2026-12-12T20:19:37.553Z,@web4w3/youtube-mcp-server,0.1.0,akarasev65,MIT,55491,"MCP server that downloads a YouTube video (ad-free, via yt-dlp) and returns an HTTPS link to the file, plus the file itself as an embedded resource when it is small enough."
+2026-12-12T20:20:08.977Z,@allotrxyz/shared,0.1.0,allotr,Apache-2.0,121149,"Shared pieces of the Allotr libraries: network registry, x402 v2 types, RPC fallback, SSRF-safe fetch"
+2026-12-12T20:20:24.355Z,@batontrack/core,1.0.0,stanislavsyrygin,MIT,504297,"A task tracker for teams of people and their agents: a Cloudflare Worker over D1, with an MCP server, a REST API and web pages."
+2026-12-12T20:20:29.371Z,ci-checkup,0.2.0,akatheonadmin,MIT,615544,"A free CI checkup for GitHub Actions: where your pull requests' wait went, measured from your own runs, every number linked to its run. Plus a check that every test still ran, and offline checks of A…"
+2026-12-12T20:20:31.456Z,@allotrxyz/client,0.1.0,allotr,Apache-2.0,78342,"x402 client: catches 402, signs according to a spending policy, tracks the budget"
+2026-12-12T20:20:34.324Z,@allotrxyz/server,0.1.0,allotr,Apache-2.0,32644,"Server side that makes an API paid with x402: 402 response, payment verification, settlement (Hono middleware)"
+2026-12-12T20:20:36.954Z,@allotrxyz/facilitator,0.1.0,allotr,Apache-2.0,70095,"x402 v2 'exact' (EIP-3009) verification and settlement core; HTTP-independent, embeddable"
+2026-12-12T20:20:39.582Z,@allotrxyz/spend-controller,0.1.0,allotr,Apache-2.0,153897,"TypeScript client for the SpendController contract: ABI, EIP-712 signatures, top-up senders"
+2026-12-12T20:20:42.003Z,@allotrxyz/delegation,0.1.0,allotr,Apache-2.0,43320,"Spending permissions from the user's wallet to agents: EIP-7702 upgrade, ERC-7710 delegation chain, x402 erc7710 leaves"
+2026-12-12T20:20:53.839Z,@aidemd-mcp/service-result,0.1.0,aidemd,MIT,21383,"ServiceResult and ServiceError: the result type services and tools return, and the one coded error an app attaches its own code lists to."
+2026-12-12T20:21:11.023Z,@connecter/react,0.3.1,hamam32,MIT,4209,"React SDK for Connecter Error Monitor (ErrorBoundary, hooks, automatic browser error capture)"
+2026-12-12T20:22:33.446Z,@fiale-plus/eodhd-screener-mcp,0.2.0,bearmug,MIT,34442,"Unofficial MCP server for EODHD stock screening, fundamentals, and technical indicators - Multi-stage filtering with RSI, SMA, market cap, and more"
+2026-12-12T20:22:53.014Z,@sld-kit/cim,0.1.0,adrisanchu,MIT,147472,CIM (IEC 61970 / 61968) interchange for single-line diagrams: translates @sld-kit/core documents into a CIM graph and writes CGMES RDF/XML.
+2026-12-12T20:23:57.27Z,dsh-tool-session-ops,1.0.0,dailin,MIT,15419,Agent-facing Session management tools for DeepSeek Harness: rename and archive/unarchive sessions through the official Host services.
+2026-12-12T20:24:56.631Z,@flyxc/terrarium-webp,0.1.0,victorb,MIT,237284,"Fast WebAssembly decoder for Terrarium elevation tiles (lossless WebP), i.e. Mapterhorn tiles"
+2026-12-12T20:25:05.549Z,pi-classic-diff,0.1.0,dwarflord,MIT,34542,Classic unified edit diffs for Pi's terminal UI
+2026-12-12T20:26:04.915Z,@alter-ai/figure,0.1.0,kdodhia,MIT,992970,Typed Figure operations through Alter
+2026-12-12T20:26:15.237Z,@alter-ai/encompass,0.3.0,kdodhia,MIT,17178390,Typed Encompass operations through Alter
+2026-12-12T20:26:22.651Z,tonal-foundry,1.0.0,frankstallone,MIT,29981,Generate weighted color scales from anchor and supporting colors with the Tonal Foundry engine.
+2026-12-12T20:27:03.701Z,pi-odd-workspace,0.1.0,jonasotoaguilar,MIT,1894756,"Worktree, warp, files, comments, workflow and identity tools for Pi."
+2026-12-12T20:27:21.326Z,@bld_mhd/9router,0.6.2,bld_mhd,MIT,61815502,9Router CLI - Start and manage 9Router server
+2026-12-12T20:27:39.269Z,yukt-cli,0.1.1,yukt.offcut,MIT,565464,Yukt — Autonomous Coding Intelligence CLI
+2026-12-12T20:28:24.186Z,@kilocode/opencode-plugin,0.1.1,iscekic,MIT,26789,"Kilo sign-in for OpenCode: browser PKCE and device-code OAuth 2.1 against Kilo UTS, with automatic refresh rotation."
+2026-12-12T20:28:30.109Z,@pdfbastion/compare,0.2.0,ibrahim-hr,MIT,130108,"Compare two PDFs locally: changed areas, changed words, added and removed pages."
+2026-12-12T20:28:58.408Z,orbitrace,0.1.0,mturac,MIT,698106,Watch your coding agent orbit your codebase: a live 3D replay of Claude Code and Codex CLI sessions and git history.
+2026-12-12T20:29:04.344Z,@handijitcom/domain-commission,1.0.0,ahmetilhn,MIT,1082238,"Commission and earned pay of Han Dijit desktop programs: pay rules (percentage, per job, hourly, per session, per participant, stage shares, return-job window), tiered sales plans, shares, periods co…"
+2026-12-12T20:30:16.16Z,@lucap9056/ithink,1.0.0,lucap9056,MIT,78452,"Type-safe error handling for TypeScript and JavaScript: Go-style [value, error] tuples and Rust-style Result and Option."
+2026-12-12T20:33:48.903Z,@nace-ai/drex-skill-scan,0.14.0,mkaratayev,MIT,42229,"Check an agent skill or an MCP server's tools with Drex before you install them: does it download and run a program, send data off the machine, or hold hidden instructions?"
+2026-12-12T20:34:17.899Z,@sewed/electron,1.1.0,lucasacoutinho,Apache-2.0,65293,Electron host runtime and Chromium-specific APIs for Sewed
+2026-12-12T20:34:20.823Z,@sewed/electrobun,1.1.0,lucasacoutinho,Apache-2.0,731484,Electrobun 2.x host runtime and native APIs for Sewed
+2026-12-12T20:34:39.181Z,shippanda,0.3.1,nitin33singh,MIT,114932,"Checks your coding agent's ""tests pass"" claims against what actually ran, and against your CI. Local, rule-based, no uploads."
+2026-12-12T20:37:23.171Z,@egen-civitas/esm-matching,0.1.0,egen-civitas,MPL-2.0,184545,"Moteur générique de matching : règles typées, groupes ET/OU imbriqués, catégories, progression en temps réel et actions contrôlées"
+2026-12-12T20:37:23.495Z,@drpdr/cybervault,1.0.0,drpdr,,113558,Zero-knowledge encrypted password manager with a React 19 web app and zero-dependency Node.js CLI
+2026-12-12T20:39:24.615Z,cinegl,0.1.0,mturac,MIT,1225886,"Code-driven 3D launch videos for coding agents: YAML scene in, frame-exact 60fps MP4 out."
+2026-12-12T20:39:31.997Z,@idemcore/cli,0.1.0,donwick,Apache-2.0,271382,"Idemcore command line: sign in once, manage keys, chat with signed receipts and verify them offline."
+2026-12-12T20:39:34.851Z,flatshift,0.0.1,flatshift-dev,Apache-2.0,12381,"flatshift command line tool (coming soon, see https://flatshift.dev)"
+2026-12-12T20:39:38.524Z,rewind-mode,0.1.0,mturac,MIT,66995,"Journal every file change a coding agent makes (Claude Code, Codex CLI) and undo one turn or one file without git commits. Blocks overwrites of files changed outside the agent session."
+2026-12-12T20:39:53.494Z,cache-mode,0.1.0,mturac,MIT,66858,Hook for coding agents that breaks doom loops of identical failing commands and replays unchanged read-only reruns.
+2026-12-12T20:40:05.695Z,@runars/sdk,0.1.0,runars,MIT,62335,Official TypeScript SDK for Runars: Anthropic- and OpenAI-compatible inference.
+2026-12-12T20:40:12.893Z,scope-mode,0.1.0,mturac,MIT,109330,"Keep a coding agent (Claude Code, Codex CLI) inside an agreed scope while it works: path rules, layer import rules and a change budget, enforced by hooks."
+2026-12-12T20:41:16.518Z,dezaign-toolkit,0.1.1,arnoldatse,MIT,1190658,"Dezaign Toolkit: design an application in plain HTML, CSS and JavaScript, in its own repository, with any coding agent."
+2026-12-12T20:41:36.032Z,@oxmumu3/dsh-ui,2.5.0,oxmumu3,MIT,1040116,"Host-native, zero-dependency, source-copy plugin design system and component kit for DeepSeek Harness (DSH)."
+2026-12-12T20:42:25.317Z,@noodlestan/conventions-application,0.2.0,noodlestan,MIT,8001,"Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, separating application dependencies from workspace tooling, and i…"
+2026-12-12T20:42:36.82Z,@noodlestan/conventions-conventions,0.2.0,noodlestan,MIT,15474,"Conventions for keeping convention packages consistently scaffolded and authored, with clear boundaries and relationships."
+2026-12-12T20:42:48.988Z,@noodlestan/conventions-knowledge,0.2.0,noodlestan,MIT,14969,"Conventions for knowledge indexes, core documents, design and UX documents, architectural decisions, and reachability."
+2026-12-12T20:42:55.989Z,@noodlestan/conventions-library,0.2.0,noodlestan,MIT,8287,"Conventions for identifying reusable libraries, aligning their source, build, export, manifest, README, and published-file boundaries, recording runtime constraints, and installing conventions for th…"
+2026-12-12T20:43:03.37Z,@noodlestan/conventions-npm-manifest,0.2.0,noodlestan,MIT,10285,"NPM-specific conventions for record-derived identity and descriptions, root and package field placement, key order, dependency pinning, and required published files."
+2026-12-12T20:43:14.877Z,@noodlestan/conventions-package,0.2.0,noodlestan,MIT,18742,"Conventions for package record identity and purpose, required root resources, the mandatory knowledge core, and package-local guide and README templates."
+2026-12-12T20:43:30.578Z,@noodlestan/conventions-project-package,0.2.0,noodlestan,MIT,12879,"NPM-specific conventions for project-package ownership, relationships, location, lifecycle and scaffold, while separating project context from application or library behavior."
+2026-12-12T20:43:41.283Z,@noodlestan/conventions-project-repository,0.2.0,noodlestan,MIT,13886,"NPM-specific conventions for a project repository's identity, root scaffold and resources, project/repository relationships, and project-level lifecycle and planning boundaries."
+2026-12-12T20:43:49.057Z,@noodlestan/conventions-repository,0.2.0,noodlestan,MIT,18647,"Conventions for root repository records and relationships, the repository guide, README and license scaffold, planning and knowledge locations, and alignment between root resources."
+2026-12-12T20:43:49.606Z,@koryei/mdxnew,0.1.1,koryei,Apache-2.0,18773922,"Build, search and publish documentation from plain Markdown in your Git repository."
+2026-12-12T20:44:34.761Z,@noodlestan/conventions-typescript-testing,0.2.0,noodlestan,MIT,13097,"Conventions for TypeScript testing, extending TypeScript conventions."
+2026-12-12T20:46:23.455Z,@aventoapp/feedback,0.1.25,bwoody77,,40745,"Bug reports and feature requests with a reply thread, for one tenant: anyone signed in files a report and follows it, and the people with `feedback.manage` work the queue. Server only: an app brings…"
+2026-12-12T20:50:09.792Z,@vnejs/contracts.logics.checkers,0.2.10,vnejs,ISC,23585,Contract for @vnejs/plugins.logics.checkers
+2026-12-12T20:50:18.137Z,@vnejs/contracts.logics.checkers.screen,0.2.5,vnejs,ISC,5143,Contract for @vnejs/plugins.logics.checkers.screen
+2026-12-12T20:50:25.7Z,@vnejs/contracts.controllers.checkers.screen,0.2.17,vnejs,ISC,12943,Contract for @vnejs/plugins.controllers.checkers.screen
+2026-12-12T20:50:25.866Z,@vnejs/contracts.logics.checkers.ai,0.2.11,vnejs,ISC,19228,Contract for @vnejs/plugins.logics.checkers.ai
+2026-12-12T20:50:26.101Z,@vnejs/plugins.logics.checkers,0.2.14,vnejs,ISC,37727,"Russian checkers game rules, board, moves, scenario commands"
+2026-12-12T20:50:34.582Z,@vnejs/plugins.controllers.checkers.screen,0.2.24,vnejs,ISC,20277,Checkers screen view (CHECKERS_CONTROLLER)
+2026-12-12T20:50:34.739Z,@vnejs/plugins.logics.checkers.screen,0.2.8,vnejs,ISC,26237,
+2026-12-12T20:50:34.865Z,@vnejs/plugins.logics.checkers.ai,0.2.13,vnejs,ISC,17724,"Checkers AI orchestration: config, interact loop, scenario $ checkers.ai"
+2026-12-12T20:51:11.044Z,@vnejs/contracts.views.checkers.screen,0.2.9,vnejs,ISC,5572,Contract for @vnejs/plugins.views.checkers.screen
+2026-12-12T20:51:18.086Z,@vnejs/plugins.views.react.checkers.screen,0.2.7,vnejs,ISC,28874,
+2026-12-12T20:52:07.317Z,@lkucharski/antigravity-mcp,1.0.0,lkucharski,MIT,19612,Start and resume Antigravity CLI conversations over MCP
+2026-12-12T20:52:33.585Z,@ohos-ports/react-native-audio-api,1.0.2-beta.1,nodejs_mgr,MIT,14834942,react-native-audio-api provides system for controlling audio in React Native environment compatible with Web Audio API specification
+2026-12-12T20:53:02.408Z,@snap-mysql/bridge,1.0.0,craftbrewer,AGPL-3.0-or-later,75570,Snap!Out main-process IPC bridge for Snap!MySQL: MySQL connections and queries for the Snap! blocks.
+2026-12-12T20:53:19.829Z,create-serpens,0.2.0,joker20020,,2573,Create a Serpens desktop application from the published Python templates
+2026-12-12T20:53:53.621Z,mcp-ask-agent,2.0.1,lkucharski,MIT,19577,Ask questions and resume local Claude Code conversations from an MCP client.
+2026-12-12T20:56:37.664Z,ezou-mcp,0.2.0,ezou,MIT,55524,"Ezou MCP server: publish static files (HTML, PDF, images) to a shareable link. Infrastructure operated in the European Union."
+2026-12-12T20:57:05.697Z,@agent-ix/spec-objects-governance,0.2.0,agent-ix,AGPL-3.0-or-later,121295,"Filament Module: governance ObjectTypes (organizations, units, teams, roles, policies, resolutions, positions)"
+2026-12-12T20:57:42.678Z,dronerefly,0.0.1,lvauvillier,MIT,230,DroneRefly — drone flight replay. CLI coming soon.
+2026-12-12T20:58:24.66Z,@agent-ix/spec-objects-product-strategy,0.2.0,agent-ix,AGPL-3.0-or-later,121539,"Filament Module: product strategy ObjectTypes (offerings, customer segments, needs, outcomes, experiments, price plans)"
+2026-12-12T20:58:49.758Z,@good-eggs/api,0.1.0,esrevi.nu,MIT,139894,A typed client for the Good Eggs charity API. The types are generated from the API's own description.
+2026-12-12T21:01:13.736Z,@dikzz/baileys,1.0.0,dikzz,MIT,11218,A simple configuration baileys. created by dikz
+2026-12-12T21:01:29.049Z,nano-bench-compare,1.0.0,elazutkin,BSD-3-Clause,3626,Runs the nano-bench-compare command of nano-benchmark.
+2026-12-12T21:01:31.253Z,nano-bench-io,1.0.0,elazutkin,BSD-3-Clause,3581,Runs the nano-bench-io command of nano-benchmark.
+2026-12-12T21:01:33.45Z,nano-bench-view,1.0.0,elazutkin,BSD-3-Clause,3599,Runs the nano-bench-view command of nano-benchmark.
+2026-12-12T21:01:35.867Z,nano-bench-playwright,1.0.0,elazutkin,BSD-3-Clause,3653,Runs the nano-bench-playwright command of nano-benchmark.
+2026-12-12T21:01:38.358Z,nano-bench-puppeteer,1.0.0,elazutkin,BSD-3-Clause,3644,Runs the nano-bench-puppeteer command of nano-benchmark.
+2026-12-12T21:01:40.962Z,nano-bench-suite,1.0.0,elazutkin,BSD-3-Clause,3608,Runs the nano-bench-suite command of nano-benchmark.
+2026-12-12T21:01:44.091Z,tape6-server,1.0.0,elazutkin,BSD-3-Clause,3506,Runs the tape6-server command of tape-six.
+2026-12-12T21:01:46.121Z,tape6-node,1.0.0,elazutkin,BSD-3-Clause,3488,Runs the tape6-node command of tape-six.
+2026-12-12T21:01:48.973Z,tape6-deno,1.0.0,elazutkin,BSD-3-Clause,3512,Runs the tape6-deno command of tape-six.
+2026-12-12T21:01:51.045Z,tape6-seq,1.0.0,elazutkin,BSD-3-Clause,3479,Runs the tape6-seq command of tape-six.
+2026-12-12T21:01:53.342Z,tape6-runner,1.0.0,elazutkin,BSD-3-Clause,3506,Runs the tape6-runner command of tape-six.
+2026-12-12T21:01:55.356Z,tape6-playwright,1.0.0,elazutkin,BSD-3-Clause,3685,Runs the tape6-playwright command of tape-six-playwright.
+2026-12-12T21:01:57.374Z,tape6-playwright-node,1.0.0,elazutkin,BSD-3-Clause,3730,Runs the tape6-playwright-node command of tape-six-playwright.
+2026-12-12T21:01:59.314Z,tape6-puppeteer,1.0.0,elazutkin,BSD-3-Clause,3663,Runs the tape6-puppeteer command of tape-six-puppeteer.
+2026-12-12T21:02:01.476Z,tape6-puppeteer-node,1.0.0,elazutkin,BSD-3-Clause,3708,Runs the tape6-puppeteer-node command of tape-six-puppeteer.
+2026-12-12T21:02:03.744Z,install-from-cache,1.0.0,elazutkin,BSD-3-Clause,3820,Runs the install-from-cache command of install-artifact-from-github.
+2026-12-12T21:02:05.293Z,@wangxiudong/pdf-to-excel,0.1.0,wangxiudong,MIT,2405884,提取 PDF 中的文本与表格，导出为 Excel (.xlsx)
+2026-12-12T21:02:05.648Z,save-to-github-cache,1.0.0,elazutkin,BSD-3-Clause,3838,Runs the save-to-github-cache command of install-artifact-from-github.
+2026-12-12T21:02:07.653Z,hash-github-cache,1.0.0,elazutkin,BSD-3-Clause,3811,Runs the hash-github-cache command of install-artifact-from-github.
+2026-12-12T21:02:37.608Z,etamil,2.0.1,bmaruff,AGPL-3.0-or-later,6917,"The eTamil compiler: a Tamil-vocabulary language for Indian accounting, tax and FinTech. Installs the prebuilt binary for your platform."
+2026-12-12T21:03:18.461Z,@parlehq/antigravity,0.67.0,parle,UNLICENSED,2299167,Parle plugin for Antigravity.
+2026-12-12T21:05:00.942Z,riftseal,0.1.0,zsobpeter,Apache-2.0,2689726,"RiftSeal: a signed receipt for every change an automated agent makes, verifiable offline with the operator's published keys. MIP 1.2at reference implementation: verifier, issuer, approver."
+2026-12-12T21:05:03.845Z,@oxsr/uopix,0.0.0-stage,oxsr,,333,Temporary package placeholder for staged publishing
+2026-12-12T21:06:13.693Z,@openapi-generator-plus/server-conformance,0.1.0,karlvr,Apache-2.0,102226,"A conformance test suite that sends HTTP requests to a generated OpenAPI Generator Plus server, and checks what its implementation receives and what it responds"
+2026-12-12T21:06:27.171Z,@jatinvaira/anyspace,0.1.4,jatinvaira,MIT,5029,"Local-first, bring-your-own-server remote workspace controller CLI & agent for Windows and Linux."
+2026-12-12T21:08:23.168Z,minisign2,0.0.0-stage,ysskrishna,,331,Temporary package placeholder for staged publishing
+2026-12-12T21:08:58.322Z,next-suspense-audit,0.0.0-stage,ysskrishna,,341,Temporary package placeholder for staged publishing
+2026-12-12T21:10:03.863Z,@kodacode/koda-cli,0.0.0-stage,akkyma232,,340,Temporary package placeholder for staged publishing
+2026-12-12T21:10:26.431Z,@voidable/cli,0.0.0-placeholder.0,kazw,MIT,271,Placeholder for @voidable/cli
+2026-12-12T21:10:31.452Z,@knpkv/notify-core,0.1.0,konopkov,MIT,69652,"Notifier core: pluggable Effect sources and sinks, each event told once, never your own"
+2026-12-12T21:10:35.187Z,@knpkv/notify-jira,0.1.0,konopkov,MIT,48490,"Jira Cloud source for @knpkv/notify-core: assigned issues, status changes, comments, mentions"
+2026-12-12T21:10:35.411Z,@knpkv/notify-macos,0.1.0,konopkov,MIT,10214,"macOS banner sink for @knpkv/notify-core, via terminal-notifier"
+2026-12-12T21:10:38.246Z,@voidable/a2ui,0.0.0-placeholder.0,kazw,MIT,273,Placeholder for @voidable/a2ui
+2026-12-12T21:10:42.397Z,@knpkv/notify,0.1.0,konopkov,MIT,31057,"knpkv-notify: tell new activity once, never your own, from pluggable sources to pluggable sinks"
+2026-12-12T21:11:04.935Z,@matt82198/hook-guidance,0.6.1,matt82198,MIT,34110,"Claude Code plugin for worker routing, pull request reviews, read-before-edit reminders and adaptive tool guidance."
+2026-12-12T21:11:50.388Z,@mturac/tapescript,0.1.0,mturac,MIT,87282,"Edit spoken video and podcasts by editing a plain text transcript. Local whisper.cpp + ffmpeg, no network."
+2026-12-12T21:12:16.88Z,@obilabs/core,0.1.0,obilabs,Apache-2.0,1089791,"The shared core of ObiLabs products (Aegis, Helios): core SQL, /api/v1 zod schemas, the permission lists, feature maturity, and the check-core drift check."
+2026-12-12T21:12:54.456Z,@mturac/keydiff,0.1.0,mturac,MIT,92435,"Keyed diff and smooth browsing for CSV/Parquet/JSON tables with tens of millions of rows, in a local browser grid."
+2026-12-12T21:12:59.158Z,pdfleak,0.1.0,mturac,MIT,81890,"Find content that survives redaction in PDFs: text under boxes, old revisions, metadata, annotations, attachments, invisible text, images under boxes."
+2026-12-12T21:13:25.247Z,@mongo-explorer/ui,0.1.0,anoopmd,MIT,389267,Prebuilt Mongo Explorer web UI. Framework adapters serve the static assets in dist/.
+2026-12-12T21:13:26.823Z,@mongo-explorer/core,0.1.0,anoopmd,MIT,35059,"The read-only Mongo Explorer service and its HTTP handler, independent of any web framework."
+2026-12-12T21:13:28.722Z,@mongo-explorer/nestjs,0.1.0,anoopmd,MIT,18339,Mount the Mongo Explorer web UI on a route of a NestJS application.
+2026-12-12T21:13:30.696Z,@mongo-explorer/cli,0.1.0,anoopmd,MIT,16345,Browse a MongoDB database in the browser: give the command a connection string and open the address it prints.
+2026-12-12T21:15:11.062Z,fluentsuite-playground,0.1.0,chowderr,MIT AND GPL-2.0-or-later,60938,"MCP tools for Fluent Playground: start a WordPress Playground practice site with the free Fluent plugins, take screenshots, write persona test reports. Not affiliated with WPManageNinja."
+2026-12-12T21:16:05.528Z,pgdas,0.1.0,caioagiani,MIT,79646,"API PGDAS-D 2027 da Receita Federal em Node.js: cliente para o Simples Nacional (declaração, recibo e DAS) via Receita Integra, validação de CNPJ alfanumérico e tabelas oficiais de atividades. Não of…"
+2026-12-12T21:16:39.43Z,@yama662607/agent-config-manager,1.3.0,yama662607,MIT,55515095,"Native Rust CLI and TUI for managing MCP servers, skills, and plugins across AI agents."
+2026-12-12T21:17:26.854Z,@0disoft/dsh-chatgpt-connect,0.24.2,0disoft,MIT,325640,"Connect a ChatGPT account to DeepSeek Harness with browser sign-in, model discovery and streamed tool calls."
+2026-12-12T21:18:21.519Z,kiln-openapi,0.0.0-stage,dan.farr,,334,Temporary package placeholder for staged publishing
