@@ -1,0 +1,648 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-12T14:16:47.96Z,@ai-digital-factory/infra-cli,0.1.0,couple-adda-gaming,,49906,Infra — a headless command-line toolkit.
+2026-12-12T14:17:20.924Z,@avalancheteam1/ui,0.1.1,axrider31,MIT,1232023,Team1 React component library (Base UI + Tailwind CSS 4).
+2026-12-12T14:17:52.559Z,@ohos-ports/vite-plugin-web-extension,4.5.1-beta.1,louzen,MIT,285132,![Vite Plugin Web Extension](../../.github/assets/social-banner.png)
+2026-12-12T14:18:24.547Z,@handijitcom/doc-template,1.0.0,ahmetilhn,MIT,1049564,"Document templates for Han Dijit desktop programs: a safe template language (fields, loops, formula conditions, partials; no eval, escaping always on) with Turkish money, number and date formats, pri…"
+2026-12-12T14:18:44.721Z,appcommons-mcp,0.4.0,ngbaranov,MIT,118364,MCP server for AppCommons: find free open-source replacements for paid apps and download verified installers
+2026-12-12T14:20:13.022Z,@openkuke-ai/avi-util-time,0.3.0-rc.3,pukecai,MIT,233967,"Strict instant and IANA zone parsing, millisecond spans, and bounded Cron/RRULE recurrence arithmetic"
+2026-12-12T14:21:45.555Z,@openkuke-ai/avi-deepseek-account,0.3.0-rc.1,pukecai,MIT,539077,Sign in to DeepSeek and manage account credentials and notifications
+2026-12-12T14:21:50.925Z,@openkuke-ai/avi-deepseek-auth,0.3.0-rc.1,pukecai,MIT,90789,DeepSeek request authentication (ctx.deepseekAuth): choose between the API key and the account sign-in for one DeepSeek API request and release its headers
+2026-12-12T14:21:57.387Z,@openkuke-ai/avi-deepseek-chat-import,0.3.0-rc.1,pukecai,MIT,740109,Import DeepSeek chat exports as stored Sessions in a chosen Workspace
+2026-12-12T14:22:02.588Z,@openkuke-ai/avi-acp,0.3.0-rc.1,pukecai,MIT,234832,Automation-only Agent Client Protocol server for driving DeepSeek Harness agents over JSON-RPC stdio
+2026-12-12T14:22:08.31Z,@openkuke-ai/avi-api-gateway,0.3.0-rc.1,pukecai,MIT,1278011,Typert Remote Host dispatcher and Client API endpoint
+2026-12-12T14:22:11.067Z,@rivunex/reactivity,0.1.0-alpha.1,akhi-ninja,MIT,12741,Experimental platform-independent synchronous signal runtime. No DOM or third-party runtime dependencies.
+2026-12-12T14:22:13.754Z,@openkuke-ai/avi-api-job-controller,0.3.0-rc.1,pukecai,MIT,238938,Job Remote observation stream and the reference-counted client job-output service
+2026-12-12T14:22:19.374Z,@openkuke-ai/avi-api-remote-access,0.3.0-rc.1,pukecai,MIT,259490,Method-level Remote access control for non-owner Peers and the per-Peer access snapshot
+2026-12-12T14:22:26.213Z,@openkuke-ai/avi-api-remotes,0.3.0-rc.1,pukecai,MIT,2812134,Remote BFF assembly for application-selected Host capabilities
+2026-12-12T14:22:32.528Z,@openkuke-ai/avi-api-session-controller,0.3.0-rc.1,pukecai,MIT,2500113,"Session Remote commands, cold reads, and live control transport"
+2026-12-12T14:22:33.143Z,@arnx-dev/vigia,0.1.0,arnxdev,Apache-2.0,237670,Tells you which lines of your code a vendor's API change will break: reads vendor changelogs daily and reports affected calls as file:line
+2026-12-12T14:22:37.795Z,@openkuke-ai/avi-api-settings-controller,0.3.0-rc.1,pukecai,MIT,244728,Remote owner for the configuration surfaces over the settings-domain seams
+2026-12-12T14:22:44.267Z,@openkuke-ai/avi-api-terminal-controller,0.3.0-rc.1,pukecai,MIT,875103,"Session-owned interactive terminals with shell discovery, screen recovery and typed Remote control"
+2026-12-12T14:22:47.597Z,@grame/faustprobe,0.1.0,grame,MIT,786078,"Offline probe of a Faust DSP on faustwasm: render, statistics, sweeps, sound descriptors, BS.1770 loudness, frequency response, comparisons. A TypeScript port of faust-rs's faustprobe."
+2026-12-12T14:22:49.872Z,@openkuke-ai/avi-api-workspace-controller,0.3.0-rc.1,pukecai,MIT,501727,Workspace Remote commands and reconnect-safe state transport
+2026-12-12T14:22:55.893Z,@openkuke-ai/avi-api-workspace-files,0.3.0-rc.1,pukecai,MIT,586069,"Workspace file service and Client resource provider: bounded reads, directory listing, and live metadata over the workspaceFiles Remote namespace, plus verified native desktop opening over desktopFil…"
+2026-12-12T14:23:00.705Z,@openkuke-ai/avi-attachment,0.3.0-rc.1,pukecai,MIT,128668,Durable immutable attachment storage seam for the DeepSeek Harness
+2026-12-12T14:23:01.391Z,dsh-plugin-finals-tutor,0.2.0,severin189,,319594,用课件、录播和试题排出理工科期末复习大纲，逐步讲清推导、建模与算法。
+2026-12-12T14:23:05.66Z,@openkuke-ai/avi-attachment-local,0.3.0-rc.1,pukecai,MIT,227857,Private content-addressed DSH_HOME attachment storage
+2026-12-12T14:23:14.75Z,@openkuke-ai/avi-app-boot,0.3.0-rc.1,pukecai,MIT,1177505,"Shared boot glue for the app bins: .env loading, fail-loud Loader guards, snapshot-aware config resolution, and the Loader boot sequence"
+2026-12-12T14:23:19.733Z,@openkuke-ai/avi-cmdline,0.3.0-rc.1,pukecai,MIT,48029,Immutable command-line handoff from a dsh launcher to any app plugin that injects cmdlineArgs
+2026-12-12T14:23:25.191Z,@openkuke-ai/avi-config-editor,0.3.0-rc.1,pukecai,MIT,76251,Persist plugin configuration through profile patches and Loader reconciliation
+2026-12-12T14:23:31.221Z,@openkuke-ai/avi-hmr,0.3.0-rc.1,pukecai,MIT,259148,Coordinated module and profile configuration hot reload
+2026-12-12T14:23:38.11Z,@openkuke-ai/avi-plugin-manager,0.3.0-rc.1,pukecai,MIT,1259025,"Current-profile plugin and bundle management shared by dsh CLI, Web and agent tools"
+2026-12-12T14:23:44.291Z,@openkuke-ai/avi-plugin-market,0.3.0-rc.1,pukecai,MIT,531862,Configured plugin market indexes for the Web Discover page and the plugin_market agent tool
+2026-12-12T14:23:49.623Z,@openkuke-ai/avi-remote-config,0.3.0-rc.1,pukecai,MIT,90352,Periodic remote configuration retrieval with persistent validated snapshots
+2026-12-12T14:23:53.537Z,@openkuke-ai/avi-browser-use,0.3.0-rc.1,pukecai,MIT,19746,Exclusive named browser-use provider registration
+2026-12-12T14:23:58.699Z,@openkuke-ai/avi-acp-app,0.3.0-rc.1,pukecai,MIT,19094,The dsh ACP profile bundle: automation-only JSON-RPC stdio and process lifecycle over dsh-base
+2026-12-12T14:24:04.604Z,@openkuke-ai/avi-base,0.3.0-rc.1,pukecai,MIT,53083,"The shared dsh core as a profile bundle: the first patch layer of base-backed profiles, inserting core rows over the empty profile root"
+2026-12-12T14:24:10.825Z,@openkuke-ai/avi-headless,0.3.0-rc.1,pukecai,MIT,177379,"The dsh one-shot bundle: a direct core Agent/Session runner over dsh-base with no Host, HTTP, or browser layer"
+2026-12-12T14:24:16.629Z,@openkuke-ai/avi-sdk-app,0.3.0-rc.1,pukecai,MIT,44322,The dsh SDK profile bundle: stdio JSON-RPC serving and process lifecycle over dsh-base
+2026-12-12T14:24:23.351Z,@openkuke-ai/avi-sdk-minimal,0.3.0-rc.1,pukecai,MIT,26284,"The standalone minimal SDK profile bundle: JSON-RPC, one DeepSeek adapter, persistent shell, and JSONL sessions"
+2026-12-12T14:24:29.22Z,@celvaron/explora-service-manifest,0.1.0,maciej.puchala,MIT,220966,"Shared contracts between Explora and AI Workspace: JSON Schemas, fixtures, canonical JSON, SHA-256 and Ed25519 signing."
+2026-12-12T14:24:29.424Z,@openkuke-ai/avi-sdk-preset,0.3.0-rc.1,pukecai,MIT,58165,The dsh SDK preset profile bundle: the Web agent presets over the SDK application
+2026-12-12T14:24:35.331Z,@openkuke-ai/avi-web-app,0.3.0-rc.1,pukecai,MIT,173851,"The dsh browser-surface bundle: the web patch layer over dsh-base plus the runtime glue plugin (frontend dist serving, bash runtime variables, URL line)"
+2026-12-12T14:24:39.125Z,@openkuke-ai/avi-client-config,0.3.0-rc.1,pukecai,MIT,19657,Types of browser-synced plugin configuration
+2026-12-12T14:24:45.873Z,@openkuke-ai/avi-client-connection,0.3.0-rc.1,pukecai,MIT,516993,Authenticated RPC transport and generation lifecycle
+2026-12-12T14:24:52.101Z,@openkuke-ai/avi-client-file-upload,0.3.0-rc.1,pukecai,MIT,327728,"Agent-scoped browser file upload, streaming intake, and staged receipt service"
+2026-12-12T14:24:59.189Z,@openkuke-ai/avi-client-hmr,0.3.0-rc.1,pukecai,MIT,136567,Web client graph and rebuilt-bundle delivery over an authenticated Remote stream
+2026-12-12T14:25:01.695Z,dsh-evergreen,0.1.0,q8247990,MIT,204442,"Shared current state for every session in one DeepSeek Harness workspace — register knowledge by topic in plain Markdown, AI writes outside a topic become proposals you approve, changes leave a one-l…"
+2026-12-12T14:25:05.23Z,@openkuke-ai/avi-client-locale,0.3.0-rc.1,pukecai,MIT,294084,"Locale plugin: Host-backed preference, extensible language catalog, browser fallback, and typed built-in dictionaries"
+2026-12-12T14:25:15.381Z,@openkuke-ai/avi-client-modules,0.3.0-rc.1,pukecai,MIT,663623,"Client module system, dual-face: node half composes the __DSH_BOOT__ entry graph (incremental dsh.client scan, bundle route, index tap, webPlugins service); browser half is the lazy-CJS module table…"
+2026-12-12T14:25:23.217Z,@openkuke-ai/avi-client-product-analytics,0.3.0-rc.1,pukecai,MIT,113360,Desktop product event collection and authenticated Host reporting
+2026-12-12T14:25:32.37Z,@openkuke-ai/avi-client-remote-connection,0.3.0-rc.1,pukecai,MIT,1134820,"QR login, private login links, and owner-approved browser pairing"
+2026-12-12T14:25:37.974Z,@openkuke-ai/avi-client-resources,0.3.0-rc.1,pukecai,MIT,63070,"Unified client resource model: protocol-registered providers turn URL addresses into live values, consumed through the useResource global standard hook"
+2026-12-12T14:25:39.246Z,paravion,0.1.0,susanacharya,MIT,9564,"Add your app's new signups to Paravion, the email platform your AI runs and you approve. One call, no dependencies, never throws."
+2026-12-12T14:25:42.635Z,@openkuke-ai/avi-client-script-realm,0.3.0-rc.1,pukecai,MIT,30225,Direct-reference script environments and Cordis-owned provider registration
+2026-12-12T14:25:46.752Z,@openkuke-ai/avi-client-script-realm-iframe,0.3.0-rc.1,pukecai,MIT,40564,Optional iframe ScriptRealm provider
+2026-12-12T14:25:52.493Z,@openkuke-ai/avi-client-shortcuts,0.3.0-rc.1,pukecai,MIT,342652,Application keyboard command registry and physical-key routing
+2026-12-12T14:25:56.841Z,@openkuke-ai/avi-client-store,0.3.0-rc.1,pukecai,MIT,65716,React-free observable and snapshot-store contracts with the shared Zustand/Immer engine
+2026-12-12T14:26:02.448Z,@openkuke-ai/avi-client-ui-account-notifications,0.3.0-rc.1,pukecai,MIT,124275,Display account notifications and refresh localized content
+2026-12-12T14:26:08.057Z,@openkuke-ai/avi-client-ui-action-cards,0.3.0-rc.1,pukecai,MIT,125763,"Action cards below completed answers: the shared card frame, kind bodies and the layer that hides the answer blocks offering them"
+2026-12-12T14:26:14.452Z,@openkuke-ai/avi-client-ui-agent-preset,0.3.0-rc.1,pukecai,MIT,828258,"Agent-preset surfaces: the default for later sessions, this session's seat, and the composition editor"
+2026-12-12T14:26:19.986Z,@openkuke-ai/avi-client-ui-agent-team,0.3.0-rc.1,pukecai,MIT,216951,Web shared task board for a subagent tree
+2026-12-12T14:26:25.896Z,@openkuke-ai/avi-client-ui-approval,0.3.0-rc.1,pukecai,MIT,135215,Approval composer takeover over the scoped Remote Event waterfall
+2026-12-12T14:26:32.358Z,@openkuke-ai/avi-client-ui-attachment,0.3.0-rc.1,pukecai,MIT,306281,"Dynamic attachment presentation plugin for conversation input, message-image, and trajectory image slots"
+2026-12-12T14:26:39.157Z,@openkuke-ai/avi-client-ui-brand-official,0.3.0-rc.1,pukecai,MIT,471339,Official DeepSeek Harness brand artwork and click-triggered home background
+2026-12-12T14:26:45.747Z,@openkuke-ai/avi-client-ui-chat,0.3.0-rc.1,pukecai,MIT,3474283,"Chat Conversation target, node definitions, renderers, and details surface"
+2026-12-12T14:26:51.796Z,@openkuke-ai/avi-client-ui-commands,0.3.0-rc.1,pukecai,MIT,497242,"Client command surface: global directory cache, '/' source, three command UI kinds, popupSelect registry"
+2026-12-12T14:26:58.321Z,@openkuke-ai/avi-client-ui-connector-account,0.3.0-rc.1,pukecai,MIT,280207,"Connector account surfaces: the Host registry CLI app plugins and MCP connectors register their accounts with, and the Plugins page section, title tag, activation prompt, and notices it serves over o…"
+2026-12-12T14:27:04.516Z,@openkuke-ai/avi-client-ui-context-menu,0.3.0-rc.1,pukecai,MIT,171617,"Typed, plugin-extensible context menus with captured targets and shared Web presentation"
+2026-12-12T14:27:12.674Z,@openkuke-ai/avi-client-ui-conversation,0.3.0-rc.1,pukecai,MIT,4062171,"Target-neutral Conversation assembly, shell, composer, queue, and view navigation"
+2026-12-12T14:27:19.404Z,@openkuke-ai/avi-client-ui-creation-recommendations,0.3.0-rc.1,pukecai,MIT,165928,"Body of the personalized page card: location choice, creation progress, Undo and Restore"
+2026-12-12T14:27:26.195Z,@openkuke-ai/avi-client-ui-deliverables,0.3.0-rc.1,pukecai,MIT,618158,"Changed-files card with per-file comparison tabs, delivery cards, and clickable final-response file references for Web"
+2026-12-12T14:27:31.617Z,@openkuke-ai/avi-client-ui-device-info,0.3.0-rc.1,pukecai,MIT,79516,On-demand browser device information from User-Agent and browser APIs
+2026-12-12T14:27:38.539Z,@openkuke-ai/avi-client-ui-directory-picker-browse,0.3.0-rc.1,pukecai,MIT,260440,"In-app directory browsing surface: provider of the `directory.browser.web` Component Factory, rendering the host's listing and creation primitives"
+2026-12-12T14:27:44.745Z,@openkuke-ai/avi-client-ui-directory-picker-native,0.3.0-rc.1,pukecai,MIT,37269,"Native directory-picker surface: provider of the `directory.browser.native` Component Factory, a renderless driver of the local Desktop or Host OS chooser"
+2026-12-12T14:27:50.054Z,@openkuke-ai/avi-client-ui-dockkit,0.3.0-rc.1,pukecai,MIT,792689,"Docking layout kit: split-tree engine with invertible operations, and the React components that render and drive it (zero cordis)"
+2026-12-12T14:27:57.22Z,@openkuke-ai/avi-client-ui-entry-customization,0.3.0-rc.1,pukecai,MIT,72430,"Customize plugin entries in the left sidebar, conversation views, and right sidebar, and quickly create new plugins."
+2026-12-12T14:28:01.592Z,@httpgres/client,0.0.0-stage,fearlessfara,,338,Temporary package placeholder for staged publishing
+2026-12-12T14:28:03.456Z,@httpgres/drizzle,0.0.0-stage,fearlessfara,,339,Temporary package placeholder for staged publishing
+2026-12-12T14:28:04.884Z,@openkuke-ai/avi-client-ui-file-actions,0.3.0-rc.1,pukecai,MIT,202991,Original-file saving and image clipboard actions for Web and Desktop
+2026-12-12T14:28:11.327Z,@openkuke-ai/avi-client-ui-file-drag,0.3.0-rc.1,pukecai,MIT,163262,Application-owned file drag transfers and localized failure feedback
+2026-12-12T14:28:18.626Z,@openkuke-ai/avi-client-ui-goal,0.3.0-rc.1,pukecai,MIT,156074,"Session goal surface: GoalBar docked above the composer, read from the goal session projection"
+2026-12-12T14:28:23.074Z,@remotex-labs/xjet-coverage,1.0.0,GitHub Actions,MPL-2.0,229825,xJet-coverage: Code coverage for xJet on any JavaScript engine
+2026-12-12T14:28:24.74Z,@openkuke-ai/avi-client-ui-input-trigger,0.3.0-rc.1,pukecai,MIT,360128,"Input trigger pipeline: '/' and '@' detection, candidate menu, pick routing to registered sources"
+2026-12-12T14:28:30.565Z,@openkuke-ai/avi-client-ui-jobs,0.3.0-rc.1,pukecai,MIT,121784,Session panel background-job list with on-demand streaming record panels
+2026-12-12T14:28:36.552Z,@openkuke-ai/avi-client-ui-layout,0.3.0-rc.1,pukecai,MIT,252360,"Shell plugin: three-column AppFrame with drag handles, ctx.layout viewing-state service (navigation + panels)"
+2026-12-12T14:28:43.32Z,@openkuke-ai/avi-client-ui-message-feedback,0.3.0-rc.1,pukecai,MIT,219410,"The Web feedback surface: per-message Like/Dislike in the assistant-message action strip and the feedback dialog behind both ratings and /feedback, backed by the messageFeedback and sessionFeedback H…"
+2026-12-12T14:28:49Z,@openkuke-ai/avi-client-ui-model-selection,0.3.0-rc.1,pukecai,MIT,498391,"Model selection over the shared model catalog, Session projection, and session.selectModel"
+2026-12-12T14:28:55.765Z,@openkuke-ai/avi-client-ui-open-in-app,0.3.0-rc.1,pukecai,MIT,363778,Session application submenus and native opening controls for directories and previewed files
+2026-12-12T14:29:01.519Z,@openkuke-ai/avi-client-ui-permission-presets,0.3.0-rc.1,pukecai,MIT,252899,Permission surfaces: a new-session default in General settings and a current-session /permission popup over the permissions projection
+2026-12-12T14:29:07.349Z,@openkuke-ai/avi-client-ui-plan,0.3.0-rc.1,pukecai,MIT,253431,"Plan mode controls, persistent transcript plan cards, and sidebar Markdown previews"
+2026-12-12T14:29:14.556Z,@openkuke-ai/avi-client-ui-plugin-manager,0.3.0-rc.1,pukecai,MIT,2061737,"Plugin management for the dsh web client: the sidebar Plugins panel installs, enables, disables, retries, and composes installed plugin packages"
+2026-12-12T14:29:19.062Z,elysian-di,0.1.1,jirayusueb,MIT,61878,"Typed, zero-dependency dependency injection container for Bun, Node and Deno"
+2026-12-12T14:29:19.976Z,@openkuke-ai/avi-client-ui-plugin-market,0.3.0-rc.1,pukecai,MIT,507494,Discover tab of the dsh web Plugins page: browse configured plugin market indexes and install their bundles
+2026-12-12T14:29:27.476Z,@openkuke-ai/avi-client-ui-plugin-recommendations,0.3.0-rc.1,pukecai,MIT,151072,Official plugin card body with catalog text and enabling
+2026-12-12T14:29:35.377Z,@openkuke-ai/avi-client-ui-primitives,0.3.0-rc.1,pukecai,MIT,19003410,"Pure React atoms for the dsh web UI: controls, icons, markdown, and JSON inspectors (zero cordis)"
+2026-12-12T14:29:37.427Z,@scrapeloom/core,1.0.0,akucz,MIT,498449,"Declarative, JSON-serializable web scraper definitions: JSON APIs, HTML (CSS selectors), embedded JSON / hydration state, and React Server Components, with JSON Schema inputs, RFC 6570 URL templates,…"
+2026-12-12T14:29:39.184Z,@scrapeloom/definitions,1.0.0,akucz,MIT,164264,"Curated, tested ScrapeLoom scraper definitions: page metadata, articles, products, recipes, events, jobs, feeds, sitemaps, oEmbed, Shopify, WordPress, and popular public APIs."
+2026-12-12T14:29:40.351Z,@openkuke-ai/avi-client-ui-react,0.3.0-rc.1,pukecai,MIT,1298079,"React, React DOM, and TanStack Virtual, provided to the browser module table by one replaceable row"
+2026-12-12T14:29:42.543Z,quintus-cli,0.1.0,quintuscloud,MIT,33883,"Quintus on the command line: post-quantum exposure scanner, calldata decoder, ML-DSA-65 signature verifier and offline key derivation for Robinhood Chain"
+2026-12-12T14:29:46.28Z,@openkuke-ai/avi-client-ui-reference,0.3.0-rc.1,pukecai,MIT,244842,Unified Web @file and @session reference source
+2026-12-12T14:29:48.567Z,@plainnib/theme-mono,0.1.0,thepixelme,MIT AND OFL-1.1,119688,"Mono, a black-and-white theme for plainnib docs sites, set in Geist and Geist Mono."
+2026-12-12T14:29:50.603Z,@plainnib/theme-canvas,0.1.0,thepixelme,MIT AND OFL-1.1,53717,"Canvas, a theme for plainnib docs sites: a white sheet on a soft grey page, with a blue accent and Figtree."
+2026-12-12T14:29:52.793Z,@plainnib/theme-night,0.1.0,thepixelme,MIT AND OFL-1.1,126251,"Night, a theme for plainnib docs sites made for dark mode, with Space Grotesk headings and JetBrains Mono code."
+2026-12-12T14:29:53.805Z,@openkuke-ai/avi-client-ui-renderer,0.3.0-rc.1,pukecai,MIT,509242,"Browser UI renderer: React slot bindings, ctx.uiRenderer, and the assembled application root"
+2026-12-12T14:29:59.925Z,@openkuke-ai/avi-client-ui-responsive,0.3.0-rc.1,pukecai,MIT,27436,Window media-query answers and mobile-device detection for every Web Client Slot component
+2026-12-12T14:30:10.033Z,@openkuke-ai/avi-client-ui-schedule,0.3.0-rc.1,pukecai,MIT,2692978,Host task management page and Session reminder catalog
+2026-12-12T14:30:16.379Z,@openkuke-ai/avi-client-ui-secret-mask,0.3.0-rc.1,pukecai,MIT,170028,Web display masking for recognized credentials in sent user text
+2026-12-12T14:30:23.669Z,@openkuke-ai/avi-client-ui-session,0.3.0-rc.1,pukecai,MIT,155933,Session Controller adapter for React and session-scoped slots
+2026-12-12T14:30:30.671Z,@openkuke-ai/avi-client-ui-session-panel,0.3.0-rc.1,pukecai,MIT,733586,"Floating Session panel opened from the Session header, composed of sections that plugins register"
+2026-12-12T14:30:34.323Z,@sunsy30-repo/bmfts-minisearch,0.6.0,sunsy30,MIT,57051,MiniSearch adapter for the BiliMusic FTS contract
+2026-12-12T14:30:36.876Z,@openkuke-ai/avi-client-ui-session-status,0.3.0-rc.1,pukecai,MIT,166180,"Client Session status table over Host reading records: running state, the effective pending interaction, and read or unread reminders shared by clients of one Host"
+2026-12-12T14:30:42.288Z,acc-skills,1.0.1,anas_love_ahona,MIT,15332839,SkillForge — 512 AI agent skills + 163 specialist agents for Claude Code & Muse — install with one command.
+2026-12-12T14:30:42.318Z,@openkuke-ai/avi-client-ui-settings,0.3.0-rc.1,pukecai,MIT,256457,Settings domain base plugin: shared configuration forms and the canonical settings slot-type contract
+2026-12-12T14:30:53.372Z,@openkuke-ai/avi-client-ui-settings-account,0.3.0-rc.1,pukecai,MIT,5751401,Manage DeepSeek login and open Platform billing pages
+2026-12-12T14:30:59.33Z,@openkuke-ai/avi-client-ui-settings-agent-loop,0.3.0-rc.1,pukecai,MIT,69795,Settings page of the agent loop on the dsh web client's Plugins page: the parallel tool-call cap of the agent-loop namespace
+2026-12-12T14:31:05.312Z,@openkuke-ai/avi-client-ui-settings-general,0.3.0-rc.1,pukecai,MIT,571315,"Settings ownerless-copy and product onboarding plugin: the General section, shell trigger/header chrome content, settings dictionaries, and the versioned welcome notice"
+2026-12-12T14:31:05.831Z,@rivunex/core,0.1.0-alpha.1,akhi-ninja,MIT,6183,"Platform-neutral synchronous component setup and ownership. `component` preserves a typed setup function; `instantiate` executes setup once and returns its output, owner and disposer. Context values…"
+2026-12-12T14:31:11.564Z,@openkuke-ai/avi-client-ui-settings-models,0.3.0-rc.1,pukecai,MIT,1508956,Models settings and shared product-onboarding dialogs over existing settings and credential joins
+2026-12-12T14:31:12.035Z,@gregrickaby/next-datadog,1.0.0,gregrickaby,MIT,22354,Datadog logging and RUM for Next.js
+2026-12-12T14:31:17.558Z,@openkuke-ai/avi-client-ui-settings-session-log,0.3.0-rc.1,pukecai,MIT,48023,General settings control for Session-log upload with DeepSeek API requests
+2026-12-12T14:31:22.929Z,@openkuke-ai/avi-client-ui-settings-shell,0.3.0-rc.1,pukecai,MIT,78736,Settings page of the shell executor on the dsh web client's Plugins page: the command timeout and the per-stream output cap of the shell namespace
+2026-12-12T14:31:28.658Z,@openkuke-ai/avi-client-ui-settings-subagent,0.3.0-rc.1,pukecai,MIT,289671,"Settings page of Subagent delegation on the dsh web client's Plugins page: recursion depth, parallel capacity, the default Subagent model, and the models agents may choose for subagents"
+2026-12-12T14:31:35.355Z,@openkuke-ai/avi-client-ui-settings-web-search,0.3.0-rc.1,pukecai,MIT,309376,"Settings page for web search and fetch on the dsh web client's Plugins page: the Search and Fetch provider menus, the DeepSeek Search API result count, DeepSeek Search and Fetch API billing, and lega…"
+2026-12-12T14:31:41.662Z,@openkuke-ai/avi-client-ui-shortcuts,0.3.0-rc.1,pukecai,MIT,415345,"Keyboard shortcut reference, recording, and local preference editing"
+2026-12-12T14:31:47.457Z,@openkuke-ai/avi-client-ui-sidebar,0.3.0-rc.1,pukecai,MIT,290595,"Sidebar plugin: session multi-level tree, search, grouping, state dots"
+2026-12-12T14:31:50.592Z,sinura,1.0.0,adnan-rabban,MIT,187601,"Modular academic integrity skills (sinura, sinura-structure, sinura-latex) with offline manuscript-guard validator for AI coding agents."
+2026-12-12T14:31:53.241Z,@openkuke-ai/avi-client-ui-sidebar-browser,0.3.0-rc.1,pukecai,MIT,363724,Sandboxed Web browser tabs for the right Sidebar
+2026-12-12T14:32:03.463Z,@openkuke-ai/avi-client-ui-sidebar-documentpreview,0.3.0-rc.1,pukecai,MIT,24575655,"Extensible Sidebar previews for Office documents, spreadsheets, Markdown, code, images, PDF, HTML, and plain text"
+2026-12-12T14:32:09.71Z,@openkuke-ai/avi-client-ui-sidebar-files,0.3.0-rc.1,pukecai,MIT,942932,"The workspace files page and one workspace directory tree per pane beside docked and floating file previews, listed lazily over the workspaceFiles Remote namespace"
+2026-12-12T14:32:17.488Z,@openkuke-ai/avi-client-ui-sidebar-right,0.3.0-rc.1,pukecai,MIT,1047490,"Right Sidebar: the docking surface's session-bound state, its panel and header expand control, and the navigation service over it"
+2026-12-12T14:32:24.217Z,@openkuke-ai/avi-client-ui-sidebar-terminal,0.3.0-rc.1,pukecai,MIT,1293887,Interactive shell tabs for the right Sidebar
+2026-12-12T14:32:30.235Z,@openkuke-ai/avi-client-ui-skill,0.3.0-rc.1,pukecai,MIT,245546,Web skill references and the dedicated skill tool row
+2026-12-12T14:32:33.426Z,quota-night-shift,0.1.0,qinmanjiang,MIT,210183,"Sleep-time autonomous scheduler for local AI Agent CLIs (Codex, Antigravity, Claude Code) with real quota polling, budget brakes, checkpoint resume, and morning reports."
+2026-12-12T14:32:35.488Z,@openkuke-ai/avi-client-ui-slots,0.3.0-rc.1,pukecai,MIT,339499,"Slot registry pure core: typed ordinary Slots and reusable Component Factories, derived props, Store seats, and renderer installation"
+2026-12-12T14:32:41.614Z,@openkuke-ai/avi-client-ui-subagent,0.3.0-rc.1,pukecai,MIT,381355,"Subagent conversation catalog, continuation routing UI, and '@' reference source"
+2026-12-12T14:32:45.167Z,@novalhikari/create-webgen,2.0.19,novalhikari,,15203,CLI untuk membuat proyek template menggunakan Python
+2026-12-12T14:32:48.939Z,@openkuke-ai/avi-client-ui-theme,0.3.0-rc.1,pukecai,MIT,921974,Theme plugin: Host bootstrap for the pre-plugin palette; ThemeRuntime for light/dark/system state and icon replacements; --dsw-* token styles and Appearance settings row
+2026-12-12T14:32:56.6Z,@openkuke-ai/avi-client-ui-tool,0.3.0-rc.1,pukecai,MIT,1192974,Client Tool call-tree renderer and keyed per-tool presentation slot
+2026-12-12T14:33:02.606Z,lg-webos-remote,0.1.0,musicode1,MIT,59286,"Control LG webOS TVs from Node.js, Bun, and the browser."
+2026-12-12T14:33:06.262Z,@openkuke-ai/avi-client-ui-trajectory,0.3.0-rc.1,pukecai,MIT,2001419,Trajectory event ledger and timing overview with live tool-result inspection
+2026-12-12T14:33:12.919Z,@openkuke-ai/avi-client-ui-user-questions,0.3.0-rc.1,pukecai,MIT,514855,Web ask_user_question composer takeover and plan-review presentation UI
+2026-12-12T14:33:14.452Z,@berk-workspace/ui-components,0.0.1,berkezircan,,76129,"A Vue 3 component library built with **TypeScript**, **Vite**, **Storybook 8**, and **Vitest** — backed by a design-token system (colors, typography, spacing, radius) driven from `src/docs/foundation…"
+2026-12-12T14:33:18.865Z,@openkuke-ai/avi-client-ui-workflow-run,0.3.0-rc.1,pukecai,MIT,164592,Durable workflow-run Conversation Node and nested member disclosure for dsh web
+2026-12-12T14:33:25.257Z,@openkuke-ai/avi-client-ui-workspace,0.3.0-rc.1,pukecai,MIT,1615071,Workspace picker plugin: one WorkspacePicker registered into the sidebar and empty-state workspace slots
+2026-12-12T14:33:31.369Z,@openkuke-ai/avi-client-web,0.3.0-rc.1,pukecai,MIT,209283,"Web boot kernel: static module table, Cordis loader, framework-free boot page, and UI-renderer handoff"
+2026-12-12T14:33:32.355Z,@subtlegrain/dotrules,0.1.2,subtlegrain,MIT,106666,"Set up AI coding agents (Claude Code, Codex, Gemini, Cursor, Copilot, Devin Desktop/Windsurf) with short rules they actually follow, real guardrails, and a clear view of what each agent sees."
+2026-12-12T14:33:41.609Z,@openkuke-ai/avi-command-compact,0.3.0-rc.1,pukecai,MIT,34312,Human-facing slash command for explicit session compaction
+2026-12-12T14:33:47.456Z,@openkuke-ai/avi-compaction,0.3.0-rc.1,pukecai,MIT,98987,Abstract compaction service seam (ctx.compaction) for the DeepSeek Harness
+2026-12-12T14:33:53.004Z,@openkuke-ai/avi-compaction-basic,0.3.0-rc.1,pukecai,MIT,250938,Token-meter-driven compaction policy and LLM summarization backend for the DeepSeek Harness
+2026-12-12T14:33:58.24Z,@openkuke-ai/avi-compaction-image-offload,0.3.0-rc.1,pukecai,MIT,54793,Durable image offload for image-capable routes: replace over-budget request images with placeholders and retry
+2026-12-12T14:34:03.958Z,@openkuke-ai/avi-compaction-tool-result-pruner,0.3.0-rc.1,pukecai,MIT,56930,Replay-safe model-free head/middle/tail pruning for tool-result surface nodes
+2026-12-12T14:34:08.371Z,@openkuke-ai/avi-computer-use,0.3.0-rc.1,pukecai,MIT,20580,Exclusive named computer-use provider registration
+2026-12-12T14:34:14.071Z,@openkuke-ai/avi-cli-account,0.3.0-rc.1,pukecai,MIT,158181,"Host Service of CLI app plugins: each plugin registers its third-party CLI and account, and the Service gives the model the CLI's absolute path, runs one account operation at a time, and shows the ac…"
+2026-12-12T14:34:20.445Z,@openkuke-ai/avi-dingtalk,0.3.0-rc.1,pukecai,MIT,466704,"DingTalk plugin: the official dws CLI with its skills, and sign-in from the Plugins page"
+2026-12-12T14:34:30.51Z,@openkuke-ai/avi-feishu,0.3.0-rc.1,pukecai,MIT,489734,"Feishu plugin: the official lark-cli with its embedded skills, and account connection from the Plugins page"
+2026-12-12T14:34:37.122Z,@openkuke-ai/avi-linear,0.3.0-rc.1,pukecai,MIT,338282,"Linear plugin: Linear's hosted MCP server, authorized through the shared MCP manager"
+2026-12-12T14:34:43.475Z,ciacco,0.1.0,akimibks,MIT,9304608,"CLI for the Ciacco music player: drive the desktop app from a terminal or an agent, with an MCP server included."
+2026-12-12T14:34:43.857Z,@openkuke-ai/avi-notion,0.3.0-rc.1,pukecai,MIT,323121,"Notion plugin: Notion's hosted MCP server, authorized through the shared MCP manager"
+2026-12-12T14:34:49.301Z,@openkuke-ai/avi-tencent-docs,0.3.0-rc.1,pukecai,MIT,351507,"Tencent Docs plugin: Tencent Docs' hosted MCP server, authorized through the shared MCP manager"
+2026-12-12T14:34:51.25Z,pr-alerts-mcp,0.1.1,bahpayeeritik_,MIT,2216820,"MCP server for Cursor: turns a GitHub PR into an ordered frontend API flow, a DB call inventory, and Coralogix / Metabase alert queries."
+2026-12-12T14:34:55.654Z,@openkuke-ai/avi-tencent-meeting,0.3.0-rc.1,pukecai,MIT,435622,"Tencent Meeting plugin: the official tmeet with its skill, and account connection from the Plugins page"
+2026-12-12T14:35:01.907Z,@openkuke-ai/avi-upstream-skills,0.3.0-rc.1,pukecai,MIT,100639,"Host Service of CLI app plugins: each plugin registers its entry skill and a pinned directory of the vendor's GitHub repository, and the Service downloads that directory into the DSH cache and lists…"
+2026-12-12T14:35:03.343Z,wifree-pool-plugin,0.1.0,zhangdayao,MIT,60920,WiFree 共享池插件：池目录、池对接、信息发布与获取，供任何智能体通过 MCP 或代码调用。
+2026-12-12T14:35:07.885Z,@openkuke-ai/avi-wecom,0.3.0-rc.1,pukecai,MIT,394272,"WeCom plugin: the official wecom-cli with its skills, and authorization from the Plugins page"
+2026-12-12T14:35:13.616Z,@openkuke-ai/avi-agent-instructions,0.3.0-rc.1,pukecai,MIT,380293,Workspace context loader for AGENTS.md/CLAUDE.md instruction files
+2026-12-12T14:35:18.704Z,@openkuke-ai/avi-file-reference,0.3.0-rc.1,pukecai,MIT,108382,File-reference discovery contract and shared @file grammar
+2026-12-12T14:35:24.9Z,@openkuke-ai/avi-file-reference-local,0.3.0-rc.1,pukecai,MIT,81557,Local-filesystem ctx.fileReferences provider with bounded fuzzy indexes
+2026-12-12T14:35:35.041Z,@openkuke-ai/avi-harness-dev-context,0.3.0-rc.1,pukecai,MIT,49898,Model context naming the DeepSeek Harness checkout and Web GUI URL without letting either change the system prompt
+2026-12-12T14:35:40.27Z,@openkuke-ai/avi-latest-reminder,0.3.0-rc.1,pukecai,MIT,42541,Durable per-turn user metadata in the DeepSeek chat application's reminder format
+2026-12-12T14:35:46.197Z,@openkuke-ai/avi-session-reference,0.3.0-rc.1,pukecai,MIT,272373,Cross-session snapshot references and durable untrusted model context (ctx.sessionReferenceResolver)
+2026-12-12T14:35:51.41Z,@openkuke-ai/avi-time-context,0.3.0-rc.1,pukecai,MIT,68327,Durable per-step context with the current time and elapsed time
+2026-12-12T14:35:57.227Z,@openkuke-ai/avi-tmux-context,0.3.0-rc.1,pukecai,MIT,140013,Opt-in durable per-step context with this agent's tmux pane and window location
+2026-12-12T14:36:04.269Z,@openkuke-ai/avi-working-directory-context,0.3.0-rc.1,pukecai,MIT,26334,Required runtime context naming the Session's current working directory
+2026-12-12T14:36:10.095Z,@openkuke-ai/avi-agent,0.3.0-rc.1,pukecai,MIT,315609,"Agent interface, registry, initiator scope, and event vocabulary for the DeepSeek Harness"
+2026-12-12T14:36:17.056Z,@openkuke-ai/avi-agent-default-model,0.3.0-rc.1,pukecai,MIT,25873,Default model selection shared by Agent entry points
+2026-12-12T14:36:23.48Z,@openkuke-ai/avi-agent-loop,0.3.0-rc.1,pukecai,MIT,281606,The concrete agent loop plugin for the DeepSeek Harness
+2026-12-12T14:36:29.152Z,@openkuke-ai/avi-agent-tool-presentation,0.3.0-rc.1,pukecai,MIT,24060,Deprecated tool presentation selector; use dsh-tool-registry-native or dsh-tool-registry-ptc directly
+2026-12-12T14:36:34.588Z,@openkuke-ai/avi-scope,0.3.0-rc.1,pukecai,MIT,65405,"Scoped-context registration primitive (scope tags, scope-filtered event dispatch) for the DeepSeek Harness"
+2026-12-12T14:36:39.447Z,@openkuke-ai/avi-session,0.3.0-rc.1,pukecai,MIT,392174,"Session definitions for the DeepSeek Harness: types, constants, type guards, and validators; @openkuke-ai/avi-session-store provides ctx.sessions"
+2026-12-12T14:36:45.561Z,@openkuke-ai/avi-session-data,0.3.0-rc.1,pukecai,MIT,193245,Session data layer for the DeepSeek Harness: the data views behind ctx.sessions and the abstract ctx.sessionData service that creates and opens them
+2026-12-12T14:36:52.348Z,@openkuke-ai/avi-session-store,0.3.0-rc.1,pukecai,MIT,266459,Event-sourced session store for the DeepSeek Harness: the plugin that provides ctx.sessions
+2026-12-12T14:36:58.982Z,@openkuke-ai/avi-system-prompt,0.3.0-rc.1,pukecai,MIT,183751,System prompt assembly registry for the DeepSeek Harness
+2026-12-12T14:37:04.573Z,@openkuke-ai/avi-tool-registry-native,0.3.0-rc.1,pukecai,MIT,15533,Native tool registry plugin
+2026-12-12T14:37:10.939Z,@openkuke-ai/avi-tool-registry-ptc,0.3.0-rc.1,pukecai,MIT,386781,"PTC program execution, tool bindings, and generated SDK prompts"
+2026-12-12T14:37:13.872Z,persona-avatars,0.1.0,geetmore,MIT,183982,"Professional animated, deterministic SVG avatars for React and the web."
+2026-12-12T14:37:17.443Z,@openkuke-ai/avi-tools,0.3.0-rc.1,pukecai,MIT,703019,Tool registry and execution pipeline for the DeepSeek Harness
+2026-12-12T14:37:21.637Z,@openkuke-ai/avi-authorization,0.3.0-rc.1,pukecai,MIT,103662,Authorization seam (ctx.authorization): plugin-owned flows that obtain a credential through a conversation with the human
+2026-12-12T14:37:25.653Z,@openkuke-ai/avi-credentials,0.3.0-rc.1,pukecai,MIT,99359,"Abstract credential seam (ctx.credentials): settings carry references to secrets, providers own the values"
+2026-12-12T14:37:29.779Z,@openkuke-ai/avi-credentials-local,0.3.0-rc.1,pukecai,MIT,153752,File-backed credentials provider ($DSH_HOME/.env under the live process environment) for the DeepSeek Harness
+2026-12-12T14:37:36.067Z,@openkuke-ai/avi-deliverable-file-references,0.3.0-rc.1,pukecai,MIT,19297,Shared model guidance for file links and deliverables across DeepSeek Harness hosts
+2026-12-12T14:37:42.879Z,@openkuke-ai/avi-tool-present,0.3.0-rc.1,pukecai,MIT,39478,Explicit workspace file delivery declarations for the DeepSeek Harness
+2026-12-12T14:37:46.483Z,llmmart,0.1.0,cizaphil,MIT,19575,"Official LLM Mart CLI — install public, paid, personal vault, and team registry AI skills for Claude Code, Cursor, and Codex, and screen skills for prompt injection."
+2026-12-12T14:37:48.621Z,@openkuke-ai/avi-workspace-changes,0.3.0-rc.1,pukecai,MIT,247274,"Per-turn workspace file changes recorded from git working-tree snapshots and whole-file captures, with per-file comparisons, for the DeepSeek Harness"
+2026-12-12T14:37:52.533Z,rocketbox-threejs,0.1.0,chbassem,MIT,138537,"Load the Microsoft Rocketbox avatars in three.js: skeleton, face shapes, shared animations and detail levels"
+2026-12-12T14:37:54.173Z,@openkuke-ai/avi-office-kit,0.3.0-rc.1,pukecai,MIT,444711,"Shared Office rendering, conversion, and recalculation with bounded queues and caching"
+2026-12-12T14:38:01.172Z,@acexy/mysql-mcp-darwin-arm64,0.1.0,acexy,Apache-2.0,23144948,mysql-mcp native binary for darwin-arm64
+2026-12-12T14:38:02.718Z,@openkuke-ai/avi-tool-document,0.3.0-rc.1,pukecai,MIT,151626,"Model-facing Office tools for rendering, converting, and recalculating documents"
+2026-12-12T14:38:08.465Z,@openkuke-ai/avi-experimental-api-speech-to-text,0.3.0-rc.1,pukecai,MIT,125022,Authenticated experimental speech transcription for browser clients
+2026-12-12T14:38:14.906Z,@openkuke-ai/avi-app-cast,0.3.0-rc.1,pukecai,MIT,535511,Experimental Agent application casting through Desktop shared textures
+2026-12-12T14:38:18.393Z,@starside-io/nightside-carrier-file,0.5.0-rc.1,crimson-med,Apache-2.0 OR MIT,40947,"File carrier for Nightside: tell a .nightside file's kind by its first byte, name it, and offer it as a download."
+2026-12-12T14:38:20.332Z,@openkuke-ai/avi-experimental-auto-review,0.3.0-rc.1,pukecai,MIT,280703,Per-tool LLM authorization review for the DeepSeek Harness Auto permission preset
+2026-12-12T14:38:22.517Z,@starside-io/nightside-carrier-qr,0.5.0-rc.1,crimson-med,Apache-2.0 OR MIT,111862,"QR carrier for Nightside: a sealed message or descriptor as numbered QR frames, and the project's own alphanumeric QR encoder."
+2026-12-12T14:38:25.25Z,@openkuke-ai/avi-experimental-badge-skill-bundle,0.3.0-rc.1,pukecai,MIT,166643,"Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs."
+2026-12-12T14:38:26.517Z,raqm-icons,0.1.0,maher-fayad,MIT,11458765,"Raqm Icons: original pixel icons on a 24 cell grid. React, SVG, sprite, Iconify, icon font, and an agent layer (MCP server, skill, llms.txt) with English and Arabic search."
+2026-12-12T14:38:27.02Z,@starside-io/nightside-carrier-dns,0.5.0-rc.1,crimson-med,Apache-2.0 OR MIT,179901,"DNS carrier for Nightside: send a sealed message as DNS queries, and the name server that assembles them for a drop."
+2026-12-12T14:38:31.484Z,@starside-io/nightside-carrier-folder,0.5.0-rc.1,crimson-med,Apache-2.0 OR MIT,69269,"Folder carrier for Nightside: write sealed messages into a shared folder and read them back, in Node."
+2026-12-12T14:38:33.092Z,dsh-smart-notes,0.1.0,brungcm,MIT,10287780,"Smart notes for DeepSeek Harness: Google-Keep-style notes with links (YouTube, X, Instagram, articles) and files, read and summarized by an LLM in your chosen note-taking framework, related to your o…"
+2026-12-12T14:38:33.131Z,@openkuke-ai/avi-experimental-browser-use-chrome-devtools-mcp,0.3.0-rc.1,pukecai,MIT,25196,Experimental per-Session Chromium browser tools through chrome-devtools-mcp
+2026-12-12T14:38:39.1Z,@openkuke-ai/avi-experimental-browser-use-playwright-mcp,0.3.0-rc.1,pukecai,MIT,25673,Experimental per-Session Chromium browser tools through @playwright/mcp
+2026-12-12T14:38:44.892Z,@openkuke-ai/avi-experimental-browser-use-runtime,0.3.0-rc.1,pukecai,MIT,96260,Session-owned browser resource lifecycles and MCP integration for experimental providers
+2026-12-12T14:38:49.86Z,sanity-plugin-video-manager,1.0.0,mathishh,MIT,904419,"Video library for Sanity Studio: upload, manage and pick videos stored on S3 or Cloudflare R2"
+2026-12-12T14:38:51.782Z,@openkuke-ai/avi-experimental-browser-use-stagehand-native,0.3.0-rc.1,pukecai,MIT,138697,Experimental Stagehand browser tools with separately configured native models
+2026-12-12T14:38:57.711Z,@openkuke-ai/avi-experimental-claude-code-mods,0.3.0-rc.1,pukecai,MIT,745274,Experimental bridge: load Claude Code mods (hooks modules) and run their hook chains on DeepSeek Harness extension points
+2026-12-12T14:38:59.017Z,@puddle/analytics,0.1.0,jadenstock,Apache-2.0,141459,"Privacy-first, cookieless web analytics, Core Web Vitals RUM, and commerce journey SDK for Puddle."
+2026-12-12T14:39:00.001Z,@oniryk/hefesto,1.0.0,brunoziie,MIT,25764,
+2026-12-12T14:39:04.197Z,@openkuke-ai/avi-experimental-client-ui-claude-code-mods,0.3.0-rc.1,pukecai,MIT,110438,Web band above the prompt for Claude Code mods: draws each session's mod tree and sends button presses back to the bridge
+2026-12-12T14:39:12.44Z,@starbridge/suyou-win-196,5.0.0-win196,ordinariusliu,,31156353,App distribution package
+2026-12-12T14:39:12.595Z,@metrosmash/studio-quality-design-skills,1.1.0,metrosmash,MIT,47025,Reusable AI agent skills for carousel and website creation
+2026-12-12T14:39:12.599Z,@openkuke-ai/avi-client-ui-connectors,0.3.0-rc.1,pukecai,MIT,5112218,"Plugins page tab that lists, installs, and opens the official connectors and manages custom MCP servers"
+2026-12-12T14:39:18.405Z,@openkuke-ai/avi-experimental-client-ui-cot-translation,0.3.0-rc.1,pukecai,MIT,264775,"Optional machine translation of expanded reasoning, preserving original Session text"
+2026-12-12T14:39:24.683Z,@openkuke-ai/avi-client-ui-exec-host,0.3.0-rc.1,pukecai,MIT,438302,New Session option that chooses the execution host and directory the Session's tool calls run on
+2026-12-12T14:39:33.95Z,@es-agentflow/sdk,0.0.0-stage,ghvstcode,,339,Temporary package placeholder for staged publishing
+2026-12-12T14:39:36.428Z,@es-agentflow/cli,0.0.0-stage,ghvstcode,,339,Temporary package placeholder for staged publishing
+2026-12-12T14:39:39.684Z,@openkuke-ai/avi-experimental-client-ui-forge,0.3.0-rc.1,pukecai,MIT,8734016,"Session panel entries for a Session's change requests, with a worktree option for new Sessions and its Host Remote"
+2026-12-12T14:39:50.788Z,@openkuke-ai/avi-client-ui-im-connector,0.3.0-rc.1,pukecai,MIT,1034886,"IM bots page in the sidebar: add Feishu/Lark or QQ bots by QR code or credentials in a dialog, edit access and dispatch, check readiness"
+2026-12-12T14:39:57.108Z,@openkuke-ai/avi-client-ui-office-frame-forwarding,0.3.0-rc.1,pukecai,MIT,1460761,Experimental Desktop Office native read-only preview
+2026-12-12T14:40:04.342Z,@openkuke-ai/avi-client-ui-read-aloud,0.3.0-rc.1,pukecai,MIT,357757,Read assistant replies aloud from the message action row
+2026-12-12T14:40:04.514Z,@wp-operations/doltlite,0.1.1,de-er-kid,Apache-2.0,23716897,"DoltLite for Node (SQLite with Git-style version control), with custom SQL functions. Based on @dolthub/doltlite."
+2026-12-12T14:40:11.714Z,@openkuke-ai/avi-client-ui-sidechat,0.3.0-rc.1,pukecai,MIT,599603,Branch the conversation at its current point into a side conversation that opens in the right Sidebar
+2026-12-12T14:40:18.438Z,@openkuke-ai/avi-client-ui-slot-inspector,0.3.0-rc.1,pukecai,MIT,436823,Experimental Slot and Factory tree inspector tab in the Developer tools bottom panel
+2026-12-12T14:40:25.101Z,@openkuke-ai/avi-experimental-client-ui-stats,0.3.0-rc.1,pukecai,MIT,1196244,"Per-turn and per-step context, timing, cache, and tool-cost table contributed as an experimental conversation View"
+2026-12-12T14:40:31.705Z,@openkuke-ai/avi-experimental-client-ui-voice-input,0.3.0-rc.1,pukecai,MIT,709117,Record speech and insert editable text into the conversation draft
+2026-12-12T14:40:40.98Z,@openkuke-ai/avi-experimental-computer-use-cua-driver-mcp,0.3.0-rc.1,pukecai,MIT,28096,Experimental computer use through an installed Cua Driver MCP executable
+2026-12-12T14:40:45.165Z,codesculpt,0.5.0,amaychuri,GPL-3.0-or-later,2506369,"Code-first 3D modelling for makers and LLM agents: short scripts to watertight, print-ready models, Bambu Studio projects, HTML viewers and studio renders. CLI, WASM library and MCP server."
+2026-12-12T14:40:46.019Z,@openkuke-ai/avi-experimental-computer-use-cua-driver-native,0.3.0-rc.1,pukecai,MIT,47889,Experimental computer-use provider embedding the Cua Driver native npm SDK
+2026-12-12T14:40:56.446Z,@openkuke-ai/avi-experimental-cot-translation-bundle,0.3.0-rc.1,pukecai,MIT,210352,Experimental machine translation of expanded reasoning
+2026-12-12T14:41:03.782Z,@openkuke-ai/avi-cua,0.3.0-rc.1,pukecai,MIT,1935718,"Shared Computer Use application objects, authorization, and logged tool execution"
+2026-12-12T14:41:04.085Z,@archwayai/mdx-blocks,1.0.0,mweber82,Apache-2.0,83671,"Lossless, UI-free Apache-2.0 MDX ↔ structured block (VBlock) bridge with byte-exact rawMdx preservation for custom JSX, GFM tables, and non-standard Markdown."
+2026-12-12T14:41:09.991Z,@openkuke-ai/avi-cua-animations,0.3.0-rc.1,pukecai,MIT,369720,Experimental border and pointer animations on the windows that Computer Use operates
+2026-12-12T14:41:15.711Z,@openkuke-ai/avi-cua-bundle,0.3.0-rc.1,pukecai,MIT,219227,Optional Computer Use for macOS and Windows
+2026-12-12T14:41:27.155Z,@openkuke-ai/avi-cua-macos,0.3.0-rc.1,pukecai,MIT,1518523,macOS native provider for shared Computer Use application and window objects
+2026-12-12T14:41:32.733Z,@openkuke-ai/avi-cua-mcp,0.3.0-rc.1,pukecai,MIT,141014,Computer Use as an MCP stdio server: a dsh profile bundle that exposes cua_run_code to external agent harnesses
+2026-12-12T14:41:38.888Z,@openkuke-ai/avi-cua-windows,0.3.0-rc.1,pukecai,MIT,227228,Windows C# computer use through shared application and window objects
+2026-12-12T14:41:46.654Z,dsh-ic-workbench,0.1.2,boyd4y,MIT,3585912,"IC Distributor AI Workbench — a DeepSeek Harness plugin for mailbox monitoring, AI RFQ triage, inquiry queuing, local SQLite storage and analytics."
+2026-12-12T14:41:47.664Z,@openkuke-ai/avi-exec-host,0.3.0-rc.1,pukecai,MIT,1045363,"Runs tool-owned functions in provider-managed execution processes, with calls back to host handlers"
+2026-12-12T14:41:53.5Z,@openkuke-ai/avi-exec-host-local,0.3.0-rc.1,pukecai,MIT,37123,Local execution host provider using a managed Node process
+2026-12-12T14:41:54.094Z,@romerojrr/agenthq-cli,0.1.0,romerojrr,,11508,Conecta o Claude Code desta máquina ao escritório 3D do AgentHQ
+2026-12-12T14:42:01.563Z,@openkuke-ai/avi-exec-host-ssh,0.3.0-rc.1,pukecai,MIT,357921,"OpenSSH transport for the execution host, with strict host-key checking"
+2026-12-12T14:42:06.724Z,@openkuke-ai/avi-exec-host-ssh-config,0.3.0-rc.1,pukecai,MIT,74860,Execution hosts contributed from OpenSSH configuration aliases
+2026-12-12T14:42:12.949Z,@openkuke-ai/avi-experimental-forge,0.3.0-rc.1,pukecai,MIT,361300,Provider-neutral change request registry with shared status polling
+2026-12-12T14:42:17.398Z,@tablio/react,0.2.0-beta.1,raj_nainaar,MIT,381994,Independent virtualized React data grid with a headless data engine
+2026-12-12T14:42:18.468Z,@openkuke-ai/avi-experimental-forge-bundle,0.3.0-rc.1,pukecai,MIT,276634,Experimental change request panel and worktree option for Sessions in Git repositories
+2026-12-12T14:42:26.022Z,@openkuke-ai/avi-experimental-forge-github,0.3.0-rc.1,pukecai,MIT,631186,"GitHub provider for the experimental forge registry, read through the GitHub CLI on the host"
+2026-12-12T14:42:30.406Z,motion-mac,0.1.0,themodcraft,,57621,"Scroll-driven React laptop animations with CSS and 3D renderers and a live, interactive display."
+2026-12-12T14:42:33.324Z,@openkuke-ai/avi-forge-gitlab,0.3.0-rc.1,pukecai,MIT,709788,"GitLab provider for the experimental forge registry, read and written through the GitLab CLI on the host"
+2026-12-12T14:42:38.797Z,@openkuke-ai/avi-experimental-forge-session,0.3.0-rc.1,pukecai,MIT,222365,"Binds change requests to the Session that created, pushed, or tracked them"
+2026-12-12T14:42:44.74Z,@openkuke-ai/avi-frame-forwarding,0.3.0-rc.1,pukecai,MIT,549369,Experimental native frame forwarding: transferable channels whose producer processes present frames through Desktop shared textures
+2026-12-12T14:42:51.3Z,@openkuke-ai/avi-hook-protocol,0.3.0-rc.1,pukecai,MIT,115501,"Shared Claude Code / Codex hook wire protocol: matcher engine, stdin/exit-code/stdout codec, multi-hook merge, and hook/* session events"
+2026-12-12T14:42:56.571Z,@openkuke-ai/avi-hooks-claude-code,0.3.0-rc.1,pukecai,MIT,100183,Bridge plugin: run a Claude Code hooks.json / settings hook config on the DeepSeek Harness interception seams
+2026-12-12T14:43:03.191Z,mcp-secret-guard,1.0.1,autonomousantig,MIT,14273,"Zero-dependency CLI & CI guard that scans VS Code, Cursor, Claude, Windsurf & Antigravity MCP configs for hardcoded API tokens and tests live stdio JSON-RPC handshakes."
+2026-12-12T14:43:03.868Z,@openkuke-ai/avi-hooks-codex,0.3.0-rc.1,pukecai,MIT,83569,Bridge plugin: run a Codex hooks.json hook config on the DeepSeek Harness interception seams
+2026-12-12T14:43:08.975Z,@handijitcom/domain-party,1.0.0,ahmetilhn,MIT,2037819,"Contacts, accounts and the receivables ledger for Han Dijit desktop programs on @handijitcom/data: cards with VKN/TCKN, caller lookup, duplicates and merge, parent accounts, a location tree, contact…"
+2026-12-12T14:43:10.12Z,@openkuke-ai/avi-im,0.3.0-rc.1,pukecai,MIT,1084386,"Platform-neutral IM host: intake, message store, im/message waterfall, hosted sessions, send funnel and output renderers"
+2026-12-12T14:43:11.744Z,@archwayai/cms-mcp,1.0.0,mweber82,Apache-2.0,275341,"Agent-first, zero-third-party-dependency Model Context Protocol (MCP) JSON-RPC 2.0 stdio server and CLI for Archway Content (@archwayai/cms-core + @archwayai/mdx-blocks) with read-only inspection, li…"
+2026-12-12T14:43:15.485Z,@acexy/mysql-mcp-darwin-x64,0.1.0,acexy,Apache-2.0,23937052,mysql-mcp native binary for darwin-x64
+2026-12-12T14:43:15.914Z,@openkuke-ai/avi-im-bundle,0.3.0-rc.1,pukecai,MIT,24653,"Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session"
+2026-12-12T14:43:21.343Z,@openkuke-ai/avi-im-connector,0.3.0-rc.1,pukecai,MIT,131421,"IM bots created at run time: platform registration, bot records and secrets, adapter lifecycle and admission rules"
+2026-12-12T14:43:23.446Z,@tbdhdev/auth-csrf,0.1.0,theboringdude,MIT,8298,"Zero-dependency CSRF protection from Fetch Metadata and Origin headers, for Node 24+ and edge runtimes"
+2026-12-12T14:43:25.018Z,@tbdhdev/auth-api-key,0.1.0,theboringdude,MIT,11414,"Zero-dependency API keys: prefixed, checksummed, stored only as SHA-256 hashes, for Node 24+ and edge runtimes"
+2026-12-12T14:43:26.636Z,@tbdhdev/auth-jwt,0.1.0,theboringdude,MIT,16162,Zero-dependency JWT sign and verify for Node 24+ and edge runtimes
+2026-12-12T14:43:26.855Z,@openkuke-ai/avi-im-connector-lark,0.3.0-rc.1,pukecai,MIT,104584,"Feishu / Lark bots for the IM connector: the lark platform, QR-code app registration and readiness checks"
+2026-12-12T14:43:28.269Z,@tbdhdev/auth-magic-link,0.1.0,theboringdude,MIT,14786,"Zero-dependency single-use, expiring login tokens for magic links and email codes, for Node 24+ and edge runtimes"
+2026-12-12T14:43:30.026Z,@tbdhdev/auth-oauth,0.1.0,theboringdude,MIT,97672,"Opinionated, zero-dependency OAuth2 client for Node 24+ and edge runtimes"
+2026-12-12T14:43:31.908Z,@tbdhdev/auth-oidc-provider,0.1.0,theboringdude,MIT,56963,"Minimal, storage-agnostic OpenID Connect provider for Node 24+ and edge runtimes"
+2026-12-12T14:43:33.011Z,@openkuke-ai/avi-im-connector-qq,0.3.0-rc.1,pukecai,MIT,60653,"QQ official bots for the IM connector: the qq platform, QR-code bot binding and credential checks"
+2026-12-12T14:43:33.497Z,@tbdhdev/auth-otp,0.1.0,theboringdude,MIT,24935,Zero-dependency HOTP/TOTP one-time passwords for Node 24+ and edge runtimes
+2026-12-12T14:43:35.029Z,@tbdhdev/auth-passkey,0.1.0,theboringdude,MIT,32554,Zero-dependency WebAuthn (passkey) relying-party verification for Node 24+ and edge runtimes
+2026-12-12T14:43:36.679Z,@tbdhdev/auth-password,0.1.0,theboringdude,MIT,29393,Zero-dependency PBKDF2 and scrypt password hashing and breached-password checks for Node 24+ and edge runtimes
+2026-12-12T14:43:38.231Z,@tbdhdev/auth-rate-limit,0.1.0,theboringdude,MIT,12529,"Zero-dependency fixed-window rate limiting with pluggable storage, for Node 24+ and edge runtimes"
+2026-12-12T14:43:38.929Z,@openkuke-ai/avi-im-session-commands,0.3.0-rc.1,pukecai,MIT,101132,Slash-command handling at the head of the dsh-im message waterfall
+2026-12-12T14:43:39.735Z,@tbdhdev/auth-session,0.1.0,theboringdude,MIT,30131,Zero-dependency stateless encrypted session cookies for Node 24+ and edge runtimes
+2026-12-12T14:43:44.466Z,@openkuke-ai/avi-im-telegram-store,0.3.0-rc.1,pukecai,MIT,43389,"Durable session storage of the Telegram IM adapter: authorization keys as credential records, update cursors and caches in a storage domain"
+2026-12-12T14:43:58.612Z,@acexy/mysql-mcp-linux-arm64,0.1.0,acexy,Apache-2.0,22693455,mysql-mcp native binary for linux-arm64
+2026-12-12T14:44:02.478Z,@openkuke-ai/avi-experimental-inspector,0.3.0-rc.1,pukecai,MIT,25704879,Experimental cross-realm CDP hub for Host debugging and Client Runtime inspection
+2026-12-12T14:44:09.165Z,@openkuke-ai/avi-experimental-inspector-profile,0.3.0-rc.1,pukecai,MIT,292730,Optional Web bundle for raw Session logs and Chat node inspection
+2026-12-12T14:44:16.297Z,dsh-git-activity,0.1.1,louisjobs13200,MIT,413683,"Project activity board for DeepSeek Harness: recent commits, uncommitted changes and DSH session activity for every workspace project."
+2026-12-12T14:44:16.661Z,@openkuke-ai/avi-experimental-liveshare,0.3.0-rc.1,pukecai,MIT,3919806,"Opt-in LiveShare host bundle: share a Session through a separate Relay at the view or bounded-write tier, with forking and attachment uploads as independent switches"
+2026-12-12T14:44:22.019Z,@openkuke-ai/avi-experimental-liveshare-protocol,0.3.0-rc.1,pukecai,MIT,159970,Liveshare wire frames and the identity contract shared by the owner bundle and the Relay
+2026-12-12T14:44:25.759Z,@openkuke-ai/avi-llm-mock,0.3.0-rc.1,pukecai,MIT,16423,Keyless mock model route that answers every call with fixed text
+2026-12-12T14:44:32.234Z,@openkuke-ai/avi-office-frame-forwarding-bundle,0.3.0-rc.1,pukecai,MIT,12239,"Experimental native read-only Office preview; disabled by default, renders only in Desktop"
+2026-12-12T14:44:38.818Z,@openkuke-ai/avi-experimental-plugin-market-bundle,0.3.0-rc.1,pukecai,MIT,332252,Experimental custom plugin indexes: a Discover tab that browses and installs bundles from plugin indexes
+2026-12-12T14:44:40.627Z,@acexy/mysql-mcp-linux-x64,0.1.0,acexy,Apache-2.0,23529033,mysql-mcp native binary for linux-x64
+2026-12-12T14:44:44.533Z,@openkuke-ai/avi-experimental-ralph-bundle,0.3.0-rc.1,pukecai,MIT,201906,Run explicitly requested repeated work with fresh agents.
+2026-12-12T14:44:50.825Z,@acexy/mysql-mcp-win32-x64,0.1.0,acexy,Apache-2.0,23901613,mysql-mcp native binary for win32-x64
+2026-12-12T14:44:51.09Z,@openkuke-ai/avi-read-aloud,0.3.0-rc.1,pukecai,MIT,503465,Experimental paced read-aloud of assistant replies for browser clients
+2026-12-12T14:44:56.523Z,@openkuke-ai/avi-read-aloud-bundle,0.3.0-rc.1,pukecai,MIT,101492,Experimental read-aloud of assistant replies with DeepSeek cloud speech synthesis
+2026-12-12T14:45:02.74Z,@openkuke-ai/avi-sandbox-policy-git,0.3.0-rc.1,pukecai,MIT,56467,Grants a Session that works in a linked Git worktree write access to its repository's Git directory
+2026-12-12T14:45:10.071Z,@openkuke-ai/avi-session-auto-resume,0.3.0-rc.1,pukecai,MIT,548544,"Resume the Sessions a Host restart interrupted, asking first when the previous Host process stopped soon after starting"
+2026-12-12T14:45:17.179Z,@openkuke-ai/avi-experimental-session-inspector,0.3.0-rc.1,pukecai,MIT,790143,Experimental virtualized Session log and live Chat group/node inspectors
+2026-12-12T14:45:23.104Z,@openkuke-ai/avi-experimental-session-search,0.3.0-rc.1,pukecai,MIT,204081,Give agents tools to search and read earlier sessions from the current workspace.
+2026-12-12T14:45:23.665Z,dsh-swarmbeat,0.1.0,mooonjie,MIT,1398302,SwarmBeat — multi-agent coordination with a shared message board for DeepSeek Harness
+2026-12-12T14:45:28.267Z,@openkuke-ai/avi-session-title-all-prompts-llm,0.3.0-rc.1,pukecai,MIT,41337,All-user-messages LLM provider plugin for DeepSeek Harness session titles
+2026-12-12T14:45:34.072Z,@ouyangqiusheng/dsh-disk-cleaner,1.4.0,ouyangqiusheng,MIT,795276,Windows 磁盘清理插件：只清理已知缓存、临时文件、日志与残留，默认移入可撤销的隔离区，绝不触碰文档、桌面、会话与系统文件；内置 54 个类别，并提供大文件分析、重复文件侦探、空间地图与清理历史。仅 Windows，磁盘数据只在本机读取。
+2026-12-12T14:45:35.415Z,@openkuke-ai/avi-experimental-session-titles-bundle,0.3.0-rc.1,pukecai,MIT,124310,Refresh session titles as new human prompts arrive.
+2026-12-12T14:45:39.498Z,@openkuke-ai/avi-skill-badge,0.3.0-rc.1,pukecai,MIT,34999,Bundled dsh badge skill provider for DeepSeek Harness
+2026-12-12T14:45:44.646Z,@openkuke-ai/avi-experimental-speech-to-text,0.3.0-rc.1,pukecai,MIT,92242,Experimental speech recognition with independently selectable providers
+2026-12-12T14:45:50.615Z,@openkuke-ai/avi-speech-to-text-deepseek,0.3.0-rc.1,pukecai,MIT,71314,"DeepSeek speech recognition through the /v1/tools/asr API, authenticated by the DeepSeek account or API key"
+2026-12-12T14:45:57.339Z,@openkuke-ai/avi-experimental-speech-to-text-sensevoice,0.3.0-rc.1,pukecai,MIT,166058,Local SenseVoice ONNX transcription with a managed sherpa-onnx process
+2026-12-12T14:46:03.136Z,@openkuke-ai/avi-experimental-subagent-oar,0.3.0-rc.1,pukecai,MIT,643271,Experimental one-shot subagents through OAR runtimes
+2026-12-12T14:46:08.79Z,@openkuke-ai/avi-experimental-terminal-bundle,0.3.0-rc.1,pukecai,MIT,189965,Let the agent run long-lived commands in terminals you can watch in the sidebar.
+2026-12-12T14:46:14.72Z,@openkuke-ai/avi-terminal-panel,0.3.0-rc.1,pukecai,MIT,135076,"Persistent Agent terminals shown in the Web sidebar, plus read-only access to the user's terminals"
+2026-12-12T14:46:20.673Z,@openkuke-ai/avi-text-to-speech,0.3.0-rc.1,pukecai,MIT,67458,Experimental speech synthesis with independently registered providers
+2026-12-12T14:46:25.872Z,@openkuke-ai/avi-text-to-speech-deepseek,0.3.0-rc.1,pukecai,MIT,66119,"DeepSeek speech synthesis through the /v1/tools/tts API, authenticated by the DeepSeek account or API key"
+2026-12-12T14:46:33.341Z,@openkuke-ai/avi-timeline,0.3.0-rc.1,pukecai,MIT,2070725,"Replace Todo in long-running sessions with task trees, a live progress bar, and timed reports"
+2026-12-12T14:46:36.498Z,cws-listing-sync,0.1.1,jamezrin,Apache-2.0,112524,Syncs a directory of store listing content to the Chrome Web Store Developer Dashboard. Knows nothing about what is in it.
+2026-12-12T14:46:39.524Z,@openkuke-ai/avi-tool-exec-host,0.3.0-rc.1,pukecai,MIT,200339,Lets the model switch the host that tool calls run on among registered execution hosts
+2026-12-12T14:46:42.892Z,@blcklab/sekai32,1.0.0,okarin_lab,GPL-3.0-only,3546400,A standalone JSON-first 2D visual engine.
+2026-12-12T14:46:45.655Z,@openkuke-ai/avi-tool-ralph,0.3.0-rc.1,pukecai,MIT,90064,Model-facing fresh-agent Ralph loop over the workflow and subagent seams
+2026-12-12T14:46:51.057Z,@openkuke-ai/avi-tool-session-query,0.3.0-rc.1,pukecai,MIT,185637,"Workspace-authorized model-facing session history search, trace, and event read tools"
+2026-12-12T14:46:58.357Z,@openkuke-ai/avi-experimental-tool-subagent-oar,0.3.0-rc.1,pukecai,MIT,29205,Delegate standalone tasks to configured external subagent providers
+2026-12-12T14:47:05.458Z,@openkuke-ai/avi-tool-terminal,0.3.0-rc.1,pukecai,MIT,100213,Six model-facing persistent PTY tools with owner isolation and generic background-job integration
+2026-12-12T14:47:11.45Z,@openkuke-ai/avi-experimental-tool-worktree,0.3.0-rc.1,pukecai,MIT,213305,Model tool that creates and enters a new Git worktree
+2026-12-12T14:47:18.132Z,@openkuke-ai/avi-experimental-translator,0.3.0-rc.1,pukecai,MIT,203889,Machine translation with reusable Session results
+2026-12-12T14:47:19.959Z,@vaneui/charts,0.1.0,elv1s42,MIT,1238130,"Minimal React charts with the VaneUI boolean props API: line, area, bar, combo, scatter, donut, funnel, heatmap, gauge, sparkline, bar list and status tracker, drawn in plain SVG and HTML."
+2026-12-12T14:47:25.196Z,@openkuke-ai/avi-experimental-voice-input-bundle,0.3.0-rc.1,pukecai,MIT,164089,"Experimental voice input with DeepSeek cloud recognition through a DeepSeek account or API key, and optional local SenseVoice"
+2026-12-12T14:47:31.825Z,@openkuke-ai/avi-webhook,0.3.0-rc.1,pukecai,MIT,85164,Fire-and-forget webhook rule runtime that creates Workspace-backed DeepSeek Harness Sessions
+2026-12-12T14:47:38.286Z,@openkuke-ai/avi-webhook-github,0.3.0-rc.1,pukecai,MIT,58143,Signed GitHub HTTP webhook adapter for the DeepSeek Harness webhook runtime
+2026-12-12T14:47:45.157Z,@openkuke-ai/avi-experimental-webworker-packer,0.3.0-rc.1,pukecai,MIT,261833,Build-time packer for the browser runtime's base VFS image and ordered data-overlay archives
+2026-12-12T14:47:46.854Z,vietpii-wasm,0.1.0-rc.1,hwanngo,MIT OR Apache-2.0,1263135,WebAssembly binding for vietpii: detect and redact Vietnamese personal data (PII) in the browser.
+2026-12-12T14:47:54.177Z,@openkuke-ai/avi-experimental-webworker-runtime,0.3.0-rc.1,pukecai,MIT,3804811,"Browser-only harness runtime: in-memory VFS, module transform and loader, postMessage tunnel, and the dedicated Web Worker assembly, with the Node-compatibility layer that lets the host tree run unch…"
+2026-12-12T14:47:59.776Z,@openkuke-ai/avi-experimental-worktree,0.3.0-rc.1,pukecai,MIT,321800,Creates a named Git worktree and changes the calling Session working directory
+2026-12-12T14:48:06.633Z,@openkuke-ai/avi-cordis-client-runner,0.3.0-rc.1,pukecai,MIT,2116257,"Browser half of dynamic dual-half plugin packages: event subscription, closure evaluation, guard facade, and loader entries"
+2026-12-12T14:48:13.107Z,@openkuke-ai/avi-cordis-host-runner,0.3.0-rc.1,pukecai,MIT,4564171,"Dynamic package definition registry, host-half sandbox lifecycle, and invoke handler table for model-mounted dual-half packages"
+2026-12-12T14:48:19.017Z,@openkuke-ai/avi-creation-recommendations,0.3.0-rc.1,pukecai,MIT,175587,Create persistent removable interface plugins from explicit conversation needs
+2026-12-12T14:48:24.504Z,@openkuke-ai/avi-plugin-recommendations,0.3.0-rc.1,pukecai,MIT,214882,Official plugin suggestions with explicit user activation and persistent conversation decisions
+2026-12-12T14:48:30.749Z,@openkuke-ai/avi-tool-cordis,0.3.0-rc.1,pukecai,MIT,22480,Read-only runtime API inspection for Harness plugin development
+2026-12-12T14:48:30.78Z,stackvio-ai,1.0.0,stackvio,MIT,13096,Official Node.js client for the Stackvio AI chat API
+2026-12-12T14:48:36.595Z,@openkuke-ai/avi-client-ui-cordis,0.3.0-rc.1,pukecai,MIT,394922,Cordis dynamic-plugin definition card: the keyed cordis_define tool row with its run/stop switch
+2026-12-12T14:48:52.479Z,@openkuke-ai/avi-command-feedback,0.3.0-rc.1,pukecai,MIT,72297,"Log-only session feedback: the record event, the sessionFeedback Host Remote, and the human-facing slash command"
+2026-12-12T14:48:58.624Z,@openkuke-ai/avi-message-feedback,0.3.0-rc.1,pukecai,MIT,169404,Canonical Session-log ratings and notes for finalized assistant messages
+2026-12-12T14:49:04.075Z,@openkuke-ai/avi-fs,0.3.0-rc.1,pukecai,MIT,99799,"Abstract filesystem capability seam (ctx.fs) for the DeepSeek Harness — vocabulary types, the FileSystem service (text IO + optional version-guarded atomic mutations), and the fs/* policy event vocab…"
+2026-12-12T14:49:09.069Z,@openkuke-ai/avi-fs-exec-host,0.3.0-rc.1,pukecai,MIT,51226,Filesystem operations of a registered execution host for DeepSeek Harness — the ctx.fs rules applied where the file lives
+2026-12-12T14:49:13.174Z,@openkuke-ai/avi-fs-local,0.3.0-rc.1,pukecai,MIT,93607,Local-filesystem implementation of the DeepSeek Harness filesystem seam (ctx.fs)
+2026-12-12T14:49:18.432Z,@openkuke-ai/avi-fs-observation-policy,0.3.0-rc.1,pukecai,MIT,41660,"File-context policy plugin for the DeepSeek Harness — observed-state, read-before-edit, and version-guarded write/edit added over the ctx.fs provider seam through the fs/* event gate (no service API)"
+2026-12-12T14:49:21.634Z,vite-plugin-copytop,0.1.0,copytop,MIT,8911,"Vite plugin for live crypto widgets from copy.top: top fomo and pump.fun traders, the coins they are buying and Hyperliquid markets. One HTML comment per widget, no API key."
+2026-12-12T14:49:22.507Z,@openkuke-ai/avi-fs-patch,0.3.0-rc.1,pukecai,MIT,72351,Pure Codex-style patch parser and LF text updater with structured match failures
+2026-12-12T14:49:27.611Z,@openkuke-ai/avi-fs-sandbox,0.3.0-rc.1,pukecai,MIT,59461,"Sandbox-enforcing implementation of the DeepSeek Harness filesystem seam: fences write/edit by the per-call sandbox mode (read-only denies mutation, workspace-write contains it to the workspace + tem…"
+2026-12-12T14:49:34.858Z,@openkuke-ai/avi-tool-fs,0.3.0-rc.1,pukecai,MIT,441341,"Model-facing filesystem tools (read, write, edit) over the DeepSeek Harness filesystem seam (ctx.fs)"
+2026-12-12T14:49:40.31Z,@openkuke-ai/avi-tool-fs-search,0.3.0-rc.1,pukecai,MIT,291417,"Model-facing filesystem discovery tools (glob, grep) backed by the packaged ripgrep binary (@vscode/ripgrep)"
+2026-12-12T14:49:41.092Z,@starkeep/common-data-api,0.12.0,amkoller,MIT,1020357,"Versioned API router and request handler for common data. Provides namespaced, versioned endpoint registration, routing, and pagination helpers."
+2026-12-12T14:49:45.966Z,@openkuke-ai/avi-tool-str-replace-editor,0.3.0-rc.1,pukecai,MIT,79207,"Model-facing view, create, literal replace, and line insert tool over the Harness filesystem service"
+2026-12-12T14:49:53.531Z,@openkuke-ai/avi-command-goal,0.3.0-rc.1,pukecai,MIT,44765,Human-facing slash command for persisted same-session goals
+2026-12-12T14:49:54.517Z,chavi-viz,0.0.0,amorpheuz,MIT,488,"Render a keyboard's layout and keymap as accessible, no-JavaScript HTML."
+2026-12-12T14:49:58.959Z,@openkuke-ai/avi-goal,0.3.0-rc.1,pukecai,MIT,363201,Event-sourced same-session goal state and lifecycle service for the DeepSeek Harness
+2026-12-12T14:50:04.6Z,@openkuke-ai/avi-goal-round-driver,0.3.0-rc.1,pukecai,MIT,76413,Race-fenced same-session goal-round driver
+2026-12-12T14:50:10.559Z,@openkuke-ai/avi-tool-goal,0.3.0-rc.1,pukecai,MIT,94358,Model-facing same-session goal tools with execution-time authority checks
+2026-12-12T14:50:17.624Z,@openkuke-ai/avi-repeat-tool-reminder,0.3.0-rc.1,pukecai,MIT,151660,Repeat-tool-call guard plugin: advisory reminders when an agent loops on identical tool calls
+2026-12-12T14:50:24.229Z,@openkuke-ai/avi-tool-call-timeout-policy,0.3.0-rc.1,pukecai,MIT,35524,Tool-call timeout policy: a tools/execute wrapper that arms a per-tool deadline on exec.signal and returns TOOL_TIMEOUT when it wins
+2026-12-12T14:50:28.729Z,@dovel-labs/darwin,0.2.0,vyom2611,MIT,538711,"CLI and MCP server for Darwin by Dovel Labs: see the dependency and API changes your repositories are behind on, and act on Darwin's draft pull requests. Darwin never merges."
+2026-12-12T14:50:29.751Z,@openkuke-ai/avi-host-authentication-desktop,0.3.0-rc.1,pukecai,MIT,18531,Desktop private-channel authentication provider
+2026-12-12T14:50:35.229Z,@openkuke-ai/avi-host-authentication-token,0.3.0-rc.1,pukecai,MIT,218929,Default token authentication provider and HTTP cookie exchange
+2026-12-12T14:50:42.001Z,@openkuke-ai/avi-device-hub,0.3.0-rc.1,pukecai,MIT,563629,"Host device identities, authenticated presence, and the device directory"
+2026-12-12T14:50:46.029Z,@openkuke-ai/avi-host-directory-picker,0.3.0-rc.1,pukecai,MIT,35713,Abstract workspace-directory picking seam (ctx.directoryPicker) for the DeepSeek Harness web GUI host
+2026-12-12T14:50:51.697Z,@openkuke-ai/avi-host-directory-picker-auto,0.3.0-rc.1,pukecai,MIT,91929,"Adaptive directory picker: resolves the host situation at boot, mounts the native or browse backend, and advertises that choice to its browser half, which fills ui-workspace's directory flows with th…"
+2026-12-12T14:50:56.358Z,@openkuke-ai/avi-host-directory-picker-browse,0.3.0-rc.1,pukecai,MIT,57079,In-app browsing backend of the directory-picker seam (listing/creation primitives over the host filesystem)
+2026-12-12T14:51:00.779Z,@openkuke-ai/avi-host-directory-picker-native,0.3.0-rc.1,pukecai,MIT,112151,Native-OS-chooser backend of the directory-picker seam for the DeepSeek Harness web GUI host
+2026-12-12T14:51:06.63Z,@openkuke-ai/avi-host-frontend-static,0.3.0-rc.1,pukecai,MIT,38725,"SPA dist server for the Web shell: owns the webserver fallback seat, serving explicit index entries and static assets with traversal rejection and 404 misses"
+2026-12-12T14:51:11.857Z,@openkuke-ai/avi-host-open-in-app,0.3.0-rc.1,pukecai,MIT,274782,"Host half of open-in-app: resolved application catalog, icons, and the launch endpoint as three webServer routes"
+2026-12-12T14:51:18.921Z,@openkuke-ai/avi-host-plugin-inventory,0.3.0-rc.1,pukecai,MIT,67394,Read-only Remote projection of current Cordis Loader plugin state
+2026-12-12T14:51:24.151Z,@openkuke-ai/avi-host-product-telemetry-otel,0.3.0-rc.1,pukecai,MIT,32357,Explicit product usage events exported through OpenTelemetry HTTP logs
+2026-12-12T14:51:28.356Z,@openkuke-ai/avi-host-webserver,0.3.0-rc.1,pukecai,MIT,159009,"Web route-registration plugin: HTTP and upgrade routes, per-Peer index transform taps, and static dist fallback"
+2026-12-12T14:51:36.01Z,@openkuke-ai/avi-anonymous-user-id,0.3.0-rc.1,pukecai,MIT,31721,Shared anonymous user identity for DeepSeek Harness telemetry and feedback correlation
+2026-12-12T14:51:44.238Z,@openkuke-ai/avi-action-cards,0.3.0-rc.1,pukecai,MIT,228933,"Optional action cards below answers: card state, user actions and status notices"
+2026-12-12T14:51:49.521Z,@openkuke-ai/avi-commands,0.3.0-rc.1,pukecai,MIT,231488,Plugin-owned human command registry for DeepSeek Harness UIs
+2026-12-12T14:51:55.461Z,@openkuke-ai/avi-permission-presets,0.3.0-rc.1,pukecai,MIT,211679,"User-facing permission presets (ctx.permissionPresets) for the DeepSeek Harness: one product-level Permissions select bundling the sandbox-mode and approval-policy knobs, written through to their own…"
+2026-12-12T14:52:03.251Z,@openkuke-ai/avi-tool-ask-user,0.3.0-rc.1,pukecai,MIT,60631,Model-facing ask_user_question tool over the ctx.userQuestions seam
+2026-12-12T14:52:07.454Z,@bisonproof/react-native,0.0.0-stage,latentium,,346,Temporary package placeholder for staged publishing
+2026-12-12T14:52:10.535Z,@openkuke-ai/avi-user-approval,0.3.0-rc.1,pukecai,MIT,87572,"User-approval seam (ctx.approval) for the DeepSeek Harness: one-shot permission decisions dispatched to composed answerers over the approval/request waterfall, fail-closed by default"
+2026-12-12T14:52:16.635Z,@openkuke-ai/avi-user-questions,0.3.0-rc.1,pukecai,MIT,273517,Abstract user-questions seam (ctx.userQuestions) for asking the human during agent runs
+2026-12-12T14:52:22.096Z,@openkuke-ai/avi-jobs,0.3.0-rc.1,pukecai,MIT,112493,"Background job registry (ctx.jobs) for the DeepSeek Harness — shared ids, owner isolation, polling, cancellation, and completion listeners for long-running tool work"
+2026-12-12T14:52:27.429Z,@openkuke-ai/avi-jobs-local,0.3.0-rc.1,pukecai,MIT,154202,Process-local implementation of the DeepSeek Harness background job registry seam
+2026-12-12T14:52:33.725Z,@openkuke-ai/avi-tool-jobs,0.3.0-rc.1,pukecai,MIT,123896,"Model-facing background job control tools (job_output, job_list, job_kill) over the ctx.jobs registry"
+2026-12-12T14:52:37.697Z,@openkuke-ai/avi-deepseek-llm-api-extensions,0.3.0-rc.1,pukecai,MIT,57936,Additive request-field registry for the official DeepSeek LLM API adapter
+2026-12-12T14:52:44.737Z,@openkuke-ai/avi-llm,0.3.0-rc.1,pukecai,MIT,763314,Provider-neutral LLM service interface for the DeepSeek Harness
+2026-12-12T14:52:52.336Z,@openkuke-ai/avi-llm-deepseek,0.3.0-rc.1,pukecai,MIT,631243,DeepSeek Messages adapter
+2026-12-12T14:52:55.103Z,log-ink,2.1.0,prince07,MIT,535508,"Zero-dependency universal terminal & browser logger with 8 UI themes (pretty, box, compact, minimal, micro, table, tree, json), 9 micro-detailed log levels, HTTP & trace timelines, smart error hints,…"
+2026-12-12T14:52:58.228Z,@openkuke-ai/avi-llm-deepseek-account,0.3.0-rc.1,pukecai,MIT,72336,DeepSeek account provider authentication and discovery
+2026-12-12T14:53:03.827Z,@openkuke-ai/avi-llm-deepseek-api-key,0.3.0-rc.1,pukecai,MIT,53713,DeepSeek api-key provider authentication and discovery
+2026-12-12T14:53:09.867Z,@openkuke-ai/avi-llm-pi-ai,0.3.0-rc.1,pukecai,MIT,802371,pi-ai-backed DeepSeek adapter for the DeepSeek Harness LLM seam (design-verification twin of dsh-llm-deepseek)
+2026-12-12T14:53:15.663Z,@openkuke-ai/avi-llm-retry,0.3.0-rc.1,pukecai,MIT,65064,Provider-routed LLM request retry policy for the DeepSeek Harness
+2026-12-12T14:53:20.879Z,@openkuke-ai/avi-plugin-package-inventory-deepseek,0.3.0-rc.1,pukecai,MIT,49695,Active Loader-backed plugin package inventory for official DeepSeek LLM API requests
+2026-12-12T14:53:26.829Z,@openkuke-ai/avi-token-meter,0.3.0-rc.1,pukecai,MIT,292860,Replay-aware token measurement service (ctx.tokenMeter) for the DeepSeek Harness
+2026-12-12T14:53:32.732Z,@openkuke-ai/avi-lsp,0.3.0-rc.1,pukecai,MIT,58149,"Abstract LSP capability seam (ctx.lsp) for the DeepSeek Harness — language-server provider registry keyed by branded id and extension mapping, order-independent per-query selection, normalized defini…"
+2026-12-12T14:53:38.645Z,@openkuke-ai/avi-lsp-stdio,0.3.0-rc.1,pukecai,MIT,238652,"Generic stdio language-server provider for the DeepSeek Harness LSP capability seam (ctx.lsp) — spawns configured servers, translates JSON-RPC, and serves transient-open goToDefinition/findReferences…"
+2026-12-12T14:53:43.983Z,@openkuke-ai/avi-tool-lsp,0.3.0-rc.1,pukecai,MIT,80582,"Model-facing lsp tool over the DeepSeek Harness LSP capability seam (ctx.lsp) — one read-only tool with goToDefinition/findReferences/goToImplementation/hover operations, one-based UTF-16 cursor coor…"
+2026-12-12T14:53:49.6Z,@openkuke-ai/avi-mcp-account,0.3.0-rc.1,pukecai,MIT,91270,"MCP connector accounts on the Plugins page: each connector's OAuth server in the connector account registry, authorized through the MCP manager"
+2026-12-12T14:53:55.177Z,@openkuke-ai/avi-mcp-client,0.3.0-rc.1,pukecai,MIT,715481,MCP client bridge: connects to MCP servers and registers their tools on ctx.tools
+2026-12-12T14:54:00.745Z,@openkuke-ai/avi-mcp-manager,0.3.0-rc.1,pukecai,MIT,269905,"MCP server manager: a settings-driven fleet of mcp-client instances with runtime status, restart, and probe"
+2026-12-12T14:54:04.56Z,@agentvault/cli,0.1.0,motiveflow2,MIT,6922448,Official AgentVault CLI (av / agentvault-cli) and Generic E2E Bot Connector SDK over MLS-encrypted SecureChannel.
+2026-12-12T14:54:07.64Z,@openkuke-ai/avi-mcp-resources,0.3.0-rc.1,pukecai,MIT,48921,Scoped MCP resource discovery and reading through shared model tools
+2026-12-12T14:54:13.126Z,@openkuke-ai/avi-plan-mode,0.3.0-rc.1,pukecai,MIT,136172,"Logged per-agent plan mode with deployment guidance, a direct slash command, and a user-reviewed exit"
+2026-12-12T14:54:19.076Z,@openkuke-ai/avi-agent-preset,0.3.0-rc.1,pukecai,MIT,146050,Declare an Agent capability composition in Cordis YAML
+2026-12-12T14:54:28.04Z,@openkuke-ai/avi-agent-preset-registry,0.3.0-rc.1,pukecai,MIT,307438,Declarative Agent preset registry and profile-backed editing
+2026-12-12T14:54:35.343Z,@openkuke-ai/avi-persona,0.3.0-rc.1,pukecai,MIT,25858,Composition-authored deployment persona section for the DeepSeek Harness
+2026-12-12T14:54:40Z,@openkuke-ai/avi-ptc-runtime,0.3.0-rc.1,pukecai,MIT,82529,Abstract PTC execution seam (ctx.ptcRuntime) for the DeepSeek Harness
+2026-12-12T14:54:47.55Z,@openkuke-ai/avi-ptc-runtime-node,0.3.0-rc.1,pukecai,MIT,1206369,"Node PTC execution with async function, REPL, scoped REPL and VM Script evaluators and optional retained state"
+2026-12-12T14:54:51.793Z,@openkuke-ai/avi-sandbox,0.3.0-rc.1,pukecai,MIT,155634,Abstract process-sandbox seam (ctx.sandbox) for the DeepSeek Harness: same-world confinement vocabulary and the SandboxProvider contract
+2026-12-12T14:54:57.801Z,@openkuke-ai/avi-sandbox-local,0.3.0-rc.1,pukecai,MIT,121380,"Local process-sandbox backends for the DeepSeek Harness sandbox seam: bwrap, the npm-distributed landlock-run launcher, macOS Seatbelt, or the Windows ACL restricted-token runner — functionally probe…"
+2026-12-12T14:55:03.17Z,@openkuke-ai/avi-sandbox-policy,0.3.0-rc.1,pukecai,MIT,81479,"Per-call sandbox policy resolver and current model context: deployment fallbacks plus each session's mode and workspace root, shared by every enforcing capability family"
+2026-12-12T14:55:05.999Z,@checkstack/updates-frontend,0.1.0-rc.8,enyineer,Elastic-2.0,20840,
+2026-12-12T14:55:09.462Z,@openkuke-ai/avi-sandbox-windows-acl,0.3.0-rc.1,pukecai,MIT,462341,Windows ACL write-restriction sandbox backend (restricted-token spawn with capability-SID write allowlist) for the DeepSeek Harness sandbox seam
+2026-12-12T14:55:10.242Z,@nuoiosa/dsh-omlx-context-sync,1.2.0,nuoiosa,MIT,27413,Keeps configured oMLX model context windows aligned with the local oMLX server listing.
+2026-12-12T14:55:15.284Z,@openkuke-ai/avi-schedule,0.3.0-rc.1,pukecai,MIT,1377973,Host-wide durable reminders with shared management and delivery to existing or new Sessions
+2026-12-12T14:55:20.549Z,@openkuke-ai/avi-tool-schedule,0.3.0-rc.1,pukecai,MIT,89062,"Model-facing scheduled task tools (schedule_create, schedule_list, schedule_view, schedule_edit) over the Host ctx.schedule service"
+2026-12-12T14:55:26.375Z,@checkstack/outbound-proxy-backend,0.1.0-rc.8,enyineer,Elastic-2.0,8382,
+2026-12-12T14:55:27.855Z,@openkuke-ai/avi-sdk-client,0.3.0-rc.1,pukecai,MIT,223073,TypeScript client SDK for driving a DeepSeek Harness runtime subprocess over stdio JSON-RPC: the DeepSeekHarness high-level turns API and the lower-level HarnessClient
+2026-12-12T14:55:27.952Z,dsh-plugin-web-quality-skills,0.1.1,14shagov,MIT,149803,"DeepSeek Harness plugin that bundles Addy Osmani's Web Quality Skills (Lighthouse, Core Web Vitals, WCAG, SEO, best practices) and serves them to the agent as two tools."
+2026-12-12T14:55:34.253Z,@openkuke-ai/avi-sdk-protocol,0.3.0-rc.1,pukecai,MIT,93864,"Shared wire protocol for the DeepSeek Harness SDK runtime: the newline-delimited JSON-RPC stdio transport and the named request, result, and notification types spoken between the runtime server and S…"
+2026-12-12T14:55:40.532Z,@openkuke-ai/avi-sdk-jsonrpc-server,0.3.0-rc.1,pukecai,MIT,248451,Stdio JSON-RPC server plugin for out-of-process DeepSeek Harness SDK clients
+2026-12-12T14:55:41.392Z,@d2lang/docusaurus-theme-d2,0.1.0,alex-terrastruct,MIT,27662,D2 diagram components for Docusaurus: render ```d2 code blocks as SVG in the browser.
+2026-12-12T14:55:45.513Z,@openkuke-ai/avi-message-quotes,0.3.0-rc.1,pukecai,MIT,55064,Selected-text quotation and Markdown blockquote presentation
+2026-12-12T14:55:45.946Z,@boybook/ft8rs-node,0.1.0,boybook,GPL-3.0-only,26478018,Node-API bindings for the FT8 receiver in boybook's fork of tallcode/ft8rs
+2026-12-12T14:55:53.709Z,@openkuke-ai/avi-session-checkpoint-policy,0.3.0-rc.1,pukecai,MIT,29102,Semantic session durability checkpoints before model requests and tool side effects
+2026-12-12T14:55:57.487Z,@acexy/mysql-mcp,0.1.0,acexy,Apache-2.0,19912,"MySQL MCP server for stdio and Streamable HTTP with multiple connections, per-profile SQL permissions, SSH tunnels, and proxies"
+2026-12-12T14:55:58.894Z,@openkuke-ai/avi-session-data-persisted,0.3.0-rc.1,pukecai,MIT,64892,Persisted SessionData service (ctx.sessionData): in-memory Session logs stored through the mounted session persistence backend
+2026-12-12T14:56:03.627Z,@openkuke-ai/avi-session-format,0.3.0-rc.1,pukecai,MIT,114180,Streaming adjacent Session format migration machinery
+2026-12-12T14:56:09.383Z,@openkuke-ai/avi-session-format-catalog,0.3.0-rc.1,pukecai,MIT,45231,Build-static first-party Session format codec and migration catalog
+2026-12-12T14:56:14.419Z,@openkuke-ai/avi-session-format-v0-to-v1,0.3.0-rc.1,pukecai,MIT,383281,Frozen released-v0 Session codec and identity migration to v1
+2026-12-12T14:56:15.704Z,@checkstack/updates-common,0.1.0-rc.8,enyineer,Elastic-2.0,34348,
+2026-12-12T14:56:18.626Z,@openkuke-ai/avi-session-format-v1-to-v2,0.3.0-rc.1,pukecai,MIT,147743,Frozen released-v1 Session codec and assistant-stream migration to v2
+2026-12-12T14:56:22.892Z,@openkuke-ai/avi-session-format-v2-to-v3,0.3.0-rc.1,pukecai,MIT,169607,"Streaming system-prompt, canonical-envelope and PTC migration into V3"
+2026-12-12T14:56:25.723Z,@checkstack/updates-backend,0.1.0-rc.8,enyineer,Elastic-2.0,40252,
+2026-12-12T14:56:31.334Z,@openkuke-ai/avi-session-format-v3-to-v4,0.3.0-rc.1,pukecai,MIT,338958,Streaming tool-role migration and delivery validation from Session V3 to V4
+2026-12-12T14:56:37.207Z,@openkuke-ai/avi-session-log-deepseek,0.3.0-rc.1,pukecai,MIT,120520,Incremental lossless session-log request extension for the official DeepSeek LLM API
+2026-12-12T14:56:43.546Z,@openkuke-ai/avi-session-persistence,0.3.0-rc.1,pukecai,MIT,117183,Abstract durable session persistence seam (ctx.sessionPersistence) for the DeepSeek Harness
+2026-12-12T14:56:49.385Z,@openkuke-ai/avi-session-persistence-jsonl,0.3.0-rc.1,pukecai,MIT,684965,JSONL durable session persistence backend for the DeepSeek Harness
+2026-12-12T14:56:54.705Z,@checkstack/outbound-proxy-common,0.1.0-rc.8,enyineer,Elastic-2.0,13329,
+2026-12-12T14:56:58.558Z,@openkuke-ai/avi-session-persistence-sqlite,0.3.0-rc.1,pukecai,MIT,622708,SQLite Session event storage backend for the DeepSeek Harness
+2026-12-12T14:56:59.264Z,@checkstack/outbound-proxy-frontend,0.1.0-rc.8,enyineer,Elastic-2.0,10893,
+2026-12-12T14:57:03.997Z,@openkuke-ai/avi-session-projection,0.3.0-rc.1,pukecai,MIT,170372,"Session-projection seam: the merge-extensible projection type table, the provider contract, and the ctx.sessionProjections registry serving whole current values of log-derived per-session state"
+2026-12-12T14:57:09.396Z,@openkuke-ai/avi-session-projection-cache,0.3.0-rc.1,pukecai,MIT,98118,"Persisted projection cache (ctx.sessionProjectionCache): durable per-session checkpoint records on the session_projcache storage domain (per-record layout), throttled write-behind, and the cached lis…"
+2026-12-12T14:57:15.214Z,@openkuke-ai/avi-session-stats,0.3.0-rc.1,pukecai,MIT,65487,Whole-log conversation counts and wall times projection (sessionStats) for the DeepSeek Harness
+2026-12-12T14:57:20.82Z,@openkuke-ai/avi-session-telemetry,0.3.0-rc.1,pukecai,MIT,80368,"SessionTelemetryBackend seam for the DeepSeek Harness: session-event capture, projection, redaction, and handoff to a reporting backend"
+2026-12-12T14:57:22.965Z,dsh-scifi-compass,0.1.3,hwk1984,PolyForm-Noncommercial-1.0.0,222084,"A live, session-driven chord-diagram background for the DeepSeek Harness Web GUI: six event sources, chord responses, idle spirograph cosmos, terminal feed."
+2026-12-12T14:57:26.544Z,@openkuke-ai/avi-session-telemetry-otel,0.3.0-rc.1,pukecai,MIT,127630,Feedback-authorized Session logs over byte-bounded OpenTelemetry HTTP requests
+2026-12-12T14:57:32.616Z,@openkuke-ai/avi-session-title,0.3.0-rc.1,pukecai,MIT,181647,Log-backed session title service and provider registry for the DeepSeek Harness
+2026-12-12T14:57:38.548Z,@openkuke-ai/avi-session-title-first-prompt-llm,0.3.0-rc.1,pukecai,MIT,37871,First-message LLM provider plugin for DeepSeek Harness session titles
+2026-12-12T14:57:44.769Z,@openkuke-ai/avi-session-title-llm,0.3.0-rc.1,pukecai,MIT,56628,Shared LLM generation policy for DeepSeek Harness session-title providers
+2026-12-12T14:57:50.306Z,@openkuke-ai/avi-session-turn-outline,0.3.0-rc.1,pukecai,MIT,55812,Whole-log turn outline projection (turnOutline) for the DeepSeek Harness
+2026-12-12T14:57:55.332Z,@ldo/vue,1.0.0-test-release.0,mrkvon,MIT,160635,A Vue library for LDO
+2026-12-12T14:57:57.277Z,@openkuke-ai/avi-tool-session-control,0.3.0-rc.1,pukecai,MIT,38544,Send model-authored messages to ordinary Web Sessions with acceptance receipts
+2026-12-12T14:58:03.258Z,@openkuke-ai/avi-working-directory,0.3.0-rc.1,pukecai,MIT,76329,Session working directories with durable changes and change notices
+2026-12-12T14:58:08.927Z,@openkuke-ai/avi-session-log-export,0.3.0-rc.1,pukecai,MIT,307201,Web Session-log ZIP export and Session Markdown copy
+2026-12-12T14:58:15.394Z,@openkuke-ai/avi-session-query,0.3.0-rc.1,pukecai,MIT,342626,"Combined session query service contract with concrete reads, traces, and filters"
+2026-12-12T14:58:21.4Z,@openkuke-ai/avi-session-query-sqlite,0.3.0-rc.1,pukecai,MIT,199268,Concrete ctx.sessionQuery backend with SQLite FTS5 search
+2026-12-12T14:58:26.642Z,@openkuke-ai/avi-tool-session-list,0.3.0-rc.1,pukecai,MIT,49566,Read-only paginated Workspace and Session metadata tools
+2026-12-12T14:58:32.427Z,@openkuke-ai/avi-settings,0.3.0-rc.1,pukecai,MIT,133212,Abstract user-settings seam (ctx.settings) for the DeepSeek Harness
+2026-12-12T14:58:38.913Z,@openkuke-ai/avi-shared-texture,0.3.0-rc.1,pukecai,MIT,38990,Host and Client shared-texture Cordis services (ctx.sharedTexture) and renderer bridge types
+2026-12-12T14:58:44.775Z,@openkuke-ai/avi-bash-local,0.3.0-rc.1,pukecai,MIT,75452,Local-subprocess implementation of the DeepSeek Harness bash executor seam
+2026-12-12T14:58:50.794Z,@openkuke-ai/avi-bash-sandbox,0.3.0-rc.1,pukecai,MIT,55042,"Sandbox-consuming implementation of the DeepSeek Harness bash executor seam (confines every command via ctx.sandbox, reports denial/enforcement result facts)"
+2026-12-12T14:58:52.188Z,onlylink-mcp,1.0.0,onlylink,UNLICENSED,85308,"OnlyLink MCP server: let Claude, Cursor or Codex manage your bio links, their pages, your domains and read your analytics."
+2026-12-12T14:58:57.557Z,@openkuke-ai/avi-pwsh-local,0.3.0-rc.1,pukecai,MIT,94269,Local PowerShell implementation of the DeepSeek Harness bash executor seam
+2026-12-12T14:59:03.319Z,@openkuke-ai/avi-pwsh-sandbox,0.3.0-rc.1,pukecai,MIT,64264,"Sandbox-consuming implementation of the DeepSeek Harness PowerShell executor seam (confines every command via ctx.sandbox, reports denial/enforcement result facts)"
+2026-12-12T14:59:08.048Z,@openkuke-ai/avi-shell,0.3.0-rc.1,pukecai,MIT,70518,Abstract bash executor seam (ctx.shell) for the DeepSeek Harness
+2026-12-12T14:59:13.171Z,@openkuke-ai/avi-shell-env,0.3.0-rc.1,pukecai,MIT,52118,Tool-independent managed DSH_* shell environment registry
+2026-12-12T14:59:15.482Z,voicemd,0.1.0,mihirak,Apache-2.0,92683,"Read, check and write VOICE.md: the open format for how a person or team writes, for AI agents that write as them."
+2026-12-12T14:59:17.154Z,@0byte/pi_skills,0.1.0,0byte,MIT,2174,Pi skills shared by every harness machine
+2026-12-12T14:59:19.559Z,@openkuke-ai/avi-tool-bash,0.3.0-rc.1,pukecai,MIT,240961,Model-facing bash tool with optional generic background-job and sandbox-escalation support
+2026-12-12T14:59:24.918Z,@openkuke-ai/avi-tool-bash-persistent,0.3.0-rc.1,pukecai,MIT,81650,Model-facing owner-scoped persistent Bash tool backed by the Harness PTY service
+2026-12-12T14:59:30.806Z,@openkuke-ai/avi-tool-pwsh,0.3.0-rc.1,pukecai,MIT,158093,Model-facing pwsh tool over the bash executor seam
+2026-12-12T14:59:36.707Z,@openkuke-ai/avi-tool-pwsh-persistent,0.3.0-rc.1,pukecai,MIT,87074,Model-facing owner-scoped persistent PowerShell tool backed by the Harness PTY service
+2026-12-12T14:59:41.536Z,@openkuke-ai/avi-skill,0.3.0-rc.1,pukecai,MIT,135405,Agent skill provider registry for the DeepSeek Harness
+2026-12-12T14:59:44.6Z,ringdeque,0.0.0-stage,nullm0nk,,331,Temporary package placeholder for staged publishing
+2026-12-12T14:59:47.765Z,@openkuke-ai/avi-skill-filesystem,0.3.0-rc.1,pukecai,MIT,190087,Local filesystem skill provider for the DeepSeek Harness
+2026-12-12T14:59:53.212Z,@openkuke-ai/avi-skill-office,0.3.0-rc.1,pukecai,MIT,44748,"Bundled Word, PowerPoint, and Excel workflows and Office operation guidance"
+2026-12-12T14:59:58.522Z,@openkuke-ai/avi-tool-skill,0.3.0-rc.1,pukecai,MIT,120373,Model-facing skill loading tool for the DeepSeek Harness
+2026-12-12T15:00:03.75Z,@openkuke-ai/avi-tool-workspace-dependencies,0.3.0-rc.1,pukecai,MIT,77060,"The load_workspace_dependencies tool: absolute paths into a bundled Python, Node.js, and pnpm payload"
+2026-12-12T15:00:07.481Z,navier,0.3.0,almanaculum,AGPL-3.0-only,28083002,"Conservative transport, Cartesian projection and exact certificate kernels in Rust"
+2026-12-12T15:00:08.663Z,@openkuke-ai/avi-spill,0.3.0-rc.1,pukecai,MIT,35800,Abstract spill storage seam (ctx.spillStore) for the DeepSeek Harness — save oversized tool text and return a retrieval locator
+2026-12-12T15:00:14.08Z,@openkuke-ai/avi-spill-local,0.3.0-rc.1,pukecai,MIT,103671,Local-filesystem implementation of the DeepSeek Harness spill storage seam (private session-scoped files)
+2026-12-12T15:00:14.59Z,@nocki/sdk,0.1.1,hebegrid,MIT,39140,"Official Nocki SDK for bots: REST API, signed interactions and a sharded gateway."
+2026-12-12T15:00:24.691Z,@openkuke-ai/avi-spill-policy,0.3.0-rc.1,pukecai,MIT,85061,Token-budgeted tool-result retention with recoverable text and image paths
+2026-12-12T15:00:26.418Z,@ldo/solid-vue,1.0.0-test-release.0,mrkvon,MIT,53366,A Vue library for LDO and Solid
+2026-12-12T15:00:29.832Z,@openkuke-ai/avi-fs-ssh,0.3.0-rc.1,pukecai,MIT,35097,Filesystem provider over the shared POSIX SSH helper
+2026-12-12T15:00:34.779Z,@openkuke-ai/avi-sandbox-ssh,0.3.0-rc.1,pukecai,MIT,19394,Remote POSIX sandbox argv provider over the shared SSH helper
+2026-12-12T15:00:40.871Z,@openkuke-ai/avi-ssh,0.3.0-rc.1,pukecai,MIT,274656,Shared OpenSSH connection and versioned POSIX remote helper
+2026-12-12T15:00:48.116Z,@openkuke-ai/avi-subprocess-ssh,0.3.0-rc.1,pukecai,MIT,66494,Subprocess and terminal provider over the shared POSIX SSH helper
+2026-12-12T15:00:52.211Z,@callableio/sdk,1.0.0,callableio,MIT,46189,Callable API client for TypeScript and JavaScript. Zero dependencies.
+2026-12-12T15:00:54.726Z,@openkuke-ai/avi-storage,0.3.0-rc.1,pukecai,MIT,60653,Storage hub (ctx.storage): named backend registry plus mounted data-form facilities for the DeepSeek Harness
+2026-12-12T15:00:59.128Z,@openkuke-ai/avi-storage-domain,0.3.0-rc.1,pukecai,MIT,124792,"Domain data form (ctx.storage.domain): schema-validated, event-emitting KV domains over storage backends for the DeepSeek Harness"
+2026-12-12T15:01:04.31Z,@openkuke-ai/avi-storage-json,0.3.0-rc.1,pukecai,MIT,125340,JSON file KV storage backend for the DeepSeek Harness storage hub
+2026-12-12T15:01:10.496Z,@openkuke-ai/avi-storage-sqlite,0.3.0-rc.1,pukecai,MIT,81220,SQLite storage backend (kv facet) for the DeepSeek Harness storage hub
+2026-12-12T15:01:16.749Z,@openkuke-ai/avi-subagent,0.3.0-rc.1,pukecai,MIT,1073365,Abstract subagent seam (ctx.subagents): named-provider registry for delegating to child agents
+2026-12-12T15:01:22.88Z,@openkuke-ai/avi-subagent-acp,0.3.0-rc.1,pukecai,MIT,107671,Out-of-process ACP subagent backend: drives a child agent in a spawned subprocess over the Agent Client Protocol
+2026-12-12T15:01:29.314Z,@openkuke-ai/avi-subagent-claude-code,0.3.0-rc.1,pukecai,MIT,117718,One-shot Claude Code subagent provider over the official Agent SDK
+2026-12-12T15:01:35.645Z,@openkuke-ai/avi-subagent-codex,0.3.0-rc.1,pukecai,MIT,156863,One-shot Codex subagent provider over the official app-server protocol
+2026-12-12T15:01:41.439Z,@openkuke-ai/avi-subagent-dsh-sdk,0.3.0-rc.1,pukecai,MIT,97413,Out-of-process SDK subagent backend: drives a child DeepSeek Harness runtime subprocess over stdio JSON-RPC through the TypeScript SDK client
+2026-12-12T15:01:46.696Z,@openkuke-ai/avi-subagent-fork-in-process,0.3.0-rc.1,pukecai,MIT,28440,In-process fork subagent backend: runs a child agent seeded with a prefix of the parent's log
+2026-12-12T15:01:52.438Z,@openkuke-ai/avi-subagent-spawn-in-process,0.3.0-rc.1,pukecai,MIT,27068,In-process spawn subagent backend: runs a fresh child agent on ctx.agents
+2026-12-12T15:01:55.326Z,apexthesis-engine,0.0.0,junedchhipa,UNLICENSED,570,Name held for the ApexThesis release by ApexCharts. Not usable yet: the first release follows as a new version.
+2026-12-12T15:01:58.267Z,@openkuke-ai/avi-tool-subagent,0.3.0-rc.1,pukecai,MIT,174635,Model-facing subagent delegation tool over the ctx.subagents seam
+2026-12-12T15:02:04.461Z,@callableio/cli,1.0.0,callableio,MIT,81894,"The callable command: manage Callable agents, calls, campaigns and numbers from your terminal. Zero dependencies."
+2026-12-12T15:02:05.363Z,@openkuke-ai/avi-tool-subagent-control,0.3.0-rc.1,pukecai,MIT,81635,"Shared messaging, interruption, and child discovery tools for subagents"
+2026-12-12T15:02:10.346Z,@openkuke-ai/avi-subprocess,0.3.0-rc.1,pukecai,MIT,100057,"Subprocess seam (ctx.subprocess) for the DeepSeek Harness — managed process groups, bounded spill-backed output, and escalated kills behind one abstract service"
+2026-12-12T15:02:11.059Z,apex-thesis,0.0.0,junedchhipa,UNLICENSED,558,Name held for the ApexThesis release by ApexCharts. Not usable yet: the first release follows as a new version.
+2026-12-12T15:02:16.828Z,@openkuke-ai/avi-subprocess-local,0.3.0-rc.1,pukecai,MIT,680118,Local-subprocess implementation of the DeepSeek Harness subprocess seam
+2026-12-12T15:02:20.611Z,imutechz,0.1.0,shubham001312,MIT,4104,"ImuTechz CLI: `npx imutechz mcp` installs or repairs the free IMUTECHZ skill store MCP server in every coding app on your machine (Claude Code, Codex, Cursor, VS Code, Gemini CLI and more)."
+2026-12-12T15:02:21.275Z,@openkuke-ai/avi-win32-process,0.3.0-rc.1,pukecai,MIT,151305,"Shared low-level Win32 process, stdio, and Job Object primitives"
+2026-12-12T15:02:27.274Z,@openkuke-ai/avi-agent-team,0.3.0-rc.1,pukecai,MIT,288939,Shared task DAG and change waits for subagent trees
+2026-12-12T15:02:33.513Z,@openkuke-ai/avi-tool-agent-team,0.3.0-rc.1,pukecai,MIT,68412,Scoped model-facing Agent Teams tools over ctx.agentTeams
+2026-12-12T15:02:38.783Z,@openkuke-ai/avi-host-environment,0.3.0-rc.1,pukecai,MIT,45532,"Static host facts (OS version/build, architecture, CPU, memory) shared by telemetry reporting channels"
+2026-12-12T15:02:44.661Z,@openkuke-ai/avi-otel,0.3.0-rc.1,pukecai,MIT,153827,Cordis service for independent ordinary-event and byte-bounded Session-log OTLP channels
+2026-12-12T15:02:50.42Z,@openkuke-ai/avi-terminal,0.3.0-rc.1,pukecai,MIT,100986,"Persistent PTY session seam for the DeepSeek Harness — owner-scoped ids, backend registry, interactive sends, reads, signals, and awaited cleanup"
+2026-12-12T15:02:56.467Z,@openkuke-ai/avi-terminal-bash,0.3.0-rc.1,pukecai,MIT,183273,Persistent shell PTY backend over the DeepSeek Harness subprocess terminal primitive
+2026-12-12T15:03:03.413Z,@openkuke-ai/avi-agent-loop-testkit,0.3.0-rc.1,pukecai,MIT,141795,"Prerequisite mounting, production AgentLoop drivers, and Inbox stubs for tests"
+2026-12-12T15:03:09.063Z,@openkuke-ai/avi-client-test-runtime,0.3.0-rc.1,pukecai,MIT,442464,"Browser test runtimes: a jsdom slot bench with test-owned Session and Workspace doubles, and a whole-client tier that boots the web roster through the production bootClient over an endpoint-named Rem…"
+2026-12-12T15:03:14.755Z,@openkuke-ai/avi-llm-mock-server,0.3.0-rc.1,pukecai,MIT,122636,Scriptable Messages HTTP/SSE fault server for LLM recovery tests
+2026-12-12T15:03:20.558Z,@openkuke-ai/avi-llm-replay,0.3.0-rc.1,pukecai,MIT,175192,Replay LLM plugin: short-circuits llm/stream with model chunks reconstructed from a recorded session JSONL (keyless snapshot tests)
+2026-12-12T15:03:25.661Z,@openkuke-ai/avi-loader-smoke,0.3.0-rc.1,pukecai,MIT,65946,Shared subprocess and direct-agent harness for keyless real-Loader example smoke tests
+2026-12-12T15:03:31.047Z,@openkuke-ai/avi-remote-mock,0.3.0-rc.1,pukecai,MIT,141139,"Endpoint-named mock for Typert Remote traffic: unary answers and stream scripts per <namespace>/<method>, live stream control, a log, and the Connection carrier face whole-client specs install"
+2026-12-12T15:03:37.567Z,@openkuke-ai/avi-session-snapshot,0.3.0-rc.1,pukecai,MIT,639126,"Session-log snapshot core with an ACP protocol adapter, expected-output normalization, and fixture invariants"
+2026-12-12T15:03:40.496Z,robotz,1.0.1,chamathz,MIT,336828,"Gamified, interactive user-onboarding walkthrough library with an animated SVG Robot Mascot, unbroken Sinhala/Unicode grapheme-safe typewriter, optional voice narration, and Driver.js spotlighting."
+2026-12-12T15:03:42.985Z,@openkuke-ai/avi-tool-testkit,0.3.0-rc.1,pukecai,MIT,28965,Tool definition and execution fixtures for tests and benchmarks
+2026-12-12T15:03:48.244Z,@openkuke-ai/avi-tool-todo,0.3.0-rc.1,pukecai,MIT,108866,Model-facing todo_write tool over the DeepSeek Harness event-sourced session log
+2026-12-12T15:03:56.11Z,@openkuke-ai/avi-typert-generator,0.3.0-rc.1,pukecai,MIT,1291837,TypeScript project analyzer and model-driven Typert artifact generator
+2026-12-12T15:04:02.236Z,@openkuke-ai/avi-typert-loader,0.3.0-rc.1,pukecai,MIT,86549,Loader integration for generated Typert package contributions
+2026-12-12T15:04:06.717Z,@openkuke-ai/avi-typert-protocol,0.3.0-rc.1,pukecai,MIT,264522,Compiler-independent Remote metadata and Typert provider protocols
+2026-12-12T15:04:14.515Z,@openkuke-ai/avi-typert-registry,0.3.0-rc.1,pukecai,MIT,281446,Runtime registry for generated package reflection and Zod schemas
+2026-12-12T15:04:21.545Z,@openkuke-ai/avi-atomic-write,0.3.0-rc.1,pukecai,MIT,57308,Atomic file replacement: exclusive-create random-suffix temp + rename carrying the caller-stated permissions (writeFileAtomic)
+2026-12-12T15:04:26.206Z,@openkuke-ai/avi-brand,0.3.0-rc.1,pukecai,MIT,16458,Stateless branded primitive types for the DeepSeek Harness
+2026-12-12T15:04:32.335Z,@openkuke-ai/avi-util-bwrap,0.3.0-rc.1,pukecai,MIT,26135,Bubblewrap argument builders and diagnostic constants for confining a command under a file-effect sandbox policy
+2026-12-12T15:04:36.631Z,@openkuke-ai/avi-chunked-list,0.3.0-rc.1,pukecai,MIT,16960,Persistent append-only chunked lists with bounded copying and JSON checkpoint validation
+2026-12-12T15:04:41.749Z,@openkuke-ai/avi-util-code-language,0.3.0-rc.1,pukecai,MIT,32231,Single file-extension to syntax-highlighting language table shared by Client code surfaces and the Host read card
+2026-12-12T15:04:45.557Z,@openkuke-ai/avi-util-crypto,0.3.0-rc.1,pukecai,MIT,15757,Zero-dependency browser-safe UUID and byte-encoding helpers
+2026-12-12T15:04:49.249Z,@openkuke-ai/avi-deque,0.3.0-rc.1,pukecai,MIT,19024,Zero-dependency circular deque with amortized constant-time end operations and bounded vacant storage
+2026-12-12T15:04:53.35Z,@openkuke-ai/avi-error,0.3.0-rc.1,pukecai,MIT,17322,Dependency-free HarnessError base class with a stable machine-routable code for the DeepSeek Harness
+2026-12-12T15:04:57.239Z,@openkuke-ai/avi-util-file-drag,0.3.0-rc.1,pukecai,MIT,18574,Shared file drag names and native transfer requests
+2026-12-12T15:05:01.831Z,@openkuke-ai/avi-util-file-operations,0.3.0-rc.1,pukecai,MIT,168233,"The FileSystem file-operation rules as one self-contained function over a machine's node:fs, plus the FileSystem methods built on it"
+2026-12-12T15:05:05.916Z,@openkuke-ai/avi-home-paths,0.3.0-rc.1,pukecai,MIT,53059,Shared filesystem path helpers for the DeepSeek Harness
+2026-12-12T15:05:07.532Z,@yama6a/reactkit,1.0.0,yama6a,MIT,143167,Shared React code for the yama6a frontends
+2026-12-12T15:05:10.367Z,@openkuke-ai/avi-http-proxy,0.3.0-rc.1,pukecai,MIT,116190,Process-wide outbound HTTP proxy policy for DeepSeek Harness: resolve it from the launch environment and install it as undici's global dispatcher
+2026-12-12T15:05:14.422Z,@openkuke-ai/avi-launch-environment,0.3.0-rc.1,pukecai,MIT,30469,Immutable DeepSeek Harness launch environment that records which layer supplied each value
+2026-12-12T15:05:18.481Z,httpd-typescript,0.1.0,lakehouse-typescript,Apache-2.0,516103,"A TypeScript HTTP server for Node.js with static file serving, reverse proxying, and virtual hosts."
+2026-12-12T15:05:19.199Z,@effect-diagram/doc,0.1.0-beta.1,mannyc1,MIT,195052,"Agent-editable Effect Schema documents: parts found by id and pointer, problems that carry their fixes, JSON Patches, the line format, and time-sliced runs."
+2026-12-12T15:05:19.954Z,@openkuke-ai/avi-lazy-require,0.3.0-rc.1,pukecai,MIT,10846,"Caller-relative, success-cached lazy loading for CommonJS-compatible Host dependencies"
+2026-12-12T15:05:25.722Z,@openkuke-ai/avi-native-command,0.3.0-rc.1,pukecai,MIT,195660,"Host-native command and path-opening utilities with shell-free execution, cancellation, desktop detection, and WSL handoff"
+2026-12-12T15:05:32.131Z,@openkuke-ai/avi-official-bundles,0.3.0-rc.1,pukecai,MIT,125214,"Installation-owned lists of official dsh bundles (shipped profile templates, optional, on-demand, connector, and retired bundles) and the plugin manager's protected and presented packages"
+2026-12-12T15:05:36.276Z,@openkuke-ai/avi-output-retention,0.3.0-rc.1,pukecai,MIT,71682,"Zero-dependency bounded-retention primitive: ItemRetainer/TextRetainer + neutral notice helpers (what did we keep, what did we omit)"
+2026-12-12T15:05:42.944Z,@openkuke-ai/avi-package-manifest,0.3.0-rc.1,pukecai,MIT,34218,Shared type declarations for package.json.dsh configuration fields
+2026-12-12T15:05:47.005Z,@openkuke-ai/avi-plugin-detail,0.3.0-rc.1,pukecai,MIT,104987,"Plugin detail documents: meta.detail or README selection, image paths, and local and npm CDN file sources"
+2026-12-12T15:05:51.198Z,@openkuke-ai/avi-plugin-market-index,0.3.0-rc.1,pukecai,MIT,104451,"Plugin market index format 1: JSON validation, relative icon resolution, and pinned install arguments"
+2026-12-12T15:05:56.364Z,@openkuke-ai/avi-util-ripgrep,0.3.0-rc.1,pukecai,MIT,23892,Packaged ripgrep resolution and subprocess streaming helpers
+2026-12-12T15:06:02.635Z,@openkuke-ai/avi-util-text-search,0.3.0-rc.1,pukecai,MIT,47963,Multilingual fuzzy filtering for in-memory search lists
+2026-12-12T15:06:11.677Z,@openkuke-ai/avi-timeout,0.3.0-rc.1,pukecai,MIT,43892,"Zero-dependency timeout/deadline primitive: clampTimeout, deadline, timeoutOf, TimeoutReason (timing + classification only, no termination)"
+2026-12-12T15:06:11.863Z,formcad-darwin-arm64,0.0.0,phil65,Apache-2.0,601,formcad's native Node-API geometry kernel for darwin arm64 (placeholder; releases come from formcad's CI)
+2026-12-12T15:06:15.677Z,formcad-linux-arm64-gnu,0.0.0,phil65,Apache-2.0,647,formcad's native Node-API geometry kernel for linux arm64 glibc (placeholder; releases come from formcad's CI)
+2026-12-12T15:06:15.911Z,@openkuke-ai/avi-util-values,0.3.0-rc.1,pukecai,MIT,145869,Duplicate-install-safe value primitives for the DeepSeek Harness
+2026-12-12T15:06:19.39Z,formcad-linux-arm64-musl,0.0.0,phil65,Apache-2.0,646,formcad's native Node-API geometry kernel for linux arm64 musl (placeholder; releases come from formcad's CI)
+2026-12-12T15:06:23.1Z,formcad-linux-x64-gnu,0.0.0,phil65,Apache-2.0,637,formcad's native Node-API geometry kernel for linux x64 glibc (placeholder; releases come from formcad's CI)
+2026-12-12T15:06:23.89Z,@openkuke-ai/avi-util-workspace-path,0.3.0-rc.1,pukecai,MIT,50686,Browser-safe Workspace path and display helpers
+2026-12-12T15:06:26.893Z,formcad-linux-x64-musl,0.0.0,phil65,Apache-2.0,636,formcad's native Node-API geometry kernel for linux x64 musl (placeholder; releases come from formcad's CI)
+2026-12-12T15:06:30.813Z,@openkuke-ai/avi-tool-web,0.3.0-rc.1,pukecai,MIT,204928,"Model-facing web tools (web_search, web_fetch) over the DeepSeek Harness web capability seam (ctx.web)"
+2026-12-12T15:06:36.286Z,@openkuke-ai/avi-web,0.3.0-rc.1,pukecai,MIT,144108,"Abstract web access capability seam (ctx.web) for the DeepSeek Harness — search/fetch provider registry, registration-order-independent selection, request/result vocabulary, and the WebError taxonomy"
+2026-12-12T15:06:42.133Z,@openkuke-ai/avi-web-deepseek-api,0.3.0-rc.1,pukecai,MIT,162964,DeepSeek Search and Fetch API providers for the DeepSeek Harness web capability seam (ctx.web)
+2026-12-12T15:06:42.534Z,@rantingjs/webpush,0.1.0,ufhy01,MIT,88737,"Web push notifications for ranting: the webpush notification channel (RFC 8291 encryption, VAPID), Declarative Web Push, subscriptions of models and the routes a page subscribes with"
+2026-12-12T15:06:47.881Z,@sparkelf/dsh-cockpit-3d-generator,0.1.0,forestlightelf,Apache-2.0,34287249,"Cockpit 3D/2.5D digital-twin dashboard skill pack for DeepSeek Harness: scenario-categorized visual styles, offline bundled GeoJSON, vendor-inlined self-contained single-file examples, and an intrane…"
+2026-12-12T15:06:48.855Z,@openkuke-ai/avi-web-fetch-http,0.3.0-rc.1,pukecai,MIT,102402,Anonymous HTTP(S) fetch provider for the DeepSeek Harness web capability seam (ctx.web)
+2026-12-12T15:06:48.933Z,@flyxc/vector-tile,1.3.0,victorb,MIT,100324,Parses mapbox vector tiles
+2026-12-12T15:06:55.308Z,@openkuke-ai/avi-web-search-deepseek,0.3.0-rc.1,pukecai,MIT,132124,DeepSeek-backed search provider (native web_search via the Anthropic-compatible API) for the DeepSeek Harness web capability seam (ctx.web)
+2026-12-12T15:07:01.444Z,@openkuke-ai/avi-tool-workflow,0.3.0-rc.1,pukecai,MIT,125563,Model-facing workflow tool: run a JavaScript orchestration script over ctx.workflowEngine
+2026-12-12T15:07:07.36Z,@openkuke-ai/avi-workflow,0.3.0-rc.1,pukecai,MIT,66675,"Workflow capability seam: ctx.workflowEngine service, run vocabulary, and workflow/* events"
+2026-12-12T15:07:14.497Z,@openkuke-ai/avi-workflow-ptc,0.3.0-rc.1,pukecai,MIT,305601,Workflow orchestration in the shared sandboxed Node PTC runtime
+2026-12-12T15:07:21.341Z,@openkuke-ai/avi-workspace,0.3.0-rc.1,pukecai,MIT,288312,Workspace entity registry (ctx.workspaceRegistry): durable workspace records with validated session attachment over the domain data form for the DeepSeek Harness
+2026-12-12T15:07:48.371Z,@openkuke-ai/avi,0.3.0-rc.2,pukecai,MIT,9735652,"dsh CLI: profile launch, plugin management, and configuration inspection"
+2026-12-12T15:07:57.676Z,@tpma/ui,0.1.1,brianevans_99,MIT,17844,This library was generated with [Nx](https://nx.dev).
+2026-12-12T15:08:05.108Z,@openkuke-ai/cordis,4.2.0,pukecai,MIT,266580,Meta-Framework for Modern JavaScript Applications
+2026-12-12T15:08:06.864Z,@skorm11x/usaf-pt-scorer,1.0.0,skorm11x,MIT,146543,United States Air Force PFRA scoring utilities — also ships as drop-in Palantir Foundry functions
+2026-12-12T15:08:08.693Z,@openkuke-ai/cosmokit,1.10.0,pukecai,MIT,65944,A collection of common utilities
+2026-12-12T15:08:12.523Z,@openkuke-ai/cordis-element,0.3.1,pukecai,MIT,33021,Element Manipulation
+2026-12-12T15:08:16.389Z,@openkuke-ai/cordis-fetch-file,1.0.4,pukecai,MIT,9272,Fetch for `file:` URLs
+2026-12-12T15:08:19.155Z,@effect-diagram/grammar,0.1.0-beta.1,mannyc1,MIT,31572,"Line grammars in Effect: one table gives the reader and the indented writer, with blocks, front matter and problems that point at the text."
+2026-12-12T15:08:20.764Z,@effect-diagram/layout,0.1.0-beta.1,mannyc1,MIT,256627,"Graph and track layout: layered, tree, grid, radial, stress and manual engines, edge routing, and layouts that keep their places."
+2026-12-12T15:08:22.038Z,@openkuke-ai/cordis-plugin-group,1.2.0,pukecai,MIT,2991,Nested plugin group for cordis
+2026-12-12T15:08:22.332Z,@effect-diagram/scale,0.1.0-beta.1,mannyc1,MIT,30093,"D3-style scales with no DOM: linear, log, time, band and point, with calendar-aware ticks thinned to the width they get."
+2026-12-12T15:08:26.073Z,@openkuke-ai/cordis-plugin-hmr,1.2.0,pukecai,MIT,37571,Hot Module Replacement Plugin for Cordis
+2026-12-12T15:08:31.542Z,@openkuke-ai/cordis-plugin-http,1.6.1,pukecai,MIT,45961,HTTP client service for Cordis
+2026-12-12T15:08:37.258Z,@openkuke-ai/cordis-plugin-im-adapter-lark,4.0.1,pukecai,MIT,1054181,Lark (飞书) Adapter for Satorijs
+2026-12-12T15:08:41.851Z,@openkuke-ai/cordis-plugin-im-adapter-qq,4.0.1,pukecai,MIT,514600,QQ official bot (group + C2C) Adapter for Satorijs
+2026-12-12T15:08:47.087Z,@openkuke-ai/cordis-plugin-im-adapter-telegram,4.0.1,pukecai,MIT,343521,"Telegram (bot and user account, MTProto) Adapter for the Satori IM plane"
+2026-12-12T15:08:51.757Z,@openkuke-ai/cordis-plugin-im-core,5.0.1,pukecai,MIT,661800,Core components of Satorijs
+2026-12-12T15:08:56.681Z,@openkuke-ai/satori-element,4.0.1,pukecai,MIT,129139,Element Manipulation
+2026-12-12T15:08:59.028Z,@effect-diagram/text,0.1.0-beta.1,mannyc1,MIT,61425,"Text measurement that is the same on a server, in a browser and in a worker: widths, wrapping, font files and the Geist face."
+2026-12-12T15:09:00.979Z,@effect-diagram/scene,0.1.0-beta.1,mannyc1,MIT,272195,"A 2D vector scene with looks: marks, groups and frames, colours and effects by token, hit testing and a legibility check."
+2026-12-12T15:09:01.362Z,@openkuke-ai/cordis-plugin-im-markdown,4.0.1,pukecai,MIT,52867,The <markdown> element of the Satori IM plane: a plugin contribution every mode renders as its own markup
+2026-12-12T15:09:05.567Z,@openkuke-ai/cordis-plugin-include,1.2.0,pukecai,MIT,98991,Include files in cordis configurations
+2026-12-12T15:09:11.645Z,@openkuke-ai/cordis-plugin-loader,1.2.0,pukecai,MIT,143492,Plugin loader for cordis
+2026-12-12T15:09:16.804Z,@openkuke-ai/cordis-plugin-logger-console,1.2.0,pukecai,MIT,17634,Console logger exporter for cordis
+2026-12-12T15:09:19.147Z,@effect-diagram/motion,0.1.0-beta.1,mannyc1,MIT,436502,"Seekable animation of a scene: tweens, morphs, springs, presets, a camera, timelines and a reduced form of each transition."
+2026-12-12T15:09:20.783Z,@effect-diagram/drag,0.1.0-beta.1,mannyc1,MIT,186785,"A drag engine for any scene: what a pointer may move, where it lands, and the transitions between states."
+2026-12-12T15:09:21.699Z,@openkuke-ai/schemastery,3.20.0,pukecai,MIT,118482,Type driven schema validator
+2026-12-12T15:09:22.308Z,@effect-diagram/core,0.1.0-beta.1,mannyc1,MIT,404999,"The diagram kit: Diagram, Fit, Mermaid and the type kit (kit/*) a diagram type of your own is written with."
+2026-12-12T15:09:24.269Z,@effect-diagram/render,0.1.0-beta.1,mannyc1,MIT,241342,"A scene written as SVG, drawn as PNG by resvg (an optional peer) or as frames, with an asset service for its images."
+2026-12-12T15:09:27.7Z,@openkuke-ai/cordis-plugin-timer,1.3.0,pukecai,MIT,16438,Timer service for cordis
+2026-12-12T15:09:37.236Z,@ohos-ports/vitest-environment-vprisma,1.3.0-beta.0,louzen,MIT,13594,Vitest environment for testing with prisma (HarmonyOS/openharmony port of vitest-environment-vprisma@1.3.0; uses @ohos-ports/vitest v5 runtime entry and supports engine-free Prisma 7 queryCompiler +…
+2026-12-12T15:09:48.382Z,@effect-diagram/agent,0.1.0-beta.1,mannyc1,MIT,299043,"The agent verbs (guide, check, draw, edit, diff, moves) as an effect/ai toolkit and an MCP server, over the types a host gives."
+2026-12-12T15:09:49.999Z,@effect-diagram/board,0.1.0-beta.1,mannyc1,MIT,244445,"A live board that edits a diagram (undo, redo, drag, keyboard), and its Effect UI views."
+2026-12-12T15:09:56.616Z,expo-firebase-app-check,0.1.0,pitouli,MIT,157120,"Firebase App Check for Expo with the Firebase JS SDK (App Attest, Play Integrity), no React Native Firebase needed."
+2026-12-12T15:10:08.034Z,@effect-diagram/cli,0.1.0-beta.1,mannyc1,MIT,132734,"The effect-diagram command, with no platform code: effect-diagram-cli runs it on Bun."
+2026-12-12T15:10:17.659Z,gnani-openai-agents,0.1.0,anamasgard,MIT,58789,"Gnani Evon, Prisma and Timbre for the OpenAI Agents SDK"
+2026-12-12T15:10:41.636Z,@effect-diagram/testing,0.1.0-beta.1,mannyc1,MIT,134209,"Laws and test sessions that check a diagram type, look, engine or drag of your own."
+2026-12-12T15:10:43.474Z,@effect-diagram/types,0.1.0-beta.1,mannyc1,MIT,1263798,"The 33 built-in diagram types (flowchart, sequence, gantt, pie and 29 more), each with its Mermaid reader and writer."
+2026-12-12T15:10:54.174Z,@relathic/cli,0.1.0,relathic,UNLICENSED,287005,"Relathic CLI — connect your local projects to Relathic, the AI Network Access platform."
+2026-12-12T15:10:58.589Z,effect-diagram,0.1.0-beta.1,mannyc1,MIT,94177,"Diagrams as Effect Schema data: 33 types with their Mermaid readers, laid out with real freedom, drawn in a designed look that adapts to its width, checked with problems an agent can fix."
+2026-12-12T15:11:15.959Z,memshelf,0.1.0,jianggod,MIT,51985,One shelf for every AI agent's memory — non-invasive symlink hub with a built-in AGENTS.md curator guide.
+2026-12-12T15:11:18.521Z,@ouyangqiusheng/dsh-revive,1.1.0,ouyangqiusheng,MIT,141936,会话复活：把已归档的 DSH 会话集中到一张面板里，显示标题、所属工作区、日志大小与时间，可多选恢复（取消归档）或彻底删除日志；恢复后会话回到原工作区。仅 Web 客户端，全程本地、不联网。
+2026-12-12T15:11:39.972Z,@da-vinci-noob/pi-session-line,0.1.0,da-vinci-noob,,21560,"Track the active model, thinking level, and context usage in an OMP-inspired Pi footer."
+2026-12-12T15:12:13.548Z,infericons,0.1.0,cqtin0903,MIT,27705832,"Logos and icons for the inference market, for React"
+2026-12-12T15:12:14.494Z,brigadev,0.33.0,webbegg,MIT,1186998,"Opinionated Pi harness: ODD workflow orchestrator, focused subagents with per-agent model routing, cost visibility, 4R review, safety guard, and delivery skills."
+2026-12-12T15:12:18.878Z,effect-diagram-cli,0.1.0-beta.1,mannyc1,MIT,9495,"The effect-diagram command on Bun: check, draw, fix and describe diagrams of every built-in type, and serve them to agents over MCP."
+2026-12-12T15:12:56.817Z,magpie-turn-compaction,0.2.0,juppt,MIT,60025,Experimental Magpie plugin for Xingchi long-task history compaction (喜鹊星驰长任务历史压缩、百轮续接尝试；不保证解除服务端限制).
+2026-12-12T15:13:01.297Z,localkvflash,0.2.0,jfson,MIT,20530,Run local LLMs on your Mac/PC at up to 120 tok/s (rivaling commercial APIs) — expanding unified memory beyond physical RAM with zero impact on daily work.
+2026-12-12T15:13:36.829Z,faststunt,0.3.0,hardjunior,MIT,288515,"Code map for AI agents (AST graph + RAG + PHP method slicing), scheduled backups and git hooks â€” one installable CLI with a local config page."
+2026-12-12T15:13:57.881Z,dsh-synthidx,0.1.0,synthidx,MIT,44547,"DeepSeek Harness plugin that gives the agent SynthIDX AI-image detection, upload and history tools over MCP."
+2026-12-12T15:13:59.339Z,ngx-snow,1.0.0,abdurashid_,MIT,166763,"Lightweight, zero-dependency HTML5 Canvas 2D winter snowfall effect and settings panel for Angular 18–22."
+2026-12-12T15:14:04.987Z,unnat-cbse-calculator,1.0.0,unnataisolutions,MIT,6342,"Zero-dependency CBSE Class 10 & 12 (2026-27) Best-of-5 percentage, CGPA, and subject weightage calculator CLI and library by Unnat AI Learning."
+2026-12-12T15:14:49.865Z,@handijitcom/domain-attachment,1.0.0,ahmetilhn,MIT,1634571,"Attachments and photos for any record of Han Dijit desktop programs: files stored once by SHA-256, tagged and angled photos with before/after pairs, thumbnails, versions, locks, limits, a scan inbox,…"
+2026-12-12T15:15:46.958Z,@nquangit/f-kit,0.2.0,nquangit,MIT,1053704,Reusable Frida 17+ TypeScript library and agent scaffold for Android and iOS.
+2026-12-12T15:18:25.861Z,dsh-card-studio,0.0.0-stage,huoyt,,337,Temporary package placeholder for staged publishing
+2026-12-12T15:19:26.912Z,talk-to-terminal,0.1.0,alphagiel,MIT,22439,"Find and move files from your terminal using plain English. Runs on a local LLM (Ollama): free, private, no API key."
+2026-12-12T15:20:08.874Z,driftshield-react-native,0.0.0-stage,styneman,,346,Temporary package placeholder for staged publishing
+2026-12-12T15:20:08.884Z,driftshield-angular,0.0.0-stage,styneman,,341,Temporary package placeholder for staged publishing
+2026-12-12T15:20:08.917Z,driftshield,0.0.0-stage,styneman,,333,Temporary package placeholder for staged publishing
+2026-12-12T15:20:08.925Z,driftshield-react,0.1.0,styneman,MIT,107919,"React bindings for DriftShield: hooks, a provider and an error boundary for drift-tolerant API data."
+2026-12-12T15:20:08.963Z,driftshield-vue,0.0.0-stage,styneman,,337,Temporary package placeholder for staged publishing
+2026-12-12T15:20:09.556Z,@loutres/dsh-plugin-background,0.0.0-stage,loutres,,352,Temporary package placeholder for staged publishing
+2026-12-12T15:20:15.943Z,@loutres/dsh-plugin-claude-usage,0.0.0-stage,loutres,,354,Temporary package placeholder for staged publishing
+2026-12-12T15:20:19.35Z,@loutres/dsh-plugin-daily-workspace,0.0.0-stage,loutres,,357,Temporary package placeholder for staged publishing
+2026-12-12T15:20:22.925Z,@loutres/dsh-plugin-edit-message,0.0.0-stage,loutres,,354,Temporary package placeholder for staged publishing
+2026-12-12T15:20:26.311Z,@loutres/dsh-plugin-exa,0.0.0-stage,loutres,,345,Temporary package placeholder for staged publishing
+2026-12-12T15:20:29.709Z,@loutres/dsh-plugin-freehand,0.0.0-stage,loutres,,350,Temporary package placeholder for staged publishing
+2026-12-12T15:20:33.349Z,@loutres/dsh-plugin-inbox,0.0.0-stage,loutres,,347,Temporary package placeholder for staged publishing
+2026-12-12T15:20:43.651Z,@loutres/dsh-plugin-model-picker,0.0.0-stage,loutres,,354,Temporary package placeholder for staged publishing
+2026-12-12T15:20:47.211Z,@loutres/dsh-plugin-notify,0.0.0-stage,loutres,,348,Temporary package placeholder for staged publishing
+2026-12-12T15:20:51.033Z,@loutres/dsh-plugin-playwright,0.0.0-stage,loutres,,352,Temporary package placeholder for staged publishing
+2026-12-12T15:20:54.627Z,@loutres/dsh-plugin-remote,0.0.0-stage,loutres,,348,Temporary package placeholder for staged publishing
+2026-12-12T15:21:01.465Z,@loutres/dsh-plugin-scratchpad,0.0.0-stage,loutres,,352,Temporary package placeholder for staged publishing
+2026-12-12T15:21:05.098Z,@loutres/dsh-plugin-task-board,0.0.0-stage,loutres,,352,Temporary package placeholder for staged publishing
+2026-12-12T15:21:08.382Z,@loutres/dsh-plugin-workspace-picker,0.0.0-stage,loutres,,358,Temporary package placeholder for staged publishing
