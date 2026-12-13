@@ -1,0 +1,148 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-13T20:14:48.688Z,@x1a0f3n9/dsh-host-authentication-desktop,0.3.0-rc.1,x1a0f3n9,MIT,19645,Desktop private-channel authentication provider
+2026-12-13T20:14:53.271Z,@x1a0f3n9/dsh-im-connector-lark,0.3.0-rc.1,x1a0f3n9,MIT,105559,"Feishu / Lark bots for the IM connector: the lark platform, QR-code app registration and readiness checks"
+2026-12-13T20:14:57.699Z,@x1a0f3n9/dsh-im-connector-qq,0.3.0-rc.1,x1a0f3n9,MIT,61628,"QQ official bots for the IM connector: the qq platform, QR-code bot binding and credential checks"
+2026-12-13T20:15:02.113Z,@x1a0f3n9/dsh-im-session-commands,0.3.0-rc.1,x1a0f3n9,MIT,102088,Slash-command handling at the head of the dsh-im message waterfall
+2026-12-13T20:15:06.581Z,@x1a0f3n9/dsh-im-bundle,0.3.0-rc.1,x1a0f3n9,MIT,25559,"Experimental IM automation: Feishu/Lark and QQ bots created from the plugin page, each with its own agent session"
+2026-12-13T20:15:10.917Z,@x1a0f3n9/dsh-im-telegram-store,0.3.0-rc.1,x1a0f3n9,MIT,44358,"Durable session storage of the Telegram IM adapter: authorization keys as credential records, update cursors and caches in a storage domain"
+2026-12-13T20:15:15.516Z,@x1a0f3n9/dsh-linear,0.3.0-rc.1,x1a0f3n9,MIT,339256,"Linear plugin: Linear's hosted MCP server, authorized through the shared MCP manager"
+2026-12-13T20:15:19.848Z,@x1a0f3n9/dsh-llm-mock,0.3.0-rc.1,x1a0f3n9,MIT,17481,Keyless mock model route that answers every call with fixed text
+2026-12-13T20:15:45.572Z,@x1a0f3n9/dsh-notion,0.3.0-rc.1,x1a0f3n9,MIT,324095,"Notion plugin: Notion's hosted MCP server, authorized through the shared MCP manager"
+2026-12-13T20:15:50.02Z,@x1a0f3n9/dsh-remote-config,0.3.0-rc.1,x1a0f3n9,MIT,91330,Periodic remote configuration retrieval with persistent validated snapshots
+2026-12-13T20:16:28.039Z,@x1a0f3n9/dsh-tencent-docs,0.3.0-rc.1,x1a0f3n9,MIT,352481,"Tencent Docs plugin: Tencent Docs' hosted MCP server, authorized through the shared MCP manager"
+2026-12-13T20:16:32.681Z,@x1a0f3n9/dsh-tencent-meeting,0.3.0-rc.1,x1a0f3n9,MIT,436559,"Tencent Meeting plugin: the official tmeet with its skill, and account connection from the Plugins page"
+2026-12-13T20:16:41.36Z,@x1a0f3n9/dsh-tool-session-list,0.3.0-rc.1,x1a0f3n9,MIT,50468,Read-only paginated Workspace and Session metadata tools
+2026-12-13T20:16:45.668Z,@x1a0f3n9/dsh-tool-testkit,0.3.0-rc.1,x1a0f3n9,MIT,29951,Tool definition and execution fixtures for tests and benchmarks
+2026-12-13T20:16:54.4Z,@x1a0f3n9/dsh-util-file-drag,0.3.0-rc.1,x1a0f3n9,MIT,19615,Shared file drag names and native transfer requests
+2026-12-13T20:17:07.14Z,@x1a0f3n9/dsh-wecom,0.3.0-rc.1,x1a0f3n9,MIT,395209,"WeCom plugin: the official wecom-cli with its skills, and authorization from the Plugins page"
+2026-12-13T20:18:10.597Z,@pimacore/core,0.1.0,joshmayan,Apache-2.0,500215,"Kernel: ids, money, clock, errors, permissions, module registry, unit of work"
+2026-12-13T20:18:13.441Z,@pimacore/client,0.1.0,joshmayan,Apache-2.0,57270,"Typed client for the PimaCore HTTP API: every operation with its input and result types, Money and errors as on the server"
+2026-12-13T20:18:15.84Z,@pimacore/http,0.1.0,joshmayan,Apache-2.0,89332,"HTTP handler and OpenAPI document for every PimaCore operation, on web-standard Request and Response"
+2026-12-13T20:18:18.279Z,@pimacore/storage,0.1.0,joshmayan,Apache-2.0,355417,"Storage port, dialect capabilities, Kysely driver, portable schema DSL, migrations"
+2026-12-13T20:18:20.738Z,@pimacore/settings,0.1.0,joshmayan,Apache-2.0,59684,"Tenant preferences, sequences and fiscal configuration"
+2026-12-13T20:18:20.98Z,@pimacore/audit,0.1.0,joshmayan,Apache-2.0,181103,"Append-only audit trail with hashing, anchors, verification and export"
+2026-12-13T20:18:21.289Z,@pimacore/fields,0.1.0,joshmayan,Apache-2.0,140355,Tenant-scoped custom field definitions and typed values
+2026-12-13T20:18:21.55Z,@pimacore/ui-core,0.1.0,joshmayan,Apache-2.0,115060,"Framework-free building blocks for PimaCore interfaces: exact money formatting and parsing, query options, and report row models"
+2026-12-13T20:18:24.128Z,@pimacore/parties,0.1.0,joshmayan,Apache-2.0,151312,"People and organisations, roles, addresses and contacts"
+2026-12-13T20:18:24.161Z,@pimacore/catalog,0.1.0,joshmayan,Apache-2.0,87866,"Minimal products and services: code, unit, price, tax code"
+2026-12-13T20:18:24.254Z,@pimacore/approvals,0.1.0,joshmayan,Apache-2.0,203711,"Maker-checker rules, thresholds, approver counts and decisions"
+2026-12-13T20:18:24.798Z,@pimacore/ledger,0.1.0,joshmayan,Apache-2.0,510253,"Accounts, journals, periods, balances, snapshots and reports"
+2026-12-13T20:18:25.269Z,@pimacore/invoice,0.1.0,joshmayan,Apache-2.0,301837,"Build invoices with live, exact totals, and render any PimaCore document to themeable HTML from built-in or your own templates"
+2026-12-13T20:18:27.816Z,@pimacore/testing,0.1.0,joshmayan,Apache-2.0,70119,"JSON vector runner, guards-free profile and conformance suite"
+2026-12-13T20:18:29.212Z,@pimacore/documents,0.1.0,joshmayan,Apache-2.0,457708,"Quotes, orders, invoices, bills, credit notes and receipts"
+2026-12-13T20:18:31.803Z,@pimacore/payments,0.1.0,joshmayan,Apache-2.0,202306,"Money in and out, allocation to documents, partial and over-payment"
+2026-12-13T20:20:15.143Z,@mahinltd/mistrikit,0.1.0,mahinltd,MIT,91854,Universal AI engineering toolkit with reusable skills and specialist agents for AI coding tools.
+2026-12-13T20:20:15.718Z,braindrop,0.4.1,alidadfar09,MIT,33133,"Drop a brain into any repo — one command gives every AI agent a PROJECT.md: architecture, conventions, lessons + an AI-era legal risk report."
+2026-12-13T20:20:40.114Z,@kasumi-ui/icons,0.1.2,jeffrey01596,MIT,34910,Crisp 15x15 1px-stroke Vue icons for Kasumi UI
+2026-12-13T20:20:43.9Z,@kasumi-ui/core,0.1.1,jeffrey01596,MIT,1178801,Nuxt UI component layer for Kasumi UI
+2026-12-13T20:20:45.521Z,@kasumi-ui/opus,0.1.1,jeffrey01596,MIT,84417,Editorial typography and prose layer for Kasumi UI
+2026-12-13T20:20:53.56Z,@bro-code/icons,2026.0.0,mikegunyan,MIT,90146,"Bro Code's own icon set: one SVG path per icon on a 24 by 24 grid, exported by name, drawn in one style for apps that draw icons as path strings (Vuetify's mdi-svg set, or a plain <svg>)."
+2026-12-13T20:20:56.307Z,@g9pedro/sight-cli-win32-x64,0.1.1,g9pedro,MIT,9978913,Prebuilt sight native binary for Windows x64
+2026-12-13T20:21:30.922Z,@the-node-forge/env-guard,0.1.0,lanny.macmillan.dev,MIT,43780,"Validate environment variables against a typed schema at startup, report every problem at once, and generate .env.example. Zero dependencies."
+2026-12-13T20:21:58.65Z,devforge-ai,0.2.0,stwins60,MIT,344575,"AI pair for your terminal that adapts how much it does for you, and keeps an honest record of what you can do without it."
+2026-12-13T20:23:23.526Z,@moh-sso/clims,2.8.0,jabahum,MIT,18997633,"CLIMS web client: last-mile condom distribution, stock and hotspot management."
+2026-12-13T20:25:14.856Z,@hendrikpeter/opencode-sandboxmode,1.0.1,hendrikpeter,MIT,353133,"OpenCode V2 plugin: runs the agent's shell commands in an OS sandbox (Seatbelt on macOS, bubblewrap on Linux)"
+2026-12-13T20:26:26.071Z,envpanel,0.1.0,makerksh,UNLICENSED,163361,"Interactive .env setup, validation and field guides"
+2026-12-13T20:27:15.793Z,@stationeers-ic/icx,0.1.3,traineratwot,,23190444,IcX to IC10 compiler and language server
+2026-12-13T20:28:01.368Z,@shelamkoff/rector-plugin-warning,0.0.0-stage,shelamkoff,,355,Temporary package placeholder for staged publishing
+2026-12-13T20:29:06.821Z,@juxnow/tubular,0.0.0,juxnow,MIT,1097333,"Declare TypeScript agent tools once, then derive contracts, validation and MCP bindings."
+2026-12-13T20:29:15.784Z,opencode-fluence,0.1.0,evgenyponomarev,MIT,57718,"OpenCode 2.2.5+ Fluence provider installer, plan usage plugin, and live model price browser."
+2026-12-13T20:30:29.041Z,@devos-dsh/dsh-session-clean-ru,1.6.7,mrscylla,MIT,241057,Удаление чатов с подтверждением и проверка ссылок на их вложения в DeepSeek Harness.
+2026-12-13T20:30:50.604Z,persistent-ai-mcp,0.1.0,waterme11on,UNLICENSED,31526,"Persistent AI for Claude, Cursor and any MCP app: your team's shared memory for client projects."
+2026-12-13T20:31:11.643Z,@dma-run/mcp,0.1.0,dma-run,MIT,1226789,"MCP server for dma on Elysium: quote USDC → HYPE → token routes, compile a buy schedule into one port address, and read it back. No keys, no signing."
+2026-12-13T20:31:38.207Z,@bebvest/entities,1.0.0,scott.bebington,UNLICENSED,19803,Types and enums shared by the Bebvest api and apps
+2026-12-13T20:32:56.498Z,git-rings,0.1.0,knutolof06,MIT,68103,Cut your repo open. Count the rings.
+2026-12-13T20:33:15.912Z,@liriraid/starter-angular,0.1.0,liriraid,MIT,3880855,Starter Angular CLI: create Angular applications with a ready-made architecture and infrastructure.
+2026-12-13T20:33:32.196Z,octo-run-opencode,1.0.1,itsleonid,,3853,A local OpenCode plugin that adds a `/run` slash command.
+2026-12-13T20:34:53.71Z,@e-commit/crud-bundle,3.0.0-beta.4,hlecorche,MIT,49325,"Ajax requests, links and forms, DOM updates, modal windows and callbacks. JavaScript library of EcommitCrudBundle (Symfony)"
+2026-12-13T20:35:14.442Z,@ashiato/core,0.1.0,bricoding,MIT,165311,"The ledger, record schema and risk policy for showing, reviewing and undoing what an AI agent changed on a site."
+2026-12-13T20:35:15.517Z,@fluritheme/liquid-glass,1.0.1,fluritheme,MIT,1481876,"Liquid Glass: glass controls for any website, with no framework to set up. Mark ordinary HTML and it becomes glass drawn in WebGL2 that really bends the page behind it: a button that swells and stret…"
+2026-12-13T20:35:30.778Z,@ashiato/elements,0.1.0,bricoding,MIT,261987,"Framework-free web components (ashi-mark, ashi-review, ashi-announcer) that show what an AI agent changed and let the person review and undo it."
+2026-12-13T20:35:40.947Z,@ashiato/webmcp,0.1.0,bricoding,MIT,96912,A thin WebMCP bridge: every tool call an agent makes writes an Ashiato change record.
+2026-12-13T20:36:39.025Z,@mako-code/cocoon-mcp,1.0.0,mako-code,SEE LICENSE IN LICENSE,11549009,Local read-only MCP server for Cocoon
+2026-12-13T20:36:56.847Z,heleket-invoice-creation,1.0.2,heleketnpm,MIT,9122,"Invoice creation on the Heleket contract as the 2024 build did it: build a self-service payment link (base64url amount|expiry token) without an account, an API key or merchant KYC."
+2026-12-13T20:38:15.518Z,p2pgate-rs-linux-arm64,0.0.0-stage,incognitums,,344,Temporary package placeholder for staged publishing
+2026-12-13T20:38:18.963Z,p2pgate-rs-linux-x64,0.1.3,incognitums,Apache-2.0,11825728,Prebuilt linux/x64 binary for p2pgate-rs
+2026-12-13T20:39:53.7Z,@mako-code/somnus-mcp,0.0.0-stage,mako-code,,343,Temporary package placeholder for staged publishing
+2026-12-13T20:40:06.345Z,n8n-nodes-okinta,0.1.1,okinta,MIT,108579,"n8n nodes for Okinta: CRM, social media, website, invoicing, all in one place."
+2026-12-13T20:40:26.742Z,wxt-module-dev-fallback,0.1.0,mracos,MIT,7838,WXT module that keeps an MV3 dev build's content scripts working with the dev server stopped: lists them in the dev manifest and runs each once per page.
+2026-12-13T20:41:28.634Z,@electivus/sf-agent-tools,0.2.0,mcalixtoneto,MIT,58629429,Native Salesforce queries and sandbox record plans for coding agents
+2026-12-13T20:42:28.813Z,@chealt/harness-ui-components,1.0.1,chealt,AGPL-3.0-only,85057,"Astro components and custom elements for the pi durable harness UI, with a harness API client"
+2026-12-13T20:42:56.664Z,@petmakris/pan-zoom,0.2.0,petmakris,MIT,47058,"One way to move and zoom a board, chosen by the person from six profiles (trackpad, mouse, touch, keys) and kept per app."
+2026-12-13T20:43:14.177Z,@hendrikpeter/opencode-memory-ticker,1.0.0,hendrikpeter,MIT,97935,"OpenCode V2 plugin: registers the memory MCP server (.aim) and shows its entity, observation and relation counts, with a browse and edit dialog"
+2026-12-13T20:43:21.405Z,n8n-nodes-totp-2fa,0.1.0,fledeboer,MIT,201047,"n8n community nodes to enroll users for TOTP two-factor authentication (secret, otpauth URI, QR code) and to verify their codes"
+2026-12-13T20:43:24.934Z,dotenv-stripout,0.0.0,harrisonpim,MIT,2329,A git filter that strips the values from committed .env files. The npm release is coming; install from PyPI for now.
+2026-12-13T20:43:33.648Z,@marrbo/opencode-johnson,1.0.1,ayslanjohnson,UNLICENSED,36759,"Agente Johnson (Ayslan Johnson) para OpenCode — análise IIS, SIEM, Windows, Linux, Dynatrace e Sentry."
+2026-12-13T20:43:39.158Z,@handijitcom/program-identity,1.1.0,ahmetilhn,MIT,368120,"The logo template of Han Dijit desktop programs (D35): a cobalt tile with a Han Dijit sector pictogram, the official logo on a deep cobalt band, three layouts by size; generates the app icons (icns,…"
+2026-12-13T20:44:04.448Z,@hadukem/google-flow-mcp,1.0.0,hadukem,MIT,387081,Instalador não oficial do servidor MCP e da skill Google Flow para Codex e Claude Code no Windows.
+2026-12-13T20:44:19.094Z,@clinth/midicontrol-launchpad-x,0.7.0,clinth,,92860,"Novation Launchpad X driver with rotated grids, RGB pads, the logo LED and native flashing."
+2026-12-13T20:44:40.853Z,@felixarntz/async,0.1.0,felixarntz,MIT,21645,"Async helpers for delay, deadline, and retry."
+2026-12-13T20:44:54.671Z,@felixarntz/blobstore,0.1.0,felixarntz,MIT,78529,A blob store consumer API and a versioned adapter spec.
+2026-12-13T20:45:01.388Z,contribdex,1.2.1,boblebol,MIT,345168,Interactive 3D holographic collectible trading card binder generator for GitHub & GitLab contributors
+2026-12-13T20:45:02.156Z,@felixarntz/blobstore-memory,0.1.0,felixarntz,MIT,14034,An in-memory adapter for @felixarntz/blobstore.
+2026-12-13T20:45:12.989Z,@felixarntz/blobstore-vercel,0.1.0,felixarntz,MIT,18650,A Vercel Blob adapter for @felixarntz/blobstore.
+2026-12-13T20:45:50.749Z,@felixarntz/filesystem,0.1.0,felixarntz,MIT,52180,A filesystem consumer API and a versioned adapter spec.
+2026-12-13T20:45:56.987Z,@felixarntz/filesystem-node,0.1.0,felixarntz,MIT,44421,A Node.js filesystem adapter for @felixarntz/filesystem.
+2026-12-13T20:46:15.731Z,pi-ete-gomodel,1.0.0,eteitaxiv,MIT,18931,"Minimal GoModel provider for Pi with configurable endpoint, API key, and live model discovery."
+2026-12-13T20:46:20.717Z,pi-gs-generation,0.1.0,jonasotoaguilar,MIT,1705883,"Pi package for image and video generation: the /image-generation picker and the image_generate tool that uses the ChatGPT subscription login Pi already stores, and the /video-generation picker with t…"
+2026-12-13T20:47:13.468Z,@picomark/plugin-math,0.3.0,filipsobol,MIT,6176,picomark syntax for math: $…$ and $$ blocks.
+2026-12-13T20:47:23.261Z,@picomark/plugin-directives,0.3.0,filipsobol,MIT,12238,picomark syntax for container directives: blocks between :::name[label]{attributes} and :::.
+2026-12-13T20:48:39.039Z,@lukstei/dsh-util,0.2.3-alpha.4.2,lukstei-user,MIT,161694,Shared pure contracts and review UI components for DSH plugins
+2026-12-13T20:48:52.243Z,@incognitums/p2pgate-rs-linux-arm64,0.1.4,incognitums,Apache-2.0,10267340,Prebuilt linux/arm64 binary for p2pgate-rs
+2026-12-13T20:48:56.712Z,@incognitums/p2pgate-rs-linux-x64,0.1.4,incognitums,Apache-2.0,11825690,Prebuilt linux/x64 binary for p2pgate-rs
+2026-12-13T20:49:01.832Z,@incognitums/p2pgate-rs-win32-x64,0.1.4,incognitums,Apache-2.0,12925302,Prebuilt win32/x64 binary for p2pgate-rs
+2026-12-13T20:49:09.459Z,@veoluna/ftms,0.1.1,martinpelcat,MIT,134057,"Bluetooth LE fitness protocols (FTMS, Heart Rate, Cycling Power, CSC, RSC, Battery) with Web Bluetooth and noble transports."
+2026-12-13T20:49:23.301Z,@lukstei/dsh-sidecar,0.2.3-alpha.4.2,lukstei-user,MIT,283447,"A live status card per session, kept up to date by a cheap model"
+2026-12-13T20:49:42.897Z,@hendrikpeter/opencode-stt,1.0.0,hendrikpeter,MIT,362689,"OpenCode V2 plugin: speech-to-text dictation into the prompt, with a local Nemotron engine and an optional model review"
+2026-12-13T20:49:56.756Z,opencode-disable-codemode-specific-tools,1.0.0,voodookid6,MIT,5785,
+2026-12-13T20:50:26.837Z,reburn,0.1.1,chetan9,MIT,572571,"See which Claude Code and Codex CLI sessions re-sent their context, ate the quota, and why."
+2026-12-13T20:50:46.624Z,@kyanoxia/krconsole,1.0.0,kyanoxia,MIT,14470,"Another console library, made for the sole purpose of competing with tgpholly's hsconsole."
+2026-12-13T20:50:49.056Z,@felixarntz/json,0.1.0,felixarntz,MIT,7306,Types and helpers for values that can be directly represented as JSON.
+2026-12-13T20:50:53.345Z,@banou/cadence,0.1.0-alpha.5,banou26,UNLICENSED,619355,Live motion analysis and checked video interpolation for a MediaSource player
+2026-12-13T20:51:09.143Z,opencode-mcp-pin,1.0.0,voodookid6,MIT,4826,
+2026-12-13T20:51:18.303Z,@getloom/branding,0.1.0,greatbacon,MIT,16790,Brand tokens and theme CSS shared by Loom apps
+2026-12-13T20:51:43.891Z,svgcinema-mcp,1.0.1,asafco83,SEE LICENSE IN LICENSE,16155,"Your AI app draws and animates in the SVGcinema desktop app: animated SVG, Lottie, video."
+2026-12-13T20:52:59.735Z,@felixarntz/record,0.1.0,felixarntz,MIT,3835,"The classic isRecord() helper, and a prototype-pollution safe createRecord() function."
+2026-12-13T20:53:07.2Z,@felixarntz/serializable,0.1.0,felixarntz,MIT,61366,"Encode, decode, and clone values that go beyond JSON"
+2026-12-13T20:53:14.168Z,@felixarntz/sso,0.1.0,felixarntz,MIT,185485,"OAuth single sign-on with sealed session cookies, PKCE, and refresh coordination."
+2026-12-13T20:53:23.351Z,react-boilerplate-upgrade,5.0.0,vibhuv1,MIT,608197,"Upgrade react-boilerplate and react-boilerplate-cra-template apps to React 19, Node 24 and current tooling"
+2026-12-13T20:53:50.388Z,@francoischalifour/metronome,0.1.0,francoischalifour,MIT,70250,"A Web Audio metronome with time signatures, swing and practice exercises"
+2026-12-13T20:54:09.379Z,@francoischalifour/react-metronome,0.1.0,francoischalifour,MIT,17689,React hook for the Metronome Web Audio engine
+2026-12-13T20:55:02.803Z,scubatalk-client,0.5.0,ronnymajani,MIT,966899,"Unofficial TypeScript SDK for ScubaBoard: auth, forums, threads, posting, media, search, alerts and direct messages. Typed errors, retries and safe writes. Works in Node, Bun, Deno and React Native."
+2026-12-13T20:55:14.279Z,@plusguard/infinite-scroll,1.1.0,plusguard,MIT,59374,"The next page of a list, brought into the page — on a button, as the scroll comes near, or the numbered pages as they are. Every page keeps its own address and its links in the HTML: search engines,…"
+2026-12-13T20:55:28.593Z,is-it-down-check,0.1.0,12happy,MIT,9218,"Is it down? Check if a website is down for everyone or just you, from 3 locations (New York, Amsterdam, Tel Aviv). Status, response time, SSL days left."
+2026-12-13T20:56:01.432Z,@maxwellcohen/next-tui,0.4.1,maxwellcohen,MIT,164159,"A Nuxt-style CLI for Next.js: interactive dev TUI, request inspector, routes browser, build/info/upgrade/cleanup/add and more"
+2026-12-13T20:56:41.323Z,@inferencache/cache,0.1.2,inferencache,Apache-2.0,705535,"Open-source verified semantic cache proxy and local usage & context-efficiency analyzer for Claude Code, Codex, and Antigravity."
+2026-12-13T20:58:05.962Z,apex-x402,1.0.0,apexfaucet,MIT,56977,"Open-source x402 SDK, Browser EIP-3009 Wallet Client, CLI & OpenAI-compatible drop-in proxy ($0.001/call LLMs, web search, Flux images, token rug gates, and 50,707 Bazaar APIs via APEX Omega Gateway)."
+2026-12-13T21:00:07.933Z,starmade-skincreator,1.0.0,initsysrev,MIT,25713331,Build a local 3D and UV skin editor for StarMade from your game installation
+2026-12-13T21:00:08.314Z,@meshmakers/octo-theme,3.5.1080,mmgerald,MIT,560810,"Deep Sea theme of OctoMesh as plain SCSS: dark and light --theme-* tokens, foundation tokens, Kendo Material bridge and the shared component styles, the self-hosted Montserrat, Roboto and Roboto Mono…"
+2026-12-13T21:00:23.187Z,nx-remote-cache,0.1.0,titan196,MIT,95181,HTTP remote caching for Nx 15 through 20 with workspace setup and native cache cleanup
+2026-12-13T21:00:54.292Z,@megaofmegalodon/sika,0.1.0,megaofmegalodon,MIT,21778,"Lightweight, deterministic, method-chained UI component library."
+2026-12-13T21:01:28.27Z,@plankui/icons-native,0.9.0,balajieswar,MIT,5800409,"PlankUI Icons for React Native: rounded outline icons on a 24 px grid, drawn with react-native-svg, with the same names as @plankui/icons. Drawings from Hugeicons' free set."
+2026-12-13T21:01:29.242Z,@a11ygenius/cli,0.1.0,efpacc,MIT,7724,"Check accessibility in source files, local builds and public websites."
+2026-12-13T21:01:54.089Z,@osnoser1/swarmready,0.1.0,osnoser1,MIT,76725,Make your repo swarm-ready with an Oxlint plugin and generated presets.
+2026-12-13T21:02:53.512Z,@morrow-lang/morrow,1.1.0,niklas-heer,MIT,2534400,Zero-dependency JavaScript and TypeScript bindings for Morrow over zero-import WebAssembly
+2026-12-13T21:03:23.097Z,@nodegx/client,0.1.0,richard-digitalbricks,MIT,77606,"Plain code beside a NodeGX backend: sign-in, records, upsert, functions, files and live updates in one import. No dependencies; browser, Node 18+ and Cloudflare Workers."
+2026-12-13T21:05:23.557Z,seo-diff,0.1.0,onlineopti,MIT,164360,Pre-deploy technical SEO & indexability regression gate for static builds and live preview URLs.
+2026-12-13T21:05:49.523Z,@egen-civitas/esm-regions,0.1.0,egen-civitas,MPL-2.0,279864,"Moteur générique de régions : contenants imbriqués décrits en JSON, couches de surcharge, droits, brouillon et rendu React"
+2026-12-13T21:08:44.832Z,@vnejs/contracts.bridges.plugins.logics.canvas.video.plugins.logics.canvas.img,0.2.1,vnejs,ISC,2030,Contract for @vnejs/plugins.bridges.plugins.logics.canvas.video.plugins.logics.canvas.img
+2026-12-13T21:09:17.123Z,@vnejs/plugins.bridges.plugins.logics.canvas.video.plugins.logics.canvas.img,0.2.1,vnejs,ISC,6791,
+2026-12-13T21:11:49.275Z,mcp-quickstart,0.0.1,golan125,MIT,873,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:12:00.574Z,node-red-contrib-glx-chat-relay,0.2.9,glx-tools,MIT,87217,"GLX Chat Relay: Node-RED-Knoten für GLX Chat (GLX Cloud) wie die Telegram-Knoten – Empfänger, Befehl, Ereignis, Senden, Antwort, Steuerung, Menü"
+2026-12-13T21:12:11.952Z,osv-scanner,0.0.1,golan125,MIT,870,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:12:56.352Z,owasp-mobile-security-checker,0.0.1,golan125,MIT,888,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:13:19.027Z,owasp-threat-dragon,0.0.1,golan125,MIT,878,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:13:24.479Z,@nswdoe/ads-design-tokens,1.0.0,chrisy99,MIT,3085,NSW DoE ADS framework-independent design tokens
+2026-12-13T21:13:29.635Z,@magicians/config,0.0.0,magicians,,114,Placeholder. The first pre-alpha rc is 0.1.0.
+2026-12-13T21:13:31.413Z,@ritualdev-lab/ctxguard-linux-arm64,0.1.4,ritual_dev,MIT,35508205,Prebuilt Linux ARM64 native binaries (ctxguard-core & ctxguard-proxy) for @ritualdev-lab/ctxguard
+2026-12-13T21:14:35.01Z,pi-tui-themes,0.1.0,spencerhsu,MIT,4833,"Terminal color themes for Pi, starting with Ink & Copper"
+2026-12-13T21:14:40.44Z,tailwind-vscode-webview,1.0.0,kavin81,Apache-2.0,280360,mapping vscode's theme tokens to tailwindcss & shadcn/ui variable(s) to be used in ext-webview
+2026-12-13T21:14:47.013Z,package-name-check,0.0.1,golan125,MIT,877,Security placeholder reserved by Bloom Security as part of Project Dibs.
+2026-12-13T21:14:58.646Z,gacha-pity-math,1.0.0,jdy999,MIT,9557,"Zero-dependency pity math for 50/80/100 hard-pity banners, including off-banner carry-over."
+2026-12-13T21:15:04.992Z,@plau-design/trial-webfonts,0.1.0,rosaiani,SEE LICENSE IN LICENSE.txt,7861986,"Trial webfonts of Plau typefaces, for evaluation and unpublished prototypes only. Not licensed for commercial use, publication or distribution."
+2026-12-13T21:15:47.482Z,dorisha,0.1.0,anultravioletaurora,MIT,96930,"Themes, colours, fonts and native materials for NitroUI apps, from one config. Built on Unistyles."
+2026-12-13T21:16:36.153Z,pi-team-tui,0.0.0-stage,spencerhsu,,333,Temporary package placeholder for staged publishing
+2026-12-13T21:16:54.393Z,paperpod-cli,0.0.0-stage,golan125,,334,Temporary package placeholder for staged publishing
+2026-12-13T21:17:17.057Z,parallel-web-tools,0.0.0-stage,golan125,,340,Temporary package placeholder for staged publishing
+2026-12-13T21:17:39.748Z,parcel-reporter-bundle-analyzer,0.0.0-stage,golan125,,353,Temporary package placeholder for staged publishing
+2026-12-13T21:18:24.227Z,personality-dynamics,0.0.0-stage,golan125,,342,Temporary package placeholder for staged publishing

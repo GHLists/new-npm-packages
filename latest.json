@@ -1,173 +1,28 @@
 {
   "list": {
-    "count": 287,
-    "from": "2026-12-13T19:18:30.757001Z",
-    "path": "data/new-packages-2026-12-13T20-19-12-39409Z.csv",
-    "to": "2026-12-13T20:19:12.39409Z"
+    "count": 147,
+    "from": "2026-12-13T20:19:12.39409Z",
+    "path": "data/new-packages-2026-12-13T21-18-43-212864Z.csv",
+    "to": "2026-12-13T21:18:43.212864Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "package": "@pimacore/approvals",
-      "since": "2026-12-13T19:18:30.757001Z"
+      "package": "@nirholas/forge-satoshi-genesis-signature",
+      "since": "2026-12-13T20:19:12.39409Z"
     },
     {
       "attempts": 1,
-      "package": "@pimacore/audit",
-      "since": "2026-12-13T19:18:30.757001Z"
+      "package": "@onlineopti/mcp-gate",
+      "since": "2026-12-13T20:19:12.39409Z"
     },
     {
       "attempts": 1,
-      "package": "@pimacore/catalog",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/client",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/core",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/documents",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/fields",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/http",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/invoice",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/ledger",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/parties",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/payments",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/settings",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/storage",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/testing",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pimacore/ui-core",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-host-authentication-desktop",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-im-bundle",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-im-connector-lark",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-im-connector-qq",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-im-session-commands",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-im-telegram-store",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-linear",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-llm-mock",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-notion",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-remote-config",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-tencent-docs",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-tencent-meeting",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-tool-session-list",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-tool-testkit",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-util-file-drag",
-      "since": "2026-12-13T19:18:30.757001Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@x1a0f3n9/dsh-wecom",
-      "since": "2026-12-13T19:18:30.757001Z"
+      "package": "@plota/cli",
+      "since": "2026-12-13T20:19:12.39409Z"
     }
   ],
-  "seq": 152245954,
+  "seq": 152253657,
   "source_truncated": false,
-  "window": "2026-12-13T20:19:12.39409Z"
+  "window": "2026-12-13T21:18:43.212864Z"
 }
