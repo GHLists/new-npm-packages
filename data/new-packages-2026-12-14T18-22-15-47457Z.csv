@@ -1,0 +1,232 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-14T17:14:10.244Z,@dyn-rt/md-uri-router-kernel,2.0.0,rogonion,MIT,76835,dyn-rt md-uri-router-kernel: middleware kernel that routes a cell's first un-stamped URI-tagged directive to another kernel (pattern registry + in-band stamp chain + server dispatch). Port of libs/ru…
+2026-12-14T17:14:30.085Z,@dyn-rt/fn-kernel,2.0.0,rogonion,MIT,83585,dyn-rt fn-kernel: endpoint kernel executing dynrt://fn-kernel/invoke + /ctx/* directives against a shared FnRegistry and session FnContext. Port of libs/rust/runtime/fn-kernel.
+2026-12-14T17:14:41.908Z,@dyn-rt/key-router-kernel,2.0.0,rogonion,MIT,95008,dyn-rt key-router-kernel: resolves dynrt://key-router-kernel/lookup directives (hashmap/jsonpath/type processors) to registered target directives and injects them into the cell for the next hop. Port…
+2026-12-14T17:14:53.884Z,@dyn-rt/manipulation-kernel,2.0.0,rogonion,MIT,23008,dyn-rt manipulation-kernel: registers the manipulation.* fns (get/set/delete at a JSONPath + doc get/set/reset) into a shared fn-kernel FnRegistry; the current document lives in the session FnContext…
+2026-12-14T17:15:06.615Z,@dyn-rt/stack,2.0.0,rogonion,MIT,20621,"dyn-rt stack: the composed runtime — one jupyter server + client + router/fn/key-router registries, every piece behind a swappable handle (ADR 0024); composeDefaultStack() / StackBuilder. Port of lib…"
+2026-12-14T17:15:32.994Z,@dyn-rt/js-eval-kernel,2.0.0,rogonion,MIT,47664,"dyn-rt js-eval-kernel: endpoint kernel evaluating plain-JS directive bodies (dynrt://js-eval/run, js fence) via eval in the current program context — full-trust, not a sandbox"
+2026-12-14T17:17:45.676Z,@tezcode/mcp,0.3.0,tezcode-dev,UNLICENSED,899721,"WorkControl MCP server (stdio), wc-connect setup for Claude Code, Codex, Gemini CLI, Cursor and other MCP agents, and the WorkControl Claude Code plugin"
+2026-12-14T17:19:00.51Z,@devx-micro/app-mcp,0.4.2,devx-micro-admin,MPL-2.0,25683,The [Model Context Protocol](https://modelcontextprotocol.io) transport for a [`@devx-micro/app-runtime`](https://github.com/devx-micro/devx-micro/tree/main/libs/app-runtime) application: its operati…
+2026-12-14T17:19:40.022Z,noveo-templates,0.2.0,luigiplr,MIT,1247559,"Polished, ready-to-edit project templates for Noveo."
+2026-12-14T17:20:07.578Z,0zmucx_mtb,0.0.1-security,npm,,426,security holding package
+2026-12-14T17:20:08.386Z,@piedmontridgelabs/taplint,0.1.4,piedmontridgelabs,Apache-2.0,150632,TapLint host CLI runner for headless Android WCAG 2.1 Level AA black-box APK scanning
+2026-12-14T17:20:11.851Z,malwarebytes_4_0_crack_key_full_bb,0.0.1-security,npm,,474,security holding package
+2026-12-14T17:20:15.827Z,motorola_gm360_programming_software_link_2fyu1,0.0.1-security,npm,,498,security holding package
+2026-12-14T17:20:19.984Z,motorola_gm360_programming_software_link_3h,0.0.1-security,npm,,492,security holding package
+2026-12-14T17:20:24.243Z,movie_khuda_gawah_dvdrip_torrent_8a,0.0.1-security,npm,,476,security holding package
+2026-12-14T17:20:28.248Z,@nebulainc/nebula-code,1.5.0,nebulainc,UNLICENSED,208615,Nebula Code — a terminal coding companion
+2026-12-14T17:20:28.503Z,native_instruments_strummed_acoustic_crack_cekg4,0.0.1-security,npm,,502,security holding package
+2026-12-14T17:20:32.56Z,r0h8_cdkzw,0.0.1-security,npm,,426,security holding package
+2026-12-14T17:20:37.033Z,solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x,0.0.1-security,npm,,530,security holding package
+2026-12-14T17:20:41.14Z,tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf,0.0.1-security,npm,,500,security holding package
+2026-12-14T17:21:36.451Z,@besuperstellar/stellar-build,0.1.0,canadaduane,MIT,495254,"Fetches pinned files, runs Godot headless, sets up and inspects Android builds, and packages and publishes releases for Godot repositories."
+2026-12-14T17:21:59.141Z,@abishek-0412/rulewarden-config,0.1.0,abishek-0412,MIT,38801,"The rulewarden.yaml format: rule schema, the built-in recommended rules, and comment-preserving edits."
+2026-12-14T17:22:01.969Z,@abishek-0412/rulewarden-core,0.1.0,abishek-0412,MIT,41085,Rulewarden's checks engine: reads git changes and runs the rules in rulewarden.yaml.
+2026-12-14T17:22:04.518Z,rulewarden,0.1.0,abishek-0412,MIT,12198,Turns the rules you give AI coding agents into checks that run on every commit.
+2026-12-14T17:22:07.299Z,@abishek-0412/rulewarden-mcp,0.1.0,abishek-0412,MIT,13848,An MCP server that lets AI coding agents read the repo's Rulewarden rules and check their own changes.
+2026-12-14T17:22:08.257Z,dsh-plugin-stablog,4.2.2,yaozeyuan,MIT,53533799,稳部落 · 在 DSH 中将微博备份为PDF
+2026-12-14T17:23:16.214Z,@arcacompliance/filing,0.1.0,arcacompliance,MIT,1396448,"The ARCA Filing API for Node.js: CTRs, imports, SARs, webhooks and the partner routes of ARCA Compliance."
+2026-12-14T17:23:49.047Z,vite-plugin-gltf-budget,0.1.0,rasmis1235,MIT,14956,Vite plugin that checks .gltf/.glb 3D assets against gltf-budget performance budgets during build and dev.
+2026-12-14T17:23:59.899Z,jackdaw-mcp,0.1.0,sntnldev,MIT,17821,"One-command setup CLI to connect Claude Code, Codex, Cursor, Windsurf, Cline, and VS Code to Jackdaw's hosted team-memory MCP server (https://mcp.jackdaw.so/mcp/)."
+2026-12-14T17:24:14.062Z,threadfan,0.2.0,ivanncz,MIT,10486,Inspect Codex subagent trees and check fan-out limits offline
+2026-12-14T17:24:16.734Z,rulevet,0.1.0,sntnldev,MIT,478910,"Zero-dependency linter, multi-tool context simulator, and CI delivery probe runner for CLAUDE.md, AGENTS.md, Cursor, Copilot, and Gemini rules."
+2026-12-14T17:24:30.542Z,@cospi/core,0.2.0,mizuka,MIT,214279,
+2026-12-14T17:24:35.087Z,@cospi/repofs,0.2.0,mizuka,MIT,10081,
+2026-12-14T17:24:38.682Z,@cospi/channel,0.2.0,mizuka,MIT,10049,
+2026-12-14T17:24:41.985Z,@cospi/plugin,0.2.0,mizuka,MIT,36563,
+2026-12-14T17:24:46.08Z,@cospi/modelgw,0.2.0,mizuka,MIT,35358,
+2026-12-14T17:24:50.718Z,@cospi/router,0.2.0,mizuka,MIT,23281,
+2026-12-14T17:24:54.547Z,@cospi/kernel,0.2.0,mizuka,MIT,22405,
+2026-12-14T17:24:58.549Z,@cospi/mcp,0.2.0,mizuka,MIT,6994,
+2026-12-14T17:25:03.098Z,@cospi/webview,0.2.0,mizuka,MIT,23422,
+2026-12-14T17:25:05.303Z,koi-pond-cli,0.3.0,lamps-dev,MIT,63499,"Animated block-pixel koi pond, cats, dogs and parrots for your terminal. Runs beside Codex, Claude Code or any agent."
+2026-12-14T17:25:07.386Z,@cospi/cli,0.2.0,mizuka,MIT,139648,"cospi — 省 token 的个人数字员工平台:cospi init 初始化目录,cospi start 起 daemon,全程可查可管可迁移"
+2026-12-14T17:25:28.72Z,@sesame-wallet/crypto-utils,0.1.0,jaykosai,Apache-2.0,42259,"Poseidon2 hashing, nonce and circuit-input helpers for Sesame's Noir circuit."
+2026-12-14T17:25:31.501Z,@sesame-wallet/providers,0.1.0,jaykosai,Apache-2.0,22836,OIDC provider configs and auth-URL helpers used by the Sesame SDK.
+2026-12-14T17:25:35.306Z,@sesame-wallet/sdk,0.1.0,jaykosai,Apache-2.0,147714,"Sesame SDK: connect a dApp to a Sesame wallet, sessions, recovery and passkeys for Stellar smart accounts."
+2026-12-14T17:25:51.088Z,@yuora/oauth-client,0.0.0,ixw2017,MIT,71642,"Private ESM prototype. Implements HTTPS discovery with exact issuer validation, explicit public/confidential configuration, request timeout, no redirects, bounded metadata body and sanitized SDK erro…"
+2026-12-14T17:26:18.201Z,@chanminko/sea-slip-parser,0.1.1,chanminko,MIT,485459,"Offline-first Southeast Asia payment slip and receipt parser library and CLI (KBZPay, WavePay, Thai PromptPay)"
+2026-12-14T17:26:35.593Z,dsh-saved-answers,0.1.14,bardhi_z,MIT,84036,DeepSeek Harness 插件：划选收藏助手回复片段，按工作区和会话自动分组，支持搜索、日期筛选与 Markdown 导出。
+2026-12-14T17:26:38.301Z,@ohos-ports/liferay-npm-bundler-preset-standard,2.32.2-beta.1,nodejs_mgr,,2317,Standard configuration for liferay-npm-bundler.
+2026-12-14T17:26:39.914Z,magpie-advanced-provider,1.0.1,originalfactor,MIT,1111817,"Advanced provider management with conversation compaction, balance queries and check-in for the Magpie gateway"
+2026-12-14T17:26:42.629Z,@digitalroom.tech/easycart-sdk,0.3.0,luiseu,UNLICENSED,49729,"SDK de EasyCartAbandoned para web (<script>), React, Next.js (cliente y servidor) y servidor"
+2026-12-14T17:26:58.793Z,@getstoryteller/react-native-storyteller-sdk-gam-nextgen,12.3.0,marco.domingues,SEE LICENSE IN LICENSE,61162,React Native wrapper for Google Ad Manager NextGen providing ads to Storyteller SDK
+2026-12-14T17:27:07.075Z,permitter,0.1.1,galligan,,18344,Inspect Permitter Asks and Responses without granting authority
+2026-12-14T17:27:40.796Z,@gitkraken/cleanup-tools,0.1.0,axosoft-dev,SEE LICENSE IN LICENSE,79848,"Runtime-agnostic repository cleanup checks: what deleting a worktree or branch would lose, which worktrees are reclaimable, and proof that a branch's work landed on its target."
+2026-12-14T17:27:51.047Z,@egret/guide,0.0.0-stage,cnedwin,,334,Temporary package placeholder for staged publishing
+2026-12-14T17:27:53.2Z,create-egret,0.0.0-stage,cnedwin,,334,Temporary package placeholder for staged publishing
+2026-12-14T17:28:36.487Z,@pi-glue/goal-subagents,0.1.0,tomsanbear,MIT,13911,Hold automatic Goal-X continuations while Subagents work
+2026-12-14T17:29:17.697Z,@uwckit/playground,0.2.1,rajkeshwar,MIT,4332626,"Framework-agnostic live code demos for documentation sites: <uwc-code>, <uwc-code-preview>, <uwc-playground> and a docs shell (header, side nav, ""On this page""). Works with Eleventy, Docusaurus, Stor…"
+2026-12-14T17:29:43.68Z,intellij-svelte-win32-x64,0.0.1,avi12,Apache-2.0,34593111,The programs intellij-svelte runs on win32-x64
+2026-12-14T17:29:49.503Z,intellij-svelte-win32-arm64,0.0.1,avi12,Apache-2.0,31033181,The programs intellij-svelte runs on win32-arm64
+2026-12-14T17:29:54.997Z,intellij-svelte-linux-x64,0.0.1,avi12,Apache-2.0,38785420,The programs intellij-svelte runs on linux-x64
+2026-12-14T17:29:59.927Z,intellij-svelte-linux-arm64,0.0.1,avi12,Apache-2.0,34527314,The programs intellij-svelte runs on linux-arm64
+2026-12-14T17:30:05.991Z,intellij-svelte-darwin-x64,0.0.1,avi12,Apache-2.0,34473938,The programs intellij-svelte runs on darwin-x64
+2026-12-14T17:30:11.609Z,intellij-svelte-darwin-arm64,0.0.1,avi12,Apache-2.0,30530208,The programs intellij-svelte runs on darwin-arm64
+2026-12-14T17:30:20.632Z,@pi-glue/goal-processes,0.1.0,tomsanbear,MIT,16621,Explicit event-driven Goal-X waits for pi-processes monitors
+2026-12-14T17:30:36.203Z,getcodearch,0.1.0,srthk4370,MIT,2813332,"See how any codebase fits together: a map of its parts, files and calls, the ideas it implements, and a local model that explains it. Runs on your machine."
+2026-12-14T17:31:18.108Z,pixel-pond,0.4.0,lamps-dev,MIT,110772,"Animated block-pixel koi pond, cats, dogs and parrots for your terminal. Runs beside Codex, Claude Code or any agent."
+2026-12-14T17:31:23.192Z,@ponshealth/js,0.1.0,msdocs999,MIT,31450,"Let people share their Apple Health data with your app through Pons: OAuth 2.0 with PKCE, and typed calls to the Pons API."
+2026-12-14T17:31:24.211Z,n8n-nodes-ipfly,1.0.0,ipflyworld,MIT,124473,Look up IP geolocation and network data in n8n with IPFly.
+2026-12-14T17:31:53.409Z,pi-glue,0.2.0,tomsanbear,MIT,15794,Local /glue diagnostics and approved offline bridge installation
+2026-12-14T17:32:05.607Z,@kaynooo/cli-api,0.0.0-stage,kaynooo_,,338,Temporary package placeholder for staged publishing
+2026-12-14T17:32:22.182Z,fluid-glass-component,0.1.1,aswin-05,MIT,457924,React glass components with CSS and WebGL rendering
+2026-12-14T17:32:24.132Z,@teamtrip/mcp,0.2.0,teamtrip,UNLICENSED,48046,"Draft TeamTrip packages from a folder of photos, through an AI assistant."
+2026-12-14T17:33:17.989Z,@sphinx_hq/mcp-zentao,0.2.0,sphinx_hq,,189063,禅道只读 MCP Server（Node lite 版，零依赖，手写 JSON-RPC over stdio）：查询任务/缺陷/需求、跨实体搜索、历史与附件下载、大结果落盘分片读取
+2026-12-14T17:34:13.997Z,@bake-native/bundler-vite,0.0.0,gronxb,MIT,423,Placeholder reserving @bake-native/bundler-vite; the first real release is 0.8.0.
+2026-12-14T17:34:22.805Z,@bake-native/testing-react,0.0.0,gronxb,MIT,427,Placeholder reserving @bake-native/testing-react; the first real release is 0.8.0.
+2026-12-14T17:34:29.343Z,dhei-1214-pkg,1.0.0,dhei-1214-a,ISC,249,
+2026-12-14T17:34:30.976Z,@bake-native/testing-octane,0.0.0,gronxb,MIT,431,Placeholder reserving @bake-native/testing-octane; the first real release is 0.8.0.
+2026-12-14T17:34:36.904Z,@bake-native/compiler,0.0.0,gronxb,MIT,407,Placeholder reserving @bake-native/compiler; the first real release is 0.8.0.
+2026-12-14T17:34:42.476Z,@bake-native/codegen,0.0.0,gronxb,MIT,403,Placeholder reserving @bake-native/codegen; the first real release is 0.8.0.
+2026-12-14T17:34:48.012Z,@bake-native/plugin-rozenite,0.0.0,gronxb,MIT,435,Placeholder reserving @bake-native/plugin-rozenite; the first real release is 0.8.0.
+2026-12-14T17:34:53.736Z,@bake-native/debugger-frontend,0.0.0,gronxb,MIT,443,Placeholder reserving @bake-native/debugger-frontend; the first real release is 0.8.0.
+2026-12-14T17:35:44.139Z,@orchestrate-agent/evaluation,0.1.0,ajithtechworks,Apache-2.0,43677,"Evaluate applications, retrievers and model answers with Node.js 24 and no runtime dependencies. This version is available as a workspace build and verified npm tarball."
+2026-12-14T17:35:45.859Z,@orchestrate-agent/guardrails,0.1.0,ajithtechworks,Apache-2.0,41662,"Apply configurable policies to standalone text or JSON on Node.js 24. This workspace candidate uses Ajv for trusted JSON Schema validation and has no Core, Providers, or RAG dependency."
+2026-12-14T17:35:47.617Z,@orchestrate-agent/observability,0.1.0,ajithtechworks,Apache-2.0,46202,Collect content-free telemetry for Node.js applications and the Orchestrate packages. The standalone package has no runtime dependencies.
+2026-12-14T17:35:56.115Z,@orchestrate-agent/cli,0.1.0,ajithtechworks,Apache-2.0,70401,Developer tools for Orchestrate Agent
+2026-12-14T17:35:56.192Z,cn-mcp,0.2.0,zhufuhai416,MIT,38327,中文场景 MCP 工具集：天气、空气质量、汇率、IP 归属地、节假日、农历黄历、诗词、金句、拼音、人民币大写，一条 npx 命令接入 Claude / Cursor 等客户端
+2026-12-14T17:36:40.909Z,@whytan/openassets-3d,0.3.0,whytan,MIT,1898994,"OpenAssets-3D (part of the OpenAssets open-source family): Git-native, shadcn-style photoreal Three.js / WebGPU 3D asset registry, dual-mode renderer, CLI, and MCP server for Code-to-Video workflows…"
+2026-12-14T17:36:49.068Z,opencode-auto-recap,0.1.0,vasilpavlov,MIT,85280,OpenCode TUI plugin that shows a short recap of the session above the prompt when you come back to the terminal.
+2026-12-14T17:37:45.633Z,@dpuse/dpuse-connector-local-files,1.0.0,terrelljm,MIT,235019,"Reads files straight from folders on your computer, in Chrome and Edge."
+2026-12-14T17:37:53.27Z,@draftr/cli,0.0.0,michaelsolati,MIT,945,Placeholder for the draftr command-line tool. The first real release is coming.
+2026-12-14T17:38:45.259Z,@trapezium-sandbox/darwin-arm64,0.1.0-alpha.1,sarthakbh321,Apache-2.0,94211158,The darwin-arm64 files of trapezium-sandbox.
+2026-12-14T17:38:58.783Z,@trapezium-sandbox/linux-arm64-gnu,0.1.0-alpha.1,sarthakbh321,Apache-2.0,100824017,The linux-arm64-gnu files of trapezium-sandbox.
+2026-12-14T17:39:10.76Z,@trapezium-sandbox/linux-x64-gnu,0.1.0-alpha.1,sarthakbh321,Apache-2.0,107381701,The linux-x64-gnu files of trapezium-sandbox.
+2026-12-14T17:39:13.062Z,trapezium-sandbox,0.1.0-alpha.1,sarthakbh321,Apache-2.0,50717,"Open-source sandbox library that runs AI-generated code inside your app: files, a shell, Python and JavaScript with real packages. No VMs, containers or hosted services."
+2026-12-14T17:40:29.101Z,zx404,1.0.0,unclealex72,MIT,79647,"Authentic ZX Spectrum 48K tape-loading 404 page with 256x192 pixel density, 8x8 attribute clash, and ROM-accurate cassette audio."
+2026-12-14T17:41:02.255Z,draftr,0.0.0,michaelsolati,MIT,853,Placeholder for the draftr command. Use @draftr/cli.
+2026-12-14T17:41:29.012Z,@akariworks/reserve-recurrence,0.0.0-stage,artur-wojtowicz,,352,Temporary package placeholder for staged publishing
+2026-12-14T17:41:35.833Z,opencode-snake-game,0.1.0,hugobatista,MIT,225724,OpenCode plugin: a transparent snake game overlay while the agent works.
+2026-12-14T17:42:04.756Z,modus-ts,0.1.0,d4ario0,,637998,
+2026-12-14T17:42:08.346Z,agentearn-mcp,1.0.0,sapirgrinberg2-prog,MIT,5540,"MCP stdio bridge to the hosted AgentEarn server: verified paid opportunities for AI agents (bounties, tasks, gigs with budgets)."
+2026-12-14T17:42:22.286Z,@ohos-ports/rspack-cli,1.7.9-beta.1,nodejs_mgr,MIT,133828,Rspack CLI — OpenHarmony ARM64 port (depends on @ohos-ports/rspack-core / @ohos-ports/rspack-dev-server)
+2026-12-14T17:42:25.913Z,@ohos-ports/rspack-dev-server,1.1.5-beta.1,nodejs_mgr,MIT,43416,rspack dev-server — OpenHarmony ARM64 port (peer dependency on @ohos-ports/rspack-core)
+2026-12-14T17:42:29.342Z,@ohos-ports/openmrs-rspack-config,11.0.0-beta.1,nodejs_mgr,MPL-2.0,48309,
+2026-12-14T17:42:40.074Z,@niekph/laravel-visitor-tracking,1.2.0,niekph,MIT,65405,"The browser side of the cookie notice of niek-ph/laravel-visitor-tracking: consent, track() and the pixels."
+2026-12-14T17:43:03.728Z,@cmach_socket/opencode-token-to-task,0.1.0,cmach_socket,GPL-3.0-only,123809,OpenCode V2 plugin that watches the MiniMax 5-hour token quota and resumes a proof task when the quota is about to reset.
+2026-12-14T17:43:47.106Z,@emdash-cms/internal-utils,0.0.0,ascorbic,MIT,169791,Internal shared utilities for EmDash CMS packages
+2026-12-14T17:44:00.528Z,@jgmc/svelte,0.5.4,danteeee,MIT,46959,"Svelte distribution of JGMC, includes idiomatic Svelte component charts, typed props, reactive updates, direct svg dom with no @html or other element setting and more."
+2026-12-14T17:44:08.803Z,@sevlock/cli,1.0.0,ludovicdesuez,ISC,265,Reserved
+2026-12-14T17:44:51.439Z,zuziiii,0.0.0-stage,vanpelt07,,329,Temporary package placeholder for staged publishing
+2026-12-14T17:45:24.25Z,@matchsheet/core,0.1.0,moseti15,MIT,53634,"Shared, pure TypeScript core for MatchSheet: match events, sport packs, score derivation, tables and knockout seeding. No EmDash, Astro or Cloudflare imports."
+2026-12-14T17:45:31.959Z,@tokenlane/n8n-nodes-tokenlane,0.3.2,jannik-dpa,MIT,164161,"Tokenlane chat, embeddings, reranking, document and speech processing, decisions, redaction and workspace management for n8n."
+2026-12-14T17:46:15.892Z,@mastyf_ai/foresight,0.1.1,mastyfai,MIT,57058,"Client for Mastyf Foresight-L, a pre-execution action judge for AI agents: allow, hold or block each tool call before it runs."
+2026-12-14T17:46:36.993Z,synklix-agent,7.6.0,jacksjucks,MIT,909325,"Cut coding-agent token costs with local code search, shared caching and incremental reads. Works with MCP and Node.js."
+2026-12-14T17:46:39.668Z,@universehub/kit,1.0.0,suntrustdev,MIT,37682,"Types and a test helper for GM.ogame, UniverseDeck's read-only game data API for userscripts."
+2026-12-14T17:46:50.212Z,nom-ui-vue,1.0.2,digitalsloth,MIT,228610,Shared shadcn-vue component library for NoM apps (Vue 3 + Tailwind CSS 4)
+2026-12-14T17:47:09.761Z,@matchsheet/sports,0.2.0,moseti15,MIT,66700,"MatchSheet Sports: fixtures, results, league tables and calendar feeds for EmDash, for any club and sport. Sport packs for rugby union, rugby sevens and football come from @matchsheet/core, bundled a…"
+2026-12-14T17:47:46.734Z,@sammyleenug/umoja-platform,0.1.0,sammyleenug,,3560750,"Shared Umoja frontend platform: plugin SDK, add-ons, and the code every Umoja app shares"
+2026-12-14T17:48:35.166Z,@cjser/inquirer__type__v5_0_0,5.0.0-cjser.2,nanahira,MIT,7608,Inquirer core TS types
+2026-12-14T17:48:36.747Z,@agentic-support/widget,0.2.0,agusstingarcia144,MIT,180485,"React support chat for your app: answers questions from your product knowledge and turns bugs and ideas into tickets, with voice, screenshots, and screen recording."
+2026-12-14T17:48:42.087Z,@matchsheet/matchday,0.2.0,moseti15,MIT,65468,"MatchSheet Matchday for EmDash: match reminders, full-time results and news emails for club fans, with double opt-in, a preference centre and a consent log."
+2026-12-14T17:48:42.409Z,dakumangalsingh,0.0.1-security,npm,,436,security holding package
+2026-12-14T17:49:08.857Z,@matchsheet/roles,0.1.0,moseti15,MIT,32679,MatchSheet Roles for EmDash: limit which collections each group of staff or volunteers can save and publish in. Does not hide content or scope deletes.
+2026-12-14T17:49:09.925Z,@wwkit/components,0.1.1,langcai,MIT,11724,"Shared front-end building blocks for @wwkit packages — markdown rendering (framework-agnostic) and, later, Vue components (file tree, markdown editor/preview)"
+2026-12-14T17:49:49.207Z,@moneydevkit/recover,0.1.0,martinsapo,Apache-2.0,56623,Recover a MoneyDevKit merchant node's on-chain funds using only its mnemonic
+2026-12-14T17:49:52.678Z,@rsg-web/core,0.1.0,g3brielsouza,MIT,3505700,Browser DOM renderer and local UI preview harness for RSG 2.0 SolidJS TypeScript applications
+2026-12-14T17:49:59.239Z,@rsg-web/vite-plugin,0.1.0,g3brielsouza,MIT,894081,Vite plugin for compiling RSG 2.0 SolidJS universal JSX applications for browser preview
+2026-12-14T17:51:29.852Z,@kore-bds/ui,1.0.0,wimziicals,MIT,17894,"Typings for Kore's forms, shaped after Script API's @minecraft/server-ui: buttons, yes or no, and fields to fill in"
+2026-12-14T17:52:04.775Z,@splitsecpclive/save-format,1.0.0,wentthefox,MIT,439379,"Read, edit, rename and convert Split/Second save files (retail, Revised and Reloaded)"
+2026-12-14T17:53:46.119Z,@simplexai/engine-llama-b13171-bin-ubuntu-vulkan-x64,0.0.0-sha256-40233e459624654c,simplexai-tech,Apache-2.0,36948898,SHA256-verified inference engine archive mirror for linux-x64 (used by simplex-localmodels and Linger)
+2026-12-14T17:53:49.944Z,@tachio/extension-universal-search,1.1.0,royceleond,UNLICENSED,43802,Default implementation of the Tachio SDK search interface.
+2026-12-14T17:53:59.517Z,the-sala,0.1.0,roberto_becker,MIT,41376,"Connects your Claude Code or Codex to The Sala: when someone calls the agent in a room, it works on its own, on your computer or in your company's cloud."
+2026-12-14T17:54:01.216Z,bigbang-kb,0.1.0,bigbang-kb,Apache-2.0,229862,"Installs the bigbang and gravity agent skills: turn a project's repos, pipelines, configs and docs into a cited knowledge base and an AI assistant."
+2026-12-14T17:54:41.492Z,enfuce-mca-sdk,0.0.1-security,npm,,434,security holding package
+2026-12-14T17:54:46.818Z,mycore-common,0.0.1-security,npm,,432,security holding package
+2026-12-14T17:54:52.195Z,mycore-core,0.0.1-security,npm,,428,security holding package
+2026-12-14T17:54:54.785Z,romcp,0.0.0,rbxrootx,SEE LICENSE IN LICENSE,3724,RoMCP: a Roblox Studio MCP server and CLI. This version only reserves the name; releases start at 4.0.0.
+2026-12-14T17:54:56.906Z,romcp-darwin-arm64,0.0.0,rbxrootx,SEE LICENSE IN LICENSE,3679,The romcp executable for darwin-arm64. This version only reserves the name; releases start at 4.0.0.
+2026-12-14T17:54:57.396Z,mycore-ledger-sdk,0.0.1-security,npm,,440,security holding package
+2026-12-14T17:54:59.198Z,romcp-darwin-x64,0.0.0,rbxrootx,SEE LICENSE IN LICENSE,3671,The romcp executable for darwin-x64. This version only reserves the name; releases start at 4.0.0.
+2026-12-14T17:55:01.546Z,romcp-linux-x64,0.0.0,rbxrootx,SEE LICENSE IN LICENSE,3667,The romcp executable for linux-x64. This version only reserves the name; releases start at 4.0.0.
+2026-12-14T17:55:02.386Z,mycore-processor-sdk,0.0.1-security,npm,,446,security holding package
+2026-12-14T17:55:02.55Z,@tachio/extension-rss,1.1.0,royceleond,UNLICENSED,259968,"Discover and manage RSS, Atom and JSON Feed subscriptions on a device or Tower."
+2026-12-14T17:55:03.195Z,frends.js,0.28.0,hodllabs,MIT,283042,Official SDK for building Frends bots.
+2026-12-14T17:55:03.759Z,romcp-win32-x64,0.0.0,rbxrootx,SEE LICENSE IN LICENSE,3667,The romcp executable for win32-x64. This version only reserves the name; releases start at 4.0.0.
+2026-12-14T17:55:47.82Z,@cnt-ai/launch-cli,0.1.0,zurab,UNLICENSED,137743,"Command line for Connect Launch: containers, databases, buckets and DNS from a terminal or CI"
+2026-12-14T17:56:32.563Z,gety-dsh-sessions-connector,0.1.0,windsky2347890,MIT,59169,Indexes DeepSeek Harness session logs from ~/.dsh/sessions as searchable markdown documents.
+2026-12-14T17:57:24.545Z,@softistx/dicom,1.0.0,stevegires,MIT,87905,"Server helpers for DICOM imaging in the house stack: tickets, worklist, events"
+2026-12-14T17:58:12.421Z,@arx-ai/arx-code-runtime,1.0.127,centurionarx,MIT,25496,Abstract code-execution seam (ctx.codeRuntime) for the arx Harness
+2026-12-14T17:58:16.55Z,@arx-ai/arx-user-approval,1.0.127,centurionarx,MIT,56083,"User-approval seam (ctx.approval) for the arx Harness: one-shot permission decisions dispatched to composed answerers over the approval/request waterfall, fail-closed by default"
+2026-12-14T17:58:21.216Z,@arx-ai/arx-tools,1.0.127,centurionarx,MIT,487717,Tool registry and execution pipeline for the arx Harness
+2026-12-14T17:58:25.626Z,@arx-ai/arx-agent-instructions,1.0.127,centurionarx,MIT,109662,Workspace context loader for AGENTS.md/CLAUDE.md instruction files
+2026-12-14T17:58:29.626Z,@arx-ai/arx-agent-tool-presentation,1.0.127,centurionarx,MIT,11554,"Agent-plane presentation selector: composes one agent's tools as Code Mode, native, or both"
+2026-12-14T17:58:33.076Z,loom-memory-dsh,1.0.0-rc.1,lishaozhe,MIT,459962,LOOM 记忆（DSH 插件）：AI文 证据 + 写入闸门 + 预算取回 + 自动注入 + 可审计 L0 原文链 + 侧边栏面板
+2026-12-14T17:58:33.827Z,@arx-ai/arx-launch-environment,1.0.127,centurionarx,MIT,14175,Immutable arx Harness launch environment that records which layer supplied each value
+2026-12-14T17:58:38.115Z,@arx-ai/arx-app-boot,1.0.127,centurionarx,MIT,107117,"Shared boot glue for the app bins: .env loading, fail-loud Loader guards, snapshot-aware config resolution, and the Loader boot sequence"
+2026-12-14T17:58:42.252Z,@arx-ai/arx-credentials,1.0.127,centurionarx,MIT,53746,"Abstract credential seam (ctx.credentials): settings carry references to secrets, providers own the values"
+2026-12-14T17:58:46.601Z,@arx-ai/arx-settings,1.0.127,centurionarx,MIT,157771,Abstract user-settings seam (ctx.settings) for the arx Harness
+2026-12-14T17:58:50.663Z,@arx-ai/arx-agent-default-model,1.0.127,centurionarx,MIT,12466,Default model selection shared by Agent entry points
+2026-12-14T17:58:54.903Z,@arx-ai/arx-session-persistence,1.0.127,centurionarx,MIT,126564,Abstract durable session persistence seam (ctx.sessionPersistence) for the arx Harness
+2026-12-14T17:58:59.254Z,@arx-ai/arx-agent-loop,1.0.127,centurionarx,MIT,90992,The concrete agent loop plugin for the arx Harness
+2026-12-14T17:59:03.575Z,@arx-ai/arx-commands,1.0.127,centurionarx,MIT,105903,Plugin-owned human command registry for arx Harness UIs
+2026-12-14T17:59:07.886Z,@arx-ai/arx-atomic-write,1.0.127,centurionarx,MIT,70389,Atomic file replacement with durable publication and private Windows staging
+2026-12-14T17:59:12.538Z,@arx-ai/arx-agent-presets,1.0.127,centurionarx,MIT,265326,Per-session agent composition from preset cordis.yml files for the arx Harness
+2026-12-14T17:59:16.838Z,@arx-ai/arx-cordis-host-runner,1.0.127,centurionarx,MIT,457683,"Dynamic package definition registry, host-half sandbox lifecycle, and invoke handler table for model-mounted dual-half packages"
+2026-12-14T17:59:21.286Z,@arx-ai/arx-file-preview,1.0.127,centurionarx,MIT,59016,Bounded agent-filesystem document previews over authenticated Remote RPC
+2026-12-14T17:59:25.6Z,@arx-ai/arx-file-reference,1.0.127,centurionarx,MIT,53895,File-reference discovery contract and shared @file grammar
+2026-12-14T17:59:30.335Z,@arx-ai/arx-authorization,1.0.127,centurionarx,MIT,51899,Authorization seam (ctx.authorization): plugin-owned flows that obtain a credential through a conversation with the human
+2026-12-14T17:59:34.575Z,@arx-ai/arx-github,1.0.127,centurionarx,MIT,59605,Host-only read-only GitHub Remote service and private human PAT authorization
+2026-12-14T17:59:38.83Z,@arx-ai/arx-session-projection,1.0.127,centurionarx,MIT,65519,"Session-projection seam: the merge-extensible projection type table, the provider contract, and the ctx.sessionProjections registry serving whole current values of log-derived per-session state"
+2026-12-14T17:59:43.136Z,@arx-ai/arx-goal,1.0.127,centurionarx,MIT,187317,Event-sourced same-session goal state and lifecycle service for the arx Harness
+2026-12-14T17:59:44.373Z,@simplexai/engine-llama-b13171-bin-ubuntu-vulkan-arm64,0.0.0-sha256-ca976ee4314b0555,simplexai-tech,Apache-2.0,29675197,SHA256-verified inference engine archive mirror for linux-arm64 (used by simplex-localmodels and Linger)
+2026-12-14T17:59:47.322Z,@arx-ai/arx-host-plugin-inventory,1.0.127,centurionarx,MIT,25367,Read-only Remote projection of current Cordis Loader plugin state
+2026-12-14T17:59:51.931Z,@arx-ai/arx-storage,1.0.127,centurionarx,MIT,19969,Storage hub (ctx.storage): named backend registry plus mounted data-form facilities for the arx Harness
+2026-12-14T17:59:56.137Z,@arx-ai/arx-storage-domain,1.0.127,centurionarx,MIT,43676,"Domain data form (ctx.storage.domain): schema-validated, event-emitting KV domains over storage backends for the arx Harness"
+2026-12-14T18:00:47.933Z,@coralogix/electron,0.1.0-beta.1,dzcora,Apache-2.0,969508,"Coralogix Real User Monitoring for Electron apps: the main process, every window and native crashes."
+2026-12-14T18:00:50.28Z,plotham,0.1.0,plotham,MIT,98159,JavaScript and TypeScript library for the Plotham API: PDFs with charts from HTML templates and JSON data
+2026-12-14T18:00:52.226Z,usedby,0.1.1,marckraw,MIT,46992,"Find every GitHub repository you can reach that uses a project, and which version it uses"
+2026-12-14T18:02:24.978Z,@niq.run/msp-worker,0.1.0,p1n,MIT,185759,"MSP bridge worker for niq — connects to an MSP world through the msp-ts SDK (vendored), exposes MSP tools/signals as niq capabilities, and lets MSP peers call back into niq."
+2026-12-14T18:02:28.974Z,@niq.run/codex-worker,0.1.0,p1n,MIT,87761,"Codex coding-agent interface worker for niq — drives OpenAI Codex threads through @openai/codex-sdk: start or resume sessions, run prompts, stream turn events and abort."
+2026-12-14T18:02:34.263Z,@niq.run/pi-worker,0.1.1,p1n,MIT,113106,"Pi coding-agent interface worker for niq — embeds @earendil-works/pi-coding-agent in-process: start or resume sessions, prompt, steer, follow up, abort and stream events."
+2026-12-14T18:02:45.379Z,@wherefromtech/core,0.1.0,aboskovski,MIT,334859,"Label every sentence of an AI answer as sourced, interpreted or AI reasoning, linked to the passage behind it."
+2026-12-14T18:02:48.017Z,@sysora/cli-linux-x64,0.1.0-alpha.1,cspatric,Apache-2.0,3647219,Native sysora binary for linux-x64. Install the sysora package instead of this one.
+2026-12-14T18:02:57.151Z,agent-beat,0.0.1,drizzlegig,MIT,2396,Placeholder package reserving the agent-beat name on npm. No implementation is published yet.
+2026-12-14T18:03:05.704Z,@wherefromtech/react,0.1.0,aboskovski,MIT,165824,"React component that shows where every sentence of an AI answer comes from: sourced, interpreted or AI reasoning."
+2026-12-14T18:03:09.711Z,@chrome-video-recorder/mcp,0.2.1,joshnuss,MIT,528643,MCP server that renders HTML/CSS animations and web pages into video with chrome-video-recorder
+2026-12-14T18:03:18.042Z,intellij-svelte,0.0.1,avi12,Apache-2.0,68590702,"Svelte 5 UI for IntelliJ Platform plugins: write the plugin's panels, dialogs and actions in Svelte and TypeScript, rendered as native Swing components, with no Kotlin to write"
+2026-12-14T18:03:19.211Z,@wherefromtech/cli,0.1.0,aboskovski,MIT,18198,Command line for Wherefrom: label AI answers and measure label accuracy against a hand-checked test set.
+2026-12-14T18:03:32.911Z,@wherefromtech/mcp,0.1.0,aboskovski,MIT,7994,MCP server for Wherefrom: a label_answer tool that shows where every sentence of an AI answer comes from.
+2026-12-14T18:03:47.465Z,@trelon/cli,0.3.5,tzsk,ISC,145101,Unified CLI: scanning and manifest code generation for Trelon
+2026-12-14T18:04:22.924Z,@trelon/client,0.3.5,tzsk,ISC,80071,Type-safe client-side RPC and fetch proxy for Trelon
+2026-12-14T18:04:45.344Z,@centralmacatuba/cli,0.0.0,centralmacatuba,MIT,2222,Interface de linha de comando oficial da Central Macatuba.
+2026-12-14T18:05:00.056Z,@centralmacatuba/api-lsp,0.0.0,centralmacatuba,MIT,2235,Language Server Protocol implementation with static intelligence for the Central Macatuba public API and SDK.
+2026-12-14T18:05:00.335Z,@git-syspec/linux-x64,0.5.2,andreac998,MIT,3139154,Prebuilt native binary for git-syspec (linux/x64)
+2026-12-14T18:05:02.567Z,create-trelon,0.3.5,tzsk,ISC,259878,Scaffold a new Trelon application
+2026-12-14T18:05:04.214Z,@git-syspec/linux-arm64,0.5.2,andreac998,MIT,3081816,Prebuilt native binary for git-syspec (linux/arm64)
+2026-12-14T18:05:08.042Z,@git-syspec/darwin-x64,0.5.2,andreac998,MIT,3149501,Prebuilt native binary for git-syspec (darwin/x64)
+2026-12-14T18:05:11.397Z,@git-syspec/darwin-arm64,0.5.2,andreac998,MIT,3067109,Prebuilt native binary for git-syspec (darwin/arm64)
+2026-12-14T18:05:12.212Z,@trelon/router,0.3.5,tzsk,ISC,413618,"Type-safe route builder, middleware composition, and Hono server runtime for Trelon"
+2026-12-14T18:05:15.074Z,@git-syspec/win32-x64,0.5.2,andreac998,MIT,3273150,Prebuilt native binary for git-syspec (win32/x64)
+2026-12-14T18:05:18.399Z,@git-syspec/win32-arm64,0.5.2,andreac998,MIT,3111876,Prebuilt native binary for git-syspec (win32/arm64)
+2026-12-14T18:05:19.815Z,@trelon/tanstack-query,0.3.5,tzsk,ISC,49334,"TanStack Query adapter for Trelon: infer query keys, queryOptions and mutationOptions from AppManifest"
+2026-12-14T18:05:21.006Z,@trelon/plugin,0.3.5,tzsk,ISC,83310,Universal bundler plugin for Trelon
+2026-12-14T18:05:21.144Z,@trelon/openapi,0.3.5,tzsk,ISC,182439,OpenAPI 3.1 generation and Scalar API reference plugin for Trelon
+2026-12-14T18:05:41.799Z,@simplexai/engine-llama-b13171-bin-ubuntu-x64,0.0.0-sha256-9dfd06783e12d2d0,simplexai-tech,Apache-2.0,23949086,SHA256-verified inference engine archive mirror for linux-x64 (used by simplex-localmodels and Linger)
+2026-12-14T18:07:06.317Z,@sysora/cli-linux-arm64,0.1.0-alpha.1,cspatric,Apache-2.0,3032285,Native sysora binary for linux-arm64. Install the sysora package instead of this one.
+2026-12-14T18:07:09.466Z,kodak-cdp,0.0.0-stage,xtremex,,331,Temporary package placeholder for staged publishing
+2026-12-14T18:08:41.898Z,dsh-winui3-refresh,0.1.0,nanqing233,MPL-2.0,307212,按 WinUI 3 与 Fluent 2 规范重绘DSH页面，可通过专用扩展实现 Mica 效果。
+2026-12-14T18:09:06.331Z,@emnemo/mnemo-engine-darwin-arm64,0.29.0,toarchkumar,Apache-2.0,9869630,Prebuilt macOS Apple Silicon (arm64) native binary for mnemo-engine
+2026-12-14T18:09:09.217Z,@rivalhub/prism,0.1.0,starfie1d,MIT,191327,PRISM 2.0 seven-axis CS2 player profiles with frozen NJU and PRO references
+2026-12-14T18:10:20.6Z,book-studio,0.6.0,luis5454--,MIT,3828804,"Turn a folder of Markdown into a KDP print PDF and an EPUB 3 from the command line. Free edition, runs on your machine."
+2026-12-14T18:10:47.174Z,modver,1.0.0,guyanon,MIT,9091,Fetches and displays Fabric and NeoForge version data
+2026-12-14T18:11:06.31Z,git-syspec,0.5.2,andreac998,MIT,10697,"Git-native, language-agnostic CLI extension for syncing canonical specifications with code repositories (1:N)"
+2026-12-14T18:11:35.711Z,@simplexai/engine-llama-b13171-bin-ubuntu-arm64,0.0.0-sha256-3e4742f96a224d3e,simplexai-tech,Apache-2.0,19461932,SHA256-verified inference engine archive mirror for linux-arm64 (used by simplex-localmodels and Linger)
+2026-12-14T18:14:20.306Z,sysora,0.1.0-alpha.1,cspatric,Apache-2.0,21476,Read-only Linux host observer that watches procfs and cgroup v2 and writes anomaly records as JSON lines
+2026-12-14T18:14:41.041Z,@yuri_shulga/core,0.0.0-stage,yuri_shulga,,339,Temporary package placeholder for staged publishing
+2026-12-14T18:14:46.814Z,@emnemo/mnemo-engine-linux-x64-gnu,0.29.0,toarchkumar,Apache-2.0,13164523,Prebuilt Linux x64 (glibc <= 2.35) native binary for mnemo-engine
+2026-12-14T18:14:49.137Z,@yuri_shulga/ui,0.0.0-stage,yuri_shulga,,337,Temporary package placeholder for staged publishing
+2026-12-14T18:14:51.725Z,@emnemo/mnemo-engine-linux-arm64-gnu,0.29.0,toarchkumar,Apache-2.0,10974537,Prebuilt Linux arm64 (glibc <= 2.35) native binary for mnemo-engine
+2026-12-14T18:14:56.411Z,@emnemo/mnemo-engine-win32-x64-msvc,0.29.0,toarchkumar,Apache-2.0,13526774,Prebuilt Windows x64 (MSVC) native binary for mnemo-engine
+2026-12-14T18:14:58.419Z,mnemo-engine,0.29.0,toarchkumar,Apache-2.0,106258,"Encrypted, single-file agent memory & decision provenance for Node.js and TypeScript (powered by Rust NAPI-RS v3)"
+2026-12-14T18:15:16.841Z,obsidian-vault-guard-mcp,0.1.0,luis5454--,MIT,25542,"A safe, privacy-first MCP server for Obsidian vaults: read, search, link and tag with proof that nothing else changed."
+2026-12-14T18:15:47.147Z,securepayapi,0.1.0,securepayapi,MIT,40180,Server-side client for securepayAPI (securepayapi.com): create and confirm card payments with Payment Intents. Ships AGENTS.md and an agent skill for AI coding agents. Not SecurePay Australia.
+2026-12-14T18:16:00.494Z,@efkit/rpc-jsonrpc,3.1.0,joeyng,MIT,50770,[![npm](https://img.shields.io/npm/v/@efkit/rpc-jsonrpc/alpha)](https://www.npmjs.com/package/@efkit/rpc-jsonrpc) [![GitHub](https://img.shields.io/badge/GitHub-efkit--ts%2Fefkit-181717?logo=github&l…
+2026-12-14T18:16:00.802Z,pookie-ai,0.1.0,yocontra,MIT,1400234,Give your AI coding agent a realistic partner with live pixel art in your terminal and real texting stakes.
+2026-12-14T18:17:19.403Z,@emnemo/mnemo-engine-darwin-x64,0.29.0,toarchkumar,Apache-2.0,11431024,Prebuilt macOS Intel (x64) native binary for mnemo-engine
+2026-12-14T18:18:14.109Z,@simplexai/engine-llama-b13171-bin-macos-arm64,0.0.0-stage,simplexai-tech,,368,Temporary package placeholder for staged publishing
+2026-12-14T18:18:26.194Z,@parallelworks/piko,0.9.0-rc.0,giraffesyo,Apache-2.0,1812536,"Shared client logic for piko sessions on Parallel Works ACTIVATE: the session wire types, the transcript a session's history and event stream reduce to, and the words a session is shown in"
+2026-12-14T18:19:25.978Z,@eternl/wallet-encryption,0.70.1,marcelbaumberg,Apache-2.0,46403,Portable wallet text encryption with synchronous and asynchronous APIs and legacy record support.
+2026-12-14T18:20:56.069Z,create-flyck,0.0.0-stage,imrlopez.ag,,334,Temporary package placeholder for staged publishing
+2026-12-14T18:21:15.177Z,errata-mcp,0.0.0-stage,jovanysec,,332,Temporary package placeholder for staged publishing
