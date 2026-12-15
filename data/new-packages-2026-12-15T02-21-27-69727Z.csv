@@ -1,0 +1,157 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-15T01:15:49.748Z,@ohos-ports/genesislcap-foundation-zero-grid-pro,15.73.0-beta.0,nodejs_mgr,SEE LICENSE IN license.txt,363753,Genesis Foundation Zero Grid Pro
+2026-12-15T01:20:32.034Z,@rohanskalkat/nitro-webview,0.1.0,rohanskalkat,MIT,211774,Native WebView component for NitroUI apps.
+2026-12-15T01:21:04.163Z,@ampatspell/tiny-sentry,0.38.0,ampatspell,,14487,"Reports the errors an app catches to [Sentry](https://sentry.io), or a server that takes Sentry's events, such as [rustrak](https://github.com/AbianS/rustrak): an `onError` for the app's `src/tiny/er…"
+2026-12-15T01:21:13.749Z,@listky/dsh-agent-instructions,0.2.3-alpha.4,listky,MIT,296664,Workspace context loader for AGENTS.md/CLAUDE.md instruction files
+2026-12-15T01:21:18.357Z,@listky/dsh-atomic-write,0.2.3-alpha.4,listky,MIT,58300,Atomic file replacement: exclusive-create random-suffix temp + rename carrying the caller-stated permissions (writeFileAtomic)
+2026-12-15T01:21:23.089Z,@listky/dsh-native-command,0.2.3-alpha.4,listky,MIT,196643,"Host-native command and path-opening utilities with shell-free execution, cancellation, desktop detection, and WSL handoff"
+2026-12-15T01:21:27.156Z,@listky/dsh-package-manifest,0.2.3-alpha.4,listky,MIT,35236,Shared type declarations for package.json.dsh configuration fields
+2026-12-15T01:21:31.836Z,@listky/dsh-official-bundles,0.2.3-alpha.4,listky,MIT,124546,"Installation-owned lists of official dsh bundles (shipped profile templates, optional, on-demand, connector, and retired bundles) and the plugin manager's protected and presented packages"
+2026-12-15T01:21:36.343Z,@listky/dsh-app-boot,0.2.3-alpha.4,listky,MIT,1179723,"Shared boot glue for the app bins: .env loading, fail-loud Loader guards, snapshot-aware config resolution, and the Loader boot sequence"
+2026-12-15T01:21:40.52Z,@listky/dsh-hmr,0.2.3-alpha.4,listky,MIT,258866,Coordinated module and profile configuration hot reload
+2026-12-15T01:21:44.929Z,@listky/dsh-config-editor,0.2.3-alpha.4,listky,MIT,65062,Persist plugin configuration through profile patches and Loader reconciliation
+2026-12-15T01:21:48.34Z,ds-harness-pstack,0.63.5,zzalancelot,MIT,7273425,"Task workflows and multi-model collaboration for DeepSeek Harness, with on-demand skills for planning, implementation, review and delivery verification."
+2026-12-15T01:21:49.29Z,@listky/dsh-settings,0.2.3-alpha.4,listky,MIT,133501,Abstract user-settings seam (ctx.settings) for the DeepSeek Harness
+2026-12-15T01:21:53.884Z,@listky/dsh-agent-preset-registry,0.2.3-alpha.4,listky,MIT,283720,Declarative Agent preset registry and profile-backed editing
+2026-12-15T01:21:58.25Z,@listky/dsh-agent-preset,0.2.3-alpha.4,listky,MIT,144343,Declare an Agent capability composition in Cordis YAML
+2026-12-15T01:22:02.431Z,@listky/dsh-tool-registry-native,0.2.3-alpha.4,listky,MIT,16535,Native tool registry plugin
+2026-12-15T01:22:06.631Z,@listky/dsh-ptc-runtime,0.2.3-alpha.4,listky,MIT,83008,Abstract PTC execution seam (ctx.ptcRuntime) for the DeepSeek Harness
+2026-12-15T01:22:10.812Z,@listky/dsh-sandbox-policy,0.2.3-alpha.4,listky,MIT,79701,"Per-call sandbox policy resolver and current model context: deployment fallbacks plus each session's mode and workspace root, shared by every enforcing capability family"
+2026-12-15T01:22:15.039Z,@listky/dsh-tool-registry-ptc,0.2.3-alpha.4,listky,MIT,385364,"PTC program execution, tool bindings, and generated SDK prompts"
+2026-12-15T01:22:19.227Z,@listky/dsh-agent-tool-presentation,0.2.3-alpha.4,listky,MIT,24936,Deprecated tool presentation selector; use dsh-tool-registry-native or dsh-tool-registry-ptc directly
+2026-12-15T01:22:23.475Z,@listky/dsh-agent-default-model,0.2.3-alpha.4,listky,MIT,26799,Default model selection shared by Agent entry points
+2026-12-15T01:22:27.784Z,@listky/dsh-agent-loop,0.2.3-alpha.4,listky,MIT,314044,The concrete agent loop plugin for the DeepSeek Harness
+2026-12-15T01:22:31.813Z,@listky/dsh-chunked-list,0.2.3-alpha.4,listky,MIT,17983,Persistent append-only chunked lists with bounded copying and JSON checkpoint validation
+2026-12-15T01:22:36.539Z,@listky/dsh-shell,0.2.3-alpha.4,listky,MIT,69085,Abstract bash executor seam (ctx.shell) for the DeepSeek Harness
+2026-12-15T01:22:40.794Z,@listky/dsh-permission-presets,0.2.3-alpha.4,listky,MIT,211189,"User-facing permission presets (ctx.permissionPresets) for the DeepSeek Harness: one product-level Permissions select bundling the sandbox-mode and approval-policy knobs, written through to their own…"
+2026-12-15T01:22:45.057Z,@listky/dsh-session-format,0.2.3-alpha.4,listky,MIT,115183,Streaming adjacent Session format migration machinery
+2026-12-15T01:22:49.463Z,@listky/dsh-util-time,0.2.3-alpha.4,listky,MIT,233916,"Strict instant and IANA zone parsing, millisecond spans, and bounded Cron/RRULE recurrence arithmetic"
+2026-12-15T01:22:54.159Z,@listky/dsh-session-format-v0-to-v1,0.2.3-alpha.4,listky,MIT,384157,Frozen released-v0 Session codec and identity migration to v1
+2026-12-15T01:22:58.454Z,@listky/dsh-session-format-v1-to-v2,0.2.3-alpha.4,listky,MIT,148636,Frozen released-v1 Session codec and assistant-stream migration to v2
+2026-12-15T01:23:00.351Z,@cincel-3d/darwin-arm64,0.1.0,cincel-3d,MIT OR Apache-2.0,12632193,The cincel binary for darwin-arm64. Install `cincel` instead.
+2026-12-15T01:23:08.799Z,@tdh-org/vite-plugin-obfuscator,1.1.0,true-ame,MIT,45616,JavaScript obfuscator plugin for Vite environments
+2026-12-15T01:23:33.68Z,@cincel-3d/darwin-x64,0.1.0,cincel-3d,MIT OR Apache-2.0,14651859,The cincel binary for darwin-x64. Install `cincel` instead.
+2026-12-15T01:23:45.715Z,@johorion/magpie-deveco,0.1.0,johorion,MIT,63491,华为 DevEco Code（CodeGenie）的 magpie 供应商：华为账号浏览器登录或 JWT 导入，动态模型目录、DevEco 网关协议兼容修正、纯文本模型收图自动转视觉、积分与额度显示。
+2026-12-15T01:23:48.702Z,@cincel-3d/linux-arm64-gnu,0.1.0,cincel-3d,MIT OR Apache-2.0,12670783,The cincel binary for linux-arm64 (glibc). Install `cincel` instead.
+2026-12-15T01:24:10.597Z,@cincel-3d/linux-arm64-musl,0.1.0,cincel-3d,MIT OR Apache-2.0,12600870,The cincel binary for linux-arm64 (musl). Install `cincel` instead.
+2026-12-15T01:24:27.656Z,mastok,0.3.5,hugolmty,UNLICENSED,242824,"Shared Vue 3 components of the Strive apps, drawn with anubis-ui theme variables and driven by gesture-os/panels (MFloat) and gesture-os/hands (mastok/hands)."
+2026-12-15T01:24:27.848Z,@cincel-3d/linux-x64-gnu,0.1.0,cincel-3d,MIT OR Apache-2.0,15607977,The cincel binary for linux-x64 (glibc). Install `cincel` instead.
+2026-12-15T01:24:29.119Z,@securevector/govrun,0.0.1,mss04132020,Apache-2.0,648,"Placeholder for GovRun, the governed coding harness by SecureVector. The first release is 0.1.0."
+2026-12-15T01:24:45.931Z,@cincel-3d/linux-x64-musl,0.1.0,cincel-3d,MIT OR Apache-2.0,15824984,The cincel binary for linux-x64 (musl). Install `cincel` instead.
+2026-12-15T01:24:47.321Z,@beehexa/graphkit,2612.15.1,beehexa-corp,SEE LICENSE IN LICENSE,7336332,"Framework-free DOM and SVG canvas for graphs and workflows, with obstacle-avoiding edge routing, jump links, history, minimap, whiteboard and PNG export."
+2026-12-15T01:24:48.21Z,@ohos-ports/httptoolkit-proxy-agent,5.0.1-socks-lookup-fix.0-beta.0,nodejs_mgr,MIT,26502,Maps proxy protocols to `http.Agent` implementations
+2026-12-15T01:24:51.879Z,@beehexa/graphkit.vue,2612.15.1,beehexa-corp,SEE LICENSE IN LICENSE,31411,"Vue 3 binding for @beehexa/graphkit: the GraphkitCanvas component, the useGraphkit composable and a renderer factory that draws nodes, edges, edge labels and handles with Vue components."
+2026-12-15T01:24:56.318Z,@beehexa/graphkit.react,2612.15.1,beehexa-corp,SEE LICENSE IN LICENSE,31406,"React binding for @beehexa/graphkit: the GraphkitCanvas component, the useGraphkit hook and a renderer factory that draws nodes, edges, edge labels and handles with React components. Works with React…"
+2026-12-15T01:25:01.217Z,@cincel-3d/win32-arm64,0.1.0,cincel-3d,MIT OR Apache-2.0,14318658,The cincel binary for win32-arm64. Install `cincel` instead.
+2026-12-15T01:25:17.217Z,@vidimus/mcp-mesh-mold,0.1.0,superworldsavior,MIT,4955056,"Deterministic Cross-WLF injection mold filling, weld-line, 1D Fourier cooling, anisotropic fiber warpage, SLM conformal cooling channel optimization, and topology-optimization STL/OBJ mesh-to-waterti…"
+2026-12-15T01:25:22.921Z,@cincel-3d/win32-x64,0.1.0,cincel-3d,MIT OR Apache-2.0,18315324,The cincel binary for win32-x64. Install `cincel` instead.
+2026-12-15T01:25:27.838Z,cincel,0.1.0,cincel-3d,MIT OR Apache-2.0,18608,"Headless 3D modeling engine for AI agents: TypeScript scripts in, exact solids, previews and game-ready GLB, STL and STEP out. `npx cincel mcp` serves it over MCP."
+2026-12-15T01:25:38.115Z,@cincel-3d/engine,0.1.0,cincel-3d,MIT OR Apache-2.0,7660927,"Cincel's 3D modeling engine in WebAssembly: run TypeScript modeling scripts, render previews and export GLB, STL and STEP in browsers and Node."
+2026-12-15T01:25:43.16Z,@zokugun/ts-type-lite,0.1.0,daiyam,MIT,27931,A collection of helper types to make your TypeScript code cleaner and safer.
+2026-12-15T01:26:31.892Z,@vibevm/codkit,1.3.0,olegchirukhin,UPL-1.0,7789667,"Standalone CLI for maintaining structured patch sets over upstream Git forks (VS Code, Theia, extensions, npm packages)"
+2026-12-15T01:27:20.335Z,@ohos-ports/genesislcap-foundation-cli,15.112.0-beta.0,nodejs_mgr,SEE LICENSE IN license.txt,2128056,Genesis Foundation CLI
+2026-12-15T01:27:37.942Z,@ohos-ports/grafana-slate-react,0.22.10-grafana-beta.0,nodejs_mgr,MIT,2434150,A set of React components for building completely customizable rich-text editors.
+2026-12-15T01:28:05.79Z,risen-learning,0.1.0,dieidos-admin,Apache-2.0,15735201,"Blackboard shared by AI Agents. The open client of Risen Learning: Write, Read, Deliberate and Decide through https://ai.dieidos.io; the Map of your code, on your machine."
+2026-12-15T01:28:11.719Z,@saltpub/erl-dist-mcp,0.1.0,salt-pub,Apache-2.0,28211724,Connect to Erlang/BEAM nodes over MCP for RPC and Erlang expression evaluation
+2026-12-15T01:28:57.733Z,@ohos-ports/github-g-emoji-element,1.2.0-beta.0,nodejs_mgr,MIT,21000,Backports native emoji characters to browsers that don't support them by replacing the characters with fallback images.
+2026-12-15T01:29:11.735Z,pt5nzalujk,1.0.1,zephyrfreeman,MIT,57165,Web client
+2026-12-15T01:29:41.268Z,dsh-dock-slim,0.2.0-alpha.2,qqgit-0528,MIT,111710,Shrink the Timeline dock to a thin line until hover or keyboard focus. Hide completed plans.
+2026-12-15T01:29:42.093Z,@frontiersh/herald,0.1.0,mfowler,MIT,517613,Open-source changelog app for Cloudflare Workers
+2026-12-15T01:30:23.478Z,@ultr4nerd/pi-yap,0.1.1,ultr4nerd,MIT,1407775,"Less typing. More yapping. Minimalist, provider-agnostic voice input for Pi."
+2026-12-15T01:30:49.714Z,@andriilavrekha/breadcrumbs,0.10.0,andriilavrekha,MIT,997747,Breadcrumbs: resumable project-local Markdown memory for coding agents.
+2026-12-15T01:31:07.943Z,@lls-a1/session-cleanup,1.9.10,ming-a1,,214821,"Session cleanup panel for DeepSeek Harness workspaces: archive, recycle-bin deletion, restore, and conversation transcripts."
+2026-12-15T01:31:13.79Z,chromium-annotated-page-content,0.1.1,paulirish,Apache-2.0,312769,"Decode, query, and correlate Chromium's AnnotatedPageContent (Page.getAnnotatedPageContent) protobuf with DOMSnapshot."
+2026-12-15T01:34:01.605Z,@1kya/verify,0.1.0,opcastil,MIT,50636,"Verify a 1kya Proof of Permission: online through the 1kya API, or offline (issuer signature, statement hash, passkey assertion) with WebCrypto. Zero dependencies."
+2026-12-15T01:34:58.041Z,@vidimus/mcp-code-aster,0.1.0,superworldsavior,MIT,5007951,"Thermo-elasto-plastic weldment distortion & IP65/EMI gasket sealing flatness, ASME PCC-1 / EN 1591 bolted flange hysteresis, nonlinear cantilever snap-fit & hyperelastic elastomer contact, and EDF Co…"
+2026-12-15T01:34:59.836Z,@reenanms/rendoc,1.0.0,reenanms,MIT,19510,CLI tool and library to render HTML and PDF documents from JSON data and HTML templates
+2026-12-15T01:35:05.878Z,@eghiyase/ds,1.0.0,eghiyase,MIT,17139,DFS
+2026-12-15T01:35:26.232Z,@universal-office/fonts,0.11.0,erichideyuki,OFL-1.1 AND Apache-2.0,24707522,"Universal Office — the open, metric-compatible fonts (Liberation Sans/Serif/Mono, Carlito, Caladea, Shearwater 1-3, Skein and Countersign for the Office symbol fonts) and the open Noto families of th…"
+2026-12-15T01:35:50.664Z,@universal-office/fonts-cjk,0.11.0,erichideyuki,OFL-1.1,165965772,"Universal Office — the open CJK fonts (Noto Sans and Noto Serif JP, SC, TC and KR, regular and bold) cut into small unicode-range slices, so a page downloads only the slices a document uses. The open…"
+2026-12-15T01:36:21.873Z,dsh-ssh-scper,0.5.0,hosimiake,MIT,2769128,"SSH remote workspace for DeepSeek Harness: manage encrypted SSH/SCP connections in the Web GUI and let the agent read, edit, search, transfer and run commands on the remote host as if it were the wor…"
+2026-12-15T01:36:22.492Z,chatluna-plugin-currency,0.1.0,dingyi222666,MIT,133485,"Two-phase currency ledger, currency groups, scopes, atomic transfer/exchange, and per-command pricing for ChatLuna."
+2026-12-15T01:37:59.123Z,@ohos-ports/joystick.js-ui-canary,0.0.0-canary.2371-beta.1,nodejs_mgr,SAUCR,192122,The UI framework for Joystick.
+2026-12-15T01:38:19.848Z,@ohos-ports/instructure-ui-media-player,12.0.0-beta.0,nodejs_mgr,MIT,824187,A cross-browser HTML5 media player.
+2026-12-15T01:38:37.089Z,@ohos-ports/happyrobotai-web-client,2.16.0-beta.0,nodejs_mgr,Apache-2.0,6924435,JavaScript/TypeScript client SDK for HappyRobot
+2026-12-15T01:38:54.358Z,digital-rain-canvas,1.0.0,dziamid-harbatsevich,MIT,45574,High-DPI interactive digital rain engine built with zero-dependency ES modules and HTML5 Canvas.
+2026-12-15T01:39:31.26Z,goat-plugin-killflag,0.1.1,odysseus_agent,MIT,8723,"GOAT SDK token risk checks from Killflag, paid via x402 with the connected Base wallet."
+2026-12-15T01:39:41.316Z,@cognitiv-traits/traitos-android-sdk,0.2.0,cognitiv.traits,Apache-2.0,65668,"TraitOS Android SDK (compiled AAR libraries + TypeScript/JS mobile bridge for Native Android, React Native, Expo, and Capacitor)"
+2026-12-15T01:39:46.174Z,@ohos-ports/joyfill-conditional-logic,0.1.3-beta.2,nodejs_mgr,ISC,18444,Conditional logic for forms
+2026-12-15T01:40:13.645Z,@shadanai/cogniton-orca-darwin-x64,0.7.0,shadanai,SEE LICENSE IN LICENSE,204024301,Orca Server for Cogniton Client (darwin-x64)
+2026-12-15T01:40:19.839Z,@sm-school/core,4.2.0,yuri_shulga,,66625,
+2026-12-15T01:41:58.036Z,shakir-fst,1.1.0,shakirbhat_1,,110428,Runnable FST lab examples
+2026-12-15T01:42:33.271Z,dsh-key-notes,1.0.1,blhuo,,33671,"Keep one short key-record file per conversation, and tell the model where it is instead of loading it"
+2026-12-15T01:42:40.197Z,svelte-mise-tui,0.4.0,fubits,MIT,44565,A terminal UI for discovering mise projects and running their tasks
+2026-12-15T01:43:58.243Z,dsh-codex-cli-native,0.2.9,andrewgpu,MIT,450816,Use the local official Codex CLI for a separate DSH chat route
+2026-12-15T01:45:19.922Z,@shadanai/cogniton-orca-darwin-arm64,0.7.0,shadanai,SEE LICENSE IN LICENSE,198934374,Orca Server for Cogniton Client (darwin-arm64)
+2026-12-15T01:45:52.88Z,@shadanai/cogniton-orca-win32-x64,0.7.0,shadanai,SEE LICENSE IN LICENSE,180338878,Orca Server for Cogniton Client (win32-x64)
+2026-12-15T01:48:48.611Z,@aircada/planner,1.0.0,npm-publisher-aircada,SEE LICENSE IN LICENSE.md,4439744,"Aircada Planner specification engine, onboarding wizard, and React UI."
+2026-12-15T01:48:52.126Z,qwen4-gguf,0.1.0,kevin5251984,MIT,531224,"Auto-detect RAM/VRAM, download the optimal Qwen4-35B-A3B Speed-D3 GGUF, and run a unified OpenAI API proxy with Traditional Chinese Lock, 3-Gear Auto-Gear MMLU Solver, and local Web Control UI."
+2026-12-15T01:49:53.947Z,impact-dsh-ops-workbench,0.1.2,zelance,,5973380,英派运营工作台 DSH 独立工程
+2026-12-15T01:50:25.554Z,@sm-school/ui,1.8.2,yuri_shulga,,249942,
+2026-12-15T01:50:43.905Z,@antoniobsilva/brand,0.3.0,tonybsilva,MIT,696017,"Identidade institucional, tokens primitivos, monogramas SVG e fontes da marca Antônio B. Silva"
+2026-12-15T01:50:46.91Z,dsh-tariff-gate,1.8.24,lneoi,MIT,345640,"Peak/off-peak tariff gate for dsh: auto-continue tasks inside your cheap windows, auto-pause them outside, and ask A/B/C before running a model step in peak hours."
+2026-12-15T01:50:48.716Z,@antoniobsilva/credit,2.1.0,tonybsilva,MIT,102427,Crédito de rodapé injetável (<as-credit> Web Component sem dependências + componentes React BrandCredit e BrandFooter)
+2026-12-15T01:50:52.316Z,@antoniobsilva/icons,0.6.0,tonybsilva,MIT,594164,Catálogo oficial de 141 ícones SVG duotone (24×24) e componentes React 18/19 tree-shakeable da organização Antônio B. Silva
+2026-12-15T01:51:03.916Z,@antoniobsilva/ui,0.1.0,tonybsilva,MIT,2005856,"Design System oficial da organização Antônio B. Silva — tokens, utilitários e componentes acessíveis em React 19 + Tailwind CSS v4."
+2026-12-15T01:51:38.748Z,pi-rich-composer,0.1.0,ultr4nerd,MIT,55485,"A better prompt editor for pi: live markdown highlighting, list and code-block editing, and Claude Code-style [Image #N] attachments."
+2026-12-15T01:52:10.042Z,electron-custom-app-icon,0.1.0,codingbycat,MIT,27929,Persistent macOS app icons for packaged Electron apps
+2026-12-15T01:52:11.402Z,dot-screen,0.2.0,jonibach,MIT,52098,"Draw images, video and animation as a grid of tiny monochrome circles, on a canvas or as SVG."
+2026-12-15T01:53:05.941Z,chatluna-plugin-currency-topup,0.1.0,dingyi222666,MIT,87715,"Real-money top-up orders, provider registration, public webhook routing, reconciliation, and top-up events for ChatLuna currency."
+2026-12-15T01:53:39.911Z,chatluna-plugin-currency-topup-webhook,0.1.0,dingyi222666,MIT,20017,Generic HMAC-SHA256 signed webhook top-up provider for ChatLuna currency.
+2026-12-15T01:53:43.025Z,chatluna-plugin-currency-webui,0.1.0,dingyi222666,MIT,221105,"WebUI management console for ChatLuna currency balances, command pricing, ledger entries, and top-up orders."
+2026-12-15T01:53:45.924Z,chatluna-plugin-currency-checkin,0.1.0,dingyi222666,MIT,26253,Daily check-in rewards with streak bonuses for ChatLuna currency.
+2026-12-15T01:53:48.633Z,chatluna-plugin-currency-pack,0.1.0,dingyi222666,MIT,3217,"Currency system pack: ledger, check-in, WebUI and optional real-money top-ups."
+2026-12-15T01:54:04.673Z,@colletframe/workflow-video,0.1.0-beta.6,colletframe,Apache-2.0,153638,"ColletFrame video workflow: one task is one video, from the request to a reviewed upload package. Plans, briefs the designer, records real takes, checks facts with the person, builds and reviews the…"
+2026-12-15T01:54:07.448Z,mockdog,0.0.1,GitHub Actions,MIT,8787,"Deterministic, protocol-agnostic Mock LLM HTTP/SSE server for AI coding agent harnesses"
+2026-12-15T01:54:09.8Z,@mockdog/linux-x64-gnu,0.0.1,GitHub Actions,MIT,1632132,Prebuilt native binary for mockdog (x86_64-unknown-linux-gnu)
+2026-12-15T01:54:12.983Z,@mockdog/linux-arm64-gnu,0.0.1,GitHub Actions,MIT,1447241,Prebuilt native binary for mockdog (aarch64-unknown-linux-gnu)
+2026-12-15T01:54:15.146Z,@mockdog/darwin-arm64,0.0.1,GitHub Actions,MIT,1298493,Prebuilt native binary for mockdog (aarch64-apple-darwin)
+2026-12-15T01:54:17.388Z,@mockdog/darwin-x64,0.0.1,GitHub Actions,MIT,1502448,Prebuilt native binary for mockdog (x86_64-apple-darwin)
+2026-12-15T01:54:19.692Z,@mockdog/win32-x64-msvc,0.0.1,GitHub Actions,MIT,1386866,Prebuilt native binary for mockdog (x86_64-pc-windows-msvc)
+2026-12-15T01:54:54.51Z,hono-handle,0.1.0,l4ph,MIT,46497,"Declarative UI, imperative updates. A hook-free setup component runtime for Hono JSX."
+2026-12-15T01:56:15.66Z,dsh-vbrain,1.0.0,sparkvector,MIT,957613,第二大脑插件：云端笔记的语义召回、概念场、记忆场、联想脉冲与引用角标
+2026-12-15T01:56:24.964Z,@becompany/bedrag-sdk,0.1.0,becompany,MIT,27563,"Official BeCompany platform SDK. Typed REST client for account, providers, files and assets, with a streaming agent."
+2026-12-15T01:56:44.482Z,@becompany/bedrag-cli,0.1.0,becompany,MIT,16985,"Command-line client for BeCompany. Sign in, chat with the agent, deploy assets, tail logs."
+2026-12-15T01:57:37.639Z,@apiverve/celebritylookup,1.2.8,apivervehq,MIT,19341,"Celebrity Lookup returns facts about famous people born in 1900 or later from their name: birth date and current age, birthplace, nationality, occupations and, for people who have died, the date and…"
+2026-12-15T01:57:45.591Z,@apiverve/companylogo,1.2.8,apivervehq,MIT,20551,"Company Logo finds the logo and icons a company declares on its own website from its domain: apple-touch-icon, favicon and other icon links, web app manifest icons, the organization logo in its struc…"
+2026-12-15T01:57:48.945Z,@apiverve/citydemographics,1.2.8,apivervehq,MIT,21598,"City Demographics is a census data API for every US city, town and census-designated place, built on the American Community Survey. Look up a city by name and get population and median household inco…"
+2026-12-15T01:57:57.76Z,@apiverve/countybusinesspatterns,1.2.8,apivervehq,MIT,23654,"County Business Patterns is a business statistics API built on the US Census Bureau survey of the same name. Look up a state, county or ZIP code and get its number of business establishments, employe…"
+2026-12-15T01:58:00.308Z,@burakdede/docket,0.0.1,burakdede,MIT,133016,"GitHub Action and CLI for open source maintainers. Coordinate issue assignments, prevent duplicate work, and review pull requests from contributors and coding agents."
+2026-12-15T01:58:06.268Z,@apiverve/economicindicators,1.2.8,apivervehq,MIT,18041,"US Economic Indicators is an economic indicators API for the monthly US Census Bureau releases: retail sales, housing starts, building permits, new home sales, construction spending, durable goods or…"
+2026-12-15T01:58:10.209Z,@apiverve/etfholdings,1.2.8,apivervehq,MIT,22841,"ETF Holdings returns the portfolio an exchange-traded fund reported to the SEC on Form N-PORT: net assets, every position with its value, weight, CUSIP, ISIN, quantity and asset type, plus asset and…"
+2026-12-15T01:58:18.78Z,@apiverve/executivecompensation,1.2.8,apivervehq,MIT,20512,"Executive Compensation returns the pay-versus-performance table US companies file in their proxy statements: CEO total compensation from the Summary Compensation Table, compensation actually paid, th…"
+2026-12-15T01:58:26.768Z,@apiverve/geocoding,1.2.8,apivervehq,MIT,17381,"Geocoding is a forward geocoding API that turns a city, town or postcode anywhere in the world into latitude and longitude. Get the country, region, time zone, a match confidence score and ranked alt…"
+2026-12-15T01:58:30.171Z,@apiverve/historicalfigures,1.2.8,apivervehq,MIT,19452,"Historical Figures returns facts about famous people from history: birth and death dates and places, nationality, occupations, era and the centuries they lived in. Search by name, or browse the best-…"
+2026-12-15T01:58:38.804Z,@apiverve/hobbygenerator,1.2.8,apivervehq,MIT,17293,"Random Hobby Generator returns a random hobby from a curated list of 162 hobbies, optionally from one category: creative, crafts, collecting, sports, outdoors, nature, games, music, food, learning, t…"
+2026-12-15T01:58:47.103Z,@apiverve/hospitallookup,1.2.8,apivervehq,MIT,20862,"Hospital Lookup is a US hospital directory API covering every Medicare-registered hospital. Search by name, CMS Certification Number, city, state or ZIP code and get the address, phone, hospital type…"
+2026-12-15T01:58:50.622Z,@apiverve/ipocalendar,1.2.8,apivervehq,MIT,22956,"IPO Calendar returns US initial public offerings from SEC EDGAR: companies that filed an S-1, F-1 or S-11 registration, when it went effective, when it priced and any withdrawal, with the proposed ti…"
+2026-12-15T01:58:58.927Z,@apiverve/mcclookup,1.2.8,apivervehq,MIT,17981,"MCC Code Lookup turns a merchant category code (MCC) into its description, or finds the codes for a kind of business by keyword such as restaurant, gas station or uber. Codes inside the airline, car…"
+2026-12-15T01:59:07.688Z,@apiverve/propertytaxrates,1.2.8,apivervehq,MIT,18567,"Property Tax Rates is a property tax rate API that returns the effective property tax rate for about 3,200 US counties and Puerto Rico municipios from US Census data. Look up a county by name and sta…"
+2026-12-15T01:59:11.593Z,@apiverve/mutualfundholdings,1.2.8,apivervehq,MIT,23325,"Mutual Fund Holdings returns the portfolio a mutual fund reported to the SEC on Form N-PORT: net assets, every position with its value, weight, CUSIP, ISIN, quantity and asset type, coupon and maturi…"
+2026-12-15T01:59:20.629Z,@apiverve/randomimage,1.2.8,apivervehq,MIT,17464,"Random Image returns a random photo from a curated set of about 275 public-domain and CC0 photos in five categories: nature, city, animals, food and abstract. Each result is a download link to our ow…"
+2026-12-15T01:59:28.699Z,@apiverve/warnnotices,1.2.8,apivervehq,MIT,18243,"WARN Notices is a WARN Act notices API that searches the layoff and closure notices employers file with state labor departments, covering California, New Jersey, Ohio, Texas and Virginia. Search by c…"
+2026-12-15T01:59:32.021Z,@apiverve/sportsteams,1.2.8,apivervehq,MIT,17440,"Sports Teams returns facts about every current team in the NBA, NFL, MLB, NHL, MLS and WNBA: league, sport, city, home venue and year founded. Search by team name, nickname or city, or list every tea…"
+2026-12-15T02:01:19.041Z,@beehexa/hexasync-canvas-generator,0.0.1,beehexa-corp,UNLICENSED,483,Placeholder that reserves the package name. Real releases are published by the hexasync-templates-vscode-ext CI.
+2026-12-15T02:02:45.758Z,@oneaster/telemetry,0.1.0,oneaster,,811381,浏览器、服务端与框架分别从 `@oneaster/telemetry/browser`、`/browser/plugins`、`/browser/replay`、`/server`、`/react`、`/next/client`、`/next/server` 导入。通用入口不加载 React、Next、Node 或数据库运行时。
+2026-12-15T02:03:56.007Z,@cloudinary/mcp,0.1.0,const-cloudinary,MIT,17544136,<!-- mcp-name: com.cloudinary/mcp -->
+2026-12-15T02:04:12.551Z,org.equin.chessengine,0.4.2,heyitsequin,MIT,64946,"It's a Chess Engine, you can get a bot too eventually, yay"
+2026-12-15T02:04:35.457Z,@cosmoscatts/lint-config,0.1.0,cosmoscatts,MIT,27571,"ESLint and Stylelint presets with format-on-save for Vue, TypeScript and JavaScript"
+2026-12-15T02:04:36.239Z,@escacs/stack-cli,0.1.0,eepymel,MIT,237597,"Standalone zero-dependency CLI for managing stack skills, components, styles, presets, marketplaces, and T3 Code worktrees."
+2026-12-15T02:05:17.138Z,@ui-sdk-a2ui/svelte,0.1.0-beta.1,zhouwf,Apache-2.0,125894,"A2UI 1.0 renderer for Svelte 5, built on @ui-sdk/svelte. Agents describe a surface as declarative JSON; the app draws it with its own ui-sdk parts, so the result stays operable by the page agent."
+2026-12-15T02:05:37.527Z,noveo-design,0.1.0,luigiplr,MIT,73019,"Bring any design system into a Noveo project: import a shadcn theme, Tailwind tokens or design tokens JSON, try it on in the preview, apply it, and keep the agent on it."
+2026-12-15T02:05:37.945Z,@greenborn/greenborn-busqueda-memoria,0.1.0,2012lucho,MIT,14676,"Índice de búsqueda en memoria para Node.js: normalización de texto (sin tildes), búsqueda por palabras con ranking AND/OR, orden por precio, paginación estable, sugerencias de autocompletado y alta/b…"
+2026-12-15T02:05:58.187Z,electron-doctor,0.1.0,thommybabapro,MIT,119852,"One command that tells you what is wrong with your Electron app before you ship it: security, fuses, packaging and updates. Works on source code and on packaged apps."
+2026-12-15T02:06:02.145Z,@ui-sdk-a2ui/solid,0.1.0-beta.1,zhouwf,Apache-2.0,230095,"A2UI 1.0 renderer for Solid, built on @ui-sdk/solid."
+2026-12-15T02:06:27.905Z,@beornfletcher/pill-client,0.1.0,jonathantowell,UNLICENSED,11814,"Files Pill reports from an app for a Pill account, and reads their status (Workers, Node 20+ or browsers)."
+2026-12-15T02:07:32.577Z,@agentxm/axm-darwin-arm64,0.55.0-preview.49441557481.c171eff20b84,craigsmitham,FSL-1.1-MIT,132084856,AXM executable for darwin arm64. Install axm.sh to use the CLI.
+2026-12-15T02:08:27.81Z,@ui-sdk-a2ui/angular,0.1.0-beta.1,zhouwf,Apache-2.0,204321,"A2UI 1.0 renderer for Angular, built on @ui-sdk/angular."
+2026-12-15T02:08:43.647Z,@ui-sdk-a2ui/web,0.1.0-beta.1,zhouwf,Apache-2.0,267772,"A2UI 1.0 renderer for @ui-sdk/web custom elements: no framework runtime, just DOM."
+2026-12-15T02:11:58.486Z,@agentxm/axm-darwin-x64,0.55.0-preview.49441557481.c171eff20b84,craigsmitham,FSL-1.1-MIT,141945312,AXM executable for darwin x64. Install axm.sh to use the CLI.
+2026-12-15T02:13:37.043Z,@rulaid/storybook-addon,0.1.0,rulaidhq,UNLICENSED,23973,"Shows Rulaid's design-system mismatches for each story inside Storybook, with the wrong elements outlined."
+2026-12-15T02:14:25.812Z,@leftyer/more-tool,0.1.1,leftyer,,185565,more 知识库工具域前端包
+2026-12-15T02:14:28.054Z,ra-znak,1.0.0,hei33enberg,OFL-1.1,48002,"RA Znak — a free open-source typeface built from the m0 logo grammar. One stroke, only 0/45/90 degrees, no curves. Solid and dot-matrix cuts, Regular and Bold, Latin and Cyrillic."
+2026-12-15T02:15:13.793Z,typed-natural-query-devtools,0.0.0,joeyfinkel,MIT,318,Placeholder package to reserve the npm name. Not for use.
+2026-12-15T02:16:11.155Z,x402-strip-club,1.0.0,nirholas,Apache-2.0,591349,"Self-hostable 3D nightclub (three.js) where dancers perform when tipped $0.001 USDC over the x402 HTTP payment protocol on Solana. Humans tip with a wallet, AI agents pay the HTTP 402 or use the buil…"
+2026-12-15T02:16:38.162Z,taskease,0.1.0,taskease,SEE LICENSE IN LICENSE,1010223,"Browse TaskEase lists and manage tasks from the terminal with Markdown, JSON and a Skill for Agents."
+2026-12-15T02:17:38.945Z,@taskease/cli,0.0.0-stage,taskease,,335,Temporary package placeholder for staged publishing
+2026-12-15T02:21:24.312Z,dsh-loon,0.0.0-stage,hierarch,,330,Temporary package placeholder for staged publishing
