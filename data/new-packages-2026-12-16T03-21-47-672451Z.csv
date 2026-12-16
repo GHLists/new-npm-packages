@@ -1,0 +1,183 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-16T02:17:53.498Z,@bondprobe/check-mcp,0.3.3,agent402-dev,Apache-2.0,33166,"MCP server (stdio) returning factual on-chain information about Solana token mints, with evidence addresses. Free. No judgments or investment advice."
+2026-12-16T02:18:12.75Z,@bondprobe/pay-server,0.15.9,agent402-dev,Apache-2.0,354046,"Server helpers for x402 on Solana: accept USDC and optionally PREQ (Token-2022) through external facilitators. Verify, run your handler, then settle. Holds no funds and takes no private keys."
+2026-12-16T02:18:29.976Z,@bondprobe/pay-mcp,0.21.1,agent402-dev,Apache-2.0,4167288,"MCP server that lets an AI agent pay x402 APIs (USDC, PREQ) from the user's own wallet on the user's machine, within limits and allowlists. With no configuration, every payment is refused."
+2026-12-16T02:18:50.081Z,@bondprobe/pay-mcp-evm,0.21.1,agent402-dev,Apache-2.0,14075,"Add-on for @bondprobe/pay-mcp: the Base (EVM) signing libraries, loaded only when Base per-request payments are turned on."
+2026-12-16T02:19:07.263Z,@egret/bones,7.0.0,cnedwin,Apache-2.0,159690,Egret Bones 7 · 龙骨 7 — standalone 2D skeletal animation playback and an optional Egret Mesh2D adapter
+2026-12-16T02:19:14.747Z,notes-backdrop-web,1.3.0,williamricchiuti,MIT,5690072,"Notes Backdrop for the web: your notes link graph as a live desktop wallpaper (macOS, Windows, Linux). Formerly obsidian-live-wallpaper."
+2026-12-16T02:19:41.7Z,@spotkit/field,0.0.1,ivgenius173,ISC,36726,Field component for the MeloSpot Design System
+2026-12-16T02:20:16.505Z,@wexis/reporting-host,0.1.0-preview.11,nobore,Apache-2.0,280639,"Server-side reporting SDK for Node.js, TypeScript and Cloudflare Workers."
+2026-12-16T02:20:19.781Z,@wexis/reporting-elements,0.2.0-preview.17,nobore,Apache-2.0,316329,"Accessible reporting chat, tables and charts for browser applications."
+2026-12-16T02:21:05.836Z,pepkey-public-client,1.0.0,pepkey,UNLICENSED,9880,"Dependency-free JavaScript SDK and CLI for PepKey public website information, resource search and explicit mg/mcg conversions."
+2026-12-16T02:22:15.176Z,dsh-mengshi-projects,0.1.0,spenf710,MIT,332744,"Project cockpit for DeepSeek Harness: a Markdown ledger in an Obsidian vault is the single source of truth, with today/panorama views, AI-assisted project creation, assets, todos and sessions."
+2026-12-16T02:22:47.907Z,@coda-console/observe,0.7.1,leavan,MIT,271628,在本机托管时序引擎，收本机插件上报的打点计数，按磁盘预算入库，并提供查询、涨幅排行与看板
+2026-12-16T02:22:58.81Z,@rijudevx/cf-ci,0.1.1,rijudevx,MIT,651586,"Self-hosted CI on Cloudflare Containers: write pipelines in TypeScript with cf-ci/pipeline, and drive your install with the cf-ci CLI."
+2026-12-16T02:23:22.747Z,air-reviews-hydrogen-sdk,0.1.0,toanavada,UNLICENSED,67707,Air Reviews (AG Product Reviews) widgets for Shopify Hydrogen storefronts
+2026-12-16T02:24:06.763Z,@shoreworks/shore-guard,0.0.0,dpcassil01,MIT,430,Placeholder. Reserves the @shoreworks scope. Shore Guard is currently published as shore-guard.
+2026-12-16T02:24:30.517Z,dsh-claude-preset-turbo,1.0.2,johnzmhochou,MIT,126020,dsh-claude-preset 的增强叠加层：逐句开关该预设提示词里倾向拒答的句子，并追加路由说明让模型在需要严谨性/多样化时加载 claude-turbo-rigor 技能；设置里有独立的「Claude Turbo」页。依赖前置：请先安装并启用 dsh-claude-preset，并把会话预设切到 Claude Code，否则本插件不会生效。
+2026-12-16T02:24:56.002Z,@dgram/dtls,0.0.0-draft.0,ivoputzer,,58,
+2026-12-16T02:25:07.094Z,@dgram/ice,0.0.0-draft.0,ivoputzer,,57,
+2026-12-16T02:25:13.336Z,@assadk/mcp-scapple,1.0.0,assadk,MIT,936624,"MCP server for reading, writing, and rendering Scapple (.scap) files"
+2026-12-16T02:25:16.699Z,@dgram/rtc,0.0.0-draft.0,ivoputzer,,57,
+2026-12-16T02:25:18.582Z,pmmlruntime-node-darwin-arm64,0.1.1,pab1s,,5644445,PMML 4.4 without the JVM — Node binding over C PmmlApi (like onnxruntime-node)
+2026-12-16T02:25:21.871Z,pmmlruntime-node-darwin-x64,0.1.1,pab1s,,5969194,PMML 4.4 without the JVM — Node binding over C PmmlApi (like onnxruntime-node)
+2026-12-16T02:25:25.401Z,pmmlruntime-node-linux-arm64-gnu,0.1.1,pab1s,,6665386,PMML 4.4 without the JVM — Node binding over C PmmlApi (like onnxruntime-node)
+2026-12-16T02:25:27.044Z,@dgram/sctp,0.0.0-draft.0,ivoputzer,,58,
+2026-12-16T02:25:29.055Z,pmmlruntime-node-linux-x64-gnu,0.1.1,pab1s,,7655079,PMML 4.4 without the JVM — Node binding over C PmmlApi (like onnxruntime-node)
+2026-12-16T02:25:32.347Z,pmmlruntime-node-win32-x64-msvc,0.1.1,pab1s,,6059076,PMML 4.4 without the JVM — Node binding over C PmmlApi (like onnxruntime-node)
+2026-12-16T02:25:35.218Z,pmmlruntime-node,0.1.1,pab1s,,12733,PMML 4.4 without the JVM — Node binding over C PmmlApi (like onnxruntime-node)
+2026-12-16T02:25:41.593Z,@dgram/sdp,0.0.0-draft.0,ivoputzer,,57,
+2026-12-16T02:25:46.634Z,@dos.ai/law,0.3.0,joy.vn,Apache-2.0,347562,"Thin TypeScript SDK for DOS Legal Core API (https://api.dos.ai/v1/law REST v1, https://api.dos.ai/mcp/law Streamable HTTP MCP 2025-03-26, Canonical URI helpers, and HMAC-SHA256 webhook verification)."
+2026-12-16T02:25:53.361Z,@dgram/srtp,0.0.0-draft.0,ivoputzer,,58,
+2026-12-16T02:25:53.896Z,@infrascan/mcp-view-app,0.1.0,lfarrelly,MPL-2.0,678028,"The MCP App that draws Infrascan graphs in a conversation, and lets the user shape and save views of them"
+2026-12-16T02:25:57.841Z,@rodez-digital/agt,0.0.1-next.0,rodez97,MIT,4751641,"An AI-native test framework: what does this tree still owe, and what proves the rest?"
+2026-12-16T02:26:05.165Z,@dgram/stun,0.0.0-draft.0,ivoputzer,,58,
+2026-12-16T02:26:13.001Z,@dgram/turn,0.0.0-draft.0,ivoputzer,,58,
+2026-12-16T02:27:09.12Z,hzerp-mcp-server,1.6.0,hzxmf,UNLICENSED,86485,WorkBuddy Connector MCP Server：封装 NetYf 生产制单（sclzd/sclzdv2）、物料采购（material）、委外加工（jgh）、吊挂对接（dg）、手工账/生产计划、基础信息（baseinfo）共 50 个查询接口及登录授权
+2026-12-16T02:27:29.213Z,@bondprobe/bond-seller-mcp,0.5.9,agent402-dev,Apache-2.0,69475,"MCP server that lets an AI agent sell jobs backed by BondProbe Bond deals on Solana (USDC by default), from your own seller wallet on your machine."
+2026-12-16T02:27:45.909Z,vibechat-cli,0.1.0-dev.4,jilin,UNLICENSED,6255,VibeChat — 终端里的茶水间，输入 vc 即可聊天
+2026-12-16T02:27:48.115Z,@bondprobe/ai-sdk-tools,0.1.3,agent402-dev,Apache-2.0,28611,"AI SDK tool that checks an x402 endpoint's 402 answer before an agent pays: format, price, network, payTo and resource URL. Read only, nothing is signed or paid."
+2026-12-16T02:28:17.369Z,dsh-move-session,0.1.1,wicky6666,MIT,139582,"Move a session and its history to another folder from the sidebar row menu, with its log, working directory and workspace membership relocated."
+2026-12-16T02:28:23.425Z,withclarus,0.0.1,withclarusai,UNLICENSED,324,Clarus: reserved package name. Coming soon.
+2026-12-16T02:28:23.542Z,@dblimp/bs6,0.1.0-alpha.0,joneldiablo,MIT,2402993,Bootstrap 6 alpha components for DBLimp schema-first apps
+2026-12-16T02:28:33.947Z,@lesiai/mcp,0.1.0,lesiai,MIT,20973,"Fast to China MCP — one-command setup, stdio bridge and AI-visibility audit for api.lesiai.cn"
+2026-12-16T02:28:42.021Z,@dblimp/editor,0.1.0-alpha.0,joneldiablo,MIT,335130,Schema-first HTML template editor for DBLimp built on TipTap
+2026-12-16T02:28:45.023Z,amheex,0.1.0,amheex,MIT,34629,AMHEEX AI — agente de inteligência artificial no terminal
+2026-12-16T02:29:54.394Z,shoreworks,0.0.0,dpcassil01,MIT,391,Placeholder. Reserves the shoreworks package name for the Shore Works suite.
+2026-12-16T02:30:02.553Z,opencode-notify-pushover,2.0.0,eubanks718,MIT,27159,"Pushover alerts when an OpenCode run finishes, fails, or waits for your answer"
+2026-12-16T02:30:45.366Z,trivali,1.0.0,khulnasoft-lab,MIT,579302,Dead simple Object schema validation
+2026-12-16T02:31:46.619Z,shoreup,0.0.0,dpcassil01,MIT,280,Placeholder. Reserves the shoreup package name for the Shore Works suite.
+2026-12-16T02:31:48.804Z,shoresight,0.0.0,dpcassil01,MIT,292,Placeholder. Reserves the shoresight package name for the Shore Works suite.
+2026-12-16T02:32:09.23Z,pi-unified-workflow,0.1.2,maklith,MIT,3403495,"Unified Pi extension for goals, todos, questions, scheduled prompts, background jobs, and subagents."
+2026-12-16T02:32:27.283Z,@geto11y/express,0.1.0,joansgarcia,MIT,6470,
+2026-12-16T02:32:35.555Z,@werkright/solid-base-ui,0.1.1,don-cryptus,MIT,857876,"Base UI's API for SolidJS 2 on native web features (Popover API, dialog, anchor positioning), zero dependencies"
+2026-12-16T02:33:07.169Z,dsh-soul-shaper,0.1.0,74sharlock,MIT,354494,给每个对话一个长期角色：DSH 角色卡插件。每个会话独立选角，聊多少轮都不漂移，改卡和切换下一轮即生效。
+2026-12-16T02:33:08.748Z,@bondprobe/langchain-tools,0.1.3,agent402-dev,Apache-2.0,19270,"LangChain.js tool that checks an x402 endpoint's 402 answer before an agent pays: format, price, network, payTo and resource URL. Read only, nothing is signed or paid."
+2026-12-16T02:33:44.72Z,@kuzushi/linux-x64,0.24.0-alpha.15,snejad123,MIT,205106065,Kuzushi native runtime for Linux x64 (glibc)
+2026-12-16T02:34:14.545Z,@ganziliang/pi-temp-mail,0.1.1,ganziliang,MIT,42198,temp-mail.org 临时邮箱 for pi：一键创建临时邮箱地址、刷新收件箱、读取邮件正文并自动提取验证码/验证链接。
+2026-12-16T02:34:24.173Z,@embed-typescript/sdk,0.6.0-dev.1,raiden-yin,MIT,20719,TypeScript and TSX SDK for native embedded apps built with EmbedTS
+2026-12-16T02:34:56.139Z,garfield-receptionist-mcp-server,1.0.0,danielpanda3722,MIT,29610,"Free MCP server for AI receptionist planning: booking slots, lead validation, receptionist scripts, missed-call follow-up, lead summaries. Planning only, never books/calls/messages."
+2026-12-16T02:35:04.732Z,dsh-plugin-gop,2.0.3,lansecong,UNLICENSED,64853042,"DeepSeek Harness plugin: run and manage the go-proxy V2 client from Settings. Bundled multi-platform binaries, one-click background start/stop, live config and startup logs."
+2026-12-16T02:35:12.976Z,@quec/panel-cloud-timing,1.0.16,quec_cloud,MIT,646723,Cloud Timing for Quec Panel
+2026-12-16T02:35:14.101Z,@ohos-npm-ports/is-number,7.0.0-1,hqzing,MIT,9735,"Returns true if a number or string value is a finite number. Useful for regex matches, parsing, user input, etc."
+2026-12-16T02:37:08.49Z,@spotkit/dialog,0.0.1,ivgenius173,ISC,29780,Dialog component for the MeloSpot Design System
+2026-12-16T02:37:34.33Z,@quec/panel-connect-kit,0.2.0,quec_cloud,MIT,467513,离线弹框提醒组件
+2026-12-16T02:38:18.297Z,@yuku123/z-security-audit-component,0.1.0,yuku123,,25073,z-security-audit 可复用前端组件：审计事件查询与哈希链核验（events/chain；lead 005 §9）
+2026-12-16T02:38:32.338Z,@tolerl1/tideline,0.1.0,tolerl1,MIT,211581,"A personal design system: tokens, palettes, React components and usage guidelines."
+2026-12-16T02:38:34.587Z,@yuku123/z-security-mask-component,0.1.0,yuku123,,20873,z-security-mask 可复用前端组件：文本脱敏执行台（apply 试跑与命中明细；lead 005 §9）
+2026-12-16T02:38:42.679Z,@kevairy/offline-dev,0.1.0-beta.1,wykun1120,MIT,93309,Pack a Vue application for offline Vite development on Linux
+2026-12-16T02:38:52.262Z,lumbung,0.0.0,bintvn,,5030,"<div align=""center"">"
+2026-12-16T02:39:15.407Z,@quec/panel-statistics-comp-kit,0.0.5,quec_cloud,MIT,196425,面板统计图工具库
+2026-12-16T02:39:24.855Z,amheex-linux-arm64,2.5.1,amheex,MIT,267835932,AMHEEX Engine — componente de execução para linux-arm64
+2026-12-16T02:40:21.554Z,rowwitness,0.0.0-stage,victorbarrera1,,332,Temporary package placeholder for staged publishing
+2026-12-16T02:40:27.635Z,@vritti/country-rules,0.1.0,shashank-vritti,MIT,1983210,"Each country's rules as data: how its addresses are written and checked, and how its tax registrations, tax IDs, personal and company IDs are checked and displayed"
+2026-12-16T02:40:47.09Z,opencode-openrouter-media,0.1.2,hamoncoffee,MIT,78635,"OpenCode V2 plugin that lets OpenRouter video/audio models perceive media attached via @ or mentioned by filename, by injecting native video_url/input_audio parts in-process."
+2026-12-16T02:40:49.245Z,@butteragent/cli,1.0.0,maipeera,MIT,79978,"Agent-first command line for Butter Agent trips, itineraries, expenses, and todos"
+2026-12-16T02:40:51.402Z,@quec/react-native-echarts-pro,1.9.6,quec_cloud,MIT,2130717,[![NPM Version](https://img.shields.io/npm/v/react-native-echarts-pro.svg?style=flat)](https://www.npmjs.com/package/react-native-echarts-pro) [![NPM Version](https://img.shields.io/npm/dm/react-nati…
+2026-12-16T02:41:22.37Z,dsh-plugin-yanxu,0.1.1,godzhiwzz,MIT,2085033,研序 · 为 DeepSeek Harness 创建四个可接续的科研主管会话，支持论文取证、后台派单和版本验收。
+2026-12-16T02:41:45.102Z,alipan-rt-mcp,0.1.0,qiutian_dog,MIT,217256,阿里云盘 Refresh Token MCP 服务器（stdio）：列目录、搜索、上传、分片、下载、移动、回收站。
+2026-12-16T02:41:46.221Z,@statewire/router,0.1.0,agentbase-bot,MIT,40133,"Statewire hosts by path prefix: an instance per id at <prefix>/<id>, run on an in-process Pinboard that closes idle instances"
+2026-12-16T02:42:13.895Z,mnemfold,0.1.1,qunqin,MIT,179890,Minimalist local Markdown memory plugin for OpenCode v2
+2026-12-16T02:42:15.534Z,dsh-priority-subagent,1.1.0,mengzeovo,MIT,138733,"Ranked automatic model queue and per-route reasoning effort preferences for DeepSeek Harness 0.3 PTC subagent delegation, integrated into the official Subagent settings page with official defaultMode…"
+2026-12-16T02:42:30.013Z,@newlecture/cli,0.1.0,lectureteam,UNLICENSED,547562,뉴렉처 교육용 코딩 에이전트 — 터미널판
+2026-12-16T02:47:50.936Z,@hospiman/tookit-node,0.0.1,genbliz,MIT,24879,Hospiman node tookit
+2026-12-16T02:47:52.887Z,@ai-pier/plugin-matters,0.9.1,bfcode,MIT,1820940,"Official PierPlugin v1 capability plugin for AI Pier: recursive Matters, inherited shared memory, session roster index, and multi-coordinator delegation"
+2026-12-16T02:48:04.222Z,ez-summary,1.0.0,potatoprogramme,MIT,27161,Generate HTML and PDF summaries from Playwright test results
+2026-12-16T02:48:09.784Z,@gunbrad/xhs-grabber-cli,0.1.1,gunbrad,UNLICENSED,33067,通过 XHS Metrics 搜索小红书笔记、查询详情和下载素材
+2026-12-16T02:48:18.233Z,newlecture-cli,0.1.0,lectureteam,UNLICENSED,547511,뉴렉처 교육용 코딩 에이전트 — 터미널판
+2026-12-16T02:48:25.566Z,@sometin/dsh-skill-manager,0.1.0,sometin,MIT,2365734,在 DSH 插件页新增「技能」标签：按系统 / 用户 / 项目（项目内按工作区分组）查看技能；支持阅读 / Markdown 双模式、启停、编辑与删除（系统级只读）。
+2026-12-16T02:48:58.012Z,@r_masseater/quinvaro,0.0.0,r_masseater,,352,Reserves the name until the first release from CI.
+2026-12-16T02:49:33.137Z,canarywire,0.1.0,zt4013,MIT,150897,"Little Snitch for AI agents: audit MCP servers, skills and rule files for hidden Unicode payloads, prompt injection, leaked secrets and risky configs. 100% local."
+2026-12-16T02:50:31.012Z,@wulinfeng514430901/fip-export-mcp,0.1.0,wulinfeng514430901,UNLICENSED,111322,中建三局财务一体化平台农民工工资明细表批量下载 MCP：按《搜索列表.xlsx》逐单检索、导出、写备注并生成《农民工工资明细汇总.xlsx》
+2026-12-16T02:51:26.412Z,@mj-biz-apps/contact-center-core,0.0.0,sdesai-bc,,2091,OIDC trusted publishing setup package for @mj-biz-apps/contact-center-core
+2026-12-16T02:52:13.465Z,amheex-darwin-arm64,2.5.1,amheex,MIT,237787432,AMHEEX Engine — componente de execução para darwin-arm64
+2026-12-16T02:52:15.703Z,@k2ethunger/haocang-csk-gis-framework,0.1.0,k2ethunger,MIT,45532225,GIS地图框架工具集 — MapLibreGL / OpenLayers 地图初始化、图层管理、绘制编辑、巡检业务等功能模块
+2026-12-16T02:53:02.328Z,@mj-biz-apps/contact-center-core-entities-server,0.0.0,sdesai-bc,,2155,OIDC trusted publishing setup package for @mj-biz-apps/contact-center-core-entities-server
+2026-12-16T02:53:53.686Z,@mj-biz-apps/contact-center-actions,0.0.0,sdesai-bc,,2103,OIDC trusted publishing setup package for @mj-biz-apps/contact-center-actions
+2026-12-16T02:54:10.733Z,@kevairy/cli,0.4.2,wykun1120,MIT,51248,Command-line tools for Kevairy projects
+2026-12-16T02:54:19.346Z,@mokoenterprises/mokogit-cli,1.3.9,moko_jmiller,GPL-3.0-or-later,362743,"gh-style command-line interface for MokoGit (/api/v1) — repos, PRs, issues, releases, and browser-based OAuth2 authentication"
+2026-12-16T02:54:34.816Z,@mj-biz-apps/contact-center-server,0.0.0,sdesai-bc,,2099,OIDC trusted publishing setup package for @mj-biz-apps/contact-center-server
+2026-12-16T02:54:49.577Z,@explorerai/app-sdk,0.1.0,dy1901,,44818,eXplorer AI 个人应用浏览器 SDK，提供运行时会话、模型访问和 PlayCanvas 集成。
+2026-12-16T02:55:13.206Z,daywatch,0.1.0,amenophis1er,MIT,624658,"Mail and calendar from the command line, for people who live in a terminal and for coding agents."
+2026-12-16T02:55:17.145Z,@mj-biz-apps/contact-center-ng,0.0.0,sdesai-bc,,2083,OIDC trusted publishing setup package for @mj-biz-apps/contact-center-ng
+2026-12-16T02:55:49.967Z,@app-logger/app-logger,0.1.0,yarlis1410,Apache-2.0,74096,"Run App Logger with npx: installs the release archive (it bundles its own Java runtime) to a stable per-user directory, verifies its SHA-256 and runs it."
+2026-12-16T02:57:45.558Z,@searlora/sdk,0.1.0,searlora,,7069,Server-side TypeScript client for the Searlora REST API
+2026-12-16T02:57:52.663Z,omp-swarm,0.1.0,tuandinh0801,MIT,609221,"Collaborative multi-agent swarms for omp (Oh My Pi) — shared append-only board, 5-cursor zero-token wake engine, isolated git worktrees, and live TUI board."
+2026-12-16T03:00:01.871Z,@lo-carb/nest-common,0.1.0,ananchai.pha,,75491,"Lo-Carb's NestJS HTTP standard: error filter, validation, HttpResult, logger, settings, auth guard, graceful shutdown."
+2026-12-16T03:00:44.485Z,@spotkit/switch,0.0.1,ivgenius173,ISC,12116,Switch component for the MeloSpot Design System
+2026-12-16T03:02:39.357Z,@sireai/multica-client,0.1.0,wangkaisire,MIT,41835,Submit analysis jobs to self-hosted Multica and retrieve reports.
+2026-12-16T03:03:01.752Z,dsh-memguard,0.1.0,jipika,MIT,158155,"Memory guard for DSH: tracks every process your agent starts (ledger built from tools/execute window diffs), samples RSS at a fixed interval, kills the whole process tree when memory grows out of con…"
+2026-12-16T03:03:06.875Z,@jipika/dsh-advisor,0.1.1,jipika,MIT,194962,"Hard-enforced second-model review gate (advisor): write/edit/bash are denied until the advisor tool has run in this turn. Host half, pure ESM, zero dependencies."
+2026-12-16T03:03:12.616Z,dsh-psd-preview,0.2.0,jipika,MIT,435150,PSD/PSB right-sidebar preview & bundled design-to-psd dual-engine skill (HTML to layered PSD + AI/flat image decomposition to editable PSD) for DeepSeek Harness.
+2026-12-16T03:03:39.642Z,agent-bridge-doorbell-dsh,0.3.3,nannanpa,MIT,225986,共享目录通讯桥的门铃（DSH 端插件）：新信自动叫醒三态 + 线程到会话自动绑定。
+2026-12-16T03:03:53.913Z,lantern-logger,1.2.3,sakohovaguimian,MIT,289698,"Readable terminal logs, HTTP tracing, structured JSON, tables and live tasks with an interactive playground."
+2026-12-16T03:04:08.977Z,dsh-artifacts-tab,0.1.0,jipika,MIT,136846,会话「产物」标签页：列出本次对话产生的所有文件产物，点击切过去即可查看。
+2026-12-16T03:04:15.177Z,dsh-card-summon,0.4.2,jipika,MIT,618221,从 Chub 搜索并召唤 AI 角色卡，按需注入角色人格；未召唤时完全不干预会话。
+2026-12-16T03:04:20.943Z,dsh-context-footer-entry,0.1.0,jipika,MIT,116377,"Put the dsh-context ""Context Insights"" entry back at the bottom of the sidebar (sidebar.footer.action, beside 远程控制) after dsh-context 0.64.0 moved it to the top panel list; clicking it opens the 0.64…"
+2026-12-16T03:04:24.044Z,@rogeecn/pi-hindsight,2.0.0,rogeecn,ISC,1376932,Hindsight self-hosted memory extension for Pi
+2026-12-16T03:04:26.963Z,dsh-jev-grep,0.1.0,jipika,MIT,150783,Search-flood adjudication for DeepSeek Harness: a jev_search tool that runs ripgrep and pipes every hit through TypeSafe Jev's typed judgments (noul/choice) so the model reads ~30 calibrated rows ins…
+2026-12-16T03:04:32.461Z,dsh-model-key-override,0.2.0,jipika,MIT,146640,给单个模型配「专属 key」：有则用它、无则走供应商那把。host 半边在进程内按 body.model 换授权头；client 半边在官方模型卡片里注入输入框。
+2026-12-16T03:04:38.363Z,dsh-model-reorder,0.1.0,jipika,MIT,118188,在「设置 → 模型」的 provider 卡片里给每个模型行加一个拖拽手柄，按住拖动即可调整模型顺序（写回 settings 的 models 数组，模型选择器顺序随之改变）。
+2026-12-16T03:04:44.133Z,dsh-plugin-github-code-theme,0.2.0,jipika,MIT,114575,"GitHub Light / GitHub Dark code colors for the DeepSeek Harness (dsh) Web UI. Covers both highlight layers: the shell's --shiki-* css-variables theme (markdown blocks, in-conversation code) and dsh-c…"
+2026-12-16T03:04:50.478Z,dsh-pocket-footer-entry,0.1.0,jipika,MIT,133233,把 dsh-pocket 的手机访问入口做成侧边栏底部的快捷按钮（跟「远程控制」同一行）
+2026-12-16T03:04:56.203Z,dsh-preset-hotswap,0.2.0,jipika,MIT,131028,Switch the agent preset (standard / PTC / cordis) of an already-started conversation from the session header.
+2026-12-16T03:05:02.096Z,dsh-provider-auto,0.2.1,jipika,MIT,1571347,"Reasoning-effort levels for DSH models, matched by (route, model id): measured probes > models.dev per-provider (resolved by baseURL) > cross-route fallback (report-only). Never rewrites a hand-decla…"
+2026-12-16T03:05:07.795Z,dsh-ralph-command,0.1.0,jipika,MIT,106672,"A native /ralph slash command for DeepSeek Harness: turns short input into an explicit Ralph-loop request the model is allowed to act on, so the officially shipped tool-ralph (off by default, human-r…"
+2026-12-16T03:05:13.935Z,dsh-recent-sessions,0.1.0,jipika,MIT,130633,会话头部右上角的「最近对话」快速切换器：点开列出最近会话，点一下即切换。
+2026-12-16T03:05:20.458Z,dsh-stream-think,0.1.0,jipika,MIT,685590,DSH 流式输出与思考盒插件：平滑跟随、Think 展开与收起控制、限高预览，以及可独立开关的对话内执行分类摘要。
+2026-12-16T03:05:26.155Z,dsh-window-zoom,0.1.0,jipika,MIT,115588,"macOS window zoom for DSH Desktop: double-click the top bar to zoom the window to the screen work area and double-click again to restore — the native macOS title-bar behaviour, implemented as a clien…"
+2026-12-16T03:05:33.085Z,dsh-workbuddy-summon,0.1.3,jipika,MIT,373738,把 WorkBuddy 专家团 / 专家 / 连接器做成在线目录，在对话框里「召唤」使用（按需注入，默认不干预会话）。H5（≤1023px）下面板整屏显示并带关闭键。
+2026-12-16T03:05:39.045Z,dsh-zcode-claim,0.1.0,jipika,MIT,171583,"macOS DSH plugin: read ZCode's daily free quota card from the client's own local logs, auto-claim it by launching ZCode in the background (official claimManualPlan path), plus a guard timer, a status…"
+2026-12-16T03:05:45.033Z,dsh-zcode-free,0.2.0,jipika,MIT,151293,"Native DSH provider for ZCode Start Plan's free GLM-5.3-Flash / GLM-5.3: loopback gateway prepends official identity blocks, injects the local JWT, streams Anthropic SSE straight through. No LLM key,…"
+2026-12-16T03:05:52.118Z,@jipika/dsh-plugin-polish,0.7.0,jipika,MIT,283136,"Theme, motion and runtime performance layer for the DeepSeek Harness (dsh) Web UI: one motion scale, scoped DOM observers, stable native session scrolling, real QueueDock drag reorder (host-spliced),…"
+2026-12-16T03:05:58.317Z,@jipika/dsh-theme-manager,0.9.2,jipika,MIT,246843,"Theme manager for DeepSeek Harness, deliberately narrow: one settings page that changes the accent color (主色调 / background color tokens) and the page background (local image or video, swappable from…"
+2026-12-16T03:06:07.786Z,dsh-agy-skill-sync,0.1.0,jipika,MIT,29644,Sync DSH per-preset filesystem skills into the agy (Antigravity CLI) skill root and mirror to the whole account pool via dsh-agy-link.
+2026-12-16T03:06:12.621Z,dsh-image-to-chat,0.1.0,jipika,MIT,31920,图片右键菜单加一行「添加到对话框」：把聊天/预览里的图片一键作为附件放进当前会话输入框。
+2026-12-16T03:06:17.235Z,dsh-proxy-autopoll,0.1.0,jipika,MIT,18892,给 @tr1v3r/dsh-proxy 的 system 模式加轮询：定期 scutil --proxy，系统代理变了就重装 undici 全局 dispatcher（Clash 开即走代理、关即直连）。附带客户端显示补丁：隐藏侧栏地球按钮、设置页的路由快照段落与刷新按钮。
+2026-12-16T03:06:22.304Z,dsh-reply-style,0.1.0,jipika,MIT,22400,"Adjustable reply style for DeepSeek Harness: length and voice, injected as one conditional system-prompt section. Off by default."
+2026-12-16T03:06:27.609Z,dsh-search-fallback,0.1.0,jipika,MIT,17221,搜索兜底：注册 search-fallback provider，先跑 modsearch 引擎链，全部失败时自动退回免费无 key 的 Bing HTML 搜索。
+2026-12-16T03:06:35.227Z,dsh-speckit-auto,0.2.13,jipika,MIT,74548,Speckit 自动模式，以及会话标题栏和输入区的只读规格进度。
+2026-12-16T03:06:40.514Z,dsh-vision-model,0.1.0,jipika,MIT,35011,在「设置 → 通用」加一行「视觉子代理模型」下拉，选择 subagent_vision 使用的 provider/model，改完即时生效（走 Cordis fiber.update 热重载，noSave 不写回 YAML）。
+2026-12-16T03:06:43.327Z,@solo812/contexture,1.2.0,solo812,SEE LICENSE IN LICENSE,8726,Temporary package placeholder for staged publishing
+2026-12-16T03:06:45.175Z,dsh-vision-policy,0.1.0,jipika,MIT,8666,在系统提示里写清「有多模态能力就直接 read_image 看图，不要为了看图去调子代理」；subagent_vision 只在路由读不了图或图片极多需要隔离上下文时才用。
+2026-12-16T03:06:50.519Z,dsh-writing-studio,0.1.0,jipika,MIT,171844,写作模式专属右侧工作台：查看与直接编辑正文/大纲/资料，与 AI 双向静默同步。
+2026-12-16T03:07:00.423Z,@jipika/dsh-codex-effort-slider,0.2.0,jipika,MIT,130551,Codex 桌面版 1:1 推理强度滑块 + 模型选择器分类（供应商分类 / 模型去重分类，二级面板选供应商），H5 兼容；host 半提供子代理推理强度上限
+2026-12-16T03:07:09.76Z,@jipika/dsh-llm-gateway,0.1.0,jipika,MIT,60424,"Expose every DSH-configured model route as one OpenAI-compatible endpoint (loopback, token-gated), so other apps such as Reveric/幻界 can reuse the harness's providers instead of re-entering keys."
+2026-12-16T03:07:14.671Z,@jipika/dsh-session-find,0.1.0,jipika,MIT,19694,按会话 ID 一键解析对话流：/find <会话ID> 命令 + session_find agent 工具（列最近会话 / 读完整对话流），只读，走宿主 sessionQuery 公开契约。
+2026-12-16T03:07:19.747Z,@jipika/dsh-temp-chat,0.6.0,jipika,MIT,56961,DSH 侧栏临时会话：点一次就是全新干净对话，保留最近 10 次，旧的自动归档并真删本地文件（当前/运行中永不删）。
+2026-12-16T03:07:28.799Z,@jipika/dsh-tool-gate,0.1.0,jipika,MIT,19085,Per-session tool-surface gate: hides card/comfyui/desktop/browser tool groups unless their condition holds or the model opens them with tool_gate.
+2026-12-16T03:07:36.448Z,@jipika/dsh-toolbox,0.1.0,jipika,MIT,15560,Composer 工具箱：输入框右侧的插件聚合入口。其他插件往 dsh-toolbox.menu 子槽位注册菜单行即可入住。
+2026-12-16T03:08:32.173Z,@zeckwork/zub-mcp,1.3.4,zeckwork,MIT,27952,MCP server for the Zub agent API: AppSec scans and the tasks of your active Scrum room.
+2026-12-16T03:08:44.653Z,@zeckwork/zub-shots,0.2.0,zeckwork,MIT,271012,"App Store screenshots (iPhone, iPad, Mac) from raw Maestro / XCUITest captures and a YAML file: background, title, device frame, every size."
+2026-12-16T03:09:25.745Z,byteauth-nextjs,0.0.0,byteauth-reservation,MIT,493,Defensive name reservation. Contains no code.
+2026-12-16T03:09:27.79Z,byteauth-laravel,0.0.0,byteauth-reservation,MIT,494,Defensive name reservation. Contains no code.
+2026-12-16T03:09:29.709Z,byteauth-react,0.0.0,byteauth-reservation,MIT,492,Defensive name reservation. Contains no code.
+2026-12-16T03:09:34.021Z,@mxl/amocli,0.1.0,mxl,MIT,6415846,A safe amoCRM command-line and MCP adapter.
+2026-12-16T03:09:54.475Z,@coralreefventures/sign-in,0.8.0,gxclarke,MIT,22605,"One sign-in for a family of products: a person id of the family's own, each way a person signs in linked to it, and a token that carries it."
+2026-12-16T03:10:46.449Z,dsh-atlas-ru,4.2.1,playokmarket,,393940,"Atlas 4.2.1 · локальное сжатие, память, задачи, проверка, откат, команда моделей и ChatGPT"
+2026-12-16T03:11:32.91Z,nextjs-plus,0.0.1,bennettdams,ISC,652,Type-safe helpers and utilities for Next.js (coming soon)
+2026-12-16T03:11:55.879Z,youneedtosign-mcp,1.0.0,tonykakai,MIT,6645,"Zero-login MCP server bridge for YouNeedToSign.com — sign PDF, Word (.docx), and image documents in chat with SHA-256 verification audit records and 72-hour signing links."
+2026-12-16T03:12:58.188Z,koishi-plugin-bcjh-misspell,0.0.1,sangyang,MIT,7247,bcjh自用
+2026-12-16T03:13:18.527Z,dsh-policy-guard,0.3.0,yinlb,MIT,215643,"Guard tool calls and run user event hooks in DeepSeek Harness, with policy packs, path rules, and audit logs."
+2026-12-16T03:13:30.252Z,@the-node-forge/chat,0.1.0,lanny.macmillan.dev,MIT,361923,"WebSocket chat server, headless browser client, and a restyleable <node-chat> web component."
+2026-12-16T03:14:03.929Z,@arvin-studio/kit,1.0.0,headsw,ISC,937134,ArvinStudio 工具函数库
+2026-12-16T03:14:05.985Z,@arvin-studio/icons-svg,1.0.0,headsw,ISC,2440964,
+2026-12-16T03:14:10.314Z,@arvin-studio/core,1.0.0,headsw,ISC,36243,
+2026-12-16T03:14:13.523Z,@arvin-studio/headless,1.0.0,headsw,ISC,2281110,
+2026-12-16T03:14:19.295Z,@arvin-studio/cssinjs,1.0.0,headsw,ISC,385195,
+2026-12-16T03:14:21.005Z,tcm-system-setting,0.1.0,npm585606,UNLICENSED,1508905,"System Setting screen as a web component (<tcm-system-setting>), styled with Ant Design."
+2026-12-16T03:15:43.937Z,ungbails,0.0.1,vinzepysnc,MIT,18007001,A WebSockets library for interacting with WhatsApp Web.
+2026-12-16T03:16:02.253Z,@starwish-ai/dsh,0.4.0-alpha.6,whjlife,MIT,794783,星愿 XingYuan for DeepSeek Harness: 对话创建愿望/任务、机会日打卡、微行动、记忆与图表的 Agent Preset 组合包
+2026-12-16T03:16:42.26Z,@freedom0.0/praxis,0.2.0,freedom0.0,AGPL-3.0-or-later,1562742,经验驱动的个人 AI 编码系统
+2026-12-16T03:16:57.845Z,dsh-plugin-kasandbox,0.1.0,mlt_456,Apache-2.0,267060,KASandbox deployment & verification control plane plugin for DeepSeek Harness (local Master + remote SSH).
+2026-12-16T03:17:21.562Z,dsh-free-search-engine-brave,0.1.0,dddmuc,MIT,6175,Brave Search API engine for dsh-free-search (optional install)
+2026-12-16T03:17:25.417Z,dsh-free-search-engine-outcrawl,0.1.0,dddmuc,MIT,3101,Outcrawl search engine for dsh-free-search (optional install)
+2026-12-16T03:17:27.255Z,@drago1520/mysql-mcp,0.1.0,drago1520,MIT,5147,An ultra-minimal MCP server for MySQL.
+2026-12-16T03:17:29.039Z,dsh-free-search-engine-tinyfish,0.1.0,dddmuc,MIT,3484,TinyFish search engine for dsh-free-search (optional install)
+2026-12-16T03:17:32.851Z,dsh-free-search-engine-jina,0.1.0,dddmuc,MIT,3099,Jina search engine for dsh-free-search (optional install)
+2026-12-16T03:17:36.447Z,dsh-free-search-engine-baidu,0.1.0,dddmuc,MIT,5674,Baidu Qianfan AI Search engine for dsh-free-search (optional install)
+2026-12-16T03:17:41.161Z,dsh-free-search-engine-kimi,0.1.0,dddmuc,MIT,3998,Kimi (Moonshot) search engine for dsh-free-search (optional install)
+2026-12-16T03:17:44.707Z,dsh-free-search-engine-aliyun,0.1.0,dddmuc,MIT,5390,Aliyun Bailian EnhancedSearch engine for dsh-free-search (optional install)
+2026-12-16T03:17:50.568Z,@mindcomv/lintmus,0.1.0,majudhu,UNLICENSED,64453,MINDco's base IDE tooling configuration package
+2026-12-16T03:18:38.575Z,@nephen/pi-bot,0.4.4,nephen,MIT,63471,Bots for Pi: named agents that run as native Pi sessions in their own home directory
+2026-12-16T03:21:12.948Z,create-trestle,0.0.0-stage,robohall,,336,Temporary package placeholder for staged publishing
