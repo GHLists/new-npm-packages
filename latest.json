@@ -1,183 +1,28 @@
 {
   "list": {
-    "count": 542,
-    "from": "2026-12-17T17:20:52.071231Z",
-    "path": "data/new-packages-2026-12-17T18-18-45-920184Z.csv",
-    "to": "2026-12-17T18:18:45.920184Z"
+    "count": 345,
+    "from": "2026-12-17T18:18:45.920184Z",
+    "path": "data/new-packages-2026-12-17T19-20-07-578161Z.csv",
+    "to": "2026-12-17T19:20:07.578161Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "package": "@changeimpact/ai",
-      "since": "2026-12-17T17:20:52.071231Z"
+      "package": "@j-y-l/hello-server",
+      "since": "2026-12-17T18:18:45.920184Z"
     },
     {
       "attempts": 1,
-      "package": "@changeimpact/analyzer-ts",
-      "since": "2026-12-17T17:20:52.071231Z"
+      "package": "@ohos-ports/omnia-foundation",
+      "since": "2026-12-17T18:18:45.920184Z"
     },
     {
       "attempts": 1,
-      "package": "@changeimpact/cli",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@changeimpact/engine",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@changeimpact/git-intel",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@changeimpact/postgres-store",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@changeimpact/repo-intel",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@changeimpact/report",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@changeimpact/server-store",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-support",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-support-intercom",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-support-zendesk",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-tax",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-tax-avalara",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-tax-taxjar",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-uploads-azure-blob",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-uploads-gcs",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-video-meetings-google-meet",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-web-search-exa",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-web-search-firecrawl",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-web-search-tavily",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-workflow-inngest",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/api-workflow-trigger-dev",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-analytics-ga4",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-analytics-plausible",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-error-tracking",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-error-tracking-console",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-error-tracking-posthog",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-error-tracking-sentry",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-realtime-sse",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@molecule/app-realtime-ws",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@ohos-ports/form-create-component-elm-tree",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@re-runes/core",
-      "since": "2026-12-17T17:20:52.071231Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@seraphix/connect",
-      "since": "2026-12-17T17:20:52.071231Z"
+      "package": "@rubl/ldgr",
+      "since": "2026-12-17T18:18:45.920184Z"
     }
   ],
-  "seq": 153492909,
+  "seq": 153505169,
   "source_truncated": false,
-  "window": "2026-12-17T18:18:45.920184Z"
+  "window": "2026-12-17T19:20:07.578161Z"
 }
