@@ -1,12 +1,23 @@
 {
   "list": {
-    "count": 132,
-    "from": "2026-12-19T10:20:08.56856Z",
-    "path": "data/new-packages-2026-12-19T11-23-11-131244Z.csv",
-    "to": "2026-12-19T11:23:11.131244Z"
+    "count": 80,
+    "from": "2026-12-19T11:23:11.131244Z",
+    "path": "data/new-packages-2026-12-19T12-19-17-25125Z.csv",
+    "to": "2026-12-19T12:19:17.25125Z"
   },
-  "pending": [],
-  "seq": 153925528,
+  "pending": [
+    {
+      "attempts": 1,
+      "package": "@durable-workflow/sdk",
+      "since": "2026-12-19T11:23:11.131244Z"
+    },
+    {
+      "attempts": 1,
+      "package": "@korosu/dsh-auto-resume",
+      "since": "2026-12-19T11:23:11.131244Z"
+    }
+  ],
+  "seq": 153931407,
   "source_truncated": false,
-  "window": "2026-12-19T11:23:11.131244Z"
+  "window": "2026-12-19T12:19:17.25125Z"
 }
