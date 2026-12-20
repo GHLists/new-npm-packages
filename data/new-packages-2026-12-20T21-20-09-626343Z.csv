@@ -1,0 +1,118 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-20T20:14:26.882Z,@vnejs/module.cache,0.2.1,vnejs,ISC,5126,
+2026-12-20T20:17:17.597Z,@mike-north-tools/cli,0.1.0,northm,MIT,25628,Command registry and dispatcher for mike-north-tools
+2026-12-20T20:18:10.529Z,@ndp-software/ts-state-machine,0.1.0,ndp,MPL-2.0,53572,A typed synchronous finite-state machine for TypeScript
+2026-12-20T20:19:16.466Z,@anksharskarp/sensor-atlas-core,0.1.0-alpha.2,anksharskarp,BSD-3-Clause,42165,"Record sensor readings, time pulses and analyze motion in JavaScript."
+2026-12-20T20:19:34.31Z,@gigamori/pi-claude-agent-sdk,0.1.0,gigamori,MIT,1193698,"Registers a custom **pi** provider that routes LLM calls through the **Claude Agent SDK** (the `claude` binary, using Claude Code login or an API key) while driving Claude as a **plain pi model — not…"
+2026-12-20T20:19:36.676Z,@gigamori/pi-decision-models,0.1.0,gigamori,MIT,181141,Pi coding agent extension: registers local decision servers as classifier providers and binds each use to a decision model
+2026-12-20T20:19:38.942Z,@gigamori/pi-model-prompts,0.1.0,gigamori,MIT,60411,Pi coding agent extension: append model-specific system prompt fragments from <agentDir>/model-prompts/*.md whose frontmatter provider/model globs match the selected model
+2026-12-20T20:19:41.376Z,@gigamori/pi-register-models-dev-providers,0.1.2,gigamori,MIT,247908,Pi coding agent extension: registers the providers and chat models of models.dev (an allowlist of upstream providers) as native pi providers
+2026-12-20T20:19:43.636Z,@gigamori/pi-role-mode,0.1.0,gigamori,MIT,190905,Pi coding agent extension: per-turn mode/role injection via mode:<name> and role:<value> slugs
+2026-12-20T20:19:45.781Z,@gigamori/pi-system-prompt-editor,0.1.0,gigamori,MIT,11564,pi extension that lets users edit and override the system prompt via /systemprompt command
+2026-12-20T20:19:48.095Z,@gigamori/pi-todolist,0.1.0,gigamori,MIT,235053,Pi coding agent extension: structured todolist with 4-status linear model
+2026-12-20T20:19:50.413Z,@gigamori/pi-tools-yaml-dispatcher,0.1.0,gigamori,MIT,28422,"pi extension that registers each entry of tools.yaml as an LLM tool, dispatching invocations to the entry's command via stdin/stdout JSON."
+2026-12-20T20:19:53.113Z,@gigamori/pi-child-session-core,0.1.0,gigamori,MIT,967996,"Shared core for pi in-process isolated child sessions: model resolution, execution profiles, child services, lineage, tool clamp, stale-safe result delivery"
+2026-12-20T20:19:54.628Z,xy-forever,0.1.1,trappar,MIT,471432,"TypeScript client for XY Forever on the OP-XY: Web Serial in the browser, TCP in Node"
+2026-12-20T20:19:55.838Z,@gigamori/pi-btw,0.1.0,gigamori,MIT,143992,"Pi coding agent extension: /btw ephemeral side question — inherits the context, read-only tools, no message kept unless chosen, usage recorded, dismissible overlay"
+2026-12-20T20:19:59.267Z,@gigamori/pi-llm-wiki,0.1.0,gigamori,MIT,1176731,Pi coding agent extension: llm-wiki knowledge base integration via subprocess boundary to Python common layer
+2026-12-20T20:20:01.694Z,@gigamori/pi-remove,0.1.0,gigamori,MIT,91677,Pi coding agent extension: /remove permanently deletes the current session together with the subagent / skill-fork child and grandchild sessions found through their lineage
+2026-12-20T20:20:04.23Z,@gigamori/pi-skill-fork,0.1.0,gigamori,MIT,183283,Pi coding agent extension: context:fork skill support — runs skills in isolated subagent sessions
+2026-12-20T20:20:07.33Z,@gigamori/pi-subagent,0.1.0,gigamori,MIT,718795,"Pi coding agent extension: SDK-based subagent tool with context modes, CC compatibility, and nested agent support"
+2026-12-20T20:20:10.718Z,@gigamori/pi-taskflow,0.1.0,gigamori,MIT,1202790,"Pi coding agent extension: project-based task progress management with progress capture, routing, and drift detection"
+2026-12-20T20:20:13.037Z,@gigamori/pi-tool-loop-guard,0.1.0,gigamori,MIT,17006,Pi coding agent extension: aborts a session that repeatedly calls the same unregistered tool name
+2026-12-20T20:20:39.789Z,edssh,0.0.0-draft.0,ivoputzer,,52,
+2026-12-20T20:21:10.23Z,@wulfvalley/create-h3ystack-app,0.1.0,harrythewulf,,477379,
+2026-12-20T20:21:24.201Z,@theturkeystudio/stuxia-widget,0.1.0,theturkeystudio,MIT,549776,"Інформер погоди «Стихія»: Web Component, React-обгортка й headless-хук. Без реклами й трекерів."
+2026-12-20T20:21:56.656Z,sshwire,0.0.0-draft.0,ivoputzer,,54,
+2026-12-20T20:22:06.779Z,@anksharskarp/sensor-atlas-react-native,0.1.0-alpha.2,anksharskarp,BSD-3-Clause,29289,"Live sensor charts, meters and recording controls for React Native."
+2026-12-20T20:23:16.173Z,@mapstrix/react-native-navigation,0.3.1,orangolabs,Apache-2.0,823482,Maps and turn-by-turn navigation for React Native on Mapstrix. MapView in the shape of @rnmapbox/maps; navigation with the same props and events as @pawan-pk/react-native-mapbox-navigation.
+2026-12-20T20:23:39.264Z,playset,1.1.0,bracketdash,MIT,208196,"A calm, phone-first UI kit for games and puzzles on the web: one stylesheet, a few custom elements, light and dark. No build step, no dependencies."
+2026-12-20T20:23:50.004Z,playset-words,1.1.0,bracketdash,(MIT AND CC-BY-SA-4.0),911017,"Word lists for word games, packed small, with lookups: is it a word, pattern matches, anagrams, prefixes. A Playset plugin that also works alone."
+2026-12-20T20:24:13.064Z,@jose299/contextclip,0.3.0,jose299,,6344,"Windows setup wizard for ContextClip, exposed as the contextclip command."
+2026-12-20T20:24:22.121Z,cortico-world-softvoice-stream,0.1.0,kpect,MIT,53477,RTX 4060 上 71 条新句预计起音中位数 83 ms，P95 128 ms，实测显存峰值约 1.3 GiB。基于轻核语音的中英日离线合成，支持桌宠流式朗读、模型常驻、参考特征缓存和 WAV 导出。Windows x64 · Vulkan，运行包另装。
+2026-12-20T20:24:45.365Z,@evan-hyer/lwc-jest,0.1.2,evan-hyer,MIT,11569,"Isolated Salesforce LWC fixtures, named case tables, event and wire assertions for Jest"
+2026-12-20T20:26:26.935Z,prova-cli,0.3.0,caneryy,MIT,4095284,Rehearse a Soroban contract upgrade on real ledger data before you ship it. No Rust needed.
+2026-12-20T20:29:36.458Z,@openworks/workflow,0.1.0,seonglae,Apache-2.0,56151,JSON Schema and TypeScript reference engine for workflow/v1 documents.
+2026-12-20T20:29:40.196Z,@qodalis/console-module-reports,1.0.0-beta.43,nicolae.lupei,MIT,1164309,"Reports page of Qodalis Console, the Qodalis CLI servers' admin UI: define a report once (datasets, parameters, charts, stats, tables), view it, export it and schedule it. A Console extension the ser…"
+2026-12-20T20:30:01.365Z,@ai-software-factory/software-factory,0.0.1,ayeshlk,Apache-2.0,469,Placeholder to reserve the package name. Use a later version.
+2026-12-20T20:32:01.273Z,rattlecloud,0.3.1,mmsegura,Apache-2.0,1002843,"Compile and prove Rattle programs in the cloud: CLI and MCP server for Rattle Cloud, with the Rattle docs built in."
+2026-12-20T20:33:04.931Z,minnie-max,7.0.1,bracketdash,MIT,103711,"A look-ahead engine for two-player games: describe the rules, and it suggests the best move, plays either side, and keeps the game saved. With an optional control bar element. No build step, no depen…"
+2026-12-20T20:33:24.926Z,@wefaber/self-update,0.1.0,fakusys,MIT,12811,Autactualización compartida para los comandos globales de WeFaber: clone git (fetch + merge --ff-only) o install del registry (bun add -g @latest)
+2026-12-20T20:33:26.871Z,create-vatra-app,0.1.0-preview.3,idrisstz,Apache-2.0,26054,Create a new Vatra App project.
+2026-12-20T20:33:27.334Z,trillion3d-physics,0.1.0,pasquelin,MIT,2901394,"Physics by role: a router picks the engine of each body, Jolt Physics in WebAssembly or debris on the GPU."
+2026-12-20T20:36:27.344Z,@shipvoice/integration-attio,0.1.0,mahimairaja,MIT,5662,"Attio's page in the ShipVoice Pro console: the list kept in step, call notes."
+2026-12-20T20:36:31.358Z,yoinkui,0.1.0,jazy,MIT,22214,"Install Yoink UI components, blocks, and animated icons into your project."
+2026-12-20T20:37:25.626Z,najm-editor,0.1.0,hdevlop,MIT,745631,"Word-style document editor for any application: a portable document core, its React editor and Word conversion"
+2026-12-20T20:38:10.55Z,fathom-base-sdk,1.1.0,mioku,Apache-2.0,146412,"TypeScript SDK, fail-closed x402 transport, AgentKit/LangChain adapters, CLI, and EIP-712 verifier for Fathom Base Oracle"
+2026-12-20T20:38:50.546Z,@event-calendar/svelte,6.0.0-beta.1,vkurko,MIT,12141,Svelte component of the full-sized drag & drop event calendar with resource & timeline views
+2026-12-20T20:39:08.47Z,@sahan-ofc/baileys,2.0.0,shan-droid770,MIT,9149413,Zero-dependency WhatsApp Web API library by SAHAN-OFC. Based on @dnuzi/baileys by DanuZz and Baileys by WhiskeySockets.
+2026-12-20T20:39:28.483Z,jako-ai,1.0.0,talo-jako,UNLICENSED,5615,Official JavaScript SDK and CLI for the Jako public search API
+2026-12-20T20:39:43.273Z,n8n-nodes-b2b-verifier,1.0.0,bethelmind,MIT,5478,"n8n community node for Bethelmind B2B Email Verification, HTML-to-Markdown, and EU ESG (EUDR/CBAM) Compliance APIs."
+2026-12-20T20:40:35.536Z,@hersecrets/tts-base,0.12.0,xchanbik,MIT,98546,"What every HerSecrets text to speech provider shares: the tags of an engine and how to strip them into a clean transcript, the voice of a speaker, the OpenAI speech request and the provider base clas…"
+2026-12-20T20:41:33.091Z,verified-base64,0.1.1,scassidy,MIT,24163,"Strict base64 and base64url, backed by WebAssembly proven correct in Lean"
+2026-12-20T20:42:18.488Z,@stenomatic/mcp-server,0.1.0,sebosik,MIT,341800,"Model Context Protocol (MCP) server for Stenomatic real-time speech transcription, translation, live rooms, API keys, usage, and billing."
+2026-12-20T20:43:31.555Z,@wefaber/notas,0.4.0,fakusys,MIT,14529,"Crea notas en Documents\Vaults\Personal desde plantillas: idea, terapia, reflexion, random, personal, journal, estudio; transcribe audios"
+2026-12-20T20:43:34.797Z,@wefaber/pdf,0.3.0,fakusys,MIT,3966,"Une las imagenes PNG/JPG de una carpeta en un solo PDF (orden numerico), en <carpeta>/PDF/"
+2026-12-20T20:43:38.023Z,@wefaber/project,0.9.0,fakusys,MIT,33626,"WeFaber project scaffold: Vite + React 19 + TS (SWC), Tailwind v4, @wefaber/tokens + @wefaber/ui + RuneIcons, oxlint/oxfmt, quality + slop gates, dev annotations, project memory, docs y CI de la casa"
+2026-12-20T20:45:29.055Z,firebreak-client,0.1.0,cryptozephyr,MIT,37302,TypeScript SDK for Firebreak segregated RWA custody pods on Stellar Protocol 28 & 30
+2026-12-20T20:45:32.271Z,@syzygy-pqc/cbom-scan,1.0.0,syzygy-pqc,Apache-2.0,32249,Zero-dependency Post-Quantum Cryptography (PQC) CBOM scanner emitting CycloneDX 1.6 JSON with OpenSSL 3.5.10 FIPS-203/204/205 runtime audit and optional TLS 1.3 X25519MLKEM768 live probing.
+2026-12-20T20:45:34.44Z,@syzygy-pqc/airs-mcp-firewall,1.0.0,syzygy-pqc,Apache-2.0,35442,"Zero-dependency AI Runtime Security (AIRS) & Model Context Protocol (MCP) Zero-Trust Firewall with prompt-injection interception, <IMPORTANT> tool-poisoning defense, tool-schema rug-pull pinning, 6-c…"
+2026-12-20T20:45:36.787Z,@syzygy-pqc/veritas-c2pa,1.0.0,syzygy-pqc,Apache-2.0,22280,"Post-Quantum C2PA 2.1 provenance signer and tamper verifier CLI using OpenSSL 3.5.10 FIPS-204 ML-DSA-87 (4,627-byte signatures) for CAD, STEP, 5-axis CNC G-code, GLB, and media assets."
+2026-12-20T20:46:30.688Z,mcjvm,0.0.0-stage,sandrodvalashvili,,327,Temporary package placeholder for staged publishing
+2026-12-20T20:46:33.129Z,free-proxy-list,1.0.0,proxyhatorg,MIT,12464,"Free HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, re-checked every 2 hours: download and filter by country, anonymity, latency and uptime"
+2026-12-20T20:47:04.393Z,nudge-work,0.1.0,f-gozie,UNLICENSED,75773,"Connect Claude Code and Codex on this computer to Nudge Work: one command, approved on your phone."
+2026-12-20T20:47:32.07Z,@zaptek/template-shop,0.0.0,mattis-journet,UNLICENSED,75164,"A public shop on the workspace's catalogue, built with TanStack Start, its pages rendered on the server. This repository contains the interface and its code. The `@zaptek/application` SDK acts for th…"
+2026-12-20T20:47:32.104Z,@karthikd961/baton,0.3.2,karthikd961,,174881,A TypeScript agent harness for OpenAI-compatible and Anthropic models.
+2026-12-20T20:49:14.18Z,@kapsaloco/fruityui,0.0.0-stage,kapsaloco,,341,Temporary package placeholder for staged publishing
+2026-12-20T20:50:02.592Z,@wiringkit/core,0.0.1,erickchavez21,MIT,28881,"Logic-only modules for React Native and React Web: Feature Flags, Copy, Error Translator and Umbrella."
+2026-12-20T20:50:42.606Z,@wiringkit/react,0.0.1,erickchavez21,MIT,8597,React provider and hooks for WiringKit.
+2026-12-20T20:50:48.118Z,shortmill,0.1.1,astralunaproject,MIT,449114,"Text in, captioned vertical video out. A maintained, drop-in successor to short-video-maker: same REST API and MCP tools, no Chrome, no Remotion, runs on Windows, speaks more than English."
+2026-12-20T20:51:13.115Z,wiringkit,0.0.1,erickchavez21,MIT,19342,WiringKit CLI: init and add modules to your project.
+2026-12-20T20:51:31.867Z,create-wiringkit,0.0.1,erickchavez21,MIT,8686,Create a new React or React Native app with WiringKit wired in.
+2026-12-20T20:51:31.977Z,doc-chunker,0.1.0,lextech,MIT,20480,A universal library for splitting legal documents (laws) into chunks for embedding
+2026-12-20T20:51:55.04Z,neural-canvas,0.1.2,barqawiz,MIT,209624,"Interactive AI & ML hero backgrounds for modern websites: loss manifolds, multi-agent DAG flows, and agent consensus rings with automatic text readability."
+2026-12-20T20:52:04.48Z,memory-project,0.1.0,rin.boro,MIT,313625,"Project memory you don't have to write: decisions, TODOs with deadlines, git history and product flows, shown as a graph."
+2026-12-20T20:52:15.304Z,toolfence-gate,0.1.0,adhikaribipin,MIT,19735,ToolFence Gate TypeScript client — pause high-impact agent tool calls until a human clears them
+2026-12-20T20:52:16.107Z,@skintorch/ts-sdk,0.1.0,ccc33,MIT,27439,SkinTorch TypeScript SDK
+2026-12-20T20:53:02.68Z,directus-extension-api-management,1.0.0,alantiller,MIT,298192,"Azure APIM-inspired API Management Gateway for Directus Flows with custom REST endpoints, inbound/outbound filtering, schema validation, payload transformation, API keys, rate limiting, OpenAPI 3.1 e…"
+2026-12-20T20:54:13.711Z,heimai,0.3.2,martenangner,MIT,141707,"Heim's installer. Say ""Run npx heimai"" to Claude, and it sets up your Heim step by step."
+2026-12-20T20:55:12.607Z,@heyanurai/voice,0.1.0,harshitpi,Apache-2.0,177200,"Voice conversations on your own computer: a turn-taking loop for the browser, and swappable hearing, speaking and voice-detection models that run in Node."
+2026-12-20T20:56:06.466Z,rex-pack,1.0.0,boundsj,MIT,3283045,"Delegate bounded tasks to other coding agents (Claude Code, Codex, Antigravity agy, and more) in Rex panes, and collect their complete results."
+2026-12-20T20:56:38.044Z,erp-sidecar,0.2.0,miguel.sa,MIT,996442,"Unofficial open-source smart proxy gateway, OAuth2+PKCE lock, rate limiter, webhook fan-out, SQL/BI sync, Web UI, MCP server, Mercado Pago, Mercado Livre, Evolution API (WhatsApp) & Receita Federal R…"
+2026-12-20T20:57:20.863Z,@yarlis-reach/cli,0.1.0,yarlis1410,MIT,60307,"Yarlis Reach from the command line and for AI agents (MCP): plan, approve, publish, answer and measure social media across every network."
+2026-12-20T20:57:30.421Z,@makyrie/kinusaiga-format,0.1.2,sansaraf,Apache-2.0 AND CC0-1.0,174219,"Open SVG file format for kinusaiga patterns: spec, schema, conformance fixtures and a metadata reader/writer."
+2026-12-20T20:57:39.225Z,@homielab/vui,0.4.0,mtcmeo,MIT,1153789,"Vietnam UI (vui): a design system from Vietnamese nature, culture, architecture and traditional symbols. Men ngọc (light) and Sơn mài (dark) themes."
+2026-12-20T20:58:21.516Z,@owbase/mcp,0.1.1,orbitaltec,BSD-3-Clause,15040,"Build MCP servers on Owbase functions: Claude, ChatGPT and Cursor call your tools at your function's URL."
+2026-12-20T20:58:35.344Z,@randallcmark/pi-aipcs,0.1.0,randallcmark,Apache-2.0,17209,"Local project memory for Pi. Recall decisions across sessions, revise them and inspect their history with AIPCS."
+2026-12-20T20:59:30.232Z,pi-omp-pass,0.1.0,mercuriusdream,MIT,109632,"Stencil Cloud (omp pass) provider extension for pi: OAuth/API-key auth, live model discovery, fast/ultrafast lanes, web search, Jev judges, usage and banked resets."
+2026-12-20T20:59:33.102Z,qwen-diff-reminder,1.0.0,zhek,MIT,27242,"Claude Code-style file change reminders for Qwen Code: detects manual edits (including external paths) and injects line-numbered diffs into context, so you never have to tell the agent to re-read mod…"
+2026-12-20T21:00:02.695Z,@takazudo/zudo-website-planner,0.1.0,takazudo,MIT,484894,"AI-assisted website sitemap planner on ZFB: data model, validator, planner UI and ZFB integration."
+2026-12-20T21:01:52.303Z,@lsby/dafny-wasm,0.1.1,hbybyyang,MIT,69745493,Dafny verification on WebAssembly for Node.js and browsers
+2026-12-20T21:02:16.283Z,signalk-navwarnings,0.1.0,kgustafs,EUPL-1.2,727569,"Navigational warnings for Signal K: official warnings from several countries' services and NAVTEX text, merged into one model, shown in Freeboard-SK and checked against the boat and its route."
+2026-12-20T21:02:39.48Z,@gram-convert/core,0.1.0-next.0,juherr,GPL-3.0-or-later,53342,"Diagnostics and losses, the official Gram toolchain (parse, compile, format, compose) and typed reads of its compiled model."
+2026-12-20T21:02:42.784Z,@gram-convert/export-schema-org,0.1.0-next.0,juherr,GPL-3.0-or-later,73268,"Schema.org Recipe export of a compiled Gram recipe, ported from astro-gram (temporary, until Gram ships its own)."
+2026-12-20T21:03:00.811Z,@takazudo/create-zudo-website-planner,0.1.0,takazudo,MIT,109414,Creates a zudo-website-planner project: a ZFB sitemap planner that AI coding agents can author.
+2026-12-20T21:03:04.267Z,keneni-data-structures,1.0.0,keneni,MIT,12136,"A reusable JavaScript library with Stack, Queue, and Linked List data structures."
+2026-12-20T21:05:09.062Z,amient,2.0.0,prometheanservices,MIT,6070,An http server wrapper and system monitor for Node.js
+2026-12-20T21:05:52.818Z,@sap-tutorials/sage-wasm,0.1.1,jungsap,Apache-2.0,1915750,"Pure-Rust WebAssembly engine for the SAGE VS Code extension (Aho-Corasick SAP Naming Center auditor, v2 tutorial parser & 12-rule linter, zero-Hugo U1 Object Page preview renderer, rules.vr fingerpri…"
+2026-12-20T21:06:24.154Z,@adix7/pi-model-instructions,0.1.0,adix7,UNLICENSED,7024,Select lightweight instruction profiles by provider and model in Pi.
+2026-12-20T21:06:26Z,@adix7/pi-context-management,0.1.0,adix7,UNLICENSED,13146,"Branch-local, model-directed tool result archiving for Pi."
+2026-12-20T21:06:27.783Z,@adix7/pi-session-analytics,0.1.0,adix7,UNLICENSED,24657,Local on-demand Pi session statistics and ratings.
+2026-12-20T21:07:06.505Z,speedbin,0.1.0,speedbin,Apache-2.0,90251,"Official speedbin.eu client: upload files and folders, manage links. Library and CLI."
+2026-12-20T21:07:11.968Z,@cimbro/unimatrix,4.0.0,tjpoisal,MIT,14422,"Universal Unimatrix 4.0 CLI, Streamable HTTP-to-stdio MCP bridge, and 1-command installer for Warp, Cursor, Windsurf, Claude, Codex, OpenCode, Antigravity, Zed, Kiro, and Trae."
+2026-12-20T21:07:51.369Z,capacitor-video-object-tracking,0.0.1,sandman-92,MIT,659977,"On-device object tracking in video files for Capacitor apps on Android and iOS: follow a box or up to three points through a video, as a background job that streams its rows"
+2026-12-20T21:07:59.097Z,@qodalis/cli-server-plugin-reports,1.0.0-beta.51,nicolae.lupei,MIT,2231598,"Reports for the Qodalis CLI server: define a report once (datasets from the data explorer or code, parameters, stats, tables and charts), view it in the Console, export it (CSV, JSON, HTML, SVG, and…"
+2026-12-20T21:08:00.712Z,@qodalis/cli-server-plugin-reports-xlsx,1.0.0-beta.51,nicolae.lupei,MIT,109398,"Excel (XLSX) export for the Qodalis CLI server reports plugin: a Summary sheet and a sheet per dataset with typed cells, number formats, a frozen header and an autofilter (exceljs)"
+2026-12-20T21:08:02.338Z,@qodalis/cli-server-plugin-reports-pdf,1.0.0-beta.51,nicolae.lupei,MIT,107797,"PDF and PNG export for the Qodalis CLI server reports plugin: the HTML export printed by headless Chromium (playwright-core), and a chart block as a PNG"
+2026-12-20T21:09:07.8Z,@roquerodrigo/lint-config,1.0.0,roquerodrigo,MIT,13072,Shared oxlint and Prettier configuration for TypeScript projects: strict type-aware rules on TypeScript 7.1.
+2026-12-20T21:09:22.817Z,@leitware/playtomic,0.1.0,rowanhen,,473966,Typed server-side clients for Playtomic Third Party and Manager
+2026-12-20T21:10:43.894Z,@evalwright/sdk,0.1.0,burak.altuntas,MIT,35122,Resolve versioned Evalwright prompts in Node.js with local variable substitution.
+2026-12-20T21:11:56.155Z,@tracebim/contract,0.0.0,ebalzan,UNLICENSED,4480,"The TraceBIM HTTP contract: schemas, types and limits shared by the API and its clients."
+2026-12-20T21:14:29.036Z,@getatlantic/cli,0.1.0,fazliozlemis,,186779,Atlantic in your terminal
+2026-12-20T21:14:45.275Z,@oneai-company/ofch,0.1.0,saschaheyer.de,MIT,14649,OFCH: One Fucking Cheap Harness - thin CLI for One AI Company's lean server-side agent harness
+2026-12-20T21:14:53.671Z,@forkrail/analytics,0.1.0,forkrail,MIT,22297,"Web Analytics for apps on forkrail: page views and custom events, no cookies, nothing sent to a third party."
+2026-12-20T21:15:24.825Z,kiteframe,0.1.0,karthikd961,MIT,477303,"Tiny directive-based SSR engine + full-stack framework: file routing, loaders/actions, nested layouts, hydration islands, theme plugins, component library, sessions, CSRF, security hardening. Bun-onl…"
+2026-12-20T21:15:47.818Z,media-query-evaluator,0.1.5,tmgldn,CC BY 4.0,54069,Solve and evaluate media queries
+2026-12-20T21:17:06.006Z,fruityui,0.0.0-stage,kapsaloco,,330,Temporary package placeholder for staged publishing
+2026-12-20T21:17:18.983Z,bimlint,0.0.0-stage,nikolaidavydov,,329,Temporary package placeholder for staged publishing
+2026-12-20T21:17:47.748Z,@mostajs/screen-promises,0.0.0-stage,apolocine,,346,Temporary package placeholder for staged publishing
