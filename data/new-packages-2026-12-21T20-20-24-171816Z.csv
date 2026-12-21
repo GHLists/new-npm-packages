@@ -1,0 +1,188 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-21T19:14:24.574Z,@arx-ai/arx-client-ui-projects,1.0.127,centurionarx,MIT,55230,"Projects, immutable plans and prompt revisions in the sidebar"
+2026-12-21T19:14:28.642Z,@arx-ai/arx-client-ui-reference,1.0.127,centurionarx,MIT,15216,Unified Web @file and @session reference source
+2026-12-21T19:14:32.767Z,@arx-ai/arx-client-ui-renderer,1.0.127,centurionarx,MIT,54996,"Browser UI renderer: React slot bindings, ctx.uiRenderer, and the assembled application root"
+2026-12-21T19:14:36.846Z,@arx-ai/arx-client-ui-schedule,1.0.127,centurionarx,MIT,23894,Read-only active reminder catalog in the conversation header
+2026-12-21T19:14:40.924Z,@arx-ai/arx-client-ui-settings-general,1.0.127,centurionarx,MIT,50361,"Settings ownerless-copy and product onboarding plugin: the General section, shell trigger/header chrome content, settings dictionaries, and the versioned welcome notice"
+2026-12-21T19:14:45.19Z,@arx-ai/arx-client-ui-settings-models,1.0.127,centurionarx,MIT,306981,Models settings and shared product-onboarding dialogs over existing settings and credential joins
+2026-12-21T19:14:49.258Z,@arx-ai/arx-client-ui-settings-plugin-inventory,1.0.127,centurionarx,MIT,31381,Read-only Cordis Loader inventory tab in Web Plugins settings
+2026-12-21T19:14:53.461Z,@arx-ai/arx-client-ui-settings-plugins,1.0.127,centurionarx,MIT,81094,Plugins settings section with feature-owned tabs and configurable host-plane plugin cards
+2026-12-21T19:14:57.729Z,@arx-ai/arx-client-ui-settings-web,1.0.127,centurionarx,MIT,44087,Web search settings: provider selection and credentials over the seam's configurable directory
+2026-12-21T19:15:02.09Z,@arx-ai/arx-client-ui-skill,1.0.127,centurionarx,MIT,28961,Web skill references and the dedicated skill tool row
+2026-12-21T19:15:06.457Z,@arx-ai/arx-client-ui-subagent,1.0.127,centurionarx,MIT,59278,"Subagent conversation catalog, continuation routing UI, and '@' reference source"
+2026-12-21T19:15:10.827Z,@arx-ai/arx-client-ui-trajectory,1.0.127,centurionarx,MIT,400584,Trajectory event ledger with an interactive timing overview: pure-consumer plugin registering into the conversation ViewMap (no service)
+2026-12-21T19:15:15.299Z,@arx-ai/arx-client-ui-turn-outline,1.0.127,centurionarx,MIT,21649,Whole-session turn outline and conversation navigation
+2026-12-21T19:15:19.658Z,@arx-ai/arx-client-ui-user-questions,1.0.127,centurionarx,MIT,58744,Web ask_user_question feature: host tool mount plus composer-takeover question UI
+2026-12-21T19:15:23.81Z,@arx-ai/arx-client-ui-workflow-run,1.0.127,centurionarx,MIT,42060,Durable workflow-run Conversation Node and nested member disclosure for arx web
+2026-12-21T19:15:27.977Z,@arx-ai/arx-file-reference-local,1.0.127,centurionarx,MIT,41633,Local-filesystem ctx.fileReferences provider with bounded fuzzy indexes
+2026-12-21T19:15:31.936Z,@arx-ai/arx-host-directory-picker-browse,1.0.127,centurionarx,MIT,23787,In-app browsing backend of the directory-picker seam (listing/creation primitives over the host filesystem)
+2026-12-21T19:15:35.988Z,@arx-ai/arx-host-directory-picker-native,1.0.127,centurionarx,MIT,39084,Native-OS-chooser backend of the directory-picker seam for the arx Harness web GUI host
+2026-12-21T19:15:40.051Z,@arx-ai/arx-host-directory-picker-auto,1.0.127,centurionarx,MIT,20571,Adaptive chooser of the directory-picker seam: resolves the host situation at boot and mounts the native or browse backend for the arx Harness web GUI host
+2026-12-21T19:15:44.06Z,@arx-ai/arx-host-frontend-static,1.0.127,centurionarx,MIT,12737,"SPA dist server for the Web shell: owns the webserver fallback seat, serving explicit index entries and static assets with traversal rejection and 404 misses"
+2026-12-21T19:15:48.308Z,@arx-ai/arx-session-log-export,1.0.127,centurionarx,MIT,27015,Web Session-log export command and shared download dialog
+2026-12-21T19:15:52.537Z,@arx-ai/arx-storage-json,1.0.127,centurionarx,MIT,21474,JSON file KV storage backend for the arx Harness storage hub
+2026-12-21T19:15:57.282Z,@arx-ai/arx-web-frontend,1.0.127,centurionarx,MIT,4742343,Web application entry: vite build over the @arx-ai/arx-client-web shell library; dist/ served by apps/cli's arx web
+2026-12-21T19:16:01.483Z,@arx-ai/arx-web-search-exa,1.0.127,centurionarx,MIT,23059,Exa-backed search provider for the arx Harness web capability seam (ctx.web)
+2026-12-21T19:16:05.886Z,@arx-ai/arx-web-search-perplexity,1.0.127,centurionarx,MIT,24281,Perplexity-backed search provider for the arx Harness web capability seam (ctx.web)
+2026-12-21T19:16:30.328Z,@metapraxis/jext-http,0.1.0,denis_lopatin,MIT,526697,"HTTP client that returns the response already parsed by Content-Type: JSON, XML, HTML, forms, CSV, NDJSON, Server-Sent Events, media"
+2026-12-21T19:17:25.16Z,@upnext.io/n8n-nodes-upnext,0.1.0,upnext-io,MIT,220784,"n8n node for UpNext: publish posts and Reels to many Facebook Pages, queue, schedule, first comment."
+2026-12-21T19:17:55.713Z,@logposeops/cli,0.8.0,khi-lab,MIT,79251,"CLI de logposeOps : piloter projets, déploiements et variables depuis le terminal ou la CI."
+2026-12-21T19:18:23.276Z,@siffralabs/numfmt,0.1.0,boramdarkwill,MIT,264415,"Spreadsheet number formats: Excel-style format codes, presets and a few extensions."
+2026-12-21T19:18:35.064Z,@heyanurai/map,0.1.2,harshitpi,Apache-2.0,97135,"Draw a Markdown note as Anur's mind map: the title in the middle, its headings branching out both sides. Read-only, no framework, for plugins in other apps."
+2026-12-21T19:19:15.589Z,@siffralabs/primitives,0.1.0,boramdarkwill,MIT,452184,"Behaviour without looks: press, drag, layers, placement, list keys, text edit and more, with Solid bindings."
+2026-12-21T19:19:49.305Z,@siffralabs/engine,0.1.0,boramdarkwill,Apache-2.0,4687494,"Siffra's spreadsheet engine as WebAssembly, with the JavaScript client that talks to it in bytes."
+2026-12-21T19:19:58.254Z,@deluxeowl/storyboard,0.1.1,deluxeowl,MIT,1129760,"Design user journeys as code: a state machine and one React screen per state, with a canvas, a clickable prototype and a CLI that checks them."
+2026-12-21T19:19:58.93Z,@masonlab/test-shards,0.1.0,ahmersohail00,MIT OR Apache-2.0,97806,"Split Vitest, Jest, Playwright and Angular ng test files across parallel CI jobs by how long each file took last time."
+2026-12-21T19:20:08.599Z,@na3san/qeed-express-session,0.1.2,na3san,MIT,9299,An express-session store backed by Qeed
+2026-12-21T19:22:00.005Z,@dshai/composer-focus,0.3.0-alpha,yf1999,MIT,12913,Focus the chat composer by typing anywhere in the window.
+2026-12-21T19:22:20.7Z,@dshai/os-notify,0.3.0-alpha,yf1999,MIT,39001,System notifications when a turn finishes or a session waits for you.
+2026-12-21T19:22:36.767Z,@threadlyjs/browser,0.2.0,yaroslavlky,MIT,82377,"Synchronous DOM access, page events and analytics forwarding for dedicated Threadly workers"
+2026-12-21T19:22:44.512Z,@dshai/settings-plugins,0.2.0-alpha,yf1999,MIT,11528,"The Plugins page in Settings, where each plugin expands its own settings card."
+2026-12-21T19:22:48.547Z,auraspay-silverstripe,0.1.0-alpha.2,auraspay,UNLICENSED,192688,Developer preview: Silverstripe Omnipay crypto and stablecoin payments with AurasPay. Downloads a local Composer artifact for PHP staging sites.
+2026-12-21T19:22:55.84Z,homebridge-comfort-zone-window-fan,0.1.9,danandrade,MIT,78765,Local Homebridge control for Comfort Zone LC310SWT WiFi window fans
+2026-12-21T19:23:33.185Z,@onahhas/desktop-archive,1.0.0,onahhas,,44332001,Standalone package containing the Desktop.7z archive.
+2026-12-21T19:23:39.017Z,@bbq-chat/widgets-mcp,1.5.0-preview.1,bbq-mbouma,MIT,560951,Portable ChatWidgets MCP Apps view and workflow client
+2026-12-21T19:23:39.09Z,@ohos-npm-ports/miniben90-x-win,3.7.1-1,hqzing,MIT,814921,"This package allows you to retrieve precise information about active and open windows on Windows, MacOS, and Linux. You can obtain the position, size, title, and other memory of windows."
+2026-12-21T19:23:46.933Z,dsh-essay-writer,0.0.0,regulator2211,AGPL-3.0-only,452,Placeholder package reserving the dsh-essay-writer name for the upcoming DeepSeek Harness plugin release.
+2026-12-21T19:24:22.303Z,@whatalo/sdk,0.1.0-next.50878965042-1,bellopushon,MIT,735430,"Official TypeScript SDK for the Whatalo public API, generated from its OpenAPI specification"
+2026-12-21T19:24:40.529Z,html-a11y-lint,0.1.0,tuxxor,MIT,77251,"Fast, browser-free static accessibility checks for HTML files (WCAG 2.2 A/AA relevant rules)."
+2026-12-21T19:25:13.842Z,@audita-reforma/dados,0.1.0,geriobrito,MIT,792322,"Tabelas oficiais versionadas de CST, cClassTrib e cCredPres do IBS/CBS (Portal NF-e / IT 2025.002) com proveniência e SHA-256"
+2026-12-21T19:25:21.353Z,@na3san/qeed-abstract-level,0.1.2,na3san,MIT,9897,An abstract-level backend for Qeed
+2026-12-21T19:25:27.314Z,@audita-reforma/core,0.1.0,geriobrito,MIT,202201,Motor puro de conferência fiscal de NF-e (modelo 55) para IBS e CBS da Reforma Tributária (regras CR001 a CR006)
+2026-12-21T19:25:37.413Z,@audita-reforma/cli,0.1.0,geriobrito,MIT,70572,CLI local de conferência em lote de XMLs de NF-e (modelo 55) para IBS e CBS da Reforma Tributária
+2026-12-21T19:25:58.497Z,slopsniff,3.0.0,xiaojie1771,MIT,207434,"Audit and fix the generic AI-generated look in a UI: 21-rule slop audit with config, plugins, console/JSON/Markdown/HTML/SARIF reporters, baselines and CI."
+2026-12-21T19:26:14.468Z,quality-kit,0.1.0,anakonn,MIT,104705,"Offline TypeScript checks for projects and CI with Oxc, Fallow and ast-grep."
+2026-12-21T19:28:24.615Z,@tucodb/node-darwin-arm64,0.1.0,cirojas,MIT,8379317,Prebuilt darwin-arm64 native addon for TucoDB
+2026-12-21T19:28:27.008Z,@tucodb/node-darwin-x64,0.1.0,cirojas,MIT,8976467,Prebuilt darwin-x64 native addon for TucoDB
+2026-12-21T19:28:29.425Z,@tucodb/node-linux-arm64-gnu,0.1.0,cirojas,MIT,7031837,Prebuilt linux-arm64-gnu native addon for TucoDB
+2026-12-21T19:28:31.994Z,@tucodb/node-linux-x64-gnu,0.1.0,cirojas,MIT,7979027,Prebuilt linux-x64-gnu native addon for TucoDB
+2026-12-21T19:28:34.381Z,@tucodb/node-win32-x64-msvc,0.1.0,cirojas,MIT,8322266,Prebuilt win32-x64-msvc native addon for TucoDB
+2026-12-21T19:28:36.072Z,tucodb,0.1.0,cirojas,MIT,27194,"Embedded property graph database with MQL, full-text/BM25, and vector/tensor search for Node.js and TypeScript"
+2026-12-21T19:28:38.048Z,@tucodb/wasm,0.1.0,cirojas,MIT,3537127,"Browser-safe WebAssembly bindings for TucoDB (Dedicated Web Worker + OPFS persistence + MQL, BM25, and vector/hybrid search)"
+2026-12-21T19:28:39.959Z,@tucodb/client,0.1.0,cirojas,MIT,56525,Zero-dependency fetch-based TypeScript client for a remote TucoDB server (Node.js >= 18 and browsers)
+2026-12-21T19:29:14.366Z,@jigwp/cli,0.0.1,leifkahal,UNLICENSED,333,"JigWP command line, coming with the JigWP launch. https://jigwp.com"
+2026-12-21T19:29:19.868Z,earmuffin,0.1.0,earmuffin,MIT,12317,"See which MCP servers your coding agents have set up: Claude Code, Cursor, VS Code, Codex and Claude Desktop."
+2026-12-21T19:29:33.855Z,@ohos-ports/stdlib-random-base-negative-binomial,0.2.2-beta.1,glora_li,Apache-2.0,152380,Negative binomial distributed pseudorandom numbers.
+2026-12-21T19:30:35.468Z,qr-forever,0.1.0,z00m,MIT,31000,"QR codes that never expire: a dependency-free QR encoder, SVG renderer, CLI and private web app. No redirects, no tracking."
+2026-12-21T19:30:35.635Z,@ohos-npm-ports/restatedev-sessions-openharmony-arm64,0.14.1-1,hqzing,MIT,29158866,
+2026-12-21T19:30:36.249Z,@naos-ui/core,0.0.0,swernerx,Apache-2.0,398,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:30:38.468Z,@ohos-npm-ports/restatedev-sessions,0.14.1-1,hqzing,MIT,602539,"Session objects on Restate: a SQL database per key, kept in the object's state (ctx.db)"
+2026-12-21T19:30:44.136Z,@naos-ui/actions,0.0.0,swernerx,Apache-2.0,404,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:30:52.129Z,@naos-ui/data,0.0.0,swernerx,Apache-2.0,398,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:30:59.35Z,@ohos-npm-ports/sapphire-type,3.0.0-1,hqzing,MIT,41520,A type detection utility for JavaScript
+2026-12-21T19:30:59.694Z,@naos-ui/data-convex,0.0.0,swernerx,Apache-2.0,412,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:07.256Z,@naos-ui/motion,0.0.0,swernerx,Apache-2.0,402,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:14.828Z,@naos-ui/virtual,0.0.0,swernerx,Apache-2.0,404,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:22.682Z,@naos-ui/runtime,0.0.0,swernerx,Apache-2.0,404,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:30.635Z,@naos-ui/primitives,0.0.0,swernerx,Apache-2.0,410,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:38.195Z,@naos-ui/router,0.0.0,swernerx,Apache-2.0,402,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:45.81Z,@naos-ui/testing,0.0.0,swernerx,Apache-2.0,404,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:53.318Z,@naos-ui/compiler,0.0.0,swernerx,Apache-2.0,406,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:31:57.152Z,mcq-bank-check,1.0.0,snmx,MIT,5727,Check JSON multiple-choice question banks locally without exposing exam content.
+2026-12-21T19:32:00.895Z,@naos-ui/compiler-wasm,0.0.0,swernerx,Apache-2.0,416,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:08.731Z,@naos-ui/vite,0.0.0,swernerx,Apache-2.0,398,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:16.453Z,@naos-ui/unplugin,0.0.0,swernerx,Apache-2.0,406,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:24.055Z,@naos-ui/cli,0.0.0,swernerx,Apache-2.0,396,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:26.817Z,@ohos-ports/redocly-redoc-revel,0.141.0-beta.0,glora_li,SEE LICENSE IN LICENSE,5505881,The Redoc-Revel package combines Redocly's tool for generating API documentation from API description files with Redocly's external developer showcase platform.
+2026-12-21T19:32:30.409Z,edlicense-linux-x64,0.0.0,eddieland,MIT,209,Placeholder. The first release is on its way.
+2026-12-21T19:32:31.857Z,@naos-ui/compiler-linux-x64-gnu,0.0.0,swernerx,Apache-2.0,434,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:35.516Z,edlicense-linux-arm64,0.0.0,eddieland,MIT,211,Placeholder. The first release is on its way.
+2026-12-21T19:32:39.659Z,@naos-ui/compiler-linux-arm64-gnu,0.0.0,swernerx,Apache-2.0,438,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:40.321Z,edlicense-darwin-x64,0.0.0,eddieland,MIT,210,Placeholder. The first release is on its way.
+2026-12-21T19:32:45.159Z,edlicense-darwin-arm64,0.0.0,eddieland,MIT,212,Placeholder. The first release is on its way.
+2026-12-21T19:32:47.163Z,@naos-ui/compiler-linux-x64-musl,0.0.0,swernerx,Apache-2.0,436,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:32:52.734Z,edlicense,0.0.0,eddieland,MIT,199,Placeholder. The first release is on its way.
+2026-12-21T19:32:54.589Z,@naos-ui/compiler-linux-arm64-musl,0.0.0,swernerx,Apache-2.0,440,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:33:02.08Z,@naos-ui/compiler-darwin-x64,0.0.0,swernerx,Apache-2.0,428,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:33:09.699Z,@naos-ui/compiler-darwin-arm64,0.0.0,swernerx,Apache-2.0,432,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:33:17.019Z,@naos-ui/compiler-win32-x64-msvc,0.0.0,swernerx,Apache-2.0,436,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:33:24.586Z,@naos-ui/compiler-win32-arm64-msvc,0.0.0,swernerx,Apache-2.0,440,Placeholder that reserves this name for Naos UI. Install a later version.
+2026-12-21T19:34:07.889Z,safetocall-mm-plugin,0.1.0,avrahamadvisory,MIT,64199,"MetaMask Agent Wallet CLI (mm) plugin: SafeToCall check of a contract or token before you send a transaction to it. Reads data, never signs or sends. Signed verdict no_flags_found / caution / stop wi…"
+2026-12-21T19:34:08.988Z,@seferdesign/brand,2026.12.1,rsefer,UNLICENSED,600039,"Sefer Design Co. style: color, type, radius and motion tokens as CSS, Tailwind v4 and JS, shared guidelines, Figma and Doop outputs, plus the logos and app icons."
+2026-12-21T19:34:21.002Z,@seferdesign/ui,2026.12.1,rsefer,UNLICENSED,66276,"Sefer Design Co. UI controls for React: color picker, rich select, grouped menus, chips, filter bar, the basic components (button, card, alert, badge, table, tabs...) and the arrival motion. Styled w…"
+2026-12-21T19:34:53.463Z,@ohos-npm-ports/rtinternal-java,0.18.0-rtinternal-jdk11-r4-1,hqzing,MIT,2288830,[Fork of joeferner/node-java] Bridge API to connect with existing Java APIs.
+2026-12-21T19:34:53.629Z,@floatframe/viewer,0.1.0,flo4604,SEE LICENSE IN LICENSE,5502756,Interactive 3D Counter-Strike 2 skin viewer for React and WebGPU
+2026-12-21T19:35:59.909Z,@ohos-npm-ports/mirascript-napi,0.1.107-1,hqzing,MIT,1083956,MiraScript compiler for Node.JS
+2026-12-21T19:36:44.676Z,paseo-threadline,0.1.0,hichamboushaba,MIT,1195265,"Project-grouped thread sidebar with nested subagents, pins, sorting, and pull request status."
+2026-12-21T19:36:49.914Z,@ohos-npm-ports/stoprocent-bleno-hci-socket,0.13.1-1,hqzing,MIT,1167095,Bluetooth HCI socket binding for Node.js
+2026-12-21T19:36:52.173Z,@ohos-npm-ports/stoprocent-bleno,0.13.1-1,hqzing,MIT,1207876,A Node.js module for implementing BLE (Bluetooth Low Energy) peripherals
+2026-12-21T19:37:56.594Z,@catalyst-ts/logger,0.7.0,juanheyns,MIT,35115,"Console logger for logger-api: JSON log records for Node.js, Lambda and Cloudflare Workers"
+2026-12-21T19:38:27.796Z,@devalok/chat-cards,0.1.0,devalok_design,MIT,710416,"Devalok's shared Google Chat card kit: typed cardsV2 blocks, a validator that enforces Chat's silent traps, and textsOf() for Setu checks. No network calls."
+2026-12-21T19:38:48.105Z,@harishmahamure/better-csr,1.0.0,harishmahamure,MIT,78474,Vite plugin that starts an approved public request during HTML parsing and lets React or Fetch reuse it.
+2026-12-21T19:39:29.77Z,@stylexswc/rs-compiler-linux-arm64-musl,0.0.0-placeholder,dwlad,MIT,1998,NAPI-RS compiler for transform StyleX code
+2026-12-21T19:40:05.239Z,@ohos-npm-ports/oxfmt-linux-x64-gnu,0.28.0-1,hqzing,MIT,5742249,
+2026-12-21T19:40:52.223Z,@ohos-ports/flex-exec,1.0.0-beta.1,glora_li,,9563,Call a child process with the ease of exec and safety of spawn
+2026-12-21T19:42:18.668Z,supera11y,0.1.0,antoniocastanheira,UNLICENSED,1068211,Accessibility checks for coding agents: an MCP server that checks your local dev server against WCAG 2.2 A and AA.
+2026-12-21T19:42:21.041Z,@appium/detox-xcuitest-plugin,1.1.0,nick.mokhnach,Apache-2.0,2458090,"Appium plugin that adds a DETOX context to XCUITest sessions on simulators, driven by the Detox in-app framework"
+2026-12-21T19:42:47.349Z,@mystudio/devtools,0.3.0,yusufyilmx,MIT,491123,"Repository CLI, code generators and reusable TypeScript, Biome and tsdown presets."
+2026-12-21T19:42:49.082Z,@mystudio/services,0.3.0,yusufyilmx,MIT,112949,"Supabase authentication, subscription billing, Redis caching, fixed-window rate limiting, browser notifications and Web Push."
+2026-12-21T19:42:51.258Z,@mystudio/ui,0.4.0,yusufyilmx,MIT,2138916,"React components, themes and Tailwind CSS styles for Next.js apps."
+2026-12-21T19:42:58.488Z,@ohos-npm-ports/stoprocent-bluetooth-hci-socket,2.3.0-1,hqzing,MIT,1167283,Bluetooth HCI socket binding for Node.js
+2026-12-21T19:43:41.242Z,zcode-adapter,0.1.1,novikovdevopnsrc,MIT,347716,Bidirectional bridge between Qwen Code and ZCode: MCP execution layer + shared task board coordination
+2026-12-21T19:43:45.389Z,@rfxcom2mqtt/rfxcom,3.0.0,rfxcom2mqtt-u,MIT,312137,Evented communication with RFXtrx433 ====================================
+2026-12-21T19:44:59.674Z,usemade,0.1.0,dimasc_io,MIT,747219,Publish rich AI-generated HTML artifacts and developer docs onto your company's Made space (CLI + MCP server).
+2026-12-21T19:45:17.952Z,madepage,0.0.1,dimasc_io,MIT,758,This package has moved. Use usemade instead.
+2026-12-21T19:46:53.145Z,n8n-nodes-ua-smtp,1.0.0,tsbrough,MIT,588257,Send Email over SMTP with a hyphen-free Message-ID (avoids an Exchange Online spam rule)
+2026-12-21T19:47:56.735Z,firestore-index-review,0.1.0,selmannn,MIT,10510,Compare Firestore index definitions offline and flag removals and field overrides in CI.
+2026-12-21T19:48:32.327Z,@ohos-npm-ports/oxlint-darwin-x64,1.43.0-1,hqzing,MIT,11271844,
+2026-12-21T19:48:36.734Z,@runtimeconditions/mcp,0.0.0-stage,sumitgoyal_2005,,344,Temporary package placeholder for staged publishing
+2026-12-21T19:49:48.545Z,@krisada-m/kolid,0.1.8,krisada-m,,298763,> **Mission:** ยุบสคริปต์ 4 เครื่องมือ (`codegraph` + `gitnexus` + `cgc` + `graft`) และ KSD v1 (`ksd-engineering` + `ksd-intelligence`) ให้เหลือ **Deterministic Engineering Control Plane ตัวเดียว** บ…
+2026-12-21T19:49:48.968Z,@nathansan/termage,0.1.0,nathansan,Apache-2.0,2357701,Terminal image rendering for Node.js
+2026-12-21T19:49:59.868Z,@nathansan/table,0.1.0,nathansan,Apache-2.0,143884,Typed JavaScript and TypeScript binding for the table C ABI
+2026-12-21T19:50:27.829Z,@hypequery/postgres,0.0.0,lureilly2,Apache-2.0,745,Postgres engine for hypequery datasets. Placeholder: the first release is coming soon.
+2026-12-21T19:51:38.104Z,@provenancepath/badge,0.2.0,garry2026,Apache-2.0,143707,"A React badge and details panel that show the C2PA Content Credential a file carries, from the output of provenancepath inspect."
+2026-12-21T19:52:53.271Z,@ohos-npm-ports/vscode-sqlite3,5.1.15-vscode-1,hqzing,BSD-3-Clause,2002955,"Asynchronous, non-blocking SQLite3 bindings"
+2026-12-21T19:53:26.083Z,pi-tool-display-next,0.9.0,noctrex,MIT,383116,"Compact tool call rendering, diff visualization, and output truncation extension for Pi coding agent. Actively maintained fork of MasuRii/pi-tool-display targeting Pi 1.x. Hides, collapses, and trunc…"
+2026-12-21T19:53:35.691Z,notecrate,0.4.0,mtngg-admin,MIT,4123487,Store versioned notes and search local documents with citations
+2026-12-21T19:55:38.327Z,n8n-nodes-upnext,0.1.2,upnext-io,MIT,220826,"n8n node for UpNext: publish posts and Reels to many Facebook Pages, queue, schedule, first comment."
+2026-12-21T19:55:44.166Z,@webship-js/coolify-steps,2.0.0,natshah,MIT,118361,"Cucumber step definitions for the self-hosted PaaS Coolify, a pack for webship-js (Playwright and Cucumber): the first-run registration of the root account and the onboarding, signing in and out, pro…"
+2026-12-21T19:55:50.845Z,easyformsubmit-mcp,1.0.0,easyformsubmit,MIT,86358,Stdio-to-Streamable-HTTP MCP proxy and OAuth 2.1 PKCE loopback bridge for EasyFormSubmit (https://easyformsubmit.com/mcp).
+2026-12-21T19:56:24.023Z,@shivaedev/push,0.0.0,shivaefrost,MIT,2832,Placeholder: push notifications for ShivaeDev Platform apps
+2026-12-21T19:56:27.707Z,agy-orchestrator,1.0.0,paragon-ux,MIT,227423,"Proportional subagent orchestration (/orchestrate) for Google Antigravity: keeps coupled edits together, assigns right-sized subagents without mid-chat cache swaps, and runs read-only review gates."
+2026-12-21T19:56:44.229Z,@bencouture/bambu-filaments,1.0.1,bencouture,AGPL-3.0-only,540636,Offline Bambu Studio filament colors and family names for JavaScript and TypeScript
+2026-12-21T19:57:42.334Z,@earendil-works/pi-roam,0.0.1,mitsuhiko,,372,Placeholder to set up trusted publishing. Do not use.
+2026-12-21T19:58:05.977Z,@postfast/n8n-nodes-postfast,0.1.1,rubenbase,MIT,165400,"n8n node for Postfast: draft and schedule social posts on X, LinkedIn, Instagram, TikTok, Threads, Bluesky and more."
+2026-12-21T19:58:14.711Z,@stockwise/tokens,0.3.0,bgs1292,MIT,29359,Stockwise tokens: master roles + foundations remainder (152) + child systems Scrybe/Tabletop (151). Master values 0.
+2026-12-21T19:58:17.183Z,@stockwise/components,0.4.0,bgs1292,MIT,53077,"Stockwise components: candidate-canon registry + behaviour models (148 toast/progress, 149 date-time/presence, 150 real onboarding), skinned by @stockwise/tokens child values. Not shipped implementat…"
+2026-12-21T19:58:19.522Z,@stockwise/ai,0.1.0,bgs1292,MIT,33267,"Stockwise AI patterns plus contracts: 12 spec-only AI contracts (streaming, cost warning, model refusal, partial failure, rate limit, human gate, tool-call trace, eval rubric panel, confidence/abstai…"
+2026-12-21T19:58:32.73Z,@stockwise/templates,0.1.0,bgs1292,MIT,22663,"Stockwise templates/scaffolding: a new project spins up with tokens, components, lint rules, and an agent-readable skill file already wired, rendering a themed surface in both child skins. Candidate…"
+2026-12-21T19:59:02.444Z,worklists,0.1.0,nathanclevenger,MIT,15478,Project assigned and claimable tasks for a worker from a snapshot of work.
+2026-12-21T19:59:55.402Z,@wiltech-labs/ngx-surveys,1.0.0,wilferraciolli,Apache-2.0,65218,"Shared Angular surveys about anything: answer a survey's questions on a phone, write and order a draft's questions, and show each question's results, in the JSON wiltech-labs-surveys sends."
+2026-12-21T20:00:16.888Z,@eddieland/edlicense-win32-x64,0.0.0,eddieland,MIT,220,Placeholder. The first release is on its way.
+2026-12-21T20:00:48.749Z,@norejs/mframe,0.1.0-beta.4,pengzai-dev,MIT,86410,MFrame iframe SDK with React host and React Router adapters
+2026-12-21T20:00:59.819Z,@ohos-npm-ports/tauri-apps-cli-cef-openharmony-arm64,3.0.0-alpha.27-1,hqzing,Apache-2.0 OR MIT,17877538,
+2026-12-21T20:01:02.545Z,@ohos-npm-ports/tauri-apps-cli-cef,3.0.0-alpha.27-1,hqzing,Apache-2.0 OR MIT,389046,Command line interface for building Tauri apps
+2026-12-21T20:01:25.144Z,bambulab-mcp-v2,1.0.0,johnnythetank,MIT,380816,"MCP server for Bambu Lab 3D printers on your LAN and Bambu Studio: live status, camera, SD card, chamber light, slicing and 3MF inspection, with print control behind an explicit opt-in"
+2026-12-21T20:01:27.041Z,authctl,0.1.0,assafmashiah,MIT,170422,Add sign-in to your apps and manage their users from the terminal
+2026-12-21T20:02:03.383Z,@rdf-link/shacl-test,0.0.0,matthieubosquet,,141,Placeholder: the first release will replace this version.
+2026-12-21T20:02:04.63Z,@rhodeve/rhei-ui-lynx,0.1.0,journeyworker,MIT,540086,"ReactLynx components of rhei-ui: layout, text, icons and buttons drawn from recipes over the rhei-ui theme tokens."
+2026-12-21T20:02:43.921Z,homebridge-mitsubishi-melview-aunz,0.1.0,theteedot,Apache-2.0,231147,Control Mitsubishi Electric air conditioners on the AU/NZ Melview (Wi-Fi Control) cloud from Apple HomeKit.
+2026-12-21T20:03:09.272Z,wa-sandbox,0.1.0,js-senpai,Apache-2.0,70683,"Independent local testing environment for messaging bots, with limited WhatsApp Cloud API and client adapter fixtures"
+2026-12-21T20:03:13.622Z,homebridge-ha-zero,1.0.2,qwer8qaz8,Apache-2.0,198965,"Zero-config Home Assistant to Apple HomeKit bridge for UmbrelOS powered by Homebridge & HAP-NodeJS, with QR pairing, room sync, and built-in /mcp endpoint."
+2026-12-21T20:03:22.364Z,@lummina/vault,0.1.1,dyepes,MIT,126656,Lummi Vault CLI (lv) — inject encrypted environment secrets directly into child-process RAM with zero .env files on disk
+2026-12-21T20:03:47.109Z,@ohos-ports/svelte-icons,2.1.0-beta.1,glora_li,MIT,10150019,Icon components for svelte
+2026-12-21T20:05:50.045Z,@ng-nomads/declaudify,0.1.0,bmuppa,MIT,147139,"Stop your app from looking like a default AI-built site. Gives Claude Code, Codex and Mistral Vibe your design system, real-world UX patterns and Angular components, and checks the result."
+2026-12-21T20:07:02.206Z,@nerve-xray/browser,3.0.0,mido.exe,MIT,10598,Zero-dependency fullstack browser trace injector for Nerve X-Ray (< 2KB)
+2026-12-21T20:07:36.461Z,@cmoniq/cmoniq-ide-adapter,0.2.0,cmon2,FSL-1.1-ALv2,617955,"Unified hook events, actions, and settings adapter for agentic IDEs"
+2026-12-21T20:08:03.3Z,@cmoniq/cmoniq-lockodile,0.2.0,cmon2,FSL-1.1-ALv2,105647,"Zero-dependency secret resolver for op://, sops://, env://, and file:// references"
+2026-12-21T20:08:16.725Z,@cmoniq/cmoniq-rizzler,0.2.0,cmon2,FSL-1.1-ALv2,455222,Single-source rizzdeck compiler for native IDE skills and rizzplays
+2026-12-21T20:08:30.046Z,@yukas/desu,0.1.0,ksakira10,MIT,1109482,"YuKAS DS — YuKAS Desu! Design system da família YuKAS, guardado pelo Shisa de Okinawa. Tokens, componentes acessíveis, i18n e responsivos em CSS puro."
+2026-12-21T20:08:39.619Z,@cmoniq/cmoniq-rattorney,0.2.0,cmon2,FSL-1.1-ALv2,3515262,"Request contracts, tasks, memories, and worktree landing"
+2026-12-21T20:10:39.524Z,repo-aleph,0.1.0,ksachdeva,Apache-2.0,1921625,repo-aleph CLI and embedded web dashboard
+2026-12-21T20:11:19.258Z,@axtape/core,0.0.0,kimjinwoo,MIT,58,
+2026-12-21T20:11:22.15Z,awesome-awesome,0.0.0,trueberryless,UNLICENSED,292,Placeholder for awesome-awesome
+2026-12-21T20:11:32.465Z,webchecks,0.1.0,mjhomer,MIT,20230,"Free website checks from the command line: AI visibility, security, accessibility, design, performance and sport blocks. Fail a CI run under a score."
+2026-12-21T20:11:43.017Z,postnode,0.1.0,noxfabric,MIT,14984,Official Node.js library for the Postnode email API
+2026-12-21T20:12:45.338Z,@postnode/mcp,0.1.0,noxfabric,MIT,11762,MCP server for the Postnode email API: send email and manage domains from an AI assistant
+2026-12-21T20:13:13.202Z,@modusoperandi/ngx-licit,0.1.0,tezra,MIT,1466943,An angular wrapper for the Licit editor
+2026-12-21T20:14:37.099Z,@dbx-tools/mastra-code-mode,0.11.87,reggie-db,Apache-2.0,77188,Resolve a Mastra Code Mode transport for the running JavaScript runtime and build bounded Code Mode instructions over a tool set
+2026-12-21T20:14:43.491Z,@vazi/database,0.1.0,ibrahim12ali,Apache-2.0,98560,Vazi DB TypeScript/Node client SDK — the database that evolves itself
+2026-12-21T20:14:52.283Z,veleris-android-reporter,0.1.0,pmusilli,UNLICENSED,68004,Android-only Bluetooth and location reporting module for Veleris
+2026-12-21T20:15:04.442Z,react-native-skelly,0.2.0,gabriellomtatidze,MIT,23904,Lightweight skeleton loaders (pulse & shimmer) for React Native and Expo
+2026-12-21T20:16:32.083Z,openemailhtml,0.0.0-stage,ypyl,,335,Temporary package placeholder for staged publishing
+2026-12-21T20:16:42.35Z,mintboard,0.1.0,leonardosantoro,PolyForm-Noncommercial-1.0.0,27553,Mintboard from the terminal and from your AI agent: CLI + local MCP for the Mintboard board game engine
+2026-12-21T20:17:19.933Z,directus-extension-supabird,1.0.0,supabird,MIT,15187,"SupaBird operation for Directus Flows: save drafts, schedule posts, generate ideas and list posts on X, LinkedIn, Threads, Bluesky, Instagram, TikTok and Facebook Pages."
+2026-12-21T20:17:25.145Z,xarvis-mcp,0.0.0-stage,ar5en1c,,332,Temporary package placeholder for staged publishing
+2026-12-21T20:17:52.642Z,strapi-plugin-supabird,1.0.0,supabird,MIT,69715,"Share Strapi entries to SupaBird as drafts or scheduled social posts, and generate post ideas, from the Strapi admin panel."
+2026-12-21T20:19:15.102Z,unified-mdx-expression-values,0.0.0-stage,talatkuyuk,,351,Temporary package placeholder for staged publishing
+2026-12-21T20:19:47.582Z,dsh-dokploy,0.0.0-stage,vultwo,,333,Temporary package placeholder for staged publishing
