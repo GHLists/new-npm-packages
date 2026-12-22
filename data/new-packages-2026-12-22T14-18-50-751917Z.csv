@@ -1,0 +1,298 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-22T13:16:36.817Z,@veil-runtime/capabilities-archive,0.1.0,mustaphakeraan,Apache-2.0,40579,`archive.zip.createText` creates a ZIP archive from at most 100 in-memory UTF-8 text entries. `archive.zip.extractText` reads a strict ZIP subset into in-memory UTF-8 text entries. Both reject absolu…
+2026-12-22T13:16:54.794Z,@veil-runtime/capabilities-communication,0.1.0,mustaphakeraan,Apache-2.0,24028,"Four optional write operations: SMTP plain text email, Slack text, Teams text and SMS text. The factory includes only configured providers in its module manifest. Hosts own recipients, credentials, a…"
+2026-12-22T13:17:13.014Z,@veil-runtime/capabilities-data,0.1.0,mustaphakeraan,Apache-2.0,49350,Deterministic data capabilities for Veil
+2026-12-22T13:17:31.352Z,@veil-runtime/capabilities-developer,0.1.0,mustaphakeraan,Apache-2.0,38614,Governed repository and developer service metadata for Veil
+2026-12-22T13:17:50.189Z,@handijitcom/engine-workforce-and-hr,1.0.0,ahmetilhn,MIT,3219212,"The Personel ve İK engine of Han Dijit desktop programs: its modules on @handijitcom/engine-kit, the workforce_ schema and the migration chain of the domain packages, records, operations and screens."
+2026-12-22T13:17:52.281Z,@iamcaominhtien1905/kanban-board-mcp-darwin,5.9.0,iamcaominhtien1905,MIT,270072987,Kanban Board MCP prebuilt programs for macOS (Apple silicon and Intel)
+2026-12-22T13:17:52.986Z,@veil-runtime/capabilities-document,0.1.0,mustaphakeraan,Apache-2.0,83629,"Bounded document generation and strict inline-string XLSX reading for Veil Core `>=1.1.0 <2`, including the 1.2.0 candidate. Register `createDocumentModule()` explicitly with `OperatorRuntime.use`. T…"
+2026-12-22T13:18:09.59Z,@iamcaominhtien1905/kanban-board-mcp-win32-x64,5.9.0,iamcaominhtien1905,MIT,208645353,Kanban Board MCP prebuilt programs for Windows (x64)
+2026-12-22T13:18:11.127Z,@veil-runtime/capabilities-filesystem,0.1.0,mustaphakeraan,Apache-2.0,32393,"Confined Linux file operations for Veil Core `>=1.1.0 <2`, including the 1.2.0 candidate. The host supplies an absolute, existing, real directory; the configured root and its ancestors are trusted. L…"
+2026-12-22T13:18:20.325Z,@micadocs/core,0.3.0,micadocs-admin,MIT,412048,"Markers, threads, recipes, links and the rendering profile of the Mica Markdown format, as pure functions."
+2026-12-22T13:18:23.231Z,@micadocs/cli,0.3.0,micadocs-admin,MIT,197610,"Command-line tool for Mica Markdown: check documents, comment, suggest, review and manage recipes using only files."
+2026-12-22T13:18:25.696Z,@micadocs/mcp,0.3.0,micadocs-admin,MIT,60805,"Local MCP server over stdio exposing Mica Docs review operations as tools, with the one-page agent spec as a resource and a prompt."
+2026-12-22T13:18:27.089Z,@iamcaominhtien1905/kanban-board-mcp-linux-x64,5.9.0,iamcaominhtien1905,MIT,186309822,"Kanban Board MCP prebuilt programs for Linux (x64, glibc)"
+2026-12-22T13:18:27.797Z,@micadocs/codemirror,0.2.0,micadocs-admin,MIT,59586,"An editor extension that makes a Markdown source editor aware of Mica Markdown markers: hidden markers, styled anchors and suggestions, safe edits, and commands built on @micadocs/core."
+2026-12-22T13:18:30.369Z,@micadocs/render,0.1.0,micadocs-admin,MIT,274753,"Turns a Mica Markdown document into sanitized HTML: callouts, footnotes, tables, task boxes, math, recipe cards and placeholders for diagrams, with every link, image and raw tag checked."
+2026-12-22T13:18:31.046Z,@iamcaominhtien1905/kanban-board-mcp,5.9.0,iamcaominhtien1905,MIT,10732,Kanban Board MCP: a local Kanban board with a web UI and an MCP server for AI agents (prebuilt Rust server).
+2026-12-22T13:18:32.59Z,@veil-runtime/capabilities-http,0.1.0,mustaphakeraan,Apache-2.0,30489,Controlled HTTP capabilities for Veil
+2026-12-22T13:18:33.132Z,@micadocs/diagrams,0.1.0,micadocs-admin,MIT,295583,"Draws the diagram, chart and wireframe code fences of a Mica Markdown document as sanitized SVG, with no framework."
+2026-12-22T13:18:35.758Z,@micadocs/editor,0.1.0,micadocs-admin,MIT,835328,"Mica's live-preview Markdown editor as framework-free editor extensions, helpers and stylesheets: the live preview, block previews, tables edited as tables, and comments and suggested changes."
+2026-12-22T13:18:39.306Z,@micadocs/desk,0.2.0,micadocs-admin,MIT,14924285,"A small web app for editing and reviewing a folder of Mica Markdown documents: a live-preview editor, a rendered reading view, comments, suggestions, problems and recipes, in the browser, with files…"
+2026-12-22T13:18:50.046Z,@veil-runtime/capabilities-intelligence,0.1.0,mustaphakeraan,Apache-2.0,24374,Provider-independent intelligence adapters for Veil
+2026-12-22T13:19:07.428Z,@veil-runtime/capabilities-mcp,0.1.0,mustaphakeraan,Apache-2.0,17532,"This package adapts one host-fixed MCP tool into one Veil capability. The host chooses its name, version, risk, canonical schemas, tool name and client before registration. Plan input cannot choose a…"
+2026-12-22T13:19:28.67Z,@veil-runtime/capabilities-mysql,0.1.0,mustaphakeraan,Apache-2.0,37565,"Eight governed operations for host-selected MySQL base tables: connection validation, table and column metadata, bounded row selection, one-row insert, transactional batch insert, update by key and d…"
+2026-12-22T13:19:43.282Z,@d8a-tech/wtx,1.0.0,d8a-tech,,454645,The d8a web tracker with bot detection and Core Web Vitals extensions
+2026-12-22T13:19:49.643Z,@veil-runtime/capabilities-object-storage,0.1.0,mustaphakeraan,Apache-2.0,22324,Host-provided object storage capabilities for Veil
+2026-12-22T13:19:50.002Z,@kaionis/sdk,0.0.1,erik-grielenberger,UNLICENSED,456753,TypeScript SDK for the Kaionis Memory Layer API.
+2026-12-22T13:20:07.405Z,@veil-runtime/capabilities-operations,0.1.0,mustaphakeraan,Apache-2.0,22901,Host-controlled operational checks for Veil
+2026-12-22T13:20:12.042Z,pi-cua-driver,0.1.2,prinova,,513193,Standalone pi extension for Windows desktop UI automation backed by @trycua/cua-driver and a persistent TypeScript REPL.
+2026-12-22T13:20:25.097Z,@veil-runtime/capabilities-oracle,0.1.0,mustaphakeraan,Apache-2.0,39205,"Seven governed operations for a host-selected Oracle database using node-oracledb Thin mode: connection validation, approved table and column metadata, bounded row selection, one-row insert, transact…"
+2026-12-22T13:20:42.569Z,@veil-runtime/capabilities-postgres,0.1.0,mustaphakeraan,Apache-2.0,25858,"Three narrow operations for host-selected PostgreSQL public base tables: list approved tables, select rows, and parameterized single-row insert. The host supplies the connection, table allowlist, cre…"
+2026-12-22T13:20:51.628Z,@vunor/vue,0.6.0,mav-rik,MIT,317679,"30+ Vue 3 components styled with the [`vunor`](https://github.com/mav-rik/vunor/tree/main/packages/vunor#readme) UnoCSS theme and built on [Reka UI](https://reka-ui.com), which provides keyboard navi…"
+2026-12-22T13:21:00.187Z,@veil-runtime/capabilities-queue,0.1.0,mustaphakeraan,Apache-2.0,24198,"Four bounded queue operations for Veil Core `>=1.1.0 <2`, including the 1.2.0 candidate. The host injects a trusted provider, controls credentials and queue selection, and registers the module explic…"
+2026-12-22T13:21:21.049Z,@veil-runtime/capabilities-security,0.1.0,mustaphakeraan,Apache-2.0,21490,"Four bounded pure utilities for Veil Core `>=1.1.0 <2`, including the 1.2.0 candidate. Install with Core and register `createSecurityModule()` through `OperatorRuntime.use`. The host still controls a…"
+2026-12-22T13:21:36.069Z,dsh-hybrid-bank,0.4.0,hybridmax,MIT,196364,"Secrets in DeepSeek Harness (dsh) on magika, or adytum for older stores: browse the stores, open and close the keys, and let the agent run commands with secrets it never sees."
+2026-12-22T13:21:38.769Z,@veil-runtime/capabilities-sqlite,0.1.0,mustaphakeraan,Apache-2.0,32843,Governed SQLite table operations for Veil
+2026-12-22T13:21:49.348Z,dsh-xiumi-skill,1.8.0,huageshanqueyi,MIT,299173,秀米 / 微信公众号推文技能包：随包注册 xiumi-wechat-article 技能，覆盖读已有文章改稿（走秀米接口）、写稿、部门排版规范、封面配图、生成可粘贴的公众号 HTML、发布前质检。
+2026-12-22T13:21:56.38Z,@veil-runtime/capabilities-sqlserver,0.1.0,mustaphakeraan,Apache-2.0,38688,"Eight governed operations for host-selected SQL Server `dbo` base tables: connection validation, table and column metadata, bounded row selection, single-row insert, transactional batch insert, updat…"
+2026-12-22T13:22:08.131Z,whitekit,1.0.0,atifwaheed46,AGPL-3.0-only,296868,Whitekit is an autonomous white-box AI pentester for web applications and APIs.
+2026-12-22T13:22:14.276Z,@veil-runtime/capabilities-xml,0.1.0,mustaphakeraan,Apache-2.0,22569,"Three bounded XML operations for Veil Core `>=1.1.0 <2`, including the 1.2.0 candidate. Register `createXmlModule()` explicitly; the host owns authorization. All operations are deterministic, `read`…"
+2026-12-22T13:22:38.478Z,dsh-handoff-audit,0.1.3,huageshanqueyi,MIT,281438,跨 AI Agent 的开发任务交接与审计插件：导出 HANDOFF.md / handoff.json，导入并校验交接文件，只读核验当前工作区是否过期。
+2026-12-22T13:23:03.643Z,@nperf/accelerate-darwin-arm64,0.1.0,mateogianolio,,390716,
+2026-12-22T13:23:30.86Z,@nperf/blis-darwin-arm64,0.1.0,mateogianolio,,207330,
+2026-12-22T13:23:33.797Z,@nperf/fftw-darwin-arm64,0.1.0,mateogianolio,,58033,
+2026-12-22T13:23:36.36Z,@nperf/netlib-darwin-arm64,0.1.0,mateogianolio,,299480,
+2026-12-22T13:23:38.603Z,@nperf/openblas-darwin-arm64,0.1.0,mateogianolio,,299428,
+2026-12-22T13:23:40.926Z,@nperf/blis-linux-arm64,0.1.0,mateogianolio,,225017,
+2026-12-22T13:23:43.295Z,@nperf/blis-linux-x64,0.1.0,mateogianolio,,182269,
+2026-12-22T13:23:45.471Z,@nperf/fftw-linux-arm64,0.1.0,mateogianolio,,76019,
+2026-12-22T13:23:47.754Z,@nperf/fftw-linux-x64,0.1.0,mateogianolio,,25671,
+2026-12-22T13:23:50.475Z,@nperf/mkl-linux-x64,0.1.0,mateogianolio,,272540,
+2026-12-22T13:23:53.072Z,@nperf/netlib-linux-arm64,0.1.0,mateogianolio,,303865,
+2026-12-22T13:23:55.432Z,@nperf/netlib-linux-x64,0.1.0,mateogianolio,,247541,
+2026-12-22T13:23:58.231Z,@nperf/openblas-linux-arm64,0.1.0,mateogianolio,,303867,
+2026-12-22T13:24:00.549Z,@nperf/openblas-linux-x64,0.1.0,mateogianolio,,247543,
+2026-12-22T13:24:02.726Z,@nperf/accelerate,0.1.0,mateogianolio,,212299,Install with `npm install @nperf/accelerate`. The provider can be used directly without installing any API packages. Shared specifications and bindgen are development dependencies.
+2026-12-22T13:24:04.579Z,@nperf/blis,0.1.0,mateogianolio,,154640,BLIS provides LP64 CBLAS. Install `@nperf/blas @nperf/blis` and set `NPERF_BLAS=blis` to select it explicitly.
+2026-12-22T13:24:06.445Z,@nperf/fftw,0.1.0,mateogianolio,,3391,Install with `npm install @nperf/fftw`. The provider can be used directly without installing any API packages. Shared specifications and bindgen are development dependencies.
+2026-12-22T13:24:08.339Z,@nperf/mkl,0.1.0,mateogianolio,,196197,"Intel oneMKL for Linux x64. Install the APIs you use and `@nperf/mkl`. Set `NPERF_BACKEND=mkl` for all three APIs, or import `{ blas, lapack, fft }` from this package directly."
+2026-12-22T13:24:10.18Z,@nperf/netlib,0.1.0,mateogianolio,,196884,Reference BLAS and LAPACK. Install the API packages and `@nperf/netlib`. Select `NPERF_BLAS=netlib` or `NPERF_LAPACK=netlib`.
+2026-12-22T13:24:12.483Z,@nperf/openblas,0.1.0,mateogianolio,,201050,Install with `npm install @nperf/openblas`. The provider can be used directly without installing any API packages. Shared specifications and bindgen are development dependencies.
+2026-12-22T13:24:14.717Z,@nperf/blas,0.1.0,mateogianolio,,51612,Import the operation directly from `@nperf/blas`. The backend export reports the selected implementation. The short operation names and full C symbols are references to the same functions. Matrices u…
+2026-12-22T13:24:16.629Z,@nperf/lapack,0.1.0,mateogianolio,,24911,Import the operation directly from `@nperf/lapack`. The backend export reports the selected implementation. The short operation names and full C symbols are references to the same functions. Matrices…
+2026-12-22T13:24:18.598Z,@nperf/fft,0.1.0,mateogianolio,,17040,One-dimensional typed-array transforms. Select a provider before startup with `NPERF_FFT=accelerate` or `NPERF_FFT=fftw`. The default prefers an installed Accelerate package on macOS and falls back t…
+2026-12-22T13:25:16.86Z,@csedl/stimulus-svelte-overlays,9.3.3,csedl,MIT,160969,Hotwire + Svelte helpers for Rails: native dialogs and popovers for Stimulus and Svelte + Turbo-friendly utilities. Build together with the rubygem svelte-on-rails and its npm-package.
+2026-12-22T13:25:29.256Z,living-ink,0.1.0,kailiang0120,(MIT AND OFL-1.1),1748098,"A design system for people and their coding agents: taste, rules, components and animated icons, with no dependencies."
+2026-12-22T13:25:31.892Z,@nebulaos/channels,0.1.0-beta.2,starya,MIT,168904,"[BETA] Cliente oficial do NebulaOS Channels: controle de conversas, HITL, execuções de agentes, importação e webhooks assinados"
+2026-12-22T13:25:53.745Z,@qulight/cli,0.1.0,jovan-qualiloop,Apache-2.0,14379,Self-hosted OpenTelemetry tracing for LLM applications and AI agents
+2026-12-22T13:26:55.541Z,dsh-chatgpt-subscription-presets-plus,1.0.0,dtsummery,MIT,20367,Presets+ adds Direct+ and Swarm+ presets for @eddyskywalker/dsh-chatgpt-subscription.
+2026-12-22T13:27:44.335Z,@amset-ui/sources,0.50.1,amsetkibe,MIT,12939845,"Component source code that ""amset-ui add"" copies into your project. Companion of @amset-ui/react."
+2026-12-22T13:27:45.421Z,zoom-code,1.0.6,zoom18uz,MIT,1052155,"Zoom Code v1.0.6 — AI Coding & Computer-Use CLI Agent with Multi-Provider Free Router, Claude Ecosystem, Security V2 & VS Code IDE Server"
+2026-12-22T13:28:10.389Z,@aliou/pi-roam-ts-aperture,0.0.1,aliou,MIT,452,Placeholder package for trusted publishing setup
+2026-12-22T13:28:43.042Z,@ohos-ports/stdlib-random-base-box-muller,0.2.2-beta.0,glora_li,Apache-2.0,76456,Normally distributed pseudorandom numbers using the Box-Muller transform.
+2026-12-22T13:28:49.981Z,@ohos-ports/cypress-parse-domain,2.4.0-beta.1,glora_li,Unlicense,129278,"Splits an url into sub-domain, domain and effective top-level-domain"
+2026-12-22T13:29:06.013Z,opencode-subagent-gc,0.1.0-beta.1,minxi_hou,MIT,91327,Preview and optionally recycle idle child sessions in OpenCode 2.6.6 on Linux
+2026-12-22T13:31:20.683Z,vue-einvoice-viewer,1.0.0,minimal.capital,MIT,147653,"Visionneuse de facture électronique (UBL, CII, Factur-X) pour Vue 3 : lecture, contrôles et impression dans le navigateur, sans autre dépendance que Vue."
+2026-12-22T13:31:33.17Z,@zukhruf/docker-lease,0.8.697,ezzabuzaid,MIT,46326,"A container on a Docker engine that lives exactly as long as the process that owns it: the engine removes it when the process ends, also after a SIGKILL. With a name, one process at a time has it, an…"
+2026-12-22T13:31:42.5Z,@ohos-ports/analytics-activity-utils,0.2.2-beta.1,glora_li,MIT,125744,User activity listener utilities
+2026-12-22T13:32:10.084Z,@baalda/cli-win32-x64-msvc,0.0.1,naveedharri,Apache-2.0,1172,Part of the Baalda command line (@baalda/cli). This version only reserves the name.
+2026-12-22T13:32:29.033Z,dsh-plugin-model-api-test,0.2.15,chenmohan,MIT,1478531,"Test model APIs, compare latency and token usage, and inspect streaming responses in DeepSeek Harness."
+2026-12-22T13:33:12.376Z,picgo-plugin-yourimageshare,1.0.0,mediashare,MIT,9151,"PicGo / PicList uploader for YourImageShare: free image and video hosting, no account needed, direct links for Markdown"
+2026-12-22T13:33:22.282Z,@ia2a/agent,0.1.0,slavb18,MIT,48021,"One agent contract for voice gateway and messengers over A2A 1.0: turns, barge-in, cancel, streaming"
+2026-12-22T13:33:29.633Z,rvlib-characters-three,0.4.0,rvion,MIT,167344,"The three.js renderer of rvlib-characters: a person or a creature as a SkinnedMesh, its face a CanvasTexture per mood, a plain toon look in TSL or the game's own material"
+2026-12-22T13:33:57.175Z,@open-patterns/opf2dxf,0.5.0,ksons3d,Apache-2.0,92929,Convert Open Pattern Format (OPF) garment patterns to ASTM D6673 / AAMA-292 DXF for pattern CAD systems
+2026-12-22T13:34:00.121Z,rtl-slide-gen,0.1.0,catnoir,MIT,47221,"Zero-dependency CLI that renders Persian/Arabic/Hebrew RTL and English LTR editorial carousels, LinkedIn PDFs, and X cards via local headless Chrome CDP."
+2026-12-22T13:34:03.145Z,qijuzhu,1.0.0,twotwopiggy,MIT,140521,起居注 (qijuzhu)：代码业务背景、决策取舍与 @biz/@why 特殊逻辑双向溯源引擎（CLI + 原生 stdio MCP Server，零外部依赖）
+2026-12-22T13:34:03.238Z,ai-workflow-starter,0.1.1,catnoir,MIT,10535,Zero-dependency starter CLI that drops 3 plain markdown workflow files into any repo so AI coding sessions stay verifiable.
+2026-12-22T13:34:08.369Z,@autional/ai-auth,0.1.0,boyce6280,MIT,188380,"Passwordless OAuth/OIDC login for Autional AI sites — BFF handler with HttpOnly sessions, PKCE, scope-limited JWT access tokens and consent-revocation checks."
+2026-12-22T13:34:36.469Z,@boundaryapp/test-runs,0.0.1,kaxline,MIT,263182,"Scripted test runs across several people's machines, with steps an app carries out and cards a person answers."
+2026-12-22T13:34:38.596Z,typehuman,0.5.0,cedzlabs,MIT,57333,"TypeHuman (.th) compiler, Knowledge Graph, Trace Debugger, and Provenance CLI"
+2026-12-22T13:35:42.762Z,@hollowpoint/medusa-plugin-staff-permissions,0.2.0,hollowpointio,MIT,164419,"Server-enforced staff permissions for Medusa v2 — eight business areas, View/Manage grants, immutable recovery owners, atomic audit trail, fail-closed route inventory."
+2026-12-22T13:35:45.575Z,@hollowpoint/medusa-plugin-redirects,0.2.0,hollowpointio,MIT,144977,"URL redirects for Medusa v2 — admin CRUD, bulk import, and a store endpoint for Next.js middleware."
+2026-12-22T13:35:45.934Z,@openautoforum/standards,0.2.0,weslleysr,Apache-2.0,471188,"Canonical domain model for automotive retail platforms, aligned with STAR Standards."
+2026-12-22T13:35:48.043Z,@hollowpoint/medusa-plugin-media-library,0.2.0,hollowpointio,MIT,75857,Browsable media library over Medusa v2's File Module. Registry-only deletes.
+2026-12-22T13:35:50.478Z,@hollowpoint/medusa-plugin-navigation,0.3.0,hollowpointio,MIT,229749,"Navigation menus for Medusa v2 — Shopify link-list parity, draft/publish revisions, drag-and-drop admin editor, and nested storefront tree API."
+2026-12-22T13:35:53.461Z,@hollowpoint/medusa-plugin-klaviyo,0.2.0,hollowpointio,MIT,80010,"Klaviyo events, consent sync, and newsletter subscribe for Medusa v2."
+2026-12-22T13:35:55.81Z,@hollowpoint/medusa-plugin-product-families,0.2.0,hollowpointio,MIT,115695,Product families (Combined Listings) and sibling-product swatch selectors for Medusa v2.
+2026-12-22T13:35:58.155Z,@hollowpoint/medusa-plugin-automatic-collections,0.2.0,hollowpointio,MIT,209689,"Shopify-style rule-based automatic collections (product-category membership) for Medusa v2 — nested conditions, hash-bound preview/save, and event + scheduled reconciliation."
+2026-12-22T13:36:00.479Z,@hollowpoint/medusa-plugin-relations,0.2.0,hollowpointio,MIT,80626,"Directed product relations (cross-sell, complementary, related, banned, newer-version successor) and recommendation feeds for Medusa v2."
+2026-12-22T13:36:02.841Z,@hollowpoint/medusa-plugin-gdpr,0.2.0,hollowpointio,MIT,125893,"GDPR Art. 15 subject-access export and Art. 17 right-to-erasure (pseudonymise PII, retain financial records) with preview/apply audit trail for Medusa v2."
+2026-12-22T13:36:05.017Z,@hollowpoint/medusa-plugin-product-reviews,0.1.0,hollowpointio,MIT,112993,"Native product reviews for Medusa v2 — guest & verified reviews, moderation queue, batch product rating aggregates, homepage highlights, JSON-LD summary, and dry-run history import."
+2026-12-22T13:36:12.919Z,@openautoforum/brand-pack,0.2.0,weslleysr,Apache-2.0,60784,"Brand pack contract for [Open Auto](https://github.com/OpenAutoForum/openauto): the config schema, provider interfaces and helpers that turn a brand's configuration and data into something the Open A…"
+2026-12-22T13:36:15.374Z,@ainova-systems/herdr-code,0.2.2,dmitrijz,MIT,65384,"A Code button before Files in Herdr Desktop: open the active terminal's folder in VS Code, locally or over Remote - SSH."
+2026-12-22T13:36:37.749Z,@openautoforum/server,0.2.0,weslleysr,Apache-2.0,9999701,"Open Auto MCP server core: active brand pack runtime, tools and widgets for agentic retail automotive experiences"
+2026-12-22T13:36:42.955Z,@cratis/showrunner.controlroom,5.14.0,einari,MIT,262233,"Generated TypeScript proxies for the Showrunner control room: environments, enrollments, liveness and restart over a tunnel the environment opens, built on Cratis Arc."
+2026-12-22T13:36:45.377Z,@cratis/showrunner.controlroom.react,5.14.0,einari,MIT,224294,"React components for the Showrunner control room: the environments a control plane operates, their enrollment, liveness and restart, built on Cratis Arc and Cratis Components and themable through its…"
+2026-12-22T13:36:49.522Z,chartjs-crypto-live,0.2.0,algotradingdaisy,MIT,102593,"Real-time crypto order book depth, mid-price stream, and 10-exchange spread dashboard built with Chart.js v4 and TypeScript."
+2026-12-22T13:36:54.566Z,@openautoforum/example-oem,0.2.0,weslleysr,Apache-2.0,42202,Fictional OEM brand pack (Kestrel Motors) for Open Auto: invented demo data for the default demo
+2026-12-22T13:36:57.03Z,@openautoforum/cli,0.2.0,weslleysr,Apache-2.0,83064,"Open Auto command line: start a demo MCP server (optionally behind a public HTTPS tunnel), validate brand packs and smoke-test deployments"
+2026-12-22T13:37:02.083Z,crypto-copilotkit-agent,0.2.0,algotradingdaisy,MIT,91843,"Strict TypeScript CopilotKit Runtime and React Generative UI starter for live crypto market data across 10 exchanges via Siebly SDKs, with Hyperliquid funding, order books, candles, vault positions a…"
+2026-12-22T13:37:11.111Z,hono-crypto-market-api,0.2.0,algotradingdaisy,MIT,122793,Typed Hono v4 REST and SSE crypto market data gateway across 10 exchanges with live Hyperliquid WebSocket streaming and Hono RPC client.
+2026-12-22T13:37:23.139Z,express-crypto-market-api,0.2.0,algotradingdaisy,MIT,132075,"Express 5 TypeScript REST, OpenAPI 3.1, analytics, and Server-Sent Events (SSE) market data API for Hyperliquid perpetuals and 10 crypto exchanges. No API keys needed."
+2026-12-22T13:38:24.334Z,@ohos-ports/wbce-d9-extensions-sdk,10.2.1-beta.1,glora_li,,62545,A toolkit to develop extensions to extend Directus
+2026-12-22T13:38:28.961Z,@goaldy/sdk,13.0.0,nisantagar,MIT,979383,"Everything a Goaldy plugin author needs: the contract between Goaldy, its plugin host and a plugin."
+2026-12-22T13:38:40.485Z,@asqueel/asqueel-migration-engine-darwin-arm64,0.5.0,gioporcari,Apache-2.0,71074567,Rust engine of asqueel-migration for Node.js and Bun
+2026-12-22T13:38:50.949Z,@tabro/agent-kit,1.6.0,ziyunhx,UNLICENSED,84503,安装或更新煦野剧场 CLI 及 Codex、Claude Code 官方 Skills
+2026-12-22T13:39:21.633Z,@karmaniverous/repo-tools,0.1.0,eponymous,BSD-3-Clause,283677,"Shared tooling for karmaniverous repos: presets, synced files and scripts, and the release process."
+2026-12-22T13:39:31.122Z,fleet-skill,1.1.0,daxter_esc,MIT,33530,"Install and update the fleet skill for Claude Code, OpenCode, Codex and more."
+2026-12-22T13:39:38.899Z,@backstage/cli-module-report-api,0.0.1-next.0,patriko,Apache-2.0,258073,"CLI module for generating Backstage API, CLI and SQL reports"
+2026-12-22T13:39:45.771Z,dotenv-codegen,0.0.1,xlameiro,MIT,225,Placeholder for the first release
+2026-12-22T13:39:49.926Z,telegram-music-party-cli,0.1.4,dhoniaridho,ISC,1937526,Self-hosted Telegram Music Party backend and dashboard CLI
+2026-12-22T13:40:33.742Z,@corsair-dev/socialfetch,0.1.1,corsair.dev,Apache-2.0,7313879,"Social Fetch plugin for Corsair: public data from TikTok, Instagram, YouTube, X, LinkedIn, Reddit and 80 more platforms, with monitors, saved searches and signed webhooks"
+2026-12-22T13:41:08.738Z,@aliou/pi-roam-neuralwatt,0.0.1,aliou,MIT,450,Placeholder package for trusted publishing setup
+2026-12-22T13:41:09.077Z,@newflow/llmtop,0.1.9,newflow,MIT,21062855,"btop-style terminal dashboard for local Ollama, vLLM, SGLang and oMLX inference"
+2026-12-22T13:41:20.497Z,@pushary/pi,0.1.0,aadilghani,MIT,153309,"Phone approvals for Pi and oh-my-pi. Pushary asks you before your coding agent runs a risky tool call, and tells you when a run finishes."
+2026-12-22T13:42:15.366Z,@focus-erp/mcp,1.0.0,3ly-5lil,MIT,28309,Official FOCUS ERP Model Context Protocol (MCP) stdio-to-HTTP proxy with OAuth 2.1 PKCE authentication.
+2026-12-22T13:42:41.532Z,@x12i/legal-docs,0.1.0,x12i,MIT,134092,"Config-driven Privacy Policy, Terms of Service, AUP, DPA, and MCP disclosure generator for websites, apps, packages, and PaaS products."
+2026-12-22T13:42:50.305Z,moecon-icons,0.1.0,moecon.icons,MIT,1105833,Animated Lucide icons for React. npx moecon-icons add bell
+2026-12-22T13:42:54.376Z,stashkey,1.0.1,singlaraghav,MIT,79848,Read secrets from your own Stashkey server. Decrypts locally; no dependencies.
+2026-12-22T13:44:42.918Z,@asqueel/asqueel-migration-engine-linux-x64-gnu,0.5.0,gioporcari,Apache-2.0,81584145,Rust engine of asqueel-migration for Node.js and Bun
+2026-12-22T13:44:55.415Z,@daugasauron/dolly-host-href,0.1.11,daugasauron,MIT,5605,Dolly's href@0 host module: name one of the page's links; the user's click opens it in a new tab.
+2026-12-22T13:45:28.747Z,@asqueel/asqueel-migration-engine,0.5.0,gioporcari,Apache-2.0,43690,Rust engine of asqueel-migration for Node.js and Bun
+2026-12-22T13:45:57.361Z,@daugasauron/dolly-package-libdolly-http,0.1.11,daugasauron,SEE LICENSE IN README.md,170026,Dolly's libdolly-http package: the http@0 module's header and client library; curl installs it.
+2026-12-22T13:46:23.853Z,playsteps,0.1.1,webkilla,MIT,46074,"Headless React interactions for custom flows, onboarding and year-in-review experiences."
+2026-12-22T13:47:03.906Z,@risaddex/dsh-plugin-tier-router,0.4.0,risaddex,MIT,166314,"Tiered delegation for DSH: subagent_explore runs a low-tier read-only child, subagent_implement a mid-tier one, and subagent_delegate lets a decision policy choose the tier from the task. The lead ke…"
+2026-12-22T13:47:13.354Z,markdownregistry,2.1.12,dotcomjack,UNLICENSED,68332,"Install agent skills and instruction files (SKILL.md, AGENTS.md, CLAUDE.md, Cursor rules) pinned to the exact version markdownregistry.com saved, see what changed upstream with its grade, and keep a…"
+2026-12-22T13:48:13.097Z,dsh-qqbot-ultra,0.5.6,xbydx,MIT,1394793,QQBot Ultra：DeepSeek Harness 的多机器人 QQ 插件。多个 QQ 机器人同时在线，在私聊和群聊里直接对话 AI。 / Multi-bot QQ plugin for DeepSeek Harness: run several QQ bots online and chat with AI in private and group chats.
+2026-12-22T13:48:51.816Z,dasta-excel-inspector,0.1.0,dastagmbh,Apache-2.0,26814,"Check XLSX files locally in a browser for hidden worksheets, rows, columns and classic cell notes."
+2026-12-22T13:50:30.87Z,@oasiswww/browser-darwin-arm64,0.1.0-prealpha.3,cosmiciron,SEE LICENSE IN LICENSE,6107319,Native OS appliances for @oasiswww/browser (darwin-arm64).
+2026-12-22T13:50:39.409Z,@oasiswww/browser,0.1.0-prealpha.2,cosmiciron,SEE LICENSE IN LICENSE,14193140,"Oasis — independent JavaScript browser engine, spatial Web Runtime, and native vector PDF publisher (Pre-Alpha)."
+2026-12-22T13:51:19.087Z,@takten/graphics3d,0.1.0-alpha.2,cyenoch,Apache-2.0,68699,"3D drawables, surfaces, lighting and model playback for Takten."
+2026-12-22T13:51:40.015Z,evm-wasm-loader,0.1.0,wighawag,MIT,210567,The typed JavaScript API shared by revm-wasm and evm2-wasm: loads an EVM compiled to WebAssembly. Contains no EVM itself.
+2026-12-22T13:51:46.488Z,evm2-wasm,0.1.0,wighawag,MIT,1453722,"UNOFFICIAL binding: evm2 (alloy-rs, MIT OR Apache-2.0) compiled to WebAssembly, with a typed JavaScript API. No Rust toolchain required."
+2026-12-22T13:52:06.598Z,@shipstatic/design,1.0.0-beta.5,shipstatic-com,SEE LICENSE IN LICENSE,192442,"ShipStatic's design in one package: the look for Tailwind CSS v4 (colors, roles, type and pieces), Charlie the sheep, the icons and the fonts."
+2026-12-22T13:52:07.309Z,@daugasauron/dolly-package-python-lsp-server,0.1.11,daugasauron,SEE LICENSE IN README.md,6382293,"Dolly's python-lsp-server package: pylsp 1.15.0, the Python language server, with Jedi and pyflakes."
+2026-12-22T13:52:33.229Z,dsh-baidu-mt,3.3.1,jijiji2006k,MIT,140948,"DeepSeek Harness plugin: machine-translation channel for structured text files (JSON incl. nested & paired source/target, CSV/TSV, SRT, plain text) served by the user's own Baidu Translate account —…"
+2026-12-22T13:52:59.015Z,@geometer/cli-darwin-arm64,0.2.0,geometer,Apache-2.0,43023792,"macOS arm64 prebuilt binaries (geo, geo-verify) for @geometer/cli."
+2026-12-22T13:52:59.39Z,loopzero-storage-mongodb,0.0.1,loopscalehq,Apache-2.0,659,"MongoDB storage for loopzero-sdk: a SessionStore with an expiring single-writer lease, and a VectorStore with exact cosine search. Placeholder: the first release is 0.1.0."
+2026-12-22T13:53:04.293Z,lowchrome,0.1.1,centopw,MIT,133523,"A linter for sloppy UI: high signal, low chrome. Strict tokens, clear hierarchy."
+2026-12-22T13:53:14.409Z,@leavewhite9088/pi-harness-bus,0.0.0-stage,leavewhite9088,,352,Temporary package placeholder for staged publishing
+2026-12-22T13:53:22.528Z,@leavewhite9088/opencode-harness-bus,0.0.0-stage,leavewhite9088,,358,Temporary package placeholder for staged publishing
+2026-12-22T13:53:22.829Z,loopzero-storage-redis,0.0.1,loopscalehq,Apache-2.0,673,"Redis and Valkey storage for loopzero-sdk: a SessionStore with an expiring single-writer lease, and a VectorStore on the Redis query engine. Placeholder: the first release is 0.1.0."
+2026-12-22T13:53:27.641Z,@geometer/cli-darwin-x64,0.2.0,geometer,Apache-2.0,48243844,"macOS x64 prebuilt binaries (geo, geo-verify) for @geometer/cli."
+2026-12-22T13:53:39.352Z,@daugasauron/dolly-package-emacs,0.1.11,daugasauron,SEE LICENSE IN README.md,65230247,"Dolly's emacs package: emacs, GNU Emacs for the terminal, and etags."
+2026-12-22T13:53:40.345Z,@testnir/runner,0.1.0,testnir,UNLICENSED,1382022,Runs Testnir test automations on your machine or in CI.
+2026-12-22T13:53:47.352Z,loopzero-storage-mysql,0.0.1,loopscalehq,Apache-2.0,583,MySQL storage for loopzero-sdk: a SessionStore with a single-writer lease held as a named lock. Placeholder: the first release is 0.1.0.
+2026-12-22T13:53:49.042Z,@daugasauron/dolly-package-zsh,0.1.11,daugasauron,SEE LICENSE IN README.md,3902469,"Dolly's zsh package: the Z shell, with its line editor, completion and prompt themes."
+2026-12-22T13:53:54.378Z,@geometer/cli-linux-x64,0.2.0,geometer,Apache-2.0,51019041,"Linux x64 prebuilt binaries (geo, geo-verify) for @geometer/cli."
+2026-12-22T13:53:55.622Z,effect-crypto-exchange,0.2.0,algotradingdaisy,MIT,83613,"Effect TypeScript services, layers, typed errors and scoped WebSocket streams for Hyperliquid perpetuals and 10 crypto exchanges, with zero API keys required."
+2026-12-22T13:54:00.524Z,@daugasauron/dolly-package-libdolly-aretha,0.1.11,daugasauron,SEE LICENSE IN README.md,166801,"Dolly's libdolly-aretha package: the aretha@0 module's header, windows as files; tina is its client."
+2026-12-22T13:54:05.952Z,@apitester/apitester-cli,1.0.0,apitester-devbug,MIT,200869,"Command-line interface for API Tester - run collections, manage workspaces, and test APIs from the terminal."
+2026-12-22T13:54:12.892Z,loopzero-storage-dynamodb,0.0.1,loopscalehq,Apache-2.0,576,DynamoDB storage for loopzero-sdk: a SessionStore with an expiring single-writer lease. Placeholder: the first release is 0.1.0.
+2026-12-22T13:54:17.239Z,@geometer/cli-linux-arm64,0.2.0,geometer,Apache-2.0,42257497,"Linux arm64 prebuilt binaries (geo, geo-verify) for @geometer/cli."
+2026-12-22T13:54:18.529Z,@wervt/ui-mobile,0.0.1,niki2k1,MIT,42878,"Nuxt layer for phone-first Nuxt UI apps: iOS-style tab bar, nav bar, sheets and lists, laid out for tablets and desktops too."
+2026-12-22T13:54:20.879Z,@munar/desktop,0.3.0,kyooni18,,25681,Optional Tauri 2 system WebView host and scoped native services for Mün.
+2026-12-22T13:54:21.855Z,@geometer/cli,0.2.1,geometer,Apache-2.0,21832,"Zero-setup npm distribution for the Geometer CLI (geo) and offline receipt verifier (geo-verify): local Charter MCP wizard, pre-launch fault testing, benchmarking, and offline verification."
+2026-12-22T13:54:22.888Z,@munar/execution,0.3.0,kyooni18,,199233,"Shared resident-buffer, execution telemetry, and frame-budget substrate for Mün runtimes."
+2026-12-22T13:54:25.085Z,@munar/animation,0.3.0,kyooni18,,417255,"Renderer-agnostic Mün animation runtime with JS/WASM/Worker execution, gestures, timelines, transitions, scroll linking, constraints, and GPU/canvas adapters."
+2026-12-22T13:54:27.958Z,@munar/core,0.3.0,kyooni18,,1676126,"SwiftUI-inspired JavaScript View graphs, state, layout, and modifiers."
+2026-12-22T13:54:30.573Z,@munar/compiler,0.3.0,kyooni18,,1832692,Compiler for canonical .mun source and Mün Semantic UI IR.
+2026-12-22T13:54:32.697Z,@munar/progressive-blur,0.3.0,kyooni18,,44923,Internal implementation of Mün's opt-in progressive blur. Import it from @munar/ui/progressive-blur; this package name remains for compatibility.
+2026-12-22T13:54:35.247Z,@munar/react,0.3.0,kyooni18,,719347,React renderer for the renderer-independent Mün core.
+2026-12-22T13:54:37.187Z,@munar/legacy-react,0.3.0,kyooni18,,7759,Legacy React and compiler compatibility layer for Mün.
+2026-12-22T13:54:39.136Z,@munar/vite,0.3.0,kyooni18,,2744,Vite integration for the Mün compiler.
+2026-12-22T13:54:41.122Z,@munar/vue,0.3.0,kyooni18,,170523,Vue renderer and explicit interop bridges for the renderer-independent Mün core.
+2026-12-22T13:54:43.728Z,@munar/web,0.3.0,kyooni18,,1654660,"Primary DOM, HTML, and hydration renderer for Mün View graphs."
+2026-12-22T13:54:46.273Z,@munar/astro,0.3.0,kyooni18,,71000,First-class Astro renderer and embedded @mun integration for Mün.
+2026-12-22T13:54:48.819Z,@munar/ui,0.3.0,kyooni18,,1626714,"SwiftUI-like frontend language, compiler and reactive web runtime."
+2026-12-22T13:54:50.997Z,@munar/create,0.3.0,kyooni18,,2184,"Create a canonical native Mün application, with explicit Web compatibility scaffolding."
+2026-12-22T13:54:53.598Z,loopzero-storage-clickhouse,0.0.1,loopscalehq,Apache-2.0,608,ClickHouse storage for loopzero-sdk: a SessionStore that keeps agent sessions in a ClickHouse table. Placeholder: the first release is 0.1.0.
+2026-12-22T13:55:07.821Z,@waste-warrior/tokens,0.1.0,chippr-wouter,SEE LICENSE IN LICENSE,28913,"Waste Warrior's design tokens: one source, with CSS for the site and web app and values for the native app."
+2026-12-22T13:55:09.168Z,@axelune/core,0.1.1,axelune,MIT,983905,"Framework-agnostic engine of Axelune UI: design tokens, themes, component styles, icons, data-grid and chart engines."
+2026-12-22T13:55:10.458Z,@waste-warrior/brand,0.1.0,chippr-wouter,SEE LICENSE IN LICENSE,389622,"Waste Warrior's clay ingredients, objects and logo."
+2026-12-22T13:55:12.551Z,@waste-warrior/web,0.1.0,chippr-wouter,SEE LICENSE IN LICENSE,4887,Waste Warrior's React components for the site and the web app.
+2026-12-22T13:55:13.152Z,@axelune/angular,0.1.1,axelune,MIT,9385155,"Axelune UI components for Angular: signal-based, zoneless, themeable, accessible."
+2026-12-22T13:55:14.893Z,@waste-warrior/native,0.1.0,chippr-wouter,SEE LICENSE IN LICENSE,5435,"Waste Warrior's React Native components, on NativeWind."
+2026-12-22T13:55:23.575Z,@publira/commitlint-plugin-header-cjk,0.1.0,ykzts,Apache-2.0,15854,commitlint rule that keeps CJK characters out of commit headers
+2026-12-22T13:55:25.376Z,@publira/git-trailers,0.1.0,ykzts,Apache-2.0,20495,Parser that reads trailers from a commit message the way Git does
+2026-12-22T13:55:27.523Z,@publira/commitlint-plugin-agent-attribution,0.1.0,ykzts,Apache-2.0,22062,"commitlint rule that rejects AI authorship, session links and generated-by footers"
+2026-12-22T13:55:28.513Z,statusnotes,0.1.0,jasonfieldkit,MIT,35086,"CLI that prints a reference note for an HTTP status code (what it means, when to send it, how clients should react). Experimental test project."
+2026-12-22T13:55:29.522Z,@publira/commitlint-plugin-agent-disclosure,0.1.0,ykzts,Apache-2.0,21574,commitlint rule that requires an Assisted-by trailer when a coding agent commits
+2026-12-22T13:55:31.332Z,@publira/commitlint-plugin-assisted-by-format,0.1.0,ykzts,Apache-2.0,17688,commitlint rule that validates Assisted-by trailers
+2026-12-22T13:55:33.523Z,@publira/commitlint-config,0.1.0,ykzts,Apache-2.0,30206,Shareable commitlint configuration for Publira repositories
+2026-12-22T13:55:38.382Z,@roam-agent/roam-ui-fly,0.1.0,sherocktong,MIT,68895,"Roam/Pi package: an in-agent tool that builds HTML prototypes, slide decks and narrated HTML videos with locally generated TTS audio, in any language."
+2026-12-22T13:55:48.452Z,loopzero-vector-qdrant,0.0.1,loopscalehq,Apache-2.0,645,"A Qdrant vector store for loopzero-sdk: retrieval indexes kept as Qdrant collections, with cosine scores and metadata filters. Placeholder: the first release is 0.1.0."
+2026-12-22T13:56:09.069Z,@ohos-ports/async-writer,2.1.3-beta.0,glora_li,Apache-2.0,47790,The async-writer module makes it possible to asynchronously write data to an output stream while still flushing out bytes in the correct order
+2026-12-22T13:56:10.828Z,mthop,0.1.0,prodevcom,MIT,77065,"Let coding agents on one machine message each other, across tools and accounts. Local only."
+2026-12-22T13:56:14.366Z,loopzero-vector-chroma,0.0.1,loopscalehq,Apache-2.0,645,"A Chroma vector store for loopzero-sdk: retrieval indexes kept as Chroma collections, with cosine scores and metadata filters. Placeholder: the first release is 0.1.0."
+2026-12-22T13:56:26.746Z,catalyst-mc-linux-x64,0.0.0,leifiyo,GPL-3.0-only,406,Placeholder until the first Catalyst release.
+2026-12-22T13:56:29.485Z,catalyst-mc-linux-arm64,0.0.0,leifiyo,GPL-3.0-only,408,Placeholder until the first Catalyst release.
+2026-12-22T13:56:32.053Z,catalyst-mc-darwin-x64,0.0.0,leifiyo,GPL-3.0-only,407,Placeholder until the first Catalyst release.
+2026-12-22T13:56:34.842Z,catalyst-mc-darwin-arm64,0.0.0,leifiyo,GPL-3.0-only,409,Placeholder until the first Catalyst release.
+2026-12-22T13:56:57.784Z,stalecron,0.1.0,1vannce,MIT,37659,"Checks scheduled GitHub Actions workflows and reports which are failing, disabled, or about to be disabled."
+2026-12-22T13:57:50.31Z,loopzero-vector-weaviate,0.0.1,loopscalehq,Apache-2.0,659,"A Weaviate vector store for loopzero-sdk: retrieval indexes kept as Weaviate collections, with cosine scores and metadata filters. Placeholder: the first release is 0.1.0."
+2026-12-22T13:58:06.808Z,@ohos-ports/ai-functions,2.4.0-beta.1,glora_li,MIT,1532038,Core AI primitives for building intelligent applications
+2026-12-22T13:58:31.373Z,@museum-kits/scroll-scenes,0.1.0,amado2026,MIT,104346,"Illustrated scroll scenes drawn in code, to copy and own. Native scrolling, reduced motion, right to left, no dependencies. Taken from https://islam.museum, where the originals run live."
+2026-12-22T13:59:18.812Z,gongzhonghao-release,1.0.0,joelwang,MIT,1483985,微信公众号草稿箱 MCP Server：将文章、封面与正文图片写入公众号草稿箱，由人工在公众号后台确认发布，不会自动群发。
+2026-12-22T14:00:36.602Z,crypto-ink-tui,0.2.0,algotradingdaisy,MIT,77144,"Interactive React Ink terminal dashboard (TUI) for Hyperliquid perps and cross-exchange crypto prices, spreads and latency across 10 exchanges via the Siebly TypeScript SDKs. No API keys needed."
+2026-12-22T14:00:50.623Z,@dev-usma-07/sanitization,0.1.1,dev-usma-07,Apache-2.0,75302,@dev-usma-07/sanitization — part of the Tessa SDK
+2026-12-22T14:00:55.355Z,@camunda/access-management-ui,0.1.0,volodymyr-camunda,LicenseRef-Camunda-1.0,11576,"Shared access-management UI for Hub, the Orchestration Cluster and Optimize. Each product connects to it through a host adapter."
+2026-12-22T14:01:00.417Z,@backstage/repo-tools-defaults,0.0.1-next.0,patriko,Apache-2.0,3752,Default set of CLI modules for the Backstage repo tools CLI
+2026-12-22T14:01:12.631Z,catalyst-mc,0.0.0,leifiyo,GPL-3.0-only,396,Placeholder until the first Catalyst release.
+2026-12-22T14:01:15.648Z,@catalystmc/cli-linux-x64,0.0.0,leifiyo,GPL-3.0-only,410,Placeholder until the first Catalyst release.
+2026-12-22T14:01:20.089Z,@catalystmc/cli-linux-arm64,0.0.0,leifiyo,GPL-3.0-only,412,Placeholder until the first Catalyst release.
+2026-12-22T14:01:51.884Z,@dev-usma-07/schema,0.1.1,dev-usma-07,Apache-2.0,99861,@dev-usma-07/schema — part of the Tessa SDK
+2026-12-22T14:02:05.702Z,dedalo-cli,0.2.0,lucas-araujo-dev,MIT,148565,"Agent Skills para o ciclo de desenvolvimento, da ideia ao PR mergeado: setup, regras, produto, cards, execução test-first, ataque local e review. Agnóstico a modelo, agente, linguagem e ferramentas."
+2026-12-22T14:02:08.209Z,@ohos-ports/casbin-prisma-adapter,1.12.0-beta.0,glora_li,,36089,Prisma adapter for Casbin
+2026-12-22T14:02:19.352Z,dsh-prompt-improver,1.8.0,wang235-cell,MIT,203827,DeepSeek Harness 对话输入框右下角「增强提示词」按钮：Host LLM 迭代收敛优化，本地规则引擎兜底，评分与上下文采集 | Prompt enhancer button for the DSH composer: iterative LLM optimization with a local rule-engine fallback
+2026-12-22T14:02:23.4Z,loopzero-vector-opensearch,0.0.1,loopscalehq,Apache-2.0,677,"An OpenSearch vector store for loopzero-sdk: retrieval indexes kept as OpenSearch k-NN indexes, with cosine scores and metadata filters. Placeholder: the first release is 0.1.0."
+2026-12-22T14:02:30.963Z,@dev-usma-07/serialization,0.1.1,dev-usma-07,Apache-2.0,34766,@dev-usma-07/serialization — part of the Tessa SDK
+2026-12-22T14:02:31.949Z,@catalystmc/cli-darwin-x64,0.0.0,leifiyo,GPL-3.0-only,411,Placeholder until the first Catalyst release.
+2026-12-22T14:02:34.291Z,zeiban-vision,0.10.0,ikenokazuki,Apache-2.0,36196610,Photo pack for zeiban: lets it use a product photo together with the text
+2026-12-22T14:02:35.191Z,@catalystmc/cli-darwin-arm64,0.0.0,leifiyo,GPL-3.0-only,413,Placeholder until the first Catalyst release.
+2026-12-22T14:02:38.106Z,@catalystmc/cli-win32-x64,0.0.0,leifiyo,GPL-3.0-only,410,Placeholder until the first Catalyst release.
+2026-12-22T14:02:41.185Z,loopzero-vector-elasticsearch,0.0.1,loopscalehq,Apache-2.0,740,"An Elasticsearch vector store for loopzero-sdk: retrieval indexes kept as Elasticsearch indexes with a dense_vector field, with cosine scores and metadata filters. Placeholder: the first release is 0…"
+2026-12-22T14:03:19.03Z,@dev-usma-07/clipboard,0.1.1,dev-usma-07,Apache-2.0,129402,@dev-usma-07/clipboard — part of the Tessa SDK
+2026-12-22T14:03:42.527Z,loopzero-fs-s3,0.0.1,loopscalehq,Apache-2.0,711,"An Amazon S3 filesystem backend for loopzero-sdk: agent file tools read and write objects under a key prefix of a bucket, on AWS or any S3-compatible server such as MinIO. Placeholder: the first rele…"
+2026-12-22T14:03:46.591Z,@ohos-ports/remark-mdc-edge,3.6.0-29333381.8558577-beta.0,glora_li,MIT,82282,Remark plugin to support MDC syntax
+2026-12-22T14:03:48.116Z,@dev-usma-07/formatting,0.1.1,dev-usma-07,Apache-2.0,55823,@dev-usma-07/formatting — part of the Tessa SDK
+2026-12-22T14:04:06.541Z,loopzero-fs-gcs,0.0.1,loopscalehq,Apache-2.0,626,A Google Cloud Storage filesystem backend for loopzero-sdk: agent file tools read and write objects under a prefix of a bucket. Placeholder: the first release is 0.1.0.
+2026-12-22T14:04:10.999Z,where-did-my-tokens-go,0.3.0,lukiiiz22,MIT,411996,Profile Codex and Claude Code sessions locally. Find repeated tool output and inspect token usage.
+2026-12-22T14:04:19.994Z,@dev-usma-07/tables,0.1.1,dev-usma-07,Apache-2.0,56713,@dev-usma-07/tables — part of the Tessa SDK
+2026-12-22T14:04:20.245Z,@aurocx/lpd-decision-engine,1.0.0,npmaurocx,UNLICENSED,876967,"Launchpad decisioning engine: runs a workflow (a program of checks and risk treatments) against a case, with the catalog it reads, provider result collection, workflow routing and the case types. Pur…"
+2026-12-22T14:04:28.953Z,vector-qr,1.0.0,recovered,MPL-2.0,217747,"QR codes as clean SVG, for screens, print and laser engraving: filled merged outlines, styles, logos and shapes, with no dependency."
+2026-12-22T14:04:30.481Z,@idimon4uk/fflag-sdk,0.1.0,idimon4uk,UNLICENSED,15444,Node.js client for the fflag feature flag evaluation API.
+2026-12-22T14:04:35.371Z,@open-patterns/opf-cli,0.5.0,ksons3d,Apache-2.0,59991,"One command for Open Pattern Format (OPF) garment patterns: verify documents, convert from and to DXF, and draw them as SVG"
+2026-12-22T14:04:51.609Z,@mugustz/forum-memory,0.1.0,mugustz,MIT,141602,Read-only forum for explicit workspace knowledge stored as strict Markdown with a SQLite search index.
+2026-12-22T14:05:11.538Z,@llms-txt-wg/validator,0.1.1,envoku,CC0-1.0,30515,Zero-dependency validator for llms.txt files based on the llms-txt-wg specification
+2026-12-22T14:05:19.247Z,@youraystellar/eidraw-cli,0.1.0-beta.1,youraystellar,MIT,144137,Eidraw の記録のモデルの CLI。スキーマのファイルに沿って、Markdown や YAML のファイルを、端末から記録として探し、書き換え、確かめる（β 版）
+2026-12-22T14:06:00.802Z,@dev-usma-07/mentions,0.1.1,dev-usma-07,Apache-2.0,43550,@dev-usma-07/mentions — part of the Tessa SDK
+2026-12-22T14:06:13.958Z,vibestackbr,1.0.0,vibestackbr,UNLICENSED,54797,"Publica apps na Vibestack direto do computador, pelo Claude Code ou pelo Codex."
+2026-12-22T14:06:32.469Z,@dev-usma-07/media,0.1.1,dev-usma-07,Apache-2.0,121891,@dev-usma-07/media — part of the Tessa SDK
+2026-12-22T14:07:14.327Z,@dev-usma-07/links,0.1.1,dev-usma-07,Apache-2.0,37807,@dev-usma-07/links — part of the Tessa SDK
+2026-12-22T14:07:46.563Z,@dev-usma-07/html-fidelity,0.1.1,dev-usma-07,Apache-2.0,193993,@dev-usma-07/html-fidelity — part of the Tessa SDK
+2026-12-22T14:08:13.973Z,@dev-usma-07/email,0.1.1,dev-usma-07,Apache-2.0,86482,@dev-usma-07/email — part of the Tessa SDK
+2026-12-22T14:08:30.215Z,scopemw,0.1.0,brighteyekid,MIT,95808,"Zero-dependency runtime multi-tenant isolation & BOLA/IDOR guard for Prisma, Drizzle, and Node.js."
+2026-12-22T14:08:41.373Z,@ohos-ports/stdlib-random-base-invgamma,0.2.2-beta.0,glora_li,Apache-2.0,65640,Inverse gamma distributed pseudorandom numbers.
+2026-12-22T14:08:44.832Z,@huefold/sdk,1.2.0,huefold,MIT,63823,"Official TypeScript SDK for the HueFold Platform API: designs, templates, assets, renders, AI generation, batches, webhooks and automations."
+2026-12-22T14:09:05.039Z,miopa,0.1.0,iwizsophy,MIT,330133,Local registry proxy for npm and pnpm with package source routing and version controls
+2026-12-22T14:09:08.197Z,@dev-usma-07/import-export,0.1.1,dev-usma-07,Apache-2.0,575542,@dev-usma-07/import-export — part of the Tessa SDK
+2026-12-22T14:09:24.713Z,@europeum-ebsi/vcdm1.1-authorisation-to-onboard-schema,1.0.0-rc.0,europeum.yannick,EUPL-1.2,68897,EBSI Verifiable Authorisation To Onboard (VCDM 1.1)
+2026-12-22T14:09:41.463Z,@europeum-ebsi/vcdm2.0-authorisation-to-onboard-schema,1.0.0-rc.0,europeum.yannick,EUPL-1.2,79892,EBSI Verifiable Authorisation To Onboard (VCDM 2.0)
+2026-12-22T14:09:45.487Z,@dev-usma-07/core,0.1.1,dev-usma-07,Apache-2.0,111992,@dev-usma-07/core — part of the Tessa SDK
+2026-12-22T14:10:22.551Z,@dev-usma-07/ai,0.1.1,dev-usma-07,Apache-2.0,57656,@dev-usma-07/ai — part of the Tessa SDK
+2026-12-22T14:10:48.863Z,@dev-usma-07/i18n,0.1.1,dev-usma-07,Apache-2.0,197895,@dev-usma-07/i18n — part of the Tessa SDK
+2026-12-22T14:10:54.98Z,fsdigest-win32-arm64-msvc,0.0.0-placeholder,pricemi115,MIT OR Apache-2.0,572,Placeholder; the real fsdigest Windows arm64 binary package is published separately.
+2026-12-22T14:10:59.122Z,dsh-world-life,0.1.0,yunyun-fish,MIT,4757850,小屋世界（DSH 版）——一座会自己过日子的小城。在 DeepSeek Harness 里过日子：钓鱼、打工、摆摊、种田、养鸡、斗地主，五座城一百多处地方。
+2026-12-22T14:10:59.275Z,gencn,0.1.0,aidanzealley,Apache-2.0,96731,"Live, generated views made from your own shadcn components, on json-render."
+2026-12-22T14:11:11.034Z,@dev-usma-07/ui,0.1.1,dev-usma-07,Apache-2.0,301687,@dev-usma-07/ui — part of the Tessa SDK
+2026-12-22T14:11:17.292Z,@pergunta/cli,0.1.0,fristicool,MIT,16211,Forms-as-code CLI & CI fixture runner for Pergunta
+2026-12-22T14:11:29.564Z,toktreemap,1.0.0,ly3281268,MIT,630329,"Visual AI context packer, interactive token treemap, dependency picker, and automatic secret redactor (CLI + Local Web UI)."
+2026-12-22T14:11:39.95Z,@coder-harness/libreoffice-kit-wasm,0.0.0-stage,iflip721,,357,Temporary package placeholder for staged publishing
+2026-12-22T14:11:44.399Z,@distilled.cloud/bunny,0.0.0,pear-alchemy,Apache-2.0,722,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:11:48.628Z,@distilled.cloud/confluence,0.0.0,pear-alchemy,Apache-2.0,737,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:11:52.53Z,@dev-usma-07/angular,0.1.1,dev-usma-07,Apache-2.0,28720,@dev-usma-07/angular — part of the Tessa SDK
+2026-12-22T14:11:52.993Z,@distilled.cloud/dev,0.0.0,pear-alchemy,Apache-2.0,815,Dev-time internals of the distilled SDKs: the code generator and test helpers.
+2026-12-22T14:11:57.16Z,@distilled.cloud/dropbox,0.0.0,pear-alchemy,Apache-2.0,728,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:11:58.761Z,@coder-harness/libreoffice-kit-darwin-arm64,0.0.0-stage,iflip721,,365,Temporary package placeholder for staged publishing
+2026-12-22T14:12:01.287Z,@distilled.cloud/expo,0.0.0,pear-alchemy,Apache-2.0,719,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:06.266Z,@distilled.cloud/gitlab,0.0.0,pear-alchemy,Apache-2.0,725,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:10.497Z,@distilled.cloud/google,0.0.0,pear-alchemy,Apache-2.0,725,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:14.731Z,@distilled.cloud/nanocode,0.0.0,pear-alchemy,Apache-2.0,731,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:16.727Z,@coder-harness/libreoffice-kit-darwin-x64,0.0.0-stage,iflip721,,363,Temporary package placeholder for staged publishing
+2026-12-22T14:12:17.813Z,@dev-usma-07/collab,0.1.1,dev-usma-07,Apache-2.0,73632,@dev-usma-07/collab — part of the Tessa SDK
+2026-12-22T14:12:18.996Z,@distilled.cloud/runreveal,0.0.0,pear-alchemy,Apache-2.0,734,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:23.699Z,@distilled.cloud/surrealdb-cloud,0.0.0,pear-alchemy,Apache-2.0,752,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:28.178Z,@distilled.cloud/ticketco,0.0.0,pear-alchemy,Apache-2.0,731,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:32.324Z,@distilled.cloud/tiktok,0.0.0,pear-alchemy,Apache-2.0,725,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:36.313Z,@distilled.cloud/verified-inc,0.0.0,pear-alchemy,Apache-2.0,743,"🐣 This package name has been claimed with [fledgling](https://github.com/dmno-dev/fledgling) for [https://github.com/alchemy-run/distilled](https://github.com/alchemy-run/distilled), and a real relea…"
+2026-12-22T14:12:40.484Z,@coder-harness/libreoffice-kit-linux-arm64-glibc,0.0.0-stage,iflip721,,370,Temporary package placeholder for staged publishing
+2026-12-22T14:12:42.888Z,@dev-usma-07/collaboration,0.1.1,dev-usma-07,Apache-2.0,33525,@dev-usma-07/collaboration — part of the Tessa SDK
+2026-12-22T14:12:57.03Z,aisaaskit,0.2.23,convee,MIT,1404,"AISaaS Kit CLI — scaffold, verify, evaluate, and deploy Edge-first AI SaaS apps on Cloudflare Workers"
+2026-12-22T14:13:01.264Z,create-aisaaskit,0.2.23,convee,MIT,3054,Create a new Edge-first AI SaaS app with AISaaS Kit (npm create aisaaskit@latest)
+2026-12-22T14:13:05.195Z,@coder-harness/libreoffice-kit-linux-x64-glibc,0.0.0-stage,iflip721,,368,Temporary package placeholder for staged publishing
+2026-12-22T14:13:24.368Z,@coder-harness/libreoffice-kit-win32-arm64,0.0.0-stage,iflip721,,364,Temporary package placeholder for staged publishing
+2026-12-22T14:13:25.283Z,@quickbuilder.io/image-editor,1.0.0,ashikmahmud137,MIT,1585173,"Headless image editing state, geometry and browser rendering for Quick Builder"
+2026-12-22T14:13:42.979Z,@coder-harness/libreoffice-kit-win32-x64,0.0.0-stage,iflip721,,362,Temporary package placeholder for staged publishing
+2026-12-22T14:13:46.45Z,@coder-harness/libreoffice-kit,0.0.0-stage,iflip721,,352,Temporary package placeholder for staged publishing
+2026-12-22T14:14:13.04Z,@dev-usma-07/element,0.1.1,dev-usma-07,Apache-2.0,32859,@dev-usma-07/element — part of the Tessa SDK
+2026-12-22T14:14:16.95Z,@nomadical/repo-atlas,0.1.0,nomadical,MIT,1003454,"An architecture map of a GitHub org, built from its repos"
+2026-12-22T14:14:16.961Z,@kihara777/dsh-api-balance,0.3.0-rc.4,kihara777,SEE LICENSE IN LICENSE,887942,用量环 — DeepSeek Harness API 用量余额插件：在用量圆环弹出面板中查看账户余额、用量明细、消耗图表与服务状态，并支持本地 Breeze 语音提醒与模型/克隆音色设置
+2026-12-22T14:14:19.72Z,stillpatched,0.0.0-stage,erikgg98,,334,Temporary package placeholder for staged publishing
+2026-12-22T14:14:32.182Z,pipedm-mcp,1.1.3,twinalien,MIT,40734,Zero-dependency stdio bridge for the 24/7 PipeDM Remote MCP server. Ban-safe multi-social DM CRM with human-in-the-loop drafts.
+2026-12-22T14:14:48.228Z,@simeor/mycrypt,1.0.0,simeor,MIT,4492,Encrypt and decrypt text with a password
+2026-12-22T14:16:23.271Z,@ohos-ports/deps-ok,1.4.1-beta.1,glora_li,MIT,19304,Fast checking of top level dependencies based on version numbers (OpenHarmony port)
+2026-12-22T14:16:25.879Z,viper402-agentkit,0.1.0,viper402,MIT,45547,Coinbase AgentKit ActionProvider for the Viper402 x402 Solana + Base pre-trade safety API: 10 actions (5 Solana + 5 Base) with dual-rail Base/Solana USDC x402 V2 payments and fail-closed safety
+2026-12-22T14:17:37.365Z,@neaguio/design-system-cli,0.6.1,neaguio,MIT,801724,"ds command for @neaguio/design-system: find components and templates, inspect props and variants, and list design tokens."
+2026-12-22T14:18:18.695Z,@neaguio/design-system-icons,0.0.0-stage,neaguio,,350,Temporary package placeholder for staged publishing
