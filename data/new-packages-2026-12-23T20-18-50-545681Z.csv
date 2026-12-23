@@ -1,0 +1,206 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-23T19:16:04.449Z,@graftweb/pack,0.1.1,mirrorange,Apache-2.0,69098,"Build and check Graft app packages (.graft): in the browser, in Node, and from the command line"
+2026-12-23T19:16:09.168Z,@graftweb/app,0.1.1,mirrorange,Apache-2.0,231954,"Graft app SDK: connect to the host, expose and call methods, events, storage"
+2026-12-23T19:16:13.245Z,@graftweb/app-fs,0.1.1,mirrorange,Apache-2.0,31575,A node:fs/promises-style subset over Graft app storage
+2026-12-23T19:16:17.472Z,@graftweb/sqlite,0.1.1,mirrorange,Apache-2.0,37901,SQLite (the official sqlite-wasm build) on Graft app storage
+2026-12-23T19:16:22.855Z,@graftweb/host,0.1.1,mirrorange,Apache-2.0,769507,"Graft host SDK: install, load and talk to sandboxed apps, and serve their storage"
+2026-12-23T19:16:27.463Z,@graftweb/host-tauri,0.1.1,mirrorange,Apache-2.0,22412,"Graft hosts in Tauri: apps served by a custom protocol, one origin per app, and storage on disk"
+2026-12-23T19:16:31.955Z,@graftweb/runtime,0.1.1,mirrorange,Apache-2.0,162465,Graft runtime origin: loader page and service worker that serve app packages
+2026-12-23T19:16:36.151Z,@graftweb/react,0.1.1,mirrorange,Apache-2.0,38483,React bindings for Graft hosts and apps
+2026-12-23T19:16:40.248Z,@lmx.labs/sdk,0.1.0,jlineen,MIT,72521,"Check x402 endpoints against LMX Labs before your agent pays, with local spend caps. Fails open."
+2026-12-23T19:16:40.265Z,@graftweb/vue,0.1.1,mirrorange,Apache-2.0,42709,Vue bindings for Graft hosts and apps
+2026-12-23T19:16:44.739Z,@graftweb/svelte,0.1.1,mirrorange,Apache-2.0,26748,"Svelte bindings for Graft hosts and apps: stores, an action, context helpers"
+2026-12-23T19:16:49.056Z,@graftweb/devtools,0.1.1,mirrorange,Apache-2.0,38103,"A debugging panel for Graft hosts: instances, calls, subscriptions, messages, storage, errors"
+2026-12-23T19:16:53.375Z,@graftweb/vite-plugin,0.1.1,mirrorange,Apache-2.0,37213,"Vite plugin for Graft apps: graft.json, a simulated host in development, a .graft after build"
+2026-12-23T19:16:58.093Z,@graftweb/create,0.1.1,mirrorange,Apache-2.0,16380,Start a Graft app: npm create @graftweb my-app
+2026-12-23T19:17:31.059Z,@rcanoff/tailcat-napi-win32-x64-msvc,0.3.0,rcanoff,BSD-3-Clause,7917753,Native add-on of tailcat-napi for win32-x64-msvc
+2026-12-23T19:19:39.698Z,blood-vite-darwin-arm64,0.1.0,julionav,MIT,530,Native macOS arm64 binary for blood-vite
+2026-12-23T19:19:41.808Z,blood-vite,0.1.0,julionav,MIT,113563,"Drop-in Vite dev server (JS layer) rewritten in Blood — 55x faster cold start & 43x less RAM on Native, 10-37x in WebContainer, 888-1027x in Unkernel"
+2026-12-23T19:20:48.32Z,tailcat-napi,0.3.0,rcanoff,BSD-3-Clause,285486,"Encrypted, authenticated TCP streams for Node.js and Bun, powered by Rust and compatible with Go Tailcat"
+2026-12-23T19:22:36.418Z,@mychain/launcher,0.9.0,pritzlaff,,19895566,Local MyChain host for focused Nano apps
+2026-12-23T19:23:07.046Z,@gabroberge/typescript-workspace,0.1.0,gabroberge,MIT,84818,
+2026-12-23T19:23:09.119Z,pqchq,0.6.0,ainomads,Apache-2.0,684833,"Find the cryptography a quantum computer breaks in your JS/TS, Python, Java, Go and Rust repos, verify what your TLS and SSH endpoints negotiate, and plan the migration. JSON, Markdown, HTML, Cyclone…"
+2026-12-23T19:24:16.387Z,@drexel/knt-baileys,1.0.1,drexxx,SEE LICENSE IN LICENSE,4103,A customized Baileys library for Kimetsu no Tensei
+2026-12-23T19:24:23.174Z,h5-lens,0.0.0-stage,harleysiezar,,329,Temporary package placeholder for staged publishing
+2026-12-23T19:24:29.589Z,@aikuora/sdk,0.1.0,aikuora.com,Apache-2.0,53418,"Write an Aikuora Engine project in TypeScript: its connectors, its tools, its agents with their models and providers, and the build that bundles them."
+2026-12-23T19:24:44.338Z,@aikuora/client,0.1.0,aikuora.com,Apache-2.0,116783,"Talk to the agents of an Aikuora Engine project from an app, as the end user it signed in, and draw with the app's own components what the platform shows a person to answer."
+2026-12-23T19:24:47.783Z,@jimdrury/storyblok-component-schema,0.7.1,geometricpandadev,MIT,316116,Terraform-style TypeScript DSL for managing Storyblok components as code
+2026-12-23T19:25:37.75Z,kalakoh,0.1.0,khushiyant,MIT,36171774,"India's regional art as open, credited design material for AI agents and developers: MCP server, CLI, generators and a public-domain archive."
+2026-12-23T19:26:43.688Z,@aswinchembath/playwright-modern-reporter,0.2.0,aswinchembath,MIT,59176,Portable business-readable Playwright execution reports
+2026-12-23T19:26:57.621Z,rattle-lemmas,0.1.1,backend_cat,MIT AND Apache-2.0,12208190,"Find Rattle and AnTT lemmas that are already proved, and get the import or proof to paste. CLI, MCP server and a checked lemma library."
+2026-12-23T19:27:14.799Z,flightreel,0.1.0,ibxbit,MIT,12458260,"See exactly what your AI coding agent did: replayable, shareable timelines of agent sessions."
+2026-12-23T19:27:31.29Z,discord-message-react,0.1.1,cauahzz,Apache-2.0,680307,"React components that draw Discord messages the way the client does, from the JSON of the API."
+2026-12-23T19:27:36.523Z,discord-message-editor,0.1.1,cauahzz,Apache-2.0,696374,"A React editor for Discord messages, where the message itself is what you write in and drag around."
+2026-12-23T19:28:05.637Z,@enkelm/pi-roam-tailnet-darwin-arm64,0.1.1,enkelm,MIT,21621179,Prebuilt pi-tailnet binary for darwin arm64.
+2026-12-23T19:28:13.308Z,@enkelm/pi-roam-tailnet-darwin-x64,0.1.1,enkelm,MIT,23198399,Prebuilt pi-tailnet binary for darwin x64.
+2026-12-23T19:28:20.488Z,@enkelm/pi-roam-tailnet-linux-arm64,0.1.1,enkelm,MIT,21628900,Prebuilt pi-tailnet binary for linux arm64.
+2026-12-23T19:28:28.175Z,@enkelm/pi-roam-tailnet-linux-x64,0.1.1,enkelm,MIT,23316442,Prebuilt pi-tailnet binary for linux x64.
+2026-12-23T19:28:32.333Z,@enkelm/pi-roam-tailnet,0.1.1,enkelm,MIT,271023,"Dedicated embedded Tailscale (tsnet) node, HTTPS proxy, Tailnet SSO, sibling Pi discovery, Tailnet SSH machines, and port forwards for Pi Roam."
+2026-12-23T19:29:49.058Z,@nozomiishii/config,1.0.0,nozomiishii,MIT,935264,🍱 Crucial Config
+2026-12-23T19:29:55.572Z,peisar-encre,0.0.1,phothinmaung,,71677,CSS utilities for Bagan SSG
+2026-12-23T19:30:09.579Z,@kemypay/react,0.1.0,kemitegroup,MIT,167891,"KemyPay for React: get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. Provider, hooks and a ready <KemyPayCheckout /> component on top of kemypay.j…"
+2026-12-23T19:30:13.713Z,@kemypay/vue,0.1.0,kemitegroup,MIT,169198,"KemyPay for Vue 3: get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. Plugin, composables and a ready <KemyPayCheckout> component on top of kemypay…"
+2026-12-23T19:30:17.861Z,@kemypay/angular,0.1.0,kemitegroup,MIT,237761,"KemyPay for Angular: get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. provideKemyPay(), KemyPayService (signals and observables) and a ready <kem…"
+2026-12-23T19:30:21.54Z,@kemypay/wix,0.1.0,kemitegroup,MIT,50691,"Official KemyPay payment provider for Wix: get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. Implements the Wix Payment Provider service plugin (c…"
+2026-12-23T19:30:25.064Z,@apiclay/web,1.0.1,krokite,MIT,47840,"ApiClay Client Apps Web SDK — public App ID, 7-day passes, cross-tab per-second pacing, attestation hooks, and batch splitting."
+2026-12-23T19:30:50.86Z,@arx-ai/arx-sdk-client,1.0.127,centurionarx,MIT,52595,TypeScript client SDK for driving a arx Harness runtime subprocess over stdio JSON-RPC: the ArxHarness high-level turns API and the lower-level HarnessClient
+2026-12-23T19:30:55.049Z,@apiclay/react-native,1.0.0,krokite,MIT,11638,ApiClay Client Apps SDK for React Native & Expo — unified iOS/Android App ID config with secure storage and attestation hooks.
+2026-12-23T19:30:55.511Z,@arx-ai/arx-sdk-jsonrpc-demo,1.0.127,centurionarx,MIT,12650,Bin that boots an external Cordis config for the stdio JSON-RPC SDK runtime
+2026-12-23T19:30:59.856Z,@arx-ai/arx-sdk-jsonrpc-server,1.0.127,centurionarx,MIT,22704,Stdio JSON-RPC server plugin for out-of-process arx Harness SDK clients
+2026-12-23T19:31:02.246Z,understub,0.1.0,sadikaya,MIT,75937,"A stand-in for flaky or unfinished APIs: records, learns, and takes over when a service goes down."
+2026-12-23T19:31:04.797Z,@arx-ai/arx-session-persistence-sqlite,1.0.127,centurionarx,MIT,76606,SQLite durable session persistence with physical chunk-row packing
+2026-12-23T19:31:09.062Z,@arx-ai/arx-session-title-all-prompts-llm,1.0.127,centurionarx,MIT,8060,All-user-messages LLM provider plugin for arx Harness session titles
+2026-12-23T19:31:11.886Z,@apiclay/capacitor,1.0.0,krokite,MIT,15168,"ApiClay Client Apps SDK for Capacitor (Lovable / Ionic apps) — native CapacitorHttp transport, secure storage & attestation hooks."
+2026-12-23T19:31:13.374Z,@arx-ai/arx-storage-sqlite,1.0.127,centurionarx,MIT,25872,SQLite storage backend (kv facet) for the arx Harness storage hub
+2026-12-23T19:31:17.979Z,@arx-ai/arx-subagent-acp,1.0.127,centurionarx,MIT,34420,Out-of-process ACP subagent backend: drives a child agent in a spawned subprocess over the Agent Client Protocol
+2026-12-23T19:31:22.316Z,@arx-ai/arx-subagent-arx-sdk,1.0.127,centurionarx,MIT,28291,Out-of-process SDK subagent backend: drives a child arx Harness runtime subprocess over stdio JSON-RPC through the TypeScript SDK client
+2026-12-23T19:31:26.542Z,@arx-ai/arx-subagent-claude-code,1.0.127,centurionarx,MIT,43770,One-shot Claude Code subagent provider over the official Agent SDK
+2026-12-23T19:31:30.765Z,@arx-ai/arx-subagent-codex,1.0.127,centurionarx,MIT,62758,One-shot Codex subagent provider over the official app-server protocol
+2026-12-23T19:31:35.154Z,@arx-ai/arx-subprocess-e2b,1.0.127,centurionarx,MIT,82556,E2B subprocess implementation for arx Harness
+2026-12-23T19:31:39.629Z,@arx-ai/arx-tool-lsp,1.0.127,centurionarx,MIT,32781,"Model-facing lsp tool over the arx Harness LSP capability seam (ctx.lsp) — one read-only tool with goToDefinition/findReferences/goToImplementation/hover operations, one-based UTF-16 cursor coordinat…"
+2026-12-23T19:31:43.97Z,@arx-ai/arx-tool-session-query,1.0.127,centurionarx,MIT,65262,"Workspace-authorized model-facing session history search, trace, and event read tools"
+2026-12-23T19:31:48.324Z,@arx-ai/arx-tool-terminal,1.0.127,centurionarx,MIT,31899,Six model-facing persistent PTY tools with owner isolation and generic background-job integration
+2026-12-23T19:31:53.083Z,@arx-ai/arx-typert-generator,1.0.127,centurionarx,MIT,488056,TypeScript project analyzer and model-driven Typert artifact generator
+2026-12-23T19:31:57.613Z,@arx-ai/arx-web-fetch-http,1.0.127,centurionarx,MIT,32338,Anonymous public HTTP(S) fetch provider for the arx Harness web capability seam (ctx.web)
+2026-12-23T19:32:01.934Z,@arx-ai/arx-web-identity-resend,1.0.127,centurionarx,MIT,10175,Native web identity web-identity-resend
+2026-12-23T19:32:06.268Z,@arx-ai/arx-web-identity-sqlite,1.0.127,centurionarx,MIT,76448,Native web identity web-identity-sqlite
+2026-12-23T19:32:10.614Z,@arx-ai/arx-webhook,1.0.127,centurionarx,MIT,49032,Durable bounded webhook rule runtime with explicit uncertain-delivery reconciliation
+2026-12-23T19:32:14.787Z,@arx-ai/arx-webhook-github,1.0.127,centurionarx,MIT,39659,Authenticated allowlisted GitHub adapter for the durable arx webhook runtime
+2026-12-23T19:32:19.9Z,@abap/stryker-abap-lib,0.1.1,tobiashofmann,Apache-2.0,18406,"ABAP runtime class ZCL_STRYKER_ABAP (switch points) for stryker-abap, in abapGit format"
+2026-12-23T19:32:22.113Z,@abap/stryker-engine,0.1.1,tobiashofmann,Apache-2.0,565990,"ABAP mutation engine for stryker-abap: parsing, mutators, schemata"
+2026-12-23T19:32:24.105Z,@abap/stryker-plugin,0.1.1,tobiashofmann,Apache-2.0,242459,"StrykerJS plugins of stryker-abap: Ignore plugin abap-markers, TestRunner abap-unit, reporters abap-json, abap-html, abap-clear-text, abap-dashboard"
+2026-12-23T19:32:24.135Z,@abap/stryker-pipeline,0.1.1,tobiashofmann,Apache-2.0,216904,"Build pipeline of stryker-abap: schemata, optional downport, transpile, JS postprocessor, mutant mapping"
+2026-12-23T19:32:26.09Z,@abap/stryker-config,0.1.1,tobiashofmann,Apache-2.0,39765,defineAbapConfig() for stryker-abap: a Stryker configuration for ABAP mutation testing
+2026-12-23T19:32:27.99Z,@abap/stryker-cli,0.1.1,tobiashofmann,Apache-2.0,115155,"Command line interface of stryker-abap: prepare, run, explain, survivors, coverage, list-mutators"
+2026-12-23T19:32:32.33Z,@astrale-domains/ai-models,0.9.0,madavic,,66083,"`ai-models.astrale.app` exposes configured language models as permissioned Astrale graph nodes. Each `Model` names its `Author`, the company that made it, and its `Provider`, the service that runs it…"
+2026-12-23T19:32:34.433Z,seat3dmap-embed,0.1.0,yousefkadah,MIT,48850,"Embed the Seat3DMap 3D seat picker in any website: render() for JavaScript, <seat-3d-map> for HTML."
+2026-12-23T19:32:47.674Z,seat3dmap-node,0.1.0,yousefkadah,MIT,59967,"Server-side SDK for the Seat3DMap API: verify holds, book seats, manage events and verify webhooks."
+2026-12-23T19:32:57.595Z,seat3dmap-react,0.1.0,yousefkadah,MIT,23825,"React component for the Seat3DMap 3D seat picker (React 18 and 19, Next.js App Router ready)."
+2026-12-23T19:33:06.417Z,@future-agi/trajectdb,1.13.2,futureagi,Apache-2.0,349624,"Zero-dependency TypeScript/Node.js SDK for TrajectDB — the AI Agent Telemetry, Voice/Robotics Multimodal, Cognitive Memory & RLVR Database by Future AGI"
+2026-12-23T19:33:09.815Z,@future-agi/trajectdb-edge,1.13.2,futureagi,Apache-2.0,636959,"Ultra-compact zero-dependency WebAssembly local-AI database with BLAKE3 Merkle-DAG prefix dedup, FastCDC chunking, SQ8+BM25 hybrid search, bi-temporal agent memory, CRC32C micro-WAL, and Merkle delta…"
+2026-12-23T19:33:11.304Z,seat3dmap-vue,0.1.0,yousefkadah,MIT,32432,Vue 3 component and plugin for the Seat3DMap 3D seat picker (Nuxt-safe).
+2026-12-23T19:33:25.639Z,seat3dmap-svelte,0.1.0,yousefkadah,MIT,25466,Svelte 5 component and action for the Seat3DMap 3D seat picker (SvelteKit SSR-safe).
+2026-12-23T19:33:29.077Z,easysfxkit,0.1.1,eminbudak,MIT,607310,"Put clicks, keys and other small sounds on the exact moments of a finished demo video, under the sound it has, with its picture copied as it is. Every sound is made by its own code."
+2026-12-23T19:33:40.273Z,seat3dmap-angular,0.1.0,yousefkadah,MIT,60701,"Angular standalone component for the Seat3DMap 3D seat picker (Angular 19 to 22, SSR-safe)."
+2026-12-23T19:33:54.22Z,seat3dmap-react-native,0.4.0,yousefkadah,MIT,76829,"React Native component for the Seat3DMap 3D seat picker (iOS and Android, through react-native-webview)."
+2026-12-23T19:34:08.766Z,@be-partner-labs/payload-cloudflare-images,0.8.0,giorgiosaud,MIT,40237,"Imágenes con Cloudflare Image Transformations: URLs de recorte, calidad y formato, el punto focal de Payload como gravity, presets con nombre y un loader para next/image."
+2026-12-23T19:34:46.607Z,@loomboard/board,0.1.0,denn-gubsky,Apache-2.0,89402,"Presentational React Kanban board — fixed columns, host-decided moves by drag or keyboard, and cards the host fills in."
+2026-12-23T19:34:46.936Z,capacitor-app-survival,0.1.0,gabrielgvr,AGPL-3.0-only,76579,"Stops Android from killing your Capacitor app while the camera or another system screen is open, and restores the photo and the screen when it does."
+2026-12-23T19:34:46.975Z,xwk-select,2.0.0,drizzy0x,MIT,229096,"Accessible, zero-dependency searchable dropdown that progressively enhances native <select> elements with groups, tags, multi-select, and WordPress/Elementor support."
+2026-12-23T19:35:12.371Z,@noonian/sdk,0.2.0,chiweeniedijon,Apache-2.0,767320,"Core contracts for the Noonian platform: entity definitions, field-type codecs, query and hook types, and a framework-agnostic HTTP client."
+2026-12-23T19:35:14.57Z,@noonian/core,0.2.0,chiweeniedijon,AGPL-3.0-or-later,822879,"The Noonian server runtime: MongoDB data layer, lifecycle hooks, Fastify setup, auth and entity CRUD routes, and access-control enforcement."
+2026-12-23T19:35:16.383Z,@noonian/atlas,0.2.0,chiweeniedijon,Apache-2.0,69854,"Introspects a running Noonian instance into a graph of its entities, endpoints and permissions."
+2026-12-23T19:35:17.06Z,feedback-devtools-react-native,0.0.1,ohadfi,UNLICENSED,429,Reserved for Feedback DevTools. Nothing to install here yet.
+2026-12-23T19:35:18.334Z,@noonian/helix-sdk,0.2.0,chiweeniedijon,Apache-2.0,98070,Helix entity contracts and the single import for Noonian Helix app developers; re-exports @noonian/sdk.
+2026-12-23T19:35:20.261Z,@noonian/builder-studio,0.2.0,chiweeniedijon,Apache-2.0,42945,The server half of Noonian Builder Studio: build a Noonian application from inside a live development instance.
+2026-12-23T19:35:22.288Z,@noonian/helix-server,0.2.0,chiweeniedijon,AGPL-3.0-or-later,113006,"The server half of the Noonian Helix UI layer: Helix endpoints, metadata hooks, seed helpers and the startHelix entry point."
+2026-12-23T19:35:22.893Z,@totsuka/drizzle-kit,0.31.11,soulr344,MIT,10952563,
+2026-12-23T19:35:24.455Z,@noonian/cli,0.2.0,chiweeniedijon,AGPL-3.0-or-later,274308,"The Noonian developer CLI: seed export, unseed, Angular client builds, entity typegen and a dev MCP server."
+2026-12-23T19:35:26.58Z,@noonian/helix-client,0.2.0,chiweeniedijon,Apache-2.0,2011370,"The Noonian Helix Angular library: metadata-driven list, detail, edit and workspace screens, field rendering, dashboard widgets and an SCSS design system."
+2026-12-23T19:35:28.501Z,@noonian/atlas-client,0.2.0,chiweeniedijon,Apache-2.0,108842,"Angular viewer for the Noonian Atlas graph, laid out with Cytoscape and themed from Helix design tokens."
+2026-12-23T19:35:31.246Z,@noonian/builder-studio-client,0.2.0,chiweeniedijon,Apache-2.0,1791810,"Angular editing UI for Noonian Builder Studio: entity fields, layouts, navigation, permissions and access control."
+2026-12-23T19:35:33.185Z,@noonian/helix-media,0.2.0,chiweeniedijon,Apache-2.0,57331,"Photo grid and zoomable lightbox for Noonian Helix apps, built on PhotoSwipe."
+2026-12-23T19:35:35.172Z,@noonian/helix-richtext,0.2.0,chiweeniedijon,Apache-2.0,150407,"Markdown, JSON5 and code editors for Noonian Helix field types, built on TipTap and CodeMirror."
+2026-12-23T19:35:37.106Z,@noonian/etl,0.2.0,chiweeniedijon,Apache-2.0,77960,"Import and migration toolkit for Noonian apps: entity-shaped source adapters, transforms, and a sink that writes through the real save path."
+2026-12-23T19:35:39.078Z,@noonian/ai,0.2.0,chiweeniedijon,Apache-2.0,79552,"Agents and tools over Noonian data on the Vercel AI SDK, serving the same tool implementations in-process and over MCP."
+2026-12-23T19:35:39.768Z,@x12i/visible-browser-app,0.1.0,x12i,MIT,45115,"Generic customizable visible-browser station app. A product supplies config, policy, and branding."
+2026-12-23T19:35:42.511Z,@x12i/visible-browser-cloud,0.1.0,x12i,MIT,10895,"Generic customizable visible-browser operator console. A product supplies config, policy, and branding."
+2026-12-23T19:35:54.546Z,@bonloujs/core,3.2.2,sebamar88,MIT,739159,"Lightning-fast TypeScript utilities: Isomorphic API client, Async toolkit (retry, debounce, parallel), functional helpers (string, object, collection), and CLI for Swagger/OpenAPI type generation."
+2026-12-23T19:35:56.127Z,@omniviewdev/kit,0.0.0-bootstrap.1,jpare-omniview,Apache-2.0,24448653,"Omniview component library: tokens, themes and the parts the new UI is built from."
+2026-12-23T19:35:56.229Z,@vehicleimagery/n8n-nodes-vehicleimagery,0.1.1,vehicleimagery,MIT,188244,"n8n community node for the Vehicle Imagery car image API: get studio-quality car images by brand, model, year, VIN or licence plate"
+2026-12-23T19:36:05.139Z,feedback-devtools-init,0.0.1,ohadfi,UNLICENSED,413,Reserved for Feedback DevTools. Nothing to install here yet.
+2026-12-23T19:36:11.203Z,@omniviewdev/kubernetes-extension-points,0.0.0-bootstrap.1,jpare-omniview,Apache-2.0,117154,Public placement and data contracts for the Omniview Kubernetes plugin
+2026-12-23T19:36:18.313Z,@getmeasure/csv-import-react,1.0.23,tomyogms,MIT,22656139,Open-source CSV and XLS/XLSX file importer for React and JavaScript
+2026-12-23T19:36:35.091Z,@atestas/mcp-proxy,0.1.2,atesta-eu,Apache-2.0,102295,"Atesta MCP server: four semantic tools over stdio, with a protected local salt and a digest-only sender."
+2026-12-23T19:36:38.017Z,@atestas/verify,0.1.2,atesta-eu,Apache-2.0,53612,"Offline verifier for Atesta bundles: Merkle inclusion and OpenTimestamps receipt, no network."
+2026-12-23T19:37:36.061Z,@co-company/http,1.1.0,c.o.company,MIT,325892,"Zero-dependency, Temporal-native, Fetch-based TypeScript HTTP client with idempotency-aware retries, interceptors, OAuth2 client_credentials, correlation IDs, and typed errors for C. O. Company."
+2026-12-23T19:37:55.04Z,@produkto/canvas-editor,0.1.0,kirovdone,MIT,179947,"A canvas editor for React on Fabric.js: slides of text, shapes and images, with a toolbar, undo and autosave."
+2026-12-23T19:37:59.749Z,@produkto/page-editor,0.1.0,kirovdone,MIT,604455,"A page editor for React with two layouts: a website, with a menu bar that folds into a phone menu, a gallery, a pinned footer and a language menu, and a document, laid out on sheets of one size with…"
+2026-12-23T19:39:21.504Z,@howaboua/pi-mcp,0.0.0,howaboua,MIT,511,"MCP servers for Pi with tasks, events, skills, apps and server questions."
+2026-12-23T19:39:25.81Z,@howaboua/pi-roam-agent-comms,0.1.0,howaboua,MIT,289382,"Persistent notes, conversation history, context rollover, discussion board, and /swarm viewer."
+2026-12-23T19:39:29.572Z,@howaboua/pi-roam-ask,0.1.0,howaboua,MIT,50570,Structured user questions and human handoffs in Pi Roam's Inbox.
+2026-12-23T19:39:33.365Z,@howaboua/pi-roam-better-skills-tool,0.1.0,howaboua,MIT,75419,"Progressive, hierarchical skill discovery via an on-demand tool for Pi Roam."
+2026-12-23T19:39:37.313Z,@howaboua/pi-roam-browser,0.1.0,howaboua,MIT,274846,Control a Chromium browser over CDP with an interactive live screencast side pane.
+2026-12-23T19:39:41.34Z,@howaboua/pi-roam-chatgpt-sites,0.1.0,howaboua,MIT,97840,Manage and deploy ChatGPT Sites from local Git projects.
+2026-12-23T19:39:45.243Z,@howaboua/pi-roam-codex-conversion,0.1.0,howaboua,MIT,362188,"Code Mode, Notebook, shell commands, patching, media inspection, reasoning controls and time reminders for Pi Roam."
+2026-12-23T19:39:49.08Z,@howaboua/pi-roam-codex-imagegen,0.1.0,howaboua,MIT,88781,Generate and edit images via Codex OAuth or the OpenAI Images API.
+2026-12-23T19:39:50.276Z,ax-finance-cli,0.1.0,GitLab CI/CD,UNLICENSED,156992,"Command-line client for Axiom Finance: accounts, expense reports, approvals, receipts, policies, billing, accounting exports, bank transactions, FX rates and notifications."
+2026-12-23T19:39:53.002Z,@howaboua/pi-roam-codex-provider,0.1.0,howaboua,MIT,536162,"Howaboua Codex / OpenAI Responses model provider plugin for Pi Roam with fast mode tiers, verbosity controls, Responses Lite framing, subagent headers, and cache affinity."
+2026-12-23T19:39:57.009Z,@howaboua/pi-roam-codex-web-run,0.1.0,howaboua,MIT,46572,Search and browse the web with Codex Web Run.
+2026-12-23T19:40:01.165Z,@howaboua/pi-roam-disca,0.1.0,howaboua,MIT,1467389,Turn a session into a Discord regular with its own character and memory.
+2026-12-23T19:40:05.203Z,@howaboua/pi-roam-github-watch,0.1.0,howaboua,MIT,88308,Persistent GitHub watches on the conversation's machine.
+2026-12-23T19:40:09.214Z,@howaboua/pi-roam-google-interactions-provider-beta,0.1.0,howaboua,MIT,521817,Gemini Interactions for Pi Roam using Google AI Studio or Google AI Ultra.
+2026-12-23T19:40:13.044Z,@howaboua/pi-roam-grok-tools,0.1.0,howaboua,MIT,36452,"Hosted search, browsing and image generation for Grok subscriptions."
+2026-12-23T19:40:16.945Z,@howaboua/pi-roam-guardian,0.1.0,howaboua,MIT,35541,"Blocks tool calls, asks you first or has a model check them, by rules you set."
+2026-12-23T19:40:20.823Z,@howaboua/pi-roam-live-voice,0.1.0,howaboua,MIT,414348,"Talk to Pi or dictate into the composer with OpenAI, Grok or Gemini."
+2026-12-23T19:40:24.73Z,@howaboua/pi-roam-mcp,0.1.0,howaboua,MIT,394085,"MCP servers for Pi Roam with tasks, events, skills, apps and questions for you."
+2026-12-23T19:40:28.439Z,@howaboua/pi-roam-reactions,0.1.0,howaboua,MIT,48922,React to a finished reply and send feedback to the agent.
+2026-12-23T19:40:32.458Z,@howaboua/pi-roam-subdir-agents,0.1.0,howaboua,MIT,27392,Lazy scoped AGENTS.md discovery plugin for Pi Roam that appends guidance chronologically to preserve prompt caching.
+2026-12-23T19:40:36.327Z,@howaboua/pi-roam-suggestions,0.1.0,howaboua,MIT,33984,Drafts your next message after a reply. You decide whether to send it.
+2026-12-23T19:41:13.68Z,@youcisla/youcisla-swarm,0.8.0,youcisla2.0,MIT,312259,"Youcisla Swarm: skill orchestrator for AI coding assistants. MIT-licensed, 41 original skills, no third-party skill content, quality-gated on every commit."
+2026-12-23T19:41:32.777Z,basalt-ui-mail,0.0.1,jkrumm,Apache-2.0,456,Mail client frontend for React in the Basalt look. Placeholder: install 0.1.0 or later.
+2026-12-23T19:41:42.024Z,better-discord-mcp,0.0.0-stage,scbypkg,,340,Temporary package placeholder for staged publishing
+2026-12-23T19:41:55.706Z,@zweer/shopify-client,1.0.0,zweer,MIT,172381,"A TypeScript client for Shopify storefronts. Page through the public products.json, read full-resolution product images and download them from the CDN, with an optional Cloudflare solver (Byparr)."
+2026-12-23T19:42:31.692Z,@scbypkg/claudeeyes,0.0.0-stage,scbypkg,,341,Temporary package placeholder for staged publishing
+2026-12-23T19:42:39.573Z,@hyle-ui/react,0.1.0,allysonsoares,MIT,876383,Hylē — copy-paste React components on Park UI tokens. Panda CSS or Tailwind CSS.
+2026-12-23T19:43:00.895Z,pulsr-visualizer,0.4.0,4xdavid,,35119,"Canvas music visualizer for audio players, portfolios and live 12-band feeds"
+2026-12-23T19:43:50.777Z,djs-plugin,0.9.0,watispro1,MIT,683266,"A plugin framework for discord.js bots: typed plugins with per-guild config, dependencies with version ranges, hot reload, permission levels, cooldowns, versioned component routing and a test harness."
+2026-12-23T19:45:04.319Z,nanite-swarm,1.6.7,diamondhawk,MIT,263576,"Zero-worktree parallel TypeScript, JavaScript/JSX, Vite, and Next.js nanite-swarm engine: shared-memory compiler daemon, 1-hop prompt slicing, blast-radius caller finder, crash-atomic WAL undo, MCP s…"
+2026-12-23T19:46:08.811Z,lumind,0.1.0,orbitnorth,Apache-2.0,161321,"Inspectable, budgeted memory for AI agents: ledger, context compiler with manifest, MCP server. Local-first TypeScript."
+2026-12-23T19:46:10.461Z,emdash-plugin-lower-league-manager,0.5.0,sbolen,MIT,882024,EmDash plugin for managing and publishing amateur football league data with Lower League Manager.
+2026-12-23T19:46:17.878Z,n8n-nodes-cituna,0.1.0,cituna,MIT,82854,"Cituna nodes for n8n: see how ChatGPT, Gemini, Perplexity and other AI engines mention and cite your brand, and start workflows when a new scan finishes."
+2026-12-23T19:47:13.984Z,@utexo/vss-client,0.1.0,oleksandr.utexo,MIT,32552505,VSS client for Node.js and Bare
+2026-12-23T19:48:41.503Z,@wix/headless-code-rest-api,1.0.0,wix-ci-publisher,MIT,149503,
+2026-12-23T19:49:06.227Z,@coding-club-iitg/cp-api,1.3.1,maydayv7,MIT,765421,"One unified, fault-tolerant SDK to fetch contests, profiles, problem content, submissions, and analytics from Codeforces, AtCoder, LeetCode, and CodeChef."
+2026-12-23T19:49:36.295Z,@tenzro/settlement,1.0.0,hilarl,Apache-2.0,64496,"Tenzro settlement: escrow, the split engine and settlement plans"
+2026-12-23T19:49:38.897Z,@tenzro/bridge,1.0.0,hilarl,Apache-2.0,57214,"Tenzro omnichain: bridge routes, EIP-7702 and agents' accounts on other chains"
+2026-12-23T19:49:40.562Z,@sharksnip/mcp,0.1.0,grantalope,MIT,5620072,"SharkAI MCP server: zero-key local betting math, key-number checks, Sharp School lessons, and skill playbooks over stdio, plus Streamable HTTP proxy and Full Pro bridge to Shark Snip."
+2026-12-23T19:49:41.473Z,@tenzro/inference,1.0.0,hilarl,Apache-2.0,161529,"Tenzro inference and media: models, chat streams, multimodal and media generation, providers, compute claims and training"
+2026-12-23T19:49:44.411Z,@tenzro/chain,1.0.0,hilarl,Apache-2.0,274610,"Tenzro chain operations: tokens, staking, validators, governance, contracts, TEE, ZK, storage, compute rental, data availability and events"
+2026-12-23T19:49:47.222Z,@tenzro/agents,1.0.0,hilarl,Apache-2.0,117679,"Tenzro delegated agents: Terms, wallets, payments, governance and lifecycle"
+2026-12-23T19:50:24.11Z,@tenzro/ui,1.0.0,hilarl,Apache-2.0,69917,Tenzro Wallet design system: React components and design tokens for Tenzro wallet UIs.
+2026-12-23T19:51:42.761Z,n8n-nodes-atestas,0.1.2,atesta-eu,Apache-2.0,34732,n8n community node: seals each workflow step as a salted digest on your side and sends only the digest to Atesta.
+2026-12-23T19:51:46.486Z,luxon-beats,1.0.1,aaronbean,MIT,21990,Swatch Internet Time (.beats) extension for Luxon with custom format token support
+2026-12-23T19:52:43.813Z,@beornfletcher/squire-client,0.3.0,jonathantowell,UNLICENSED,13209,"Files Squire reports from an app for a Squire account, and reads their status (Workers, Node 20+ or browsers)."
+2026-12-23T19:52:45.307Z,@beornfletcher/squire-host,0.2.0,jonathantowell,UNLICENSED,5061,Signs Squire reporter tokens in a host app's API (Node 20+ or Workers).
+2026-12-23T19:52:46.693Z,@beornfletcher/squire-widget,0.6.0,jonathantowell,UNLICENSED,68356,"The Squire reporter: a button in the corner for bug reports, feature requests and questions."
+2026-12-23T19:52:48.034Z,@beornfletcher/squire-react,0.6.0,jonathantowell,UNLICENSED,6222,React wrapper for the Squire reporter.
+2026-12-23T19:54:59.48Z,edge-uuidv7,1.0.0,n1khy,Apache-2.0,22189,"Zero-dependency, zero-allocation, monotonic time-ordered UUIDv7 generator for edge runtimes"
+2026-12-23T19:55:37.428Z,@ohos-ports/tnet-i18n-i18n,1.342.0-beta.0,glora_li,MIT,1821634,> Shared **i18n package** cho hệ thống web & mobile apps của Trinity Net Technology. > Dùng để đồng bộ key/value translations (multi-language) và cung cấp API/React hook để thao tác thuận tiện.
+2026-12-23T19:55:40.622Z,@jterrazz/documentation,1.0.0,jterrazz,MIT,142724,"Judges the documentation of a repository, shows its pages as GitHub does on a phone and a desk, and carries the standard they are written by."
+2026-12-23T19:55:44.647Z,@n1khy/idempotency-middleware,2.0.0-alpha.0,n1khy,Apache-2.0,45506,Experimental request idempotency middleware for Hono and Express
+2026-12-23T19:58:06.657Z,expo-vitals,0.1.1,mikehuebner,MIT,223734,"Live FPS, CPU, RAM and thermal vitals for React Native apps, with a draggable on-device overlay."
+2026-12-23T19:58:59.729Z,@tenzro/inject,1.0.0,hilarl,Apache-2.0,127257,"Browser provider discovery, extension integration and origin-checked wallet requests for Tenzro Network."
+2026-12-23T19:59:02.195Z,tenzro-tui,1.0.0,hilarl,Apache-2.0,130291,"Interactive terminal console for a Tenzro node and wallet, built on tenzro-sdk"
+2026-12-23T19:59:05.997Z,@tastic/wood,0.1.1,jayrdeaton,MIT,185289,"Stained wood and glass marbles for React Native games: a wooden table behind the app, wood stained from a player's color, a wood picker, a glass marble that rolls (SVG and Skia), and boards full of s…"
+2026-12-23T19:59:45.484Z,@delmaredigital/payload-forms,0.0.2,allandelmare,MIT,729172,"Payload form builder: forms, rules, published versions and checked responses for Payload CMS"
+2026-12-23T20:00:04.702Z,@peisar/peisar-encre-darwin-arm64,0.0.1,phothinmaung,,704,Encre utilities for Bagan SSG
+2026-12-23T20:00:35.974Z,@peisar/peisar-encre-darwin-x64,0.0.1,phothinmaung,,693,Encre utilities for Bagan SSG
+2026-12-23T20:00:40.011Z,musictheoryjs-mcp,0.1.1,zachacious,MIT,96418,"An MCP server that gives AI assistants real music theory: chords, scales, keys, harmony analysis, voicings, guitar tab, MIDI, notation, and tunings, powered by MusicTheoryJS."
+2026-12-23T20:01:11.365Z,@peisar/peisar-encre-linux-arm64-gnu,0.0.1,phothinmaung,,749,Encre utilities for Bagan SSG
+2026-12-23T20:01:52.234Z,@peisar/peisar-encre-linux-arm64-musl,0.0.1,phothinmaung,,753,Encre utilities for Bagan SSG
+2026-12-23T20:02:20.153Z,dsh-memkernel,0.1.2,flufy3d,MIT,40414,"Long-term memory for DeepSeek Harness, backed by a local MemKernel service"
+2026-12-23T20:02:23.389Z,@peisar/peisar-encre-linux-x64-gnu,0.0.1,phothinmaung,,738,Encre utilities for Bagan SSG
+2026-12-23T20:02:58.322Z,@peisar/peisar-encre-linux-x64-musl,0.0.1,phothinmaung,,742,Encre utilities for Bagan SSG
+2026-12-23T20:03:33.431Z,@peisar/peisar-encre-win32-arm64-msvc,0.0.1,phothinmaung,,722,Encre utilities for Bagan SSG
+2026-12-23T20:03:40.802Z,shadhinpay-gateway-node,1.0.0,xeronce,MIT,71495,"Official Node.js & TypeScript server SDK for ShadhinPay Payment Gateway (Node.js, Next.js, Express, NestJS, Shopify Hydrogen)"
+2026-12-23T20:03:47.041Z,@ohos-ports/traderxyz-nft-swap-sdk,0.33.0-beta.1,glora_li,MIT,5247681,![NFT Swap Banner](./nft-swap-sdk-banner.jpg)
+2026-12-23T20:04:08.513Z,@peisar/peisar-encre-win32-x64-msvc,0.0.1,phothinmaung,,711,Encre utilities for Bagan SSG
+2026-12-23T20:04:26.919Z,llm-eval-hub,0.1.0,ihourglass,MIT,1937581,"Self-hosted evaluation hub and cross-project CLI for benchmarking LLMs, thinking effort levels, and AI Agent harnesses"
+2026-12-23T20:04:55.829Z,bank-cli-for-agents,0.0.0-stage,sbroenne,,341,Temporary package placeholder for staged publishing
+2026-12-23T20:05:36.212Z,@lanzark/nimbus-header,0.1.0,christianledgard,MIT,41367,"Nimbus Header for React and Next.js: one header for every app of an organization, fed by Nimbus."
+2026-12-23T20:05:38.451Z,@zmerchant/browser-tabs,0.1.0,zmerchant,MIT,55973,"Headless browser tabs for agents: snapshots with element refs, actions, waits and screenshots, kept apart per owner."
+2026-12-23T20:06:07.85Z,@ohos-npm-ports/wetty,5.1.0-1,hqzing,MIT,15962810,WeTTY = Web + TTY. Terminal access in browser over http/https
+2026-12-23T20:07:24.477Z,@tenzro/wallet,1.0.0,hilarl,Apache-2.0,17908,Open the user's Tenzro wallet for account connection and typed transaction approval. No keys in the calling application.
+2026-12-23T20:07:27.288Z,fairlane-ui,0.1.0,orwa.mahmoud,Apache-2.0,193167,"The admin page of Fairlane as one web component, for React, Angular, Vue or plain HTML."
+2026-12-23T20:07:49.83Z,zolwik-terrarium,1.144.0,mango0000,UNLICENSED,584071,Terrarium z gry Żółwik do osadzenia w stronie (ten sam kod co zolwik.pages.dev).
+2026-12-23T20:08:40.887Z,trustgate-mcp,0.1.0,dani0344,MIT,21664,"MCP server for the Trustgate fraud-check API: IP and proxy, email, phone, domain and device checks."
+2026-12-23T20:09:07.266Z,@webbeat/embed,0.2.0,scrolllab,MIT,8028,"Embed a Webbeat hosted section (or a pack of sections) with one tag. React, Next and Vue."
+2026-12-23T20:10:25.994Z,@softistx/atria,0.1.0,stevegires,MIT,4677973,"360° virtual tours for React: a viewer, an editor and the server-side photo preparation that burns the blurs in"
+2026-12-23T20:12:00.566Z,@vatra-app/client-android,0.1.0-preview.7,idrisstz,Apache-2.0,12722659,Vatra Go: the prebuilt Vatra developer client for Android.
+2026-12-23T20:13:33.754Z,@tensorust/n8n-nodes-first-client,1.0.0,tensorust,MIT,51271,"Find local US businesses whose website is missing, broken or hard to use on a phone, with proof, a price and a message to send."
+2026-12-23T20:13:41.718Z,playwright-modern-reporter,0.2.7,aswinchembath,MIT,78191,Portable business-readable Playwright execution reports
+2026-12-23T20:17:06.628Z,opencode-handoff-plugin,0.0.0-stage,noblechicken97,,345,Temporary package placeholder for staged publishing
+2026-12-23T20:17:49.103Z,coorauth,0.0.0-stage,hummxt,,330,Temporary package placeholder for staged publishing
+2026-12-23T20:18:09.285Z,okeanos-win32-x64,0.0.0-stage,npm,,339,Temporary package placeholder for staged publishing
+2026-12-23T20:18:32.736Z,remark-mdx-tolerant,0.0.0-stage,talatkuyuk,,341,Temporary package placeholder for staged publishing
