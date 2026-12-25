@@ -1,0 +1,177 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-25T06:16:57.64Z,@mailweave/core,1.0.1,agamitechnologies,MIT,415408,"Document model, block registry, merge-field registry and email compiler. Zero dependencies, zero framework."
+2026-12-25T06:17:05.193Z,@mailweave/engine,1.0.1,agamitechnologies,MIT,355797,"Headless editor controller, drag engine and inline-edit controller. Framework-agnostic DOM."
+2026-12-25T06:17:09.115Z,@mailweave/styles,1.0.1,agamitechnologies,MIT,523119,The builder chrome stylesheet. Namespaced .mailweave and themed entirely through CSS custom properties.
+2026-12-25T06:17:16.335Z,@mailweave/react,1.0.1,agamitechnologies,MIT,257582,"React bindings for the email builder. Thin view layer over @mailweave/engine — no document logic, no drag logic."
+2026-12-25T06:17:26.921Z,@mailweave/vue,1.0.1,agamitechnologies,MIT,328894,Vue 3 bindings for the email builder. A thin view layer over @mailweave/engine.
+2026-12-25T06:18:47.668Z,@ohos-ports/leaflet.pattern,0.1.0-beta.1,glora_li,,225234,Provides the ability to use SVG patterns as backgrounds for Leaflet Paths.
+2026-12-25T06:18:50.712Z,@ohos-ports/giflossy,3.0.41-beta.0,glora_li,MIT,534087,giflossy wrapper that makes it seamlessly available as a local dependency
+2026-12-25T06:19:20.681Z,@ttttmr/pi-memory,0.1.0,ttttmr,MIT,495493,Autonomous Markdown memory and bounded dreaming for Pi
+2026-12-25T06:19:37.473Z,@zeish/sdk,0.3.0,dvito,Apache-2.0,948008,TypeScript SDK for Zeish microVM sandboxes
+2026-12-25T06:20:12.377Z,n8n-nodes-sendonce,0.1.1,pavith,MIT,124079,"Run a charge or other external action through SendOnce, so n8n retries do not repeat it"
+2026-12-25T06:20:43.546Z,web-agent-runner,0.1.1,gzpbbd,,24352,Device Runner for web-agent: connects a machine to a web-agent gateway so the agent can read/write files and run shell commands inside one workspace directory.
+2026-12-25T06:21:17.037Z,ghosthands-mcp,0.1.0,tctcl,MIT,16417,Stdio MCP bridge that forwards to the running Ghosthands app's local HTTP MCP endpoint.
+2026-12-25T06:21:31.961Z,queuejump,0.1.0,01shrvan,MIT,40902,Finds web app bugs that only appear when server replies arrive late
+2026-12-25T06:22:47.879Z,why-deprecated,0.2.0,nrahman,MIT,39432,"Find out which of your dependencies causes each ""npm warn deprecated"" message, and which upgrade really removes it."
+2026-12-25T06:23:03.142Z,@ohos-ports/nice-devone-nice-cxone-chat-web-sdk,3.4.1-beta.1,glora_li,UNLICENSED,669999,Web SDK for DFO Chat
+2026-12-25T06:23:15.911Z,n8n-nodes-sfxmint,0.1.0,flreey,Apache-2.0,50919,"Official SFXMint node for n8n: keyless search across 12,400+ CC0 1.0 sound effects and 532 seamless looping BGM tracks, WAV/MP3/OGG downloads, and AI SFX, BGM, and locked character voiceover."
+2026-12-25T06:24:09.671Z,n8n-nodes-meldstead,0.1.0,saswatasg,MIT,84155,"Meldstead for n8n: projects, tasks, comments, docs, clients and what happens in them"
+2026-12-25T06:24:26.095Z,@bitefoundry/sayso,0.1.0,shinick,MIT,2630613,Stream voice prompt roulette & picker for isolated remote tmux coding agents
+2026-12-25T06:24:37.508Z,dsh-ind-patrol-strip,0.1.0,dc165015,MIT,37968,"Adds a live A-share sector patrol strip to the top of DSH sessions, reading local patrol data."
+2026-12-25T06:24:42.665Z,dsh-rev-patrol-strip,0.1.1,dc165015,MIT,116908,"Adds a live A-share intraday patrol status strip to DSH session headers, reading local patrol outputs."
+2026-12-25T06:24:47.452Z,dsh-session-queue-badge,1.2.0,dc165015,MIT,63062,"Shows queued message counts on sidebar session rows, batches queued messages at the next turn, and adds a Quote entire message action to chat messages."
+2026-12-25T06:24:51.61Z,@infivector/conduit-rescue-darwin,0.1.0,infivector,Apache-2.0,6730872,"The conduit-rescue program for macOS, x86_64 and arm64. Install conduit-rescue instead."
+2026-12-25T06:24:52.805Z,dsh-topic-card,0.1.0,dc165015,MIT,37576,"Shows an in-page approval-card dialog with proposer, matter, background, options (preselected recommendation), a 10-minute countdown, and a timeout instruction to ask sec to relay."
+2026-12-25T06:24:54.921Z,@infivector/conduit-rescue-linux-x64,0.1.0,infivector,Apache-2.0,3439510,The conduit-rescue program for Linux x86_64. Install conduit-rescue instead.
+2026-12-25T06:24:58.144Z,dsh-vis-env-strip,0.1.0,dc165015,MIT,980932,"Adds a live A-share macro environment patrol strip to the top of DSH sessions, reading market snapshots from local files."
+2026-12-25T06:24:58.604Z,@infivector/conduit-rescue-linux-arm64,0.1.0,infivector,Apache-2.0,3357593,The conduit-rescue program for Linux arm64. Install conduit-rescue instead.
+2026-12-25T06:25:01.095Z,conduit-rescue,0.1.0,infivector,Apache-2.0,17042,"Shows how many hours usage limits cost you in Claude Code and Codex over the last 30 days, then continues a cut-off session in another agent."
+2026-12-25T06:25:01.852Z,@dc165015/dsh-group-chat,2.6.0,dc165015,MIT,1364058,"群聊 Group-Chat (Group-Talk-L): a full-area cross-session group chat for DeepSeek Harness. The person talks to existing sessions through @alias, #role or * routing, with role grants, human priority, gr…"
+2026-12-25T06:25:36.71Z,kairos-demurrage,1.0.0,carmpan,MIT,31519,Flat Sybil-invariant demurrage over (liquid + escrowed) balances using overflow-free exact integer and BigInt math (0.00% whale-split or escrow-hiding evasion).
+2026-12-25T06:26:08.985Z,kairos-probation-tree,1.0.0,carmpan,MIT,37906,"Sleeper-cell-resistant staked probation bond tree with permanent 20% (2,000 bps) residual floor, anti-rehypothecation collateral locking, sibling lock isolation, atomic backdate rejection, and overfl…"
+2026-12-25T06:26:48.249Z,kairos-audit-sampler,1.0.0,carmpan,MIT,24489,"Delimiter-hardened deterministic SHA-256 spot-audit sampler (< 5.4e-16 TVD uniformity, pre-trim pipe/NUL rejection, 128 UTF-8 byte identifier cap, NUL-delimited domain hashing) with zero external run…"
+2026-12-25T06:27:00.217Z,dsh-engram-sync,0.2.2,gigavik,MIT,124458,"Two-way sync of local dsh-engram memory with a remote PostgreSQL store for DeepSeek Harness: manual sync_memory tool, interval schedule and startup sync."
+2026-12-25T06:27:01.771Z,docdraft,0.1.0-beta.0,sumeethibare,MIT,604449,Generate a useful first draft of project documentation from the code that already exists.
+2026-12-25T06:27:11.244Z,kairos-reputation-debt,1.0.0,carmpan,MIT,34388,"Persistent Non-Resettable Reputation Debt Ledger — eliminates R_min=0 zero-floor resets with debt-first retirement, 10,000 bps mandatory auditing, E1 dispatch banning, 64-bit saturating arithmetic, a…"
+2026-12-25T06:27:28.579Z,kairos-collusion-elevation,1.0.0,carmpan,MIT,28106,"Zero-dependency 3-hop bidirectional depth-decaying graph collusion audit elevation (50% / 25% / 12.5%) with hop-4 containment, shift-wrap immunity, cycle-safe BFS, and 10,000 bps saturation."
+2026-12-25T06:27:36.816Z,dirpeek,0.1.0,xiaoyunyunbuxiao,MIT,265361,在浏览器中浏览本地目录：预览文件、全文搜索、处理 Git 更改，文件变化实时刷新
+2026-12-25T06:27:39.209Z,@genai-io/ontomcp,0.1.0,yanmxa,Apache-2.0,570672,"One ontology MCP for all your knowledge, skills, and tools."
+2026-12-25T06:28:19.491Z,deadlink-check,1.0.0-beta.0,sumeethibare,MIT,440145,Catch likely broken internal links before deployment.
+2026-12-25T06:29:16.244Z,hydration-hint,0.1.0-beta.0,sumeethibare,MIT,357136,Make hydration problems easier to investigate.
+2026-12-25T06:29:22.764Z,teecode-ui,0.1.0,teecod3,MIT,2291330,Teecode UI: a dependency-free React component library
+2026-12-25T06:29:36.854Z,motion-engine,0.1.0-beta.0,sumeethibare,MIT,246340,"Animate DOM elements with a tiny, predictable API."
+2026-12-25T06:30:16.699Z,tab-alert,1.0.0-beta.0,sumeethibare,MIT,177750,Make your web app's browser tab communicate important updates.
+2026-12-25T06:30:43.789Z,@corsair-dev/solapi,0.1.0,corsair.dev,Apache-2.0,601208,"Send KakaoTalk AlimTalk, brand and text messages in Korea, and follow delivery, templates and costs in SOLAPI."
+2026-12-25T06:32:00.08Z,@sakuzu/kasane,1.0.0,asakaida,Apache-2.0,1442161,"The TypeScript implementation of Kasane: rows held as tables of columns in memory, in pages of typed arrays."
+2026-12-25T06:32:44.54Z,@gravitydock/types,1.6.0,wroque,MIT,80598,Shared type definitions for Gravity Dock packages
+2026-12-25T06:33:17.929Z,@sandrox/fluvetro,1.0.0,sandrozen,Apache-2.0,107122,Native Android and UIKit glass surfaces and selection for React Native
+2026-12-25T06:34:18.807Z,@crombolo/google-analytics,0.111.1,kineco,Apache-2.0,36175,"Google Analytics for Crombolo: its tag on every published page, and a page's figures in the back office, through the Analytics Data API."
+2026-12-25T06:34:30.175Z,@okeru/okeru,0.0.0-placeholder.0,aozame,MIT,229,The package is @okeru/okeru
+2026-12-25T06:34:33.336Z,okeru,0.0.0-placeholder.0,aozame,MIT,222,The package is @okeru/okeru
+2026-12-25T06:34:41.529Z,@visactor/vbi-component,0.10.2,youngwinds,MIT,952609,"`@visactor/vbi-component` provides composable shadcn/ui-based visual query and chart editor components built on `@visactor/vbi`, `@visactor/vquery`, and `@visactor/vseed`."
+2026-12-25T06:34:57.082Z,gb-device-generator,0.1.1,jxfengzi,MIT,177521,Code generator for GB/T 46456 device models (currently device-side C) with an extensible role/language generator registry.
+2026-12-25T06:35:05.137Z,@lcap/agentflow-cli,0.1.0,snagon,,3687779,
+2026-12-25T06:35:45.545Z,@unabandoned/null-loader,5.0.0,GitHub Actions,MIT,4288,A webpack loader that returns an empty module
+2026-12-25T06:36:50.24Z,dsh-fingerprint-browser,0.1.0,boyd4y,MIT,53863,"Manage persistent Fingerprint Chromium profiles, extensions and browser sessions from Node.js or DSH."
+2026-12-25T06:37:38.803Z,netbeacon,0.1.0-beta.0,sumeethibare,MIT,198779,"Know when the browser reports connectivity changes, and optionally verify whether your service is reachable."
+2026-12-25T06:38:09.549Z,render-clue,0.1.0-beta.0,sumeethibare,MIT,130378,Show what changed when a React component rendered again.
+2026-12-25T06:38:32.433Z,dsh-deepseek-api-usage,1.1.0,songtianlun,MIT,737336,DeepSeek official platform API usage and billing in DSH Settings (with an optional sidebar shortcut).
+2026-12-25T06:38:47.012Z,qxt-api,0.2.1,afenghy,MIT,111840,QXT 统一 HTTP 客户端：拦截器、双令牌无感刷新（access/refresh）、超时/取消、query 序列化。零运行时依赖。
+2026-12-25T06:39:34.796Z,nprogress-ts,1.0.0,hari0701,MIT,17439,"Slim progress bars. A TypeScript rewrite of NProgress with delay, multiple instances, indeterminate mode, RTL and accessible markup."
+2026-12-25T06:40:14.019Z,@iwayplus/ionic-scanner,0.1.0,iisthehimanshu,SEE LICENSE IN LICENSE,150932,"Iwayplus indoor navigation for Ionic apps: a full-screen map with native BLE, GPS, heading and accelerometer scanning. Works with Capacitor and Cordova."
+2026-12-25T06:40:24.879Z,json-api-builder-templates-app,1.0.0,keshavsoft,MIT,15752,"Place app-layer template files (routes, crud, handlers, dataStore, endpoints) in process.cwd() from json-api-builder-input."
+2026-12-25T06:41:16.278Z,@agnamo/kumo,0.1.0,luxdev,MIT,225040,"Zero-runtime-dependency browser and UI testing pool: crawl, scrape, human-like interaction, headless runs and deterministic session replay."
+2026-12-25T06:41:27.895Z,mcp-mysql-y,1.0.0,yy2541,MIT,18366,"A Model Context Protocol (MCP) server for MySQL with query, insert, update and DDL support"
+2026-12-25T06:41:32.298Z,@depup/mutation-testing-elements,3.9.0-depup.3,chiefmikey,Apache-2.0,770602,A suite of web components for a mutation testing report. (with updated dependencies)
+2026-12-25T06:42:06.739Z,@depup/react-hotkeys-hook,5.4.0-depup.3,chiefmikey,MIT,22666,React hook for handling keyboard shortcuts (with updated dependencies)
+2026-12-25T06:42:09.839Z,@depup/react-native-drawer-layout,4.2.14-depup.3,chiefmikey,MIT,123305,Drawer component for React Native (with updated dependencies)
+2026-12-25T06:42:13.771Z,@answra/cli,0.1.0,liufelix,,11346719,Answra CLI coding 宿主：独立 coding Bot 的终端入口与非 TTY 流式输出。
+2026-12-25T06:42:16.943Z,@ohos-ports/nswag-portable,13.20.0-v.17-beta.1,glora_li,MIT,408134321,[![npm version](https://badge.fury.io/js/nswag-portable.svg)](https://www.npmjs.org/package/nswag-portable) [![npm](https://img.shields.io/npm/dt/nswag-portable.svg)](https://www.npmjs.org/package/ns…
+2026-12-25T06:43:13.6Z,@datrix/panel,0.4.0,myniqx,MIT,1798325,"Local web panel for Datrix: browse and edit data, run migrations"
+2026-12-25T06:43:18.369Z,setchk-ip,0.1.0-beta.0,sumeethibare,MIT,457457,Find common project setup problems and explain how to fix them.
+2026-12-25T06:43:31.113Z,cube-state-validator,0.1.0,russellle,MIT,32728,"Validate the physical solvability of 2x2, 3x3, and 4x4 cube sticker states."
+2026-12-25T06:44:01.189Z,@88os/core,0.1.0,88os,Apache-2.0,271430,React components of the 88OS design system.
+2026-12-25T06:44:29.149Z,@88os/cli,0.1.0,88os,Apache-2.0,181366,"Look up the 88OS components and rules, copy screen templates, prepare a project for an agent, and check its code. Also an MCP server."
+2026-12-25T06:47:38.5Z,@ask123/idam-probe-j17,0.0.1,ask123,,91,
+2026-12-25T06:47:57.803Z,@ask123/idam-baileys,2.1.0,ask123,MIT,31850892,"IDAM-Baileys: advanced modded Baileys by askforsexx-art - account guardian anti-ban suite, spam shield, ban checker, communities, rich/interactive messages, VoIP/group calls, LID + username mapping,…"
+2026-12-25T06:49:06.089Z,react-input-mask-19,1.0.0,hari0701,MIT,45602,"A drop-in replacement for react-input-mask that works with React 19, written in TypeScript."
+2026-12-25T06:49:36.276Z,@ohos-ports/superviz-sdk,6.10.0-beta.1,glora_li,ISC,8286354,SuperViz SDK
+2026-12-25T06:49:36.963Z,@talkandcomment/cli,4.10.2,zakelfassi,MIT,113759,"Read public Talk & Comment voice notes from a terminal or an MCP client, and work through client feedback from tac.so review rounds (Pro, private alpha)"
+2026-12-25T06:49:38.305Z,@uxdriven/core,2.0.0-beta.0,metritrak,MIT,65632,"El núcleo de UXDriven: inyección de dependencias, componentes, formularios reactivos y HTTP, sin framework."
+2026-12-25T06:50:09.039Z,@uxdriven/engine,2.0.0-beta.0,metritrak,MIT,560078,El motor de UXDriven: renderiza HTML y CSS descritos en JSON o JavaScript y los sincroniza con formularios reactivos. Sin framework.
+2026-12-25T06:50:18.214Z,@uxdriven/runtime,2.0.0-beta.0,metritrak,MIT,958139,"UXDriven: un framework de interfaz ligero. Pantallas en JavaScript o JSON, rutas, estado, http, sesión y ventanas en un solo script, con servidor de desarrollo y compilación."
+2026-12-25T06:50:28.048Z,@uxdriven/create,2.0.0-beta.0,metritrak,MIT,32461,Crea una app con UXDriven: npm create @uxdriven@beta mi-app
+2026-12-25T06:51:18.714Z,@corsair-dev/ablefy,0.1.0,corsair.dev,Apache-2.0,315335,"Sell digital products with ablefy: read orders, customers, access, invoices and deals, refund and cancel, start checkouts, and manage products, pricing plans, affiliates and funnels."
+2026-12-25T06:51:23.749Z,@corsair-dev/checkfront,0.1.0,corsair.dev,Apache-2.0,275316,"Take bookings with Checkfront: check prices and availability, build and create bookings, change their status, check guests in, and look up customers, items and events."
+2026-12-25T06:51:27.65Z,@corsair-dev/rezdy,0.1.0,corsair.dev,Apache-2.0,856635,"Run tour and activity bookings with Rezdy: check availability, quote, make and cancel bookings, and manage products, sessions, customers, extras, pickups, rates and check-ins."
+2026-12-25T06:51:31.552Z,@corsair-dev/simplybook,0.1.0,corsair.dev,Apache-2.0,1556644,"Run appointment booking with SimplyBook.me: find free times, make and change bookings, and manage clients, services, providers, notes, invoices and gift cards."
+2026-12-25T06:51:56.873Z,bun-routex,1.0.0,xujinnet,,69026,基于 Bun 标准库 Bun.serve 的路由功能扩展，提供子路由（路由分组）和中间件支持。
+2026-12-25T06:52:49.724Z,brandhue-mcp,1.0.0,jstoolsspace,MIT,14008,"MCP server that gives AI agents the exact colors of 3,000+ brands: HEX, RGB, HSL, CMYK, nearest Pantone and WCAG contrast"
+2026-12-25T06:54:30.265Z,pensolid,0.0.0,subframe7536,GPL,174,Documentation framework for Solid.js 2
+2026-12-25T06:54:58.315Z,@songtianlun/dsh-harness-provider,0.2.21,songtianlun,MIT,13135583,"Use Codex, Claude Code, Antigravity, Pi, OpenCode, WorkBuddy, and Devin directly as external Harnesses in DeepSeek Harness (customized fork)."
+2026-12-25T06:55:16.398Z,@djoot-dev/all-the-things-sdk,0.2.0,djoot,MIT,41884,"Plugin SDK, TypeScript types, Vue helpers, and test mocks for All the Things desktop dev hub."
+2026-12-25T06:55:55.641Z,@playableup/cli,0.2.0,playble,,168598,Use Node 22.18+ or Node 24+. Local inspection reads HTML/ZIP files without uploading or executing scripts.
+2026-12-25T06:56:22.206Z,@appstare/recubee,0.2.0,appstare,MIT,55004229,"RecuBee CLI and MCP server — apps, tracking plans, AI skills, and analytics events"
+2026-12-25T06:56:25.043Z,viawisp,0.1.0-beta.7,linlangli,,15511351,通过 Codex 或 Claude Code 管理自托管的 Mihomo 订阅，自动检测节点、按策略分组并定时更新固定订阅链接。
+2026-12-25T06:56:41.445Z,luxagent,0.0.1,zidankazi,,511,Reserved for the Lux command line tool. Not released yet.
+2026-12-25T06:57:42.427Z,dsh-discussion-and-plan,1.0.0-beta,z-puyu,MIT,3018162,按工作区共享的讨论草稿、文字与文档级批注、右侧讨论区与会话面板入口。
+2026-12-25T06:57:49.48Z,@session-hub/core,0.1.0,fandes,Apache-2.0,759145,"Session-hub core: types, contracts, indexing (Wave 1+)"
+2026-12-25T06:57:51.414Z,@session-hub/cli,0.1.0,fandes,Apache-2.0,261941,Session-hub CLI (`shub`)
+2026-12-25T06:57:53.112Z,@session-hub/mcp-server,0.1.0,fandes,Apache-2.0,103498,Session-hub MCP server (stdio / optional HTTP)
+2026-12-25T06:58:09.948Z,sic-escrow-langchain,0.2.0,dannyphan190,MIT,89535,"Multi-framework agent tools for the SIC USDC task escrow: LangChain/LangGraph, OpenAI Agents, MCP, AI SDK and plain function calling over one safety-gated core. Read-only by default, verification bef…"
+2026-12-25T06:58:54.676Z,@aken721/dual-layer-pdf,1.5.1,aken721,AGPL-3.0,17935813,"万象插件 | BidDocMagic — Convert Word/Excel/PowerPoint/PDF to non-editable searchable dual-layer PDF (Windows CLI). Supports multi-process parallel rendering, image-only PDF, OCR, watermark, TOC, redacti…"
+2026-12-25T07:00:44.133Z,idea-collider,0.1.0,hathbanger,MIT,68508,"Smash distant ideas together. Keep what survives. A stateless product-invention engine, CLI and agent skill."
+2026-12-25T07:00:57.28Z,@alexajuno/desk,0.1.1,alexajuno,,5544925,"A workspace for working with Claude Code: issues, their documents and the chats that work them, in one place"
+2026-12-25T07:00:58.322Z,vessel-react-runtime-linux-x64,0.2.0-alpha.2,hanmint,SEE LICENSE IN runtime/licenses.txt,54653680,Vessel standalone runtime for linux-x64
+2026-12-25T07:01:34.301Z,billion-context-pi-roam,0.1.0,mimadiule,MIT,35834,"Billion-Context (ACP) for Pi Roam — model-driven context compression as a native Pi Roam plugin. The plugin self-starts the bili proxy (no console window, parent-pid watchdog), forwards compress/deco…"
+2026-12-25T07:03:52.866Z,md2arch-mcp,0.1.1,moovendhan,,832952,"Let Codex, Claude Code and other agents read and edit your md2arch diagrams, over MCP or UTCP. Runs on your computer."
+2026-12-25T07:04:07.638Z,@linhdh7/lowcoder-sdk,2.8.3-22b74416b,linhdh7,,34236316,This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+2026-12-25T07:05:42.247Z,vessel-react-runtime-darwin-arm64,0.2.0-alpha.2,hanmint,SEE LICENSE IN runtime/licenses.txt,47812774,Vessel standalone runtime for darwin-arm64
+2026-12-25T07:06:28.943Z,@arkheia/local-client,0.1.0,arkheia,UNLICENSED,475493,Arkheia local hallucination detection: risk alerts for replies from LLMs - beginning with local models on Ollama. Early development: accuracy is improving. We'll announce each supported model as it's…
+2026-12-25T07:06:29.897Z,vessel-react-runtime-linux-arm64,0.2.0-alpha.2,hanmint,SEE LICENSE IN runtime/licenses.txt,53433531,Vessel standalone runtime for linux-arm64
+2026-12-25T07:06:59.484Z,@uilo/docs-theme,0.0.0-stage,chujunyang,,338,Temporary package placeholder for staged publishing
+2026-12-25T07:07:13.624Z,onebusaway-pocket-wasm,0.1.0,aaronbrethorst,Apache-2.0,3200531,"OneBusAway Pocket's transit code for Node servers: region bundles, arrivals, schedules and trip plans, as a WebAssembly module"
+2026-12-25T07:07:23.228Z,@cos-design/artifact-viewer,4.3.0,jiaxiantao,MIT,147056,ArtifactViewer component from cos-design
+2026-12-25T07:07:51.579Z,@uilo/cli-publish,0.0.0-stage,chujunyang,,339,Temporary package placeholder for staged publishing
+2026-12-25T07:08:02.857Z,@cos-design/chat-scroll,4.3.0,jiaxiantao,MIT,86496,ChatScroll component from cos-design
+2026-12-25T07:08:03.657Z,@uilo/cli-build,0.0.0-stage,chujunyang,,337,Temporary package placeholder for staged publishing
+2026-12-25T07:08:10.377Z,@uilo/cli-create,0.0.0-stage,chujunyang,,338,Temporary package placeholder for staged publishing
+2026-12-25T07:08:18.92Z,@uilo/cli-dev,0.0.0-stage,chujunyang,,335,Temporary package placeholder for staged publishing
+2026-12-25T07:08:25.291Z,@uilo/cli-validate,0.0.0-stage,chujunyang,,340,Temporary package placeholder for staged publishing
+2026-12-25T07:08:45.467Z,@cos-design/citation-cards,4.3.0,jiaxiantao,MIT,108223,CitationCards component from cos-design
+2026-12-25T07:09:24.846Z,@ohos-ports/simple-scaffold,3.2.0-beta.1,glora_li,MIT,238656,"Generate any file structure - from single components to entire app boilerplates, with a single command."
+2026-12-25T07:09:54.407Z,@cos-design/context-budget,4.3.0,jiaxiantao,MIT,90891,ContextBudget component from cos-design
+2026-12-25T07:10:12.289Z,@bugfence/sdk,1.0.0,bugfence-admin,Apache-2.0,3973411,"Privacy-first visual bug reporting, session replay, diagnostics, and Talk-through browser SDK for JavaScript and TypeScript apps"
+2026-12-25T07:10:18.694Z,@cos-design/diff-reveal,4.3.0,jiaxiantao,MIT,96784,DiffReveal component from cos-design
+2026-12-25T07:10:26.186Z,@bugfence/react,1.0.0,bugfence-admin,Apache-2.0,3170294,"BugFence React SDK - Context Provider, Hooks, Trigger Button, and Error Boundaries"
+2026-12-25T07:10:33.177Z,@bugfence/mcp-server,1.0.0,bugfence-admin,Apache-2.0,526576,"BugFence Model Context Protocol (MCP) server for privacy-first bug triage, governed UAT rounds, grouped product insights, and proven fix verification"
+2026-12-25T07:10:35.638Z,@cos-design/file-attachments,4.3.0,jiaxiantao,MIT,107863,FileAttachments component from cos-design
+2026-12-25T07:10:38.691Z,@bugfence/cli,1.0.0,bugfence-admin,Apache-2.0,656502,"BugFence Developer & CI CLI for releases, source maps, fix verification, preview rounds, triage, and MCP setup"
+2026-12-25T07:10:56.353Z,@xrajx2/heritage-hotel-sdk,0.1.0,xrajx2,MIT,626412,"TypeScript client SDK for the Heritage Hotel Group India API with India-locale formatting (INR paise, lakh/crore, IST dates), retries, idempotency, pagination, and observability hooks."
+2026-12-25T07:11:00.971Z,@cos-design/generation-metrics,4.3.0,jiaxiantao,MIT,92318,GenerationMetrics component from cos-design
+2026-12-25T07:11:01.636Z,@aniwaffle/ai-sdk-provider,0.1.0,tarafans1,BSD-2-Clause,156278,Aniwaffle text-to-speech provider for the AI SDK
+2026-12-25T07:11:06.895Z,@ai-patterns/freehand,0.1.0,salr,MIT,186204,"Interactive terminal UI, headless CLI (-p), and ACP v1 stdio server wrapping the Freehand harness on @ai-patterns/* and @earendil-works/pi-tui."
+2026-12-25T07:11:07.034Z,@cos-design/generation-preview,4.3.0,jiaxiantao,MIT,115713,GenerationPreview component from cos-design
+2026-12-25T07:11:12.188Z,ucm-portal,0.0.0-stage,dexa00321,,332,Temporary package placeholder for staged publishing
+2026-12-25T07:11:22.744Z,@quickben/plugin-support,0.4.6-bootstrap.0,korutx,Apache-2.0,730,"Support desk for Quickben: detectors that open incidents, boards by process, a catalog of causes, deadlines, and replies by email or your own channels with a TipTap editor."
+2026-12-25T07:11:28.109Z,@mintelligence/eve-pdpa-mcp,0.0.0-stage,kunlachat,,349,Temporary package placeholder for staged publishing
+2026-12-25T07:11:29.72Z,@mintelligence/eve-pdpa-middleware,0.0.0-stage,kunlachat,,356,Temporary package placeholder for staged publishing
+2026-12-25T07:11:42.63Z,@cos-design/message-bubble,4.3.0,jiaxiantao,MIT,116558,MessageBubble component from cos-design
+2026-12-25T07:11:50.314Z,@ohos-ports/dual-listbox,2.0.0-beta.1,glora_li,MIT,152633,Dual listbox for multi-select elements
+2026-12-25T07:11:50.876Z,@icc-grow/lint,1.0.0,rock_wu,,424922,"Shared ESLint and Stylelint rule presets for Vue 2, Vue 3, UTS, and CSS projects"
+2026-12-25T07:11:58.318Z,@aniwaffle/mastra-voice,0.1.0,tarafans1,BSD-2-Clause,46922,Aniwaffle text-to-speech voices for Mastra agents
+2026-12-25T07:12:19.85Z,@cos-design/model-compare,4.3.0,jiaxiantao,MIT,108809,ModelCompare component from cos-design
+2026-12-25T07:12:22.403Z,react-native-confetti-cannon-ts,1.0.0,hari0701,MIT,25278,"Confetti explosion for React Native. A drop-in replacement for react-native-confetti-cannon, written in TypeScript, with no dependencies."
+2026-12-25T07:12:23.431Z,@cos-design/model-selector,4.3.0,jiaxiantao,MIT,123902,ModelSelector component from cos-design
+2026-12-25T07:12:27.097Z,@cos-design/prompt-composer,4.3.0,jiaxiantao,MIT,95883,PromptComposer component from cos-design
+2026-12-25T07:12:30.336Z,@cos-design/prompt-suggestions,4.3.0,jiaxiantao,MIT,100129,PromptSuggestions component from cos-design
+2026-12-25T07:12:34.715Z,@cos-design/reasoning-summary,4.3.0,jiaxiantao,MIT,104435,ReasoningSummary component from cos-design
+2026-12-25T07:12:38.497Z,@cos-design/response-actions,4.3.0,jiaxiantao,MIT,92503,ResponseActions component from cos-design
+2026-12-25T07:12:40.987Z,armada-ai-client,2.0.0,jchristn,MIT,887743,"TypeScript client for an Armada Admiral: REST calls, their types, paging and the event socket."
+2026-12-25T07:12:41.892Z,@cos-design/streaming-text,4.3.0,jiaxiantao,MIT,100433,StreamingText component from cos-design
+2026-12-25T07:12:45.397Z,@cos-design/thinking-shimmer,4.3.0,jiaxiantao,MIT,84013,ThinkingShimmer component from cos-design
+2026-12-25T07:12:49.78Z,@cos-design/tool-approval-card,4.3.0,jiaxiantao,MIT,98160,ToolApprovalCard component from cos-design
+2026-12-25T07:12:55.866Z,pi-dynamic-title,0.1.0,antacid6171,MIT,19255,"Automatic dynamic session titles for the Pi coding agent, using a decision model to detect topic changes"
+2026-12-25T07:13:10.273Z,@cos-design/voice-orb,4.3.0,jiaxiantao,MIT,77194,VoiceOrb component from cos-design
+2026-12-25T07:13:19.688Z,eldodesktop,1.0.0,connectailab,MIT,53390,"ELDO Desktop — Personal Computer Use AI for macOS, Windows & Linux by CONNECT AI LAB. Control native apps via @eN Direct UI (AXUIElement / UIA / AT-SPI2) with 1px human mouse priority and blind ELDO…"
+2026-12-25T07:13:23.696Z,@corsair-dev/karbon,0.1.0,corsair.dev,Apache-2.0,809806,"Run an accounting firm in Karbon: clients, work items, budgets, time, invoices, payments, notes and files."
+2026-12-25T07:13:40.587Z,mcp-data-lens,0.1.0,sunly0126,MIT,702538,Interactive local CSV/JSON/SQLite data exploration MCP Server compliant with MCP Apps (SEP-1865).
+2026-12-25T07:13:43.084Z,@corsair-dev/teamupcalendar,0.1.0,corsair.dev,Apache-2.0,310468,"Manage a Teamup calendar: find, create, change and undo events, work with sub-calendars, comments, signups, attachments and reminders, and give or take back access."
+2026-12-25T07:13:50.287Z,@corsair-dev/vitally,0.1.0,corsair.dev,Apache-2.0,648750,"Work with customer success data in Vitally: accounts, users, tasks, notes, projects, meetings, NPS and custom objects."
+2026-12-25T07:13:53.791Z,@corsair-dev/wetravel,0.1.0,corsair.dev,Apache-2.0,2193106,"Run group trips with WeTravel: publish trip pages and payment links, check availability, and read bookings, leads, suppliers and transactions."
+2026-12-25T07:14:10.364Z,stack-update-checker-linux-x64,0.1.0,clarisfanhere,MIT,3911139,
+2026-12-25T07:14:11.093Z,@ohos-ports/andrsgrza-ui-library,1.0.200-beta.1,glora_li,MIT,930891,Comprehensive UI component library with CSS variables for easy customization
+2026-12-25T07:14:34.389Z,stack-update-checker-linux-arm64,0.1.0,clarisfanhere,MIT,3376671,
+2026-12-25T07:15:09.613Z,@uilo/cli,0.0.0-stage,chujunyang,,331,Temporary package placeholder for staged publishing
+2026-12-25T07:15:29.645Z,@ohos-ports/puppeteer-report,3.2.0-beta.1,glora_li,MIT,51216,"create pdf report with header, footer and page number with puppeteer (OpenHarmony port)"
+2026-12-25T07:15:55.602Z,@b9g/indexeddb,0.0.0-stage,brainkim,,336,Temporary package placeholder for staged publishing
+2026-12-25T07:16:21.872Z,stack-update-checker-darwin-x64,0.1.0,clarisfanhere,MIT,3442008,
+2026-12-25T07:16:24.991Z,stack-update-checker-darwin-arm64,0.0.0-stage,clarisfanhere,,355,Temporary package placeholder for staged publishing
+2026-12-25T07:16:28.3Z,stack-update-checker-win32-x64,0.0.0-stage,clarisfanhere,,352,Temporary package placeholder for staged publishing
+2026-12-25T07:16:31.465Z,stack-update-checker-win32-arm64,0.1.0,clarisfanhere,MIT,2972894,
+2026-12-25T07:16:34.096Z,stack-update-checker,0.1.0,clarisfanhere,MIT,26194,Tells you about dependency updates and security advisories while your dev script runs
+2026-12-25T07:16:39.747Z,kine-cli,1.0.0,ailaile,MIT,3399,Official CLI for Kine (动境) — install 60fps React + Tailwind + Framer Motion blocks directly into your repo.
+2026-12-25T07:17:11.067Z,codemirror-power-mode,0.0.0-stage,fus1on,,343,Temporary package placeholder for staged publishing
+2026-12-25T07:17:29.733Z,@ohos-ports/s-ui-performance,0.0.0-stage,glora_li,,350,Temporary package placeholder for staged publishing
+2026-12-25T07:17:29.872Z,dsh-plugin-visual-workflow,0.0.0-stage,yuanxi680,,348,Temporary package placeholder for staged publishing
+2026-12-25T07:18:43.125Z,twenty-app-separator,0.0.0-stage,viaestvita,,342,Temporary package placeholder for staged publishing
