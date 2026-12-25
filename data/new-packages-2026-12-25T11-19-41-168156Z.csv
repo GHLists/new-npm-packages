@@ -1,0 +1,230 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-25T10:15:45.479Z,@ohos-ports/postcss-px-to-viewport-8-plugin,1.2.5-beta.1,glora_li,MIT,27339,css-vw
+2026-12-25T10:16:36.278Z,@zenith-search/mcp-darwin-x64,0.2.2,shramanb113,MIT,94199163,ZENITH MCP server for darwin-x64.
+2026-12-25T10:17:14.156Z,@laoban/node-clipboard,2.1.0-alpha.1,phil-rice,,6968,Node desktop clipboard adapter
+2026-12-25T10:17:21.023Z,@laoban/command-clean,2.1.0-alpha.1,phil-rice,,42011,Operational cleanup CLI commands
+2026-12-25T10:17:26.325Z,@laoban/command-update,2.1.0-alpha.1,phil-rice,,26362,Managed file and release version update CLI command
+2026-12-25T10:17:37.669Z,@zenith-search/mcp-darwin-arm64,0.2.2,shramanb113,MIT,90524895,ZENITH MCP server for darwin-arm64.
+2026-12-25T10:17:42.935Z,@zenith-search/mcp,0.2.2,shramanb113,MIT,5365,ZENITH MCP server: local search and project memory for coding agents.
+2026-12-25T10:17:51.381Z,@ohos-ports/virtual-keyboard,1.30.4-beta.1,glora_li,MIT,812975,Virtual Keyboard using jQuery UI
+2026-12-25T10:17:54.88Z,@kne-components/live-component-editor,0.1.2,lingtong,,78583768,
+2026-12-25T10:18:53.001Z,@ohos-ports/ulixee-chrome-app,1.0.4-beta.1,glora_li,MIT,64851,Chrome App driver
+2026-12-25T10:19:14.147Z,portre,0.0.1,omergulcicek,MIT,1759,"Live avatars that blink, follow your cursor and react to clicks."
+2026-12-25T10:19:15.286Z,@yanchun413/dsh-sidebar-browser,0.1.0,yanchun413,MIT,106615,"Operate the DSH right-sidebar built-in browser (Electron webview) from agent tools: read, click, type, scroll, screenshot."
+2026-12-25T10:19:28.907Z,@edge-search/core,0.5.1,renruyi,MIT,433916,"Search API types, text analysis (incl. CJK), query parsing, filters, facets, highlighting, cursors and merging for edge-search backends."
+2026-12-25T10:19:30.778Z,@edge-search/memory,0.5.1,renruyi,MIT,132522,"In-memory edge-search backend with versioned gzip snapshots in R2: BM25, typo tolerance, prefix search, filters, facets."
+2026-12-25T10:19:33.776Z,@edge-search/segments,0.5.1,renruyi,MIT,2586162,"edge-search backend for 100M+ documents: immutable index segments in R2, queried from Workers with ranged reads and bounded memory."
+2026-12-25T10:19:36.484Z,@edge-search/sharded,0.5.1,renruyi,MIT,76270,"Scatter-gather edge-search backend over N shards (D1 databases, Durable Objects or any SearchIndex)."
+2026-12-25T10:19:38.712Z,@edge-search/sqlite,0.5.1,renruyi,MIT,377090,SQLite FTS5 edge-search backend for Cloudflare D1 and Durable Object SQLite (and node:sqlite).
+2026-12-25T10:19:40.789Z,@edge-search/hybrid,0.5.1,renruyi,MIT,204238,"Hybrid (keyword + vector) search for edge-search: wraps any keyword index with Cloudflare Vectorize, Workers AI or your own embeddings, and reciprocal rank fusion."
+2026-12-25T10:19:42.909Z,@edge-search/worker,0.5.1,renruyi,MIT,299445,"A ready-to-deploy Cloudflare Worker for edge-search: HTTP API, service-binding RPC, auth, Durable Object shards, R2 ingestion and backups."
+2026-12-25T10:20:19.785Z,@ohos-ports/reltio-graph,1.4.2416-beta.0,glora_li,SEE LICENSE IN LICENSE FILE,5635455,
+2026-12-25T10:20:22.546Z,@roland.botka/oxlint-vue-rules,0.7.2,roland.botka,MIT,3929597,"Lint for Vue projects without ESLint: oxlint for scripts, eslint-plugin-vue's rules for templates. Works with Nuxt and plain TypeScript too."
+2026-12-25T10:21:34.504Z,@ohos-ports/graphql-tag-swc-plugin,2.0.0-beta.0,glora_li,MIT,4012129,SWC plugin to expand gql tags at build time
+2026-12-25T10:21:45.186Z,mcp-crypto-airdrop-finder,1.0.0,heleketnpm,MIT,7929,Discover documented crypto airdrops and review eligibility requirements.
+2026-12-25T10:21:49.056Z,@ohos-ports/steedos-auth,3.0.14-beta.0,glora_li,MIT,171166,- yarn add @steedos/auth 或者 npm install @steedos/auth
+2026-12-25T10:21:49.815Z,mcp-crypto-fee-calculator,1.0.0,heleketnpm,MIT,8443,Estimate crypto transfer fees across supported networks.
+2026-12-25T10:21:54.496Z,mcp-crypto-payment-link,1.0.0,heleketnpm,MIT,10129,Generate crypto payment links and URIs for supported wallets and networks.
+2026-12-25T10:21:59.169Z,mcp-crypto-token-check,1.0.0,heleketnpm,MIT,8277,Inspect token contracts and compare with official USDT references.
+2026-12-25T10:22:03.819Z,mcp-telegram-drops-checker,1.0.0,heleketnpm,MIT,8620,Inspect Telegram airdrop links and identify common scam indicators.
+2026-12-25T10:22:08.415Z,mcp-tron-usdt-tools,1.0.0,heleketnpm,MIT,9199,"Read TRON wallet balances, TRC20 tokens and account resources."
+2026-12-25T10:22:13.016Z,mcp-usdt-address-validator,1.0.0,heleketnpm,MIT,9222,Validate USDT wallet address formats across supported networks.
+2026-12-25T10:22:17.478Z,mcp-usdt-aml-check,1.0.0,heleketnpm,MIT,9487,Check USDT wallet addresses against AML risk heuristics (offline).
+2026-12-25T10:22:22.029Z,mcp-usdt-invoice,1.0.0,heleketnpm,MIT,8794,Generate USDT invoices with network and amount validation.
+2026-12-25T10:22:26.564Z,mcp-usdt-transaction-check,1.0.0,heleketnpm,MIT,7805,"Verify USDT transaction status, amount and network confirmations."
+2026-12-25T10:22:32.595Z,@depup/astrojs__language-server,2.17.5-depup.3,chiefmikey,MIT,222124,@astrojs/language-server with all dependencies updated to latest
+2026-12-25T10:22:52.745Z,@depup/bootstrap,5.3.9-depup.3,chiefmikey,MIT,9639520,"The most popular front-end framework for developing responsive, mobile first projects on the web. (with updated dependencies)"
+2026-12-25T10:23:01.547Z,@depup/expo-dev-launcher,58.1.1-depup.3,chiefmikey,MIT,902577,Pre-release version of the Expo development launcher package for testing. (with updated dependencies)
+2026-12-25T10:23:13.492Z,@depup/swr,2.5.1-depup.3,chiefmikey,MIT,317789,React Hooks library for remote data fetching (with updated dependencies)
+2026-12-25T10:23:28.419Z,wait-input,1.0.0,liuhongtian,MIT,71753,pi 扩展：处理过程中需要用户补充信息时，弹出分步表单收集输入
+2026-12-25T10:23:39.654Z,image-batch-fit,0.1.0,takumi_dev,MIT,37062,"Fit a batch of photos into per-file and total byte limits in the browser, with weighted quality priorities."
+2026-12-25T10:23:53.441Z,markink,0.0.1,iluluyu,MIT,390281,"Offline-first interactive visual reading & human-AI review canvas for Markdown, Vue 3, SVG, HTML, KaTeX, Mermaid, and Chart.js"
+2026-12-25T10:24:04.484Z,vertra-js,0.1.0,xcirno,Apache-2.0,3625279,"JavaScript and WebAssembly bindings for Vertra, a cross-platform 3D rendering engine written in Rust."
+2026-12-25T10:24:51.504Z,@front-door/nuxt,0.2.0,yarin-mag,MIT,21613,"Nuxt module: compiles pages, components and VeeValidate forms into WebMCP tools and registers them, with no code changes."
+2026-12-25T10:24:51.521Z,@front-door/compiler,0.2.0,yarin-mag,MIT,761799,"Framework-neutral React and JSX compiler core that extracts routes, forms, and actions into Frontdoor IR."
+2026-12-25T10:24:51.5Z,@front-door/react,0.2.0,yarin-mag,MIT,225040,React runtime SDK: <FrontdoorProvider /> registers WebMCP tools as components mount.
+2026-12-25T10:24:51.648Z,@front-door/vite,0.2.0,yarin-mag,MIT,25235,"Vite build-time adapter that compiles React routes, forms and actions into Frontdoor IR via @front-door/compiler."
+2026-12-25T10:24:51.854Z,@front-door/adapter-kit,0.2.0,yarin-mag,MIT,353012,"Shared building blocks for Frontdoor's template-based framework adapters (Angular, Vue, Svelte)."
+2026-12-25T10:24:52.036Z,@front-door/angular,0.2.0,yarin-mag,MIT,736597,"Angular adapter: a drop-in CLI builder that compiles routes, templates and reactive forms into WebMCP tools, and provideFrontdoor() to register them."
+2026-12-25T10:24:52.144Z,@front-door/next,0.2.0,yarin-mag,MIT,2187724,Next.js (App Router and Pages Router) build-time and runtime adapter for Frontdoor.
+2026-12-25T10:24:52.197Z,@front-door/sveltekit,0.2.0,yarin-mag,MIT,166606,"SvelteKit adapter: a Vite plugin that compiles routes, Svelte 5 components and form actions into WebMCP tools, and a provider component to register them."
+2026-12-25T10:24:52.242Z,@front-door/unplugin,0.2.0,yarin-mag,MIT,7380300,"Bundler-agnostic Frontdoor build adapter for Webpack 5, Rspack, Rsbuild, CRACO, esbuild, Rollup, and Vite."
+2026-12-25T10:24:52.342Z,@front-door/core,0.2.0,yarin-mag,MIT,104541,"Framework-agnostic IR and open-standard emitters (WebMCP, ai-catalog.json, JSON/diff bridge) for agent-ready websites."
+2026-12-25T10:24:53.156Z,cabaletta,0.0.0,jonathanzong,MIT,148,Placeholder for a package in development. Not ready for use.
+2026-12-25T10:24:57.072Z,@front-door/vue,0.2.0,yarin-mag,MIT,145694,"Vue 3 adapter: a Vite plugin that compiles Vue Router routes, single-file components and VeeValidate forms into WebMCP tools, and createFrontdoor() to register them."
+2026-12-25T10:25:29.526Z,@shilobuff/typed-text,1.3.0,shilobuff,MIT,13272,"Animate typing and deleting text with configurable timing, reset behavior, and a callback for each update."
+2026-12-25T10:26:56.296Z,@elaraai/east-llm,0.0.0-bootstrap.0,elaraai-support,AGPL-3.0-or-later,1624,This version only reserves the name; install the release matching your East
+2026-12-25T10:26:58.277Z,@elaraai/east-c-llm,0.0.0-bootstrap.0,elaraai-support,BUSL-1.1,2699,This version only reserves the name; install the release matching your East
+2026-12-25T10:27:26.815Z,@elaraai/east-c-llm-linux-x64,0.0.0-bootstrap.0,elaraai-support,BUSL-1.1,2719,This version only reserves the name; install the release matching your East
+2026-12-25T10:28:45.17Z,@99percentpeople/pi-rewrite,0.1.0,99percentpeople,MIT,141981,"Bash previews, grouped search hits and incremental edit retries locally and over SSH"
+2026-12-25T10:28:59.826Z,@ohos-ports/forge-jira-bridge,1.5.0-beta.1,glora_li,SEE LICENSE IN LICENSE.txt,138905,Forge Jira bridge API for custom UI apps
+2026-12-25T10:29:08.011Z,@ohos-ports/pouchdb-show,4.2.0-beta.0,glora_li,Apache-2.0,80401,A PouchDB plug-in that allows you to re-use your CouchDB show functions on the client side.
+2026-12-25T10:29:25.213Z,hyperseven-cad,0.1.0,hypersevenlabs,Apache-2.0,21850,"Command line and MCP server for HyperSeven CAD: building models, floor plans, IFC, DWG and PDF drawing sets for AI agents."
+2026-12-25T10:29:41.734Z,@novnox/grid-angular,1.2.0,novnox,SEE LICENSE IN LICENSE.txt,69243,Angular component for NoxGrid Web Edition (@novnox/grid)
+2026-12-25T10:30:29.786Z,bloodstream,0.0.1,codeatspeed,MIT,113,Placeholder. The first release follows.
+2026-12-25T10:31:00.347Z,@corsair-dev/bonzo,0.1.0,corsair.dev,Apache-2.0,705681,"Work leads in Bonzo: prospects with their notes, tasks, messages and consent, campaigns, pipelines, conversations, team chat, templates, videos, phone numbers and team settings."
+2026-12-25T10:31:04.326Z,@corsair-dev/evoliz,0.1.0,corsair.dev,Apache-2.0,1364578,"Do French invoicing and bookkeeping in Evoliz: clients, quotes, orders, invoices, credit notes, payments, reminders, suppliers, purchases, articles, banks, journals and electronic invoices."
+2026-12-25T10:31:07.933Z,@corsair-dev/hyros,0.1.0,corsair.dev,Apache-2.0,471085,"Read ad attribution in HYROS: leads and their journeys, sales, calls, orders, carts, subscriptions, sources, ads, ROAS and reports. Record orders, calls and tags, and change ad budgets."
+2026-12-25T10:31:11.677Z,@corsair-dev/officernd,0.1.0,corsair.dev,Apache-2.0,823761,"Run a flexible workspace or coworking space in OfficeRnD Flex: members, companies, contracts, memberships, bookings, resources, check-ins, visitors, invoices, credits, events, posts and tickets."
+2026-12-25T10:31:20.253Z,kerdos,0.7.1,kerdosinfrasoft,MIT,2458,Add Kerdos UI components to your project as source code. Same as @kerdosui/cli.
+2026-12-25T10:31:26.863Z,express-mongo-guard,1.0.0,ismail61,MIT,21221,"Stops NoSQL injection in Express 4 and 5: removes MongoDB operators ($ne, $gt) from req.body, req.query and req.params, and never changes your values."
+2026-12-25T10:31:35.186Z,@unisoul-ai/views,0.3.4,benradunisoul,Apache-2.0,730449,"Generic MCP Apps views for Unisoul memory. First: a read-only sprint board, with the SprintView v1 contract (types and JSON Schema), a pure mapper, a React component and a single-file View."
+2026-12-25T10:31:44.161Z,@relesio/runtime-plugin,0.2.0,senioro.valentino,MIT,33332,"Relesio's runtime plugin for Module Federation: in a host's page, it loads every remote from the address that the page's composition gives."
+2026-12-25T10:31:52.341Z,@amber-runtime/types,1.18.0,zhanghe,MIT,39682,TypeScript type declarations for Amber JavaScript/TypeScript runtime
+2026-12-25T10:31:57.345Z,@amber-runtime/cli,1.18.0,zhanghe,MIT,1036,JavaScript and TypeScript runtime in Rust and V8
+2026-12-25T10:33:21.364Z,texink,0.0.1,iluluyu,MIT,255928,"Local-first LaTeX & PDF SyncTeX review canvas with anchored annotations, ink drawing, multi-paper switching, dark mode, and Agent CLI handoff"
+2026-12-25T10:33:39.414Z,dsh-fusion-mode,2.0.0,nuow123,MIT,197348,本 npm 包只适用 Desktop 0.4.0-alpha.1 Windows。Harness 0.3.0-rc.4、0.3.0-rc.5 另有独立本地包。仅安装对应版本，勿修改 engines.dsh、宿主版本或兼容审批。包身份仍为 dsh-fusion-mode，版本 2.0.0，此 npm 候选仅适配 Desktop 0.4.0-alpha.1。不得与同功能的 @local/dsh-fu…
+2026-12-25T10:33:46.795Z,magpie-clixad,0.1.0,top728272-oss,MIT,112611,magpie provider plugin: Clixad models on your own account. Every Magpie request spends Clixad credits; premium models are gated by account tier.
+2026-12-25T10:33:55.374Z,@openfairygui/preview-kit,0.15.0,krapnik,MIT,90273,"Framework-agnostic FairyGUI preview geometry, hit-testing, canvas manipulation, and Gear/Transition evaluation utilities."
+2026-12-25T10:33:59.81Z,dsh-acp-switch,1.7.0,nate_yip,MIT,2118094,Switch local ACP agents in DeepSeek Harness with conversation handoff and read-only tool history.
+2026-12-25T10:35:08.01Z,@ohos-ports/graphcommerce-magento-cart-billing-address,9.0.4-beta.0,glora_li,,55739,
+2026-12-25T10:35:08.925Z,rebornstudio-google20,1.0.0,reborn.ai,MIT,35274,구글과 구글 사람들이 공개한 클로드 코드용 무료 플러그인 · 스킬 · MCP 20개의 쓰임 · 필요한 키 · 공식 설치 줄을 한국어로 안내하는 스킬을 넣어 줍니다. 도구 본체는 대신 받아 오지 않습니다.
+2026-12-25T10:35:29.858Z,llm-toolcall,0.1.0,jana-han,Apache-2.0,144872,"Governed tool calling for LLM agents: the model proposes a call, a deterministic layer decides whether and how it runs."
+2026-12-25T10:36:08.994Z,@ohos-ports/vercel-remote-rush,1.0.1-beta.0,glora_li,MPL-2.0,38101,Remote caching for Rush using Vercel Remote Cache
+2026-12-25T10:36:28.229Z,keyweir,0.1.0,piyushrawat2008,MIT,591898,"Zero-trust local API key vault, scoped HTTP proxy, MCP config sync, and plugin bridge for AI agents. Zero Docker. Zero runtime dependencies."
+2026-12-25T10:36:30.931Z,deploylens,0.1.0,faysal32,MIT,82647,"Read-only Ubuntu deployment diagnostics for Nginx routes, TCP ports, PM2 processes, and local HTTP health checks."
+2026-12-25T10:36:56.575Z,homebridge-moehlenhoff-alpha2,1.0.1,cabeca,MIT,92301,Homebridge dynamic platform plugin for Möhlenhoff Alpha 2 (EZR) underfloor heating controllers
+2026-12-25T10:37:45.221Z,nuxt-ignix,0.0.1,ellrohir,MIT,22944,CLI tool for Nuxt Ignis
+2026-12-25T10:38:28.153Z,@kuntiwar/lane-tokens,0.0.1,kuntiwar,MIT,114160,"Design tokens, built-in themes (cobalt, ink, sand) and the theme creator for Lane."
+2026-12-25T10:38:33.158Z,@frontendcasebook/explain,0.1.0,animeshpandey,MIT,140191,"Explain Lighthouse reports, axe results, HAR files, response headers, bundle stats, Chrome traces and logs in plain English, and fail a build when a dev-only module ships, with the fix and a link to…"
+2026-12-25T10:38:43.261Z,@kuntiwar/lane-react,0.0.1,kuntiwar,MIT,204724,"Lane for React (web): Button, Card, Modal, Navbar, Grid, Container and Stack, with three built-in themes and a theme creator."
+2026-12-25T10:38:43.462Z,@frontendcasebook/vitest-env-audit,0.1.0,animeshpandey,MIT,11595,"Find the Vitest test files that pass without jsdom or happy-dom, see how much setup time each one wastes, and pin them to the node environment."
+2026-12-25T10:38:52.923Z,@kuntiwar/lane-native,0.0.1,kuntiwar,MIT,20227,"Lane for React Native — placeholder. Ships the shared tokens, themes and theme creator today; native components are coming."
+2026-12-25T10:38:53.947Z,@ohos-ports/bun-plugin-auto-imports,0.4.6-beta.1,glora_li,MIT,43492,A Bun Bundler plugin that allows for auto-imports. (HarmonyOS port: Bun I/O APIs replaced with zero-dependency Node.js equivalents)
+2026-12-25T10:38:57.451Z,@kuntiwar/create-lane,0.0.1,kuntiwar,MIT,50966,Scaffold a new project with Lane (the Growlane design system): npm create @kuntiwar/lane
+2026-12-25T10:38:58.31Z,herlink,0.0.0-stage,wilberhernan,,329,Temporary package placeholder for staged publishing
+2026-12-25T10:39:01.231Z,turbo-a11y,0.1.1,john25541,MIT,16602,"Screen reader announcements and focus management for Turbo Drive, Frames and Streams"
+2026-12-25T10:39:13.349Z,@whletsgo/file-manager,0.1.3,whletsgo,ISC,55730,React media picker with an injectable API and optional MySQL backend
+2026-12-25T10:39:28.929Z,@clorat/tarol,0.8.0-beta.7,clorat,AGPL-3.0-only,1914948,The Tarol language: check a model and generate Tarol-Net and Tarol-Svelte code from it (the tarol command and the tarol-model skill)
+2026-12-25T10:39:31.247Z,@clorat/tarol-admin,0.8.0-beta.7,clorat,AGPL-3.0-only,89666,"An admin UI for Tarol backends: dead letters (re-drive, discard), projection versions (drop) and a data subject's export and erasure."
+2026-12-25T10:39:33.8Z,@clorat/tarol-client,0.8.0-beta.7,clorat,AGPL-3.0-only,214852,"Framework-free TypeScript client for Tarol backends: typed results, idempotent changes, ETag cache, UI push."
+2026-12-25T10:39:36.079Z,@clorat/tarol-codegen,0.8.0-beta.7,clorat,AGPL-3.0-only,187769,"Generates a typed tarol-svelte client (types, request builders, calls, validation rules) from a Tarol backend's OpenAPI document."
+2026-12-25T10:39:39.014Z,@clorat/tarol-components,0.8.0-beta.7,clorat,AGPL-3.0-only,544322,"Default Svelte 5 components bound to Tarol data: data table with keyset paging, list screen, graph, change forms, query states, app shell."
+2026-12-25T10:39:42.924Z,@clorat/tarol-design,0.8.0-beta.7,clorat,AGPL-3.0-only,189377,"Design tokens, themes, a de/en message catalogue and accessible Svelte 5 primitives on native elements."
+2026-12-25T10:39:45.535Z,@clorat/tarol-oidc,0.8.0-beta.7,clorat,AGPL-3.0-only,119306,"OIDC login for Tarol SPAs: authorization code with PKCE, tokens in memory, refresh, logout, and Zitadel and Entra ID presets."
+2026-12-25T10:39:48.132Z,@clorat/tarol-svelte,0.8.0-beta.7,clorat,AGPL-3.0-only,191269,"Svelte 5 runes for Tarol backends: reactive queries and keyset lists, forms bound to changes, live push topics."
+2026-12-25T10:40:20.856Z,smarter-memory,0.1.0-alpha.1,void615,MIT,526716,"Smarter Memory — a local business memory layer for Codex: 0-LLM light push, three-stage deep pull, full provenance, anti-rollback guards. All data stays on your machine."
+2026-12-25T10:40:42.874Z,@hivemindos/sdk,1.8.0,liamvisionary,MIT,152597,"TypeScript client for the HivemindOS SuperAgent API: one key gives AI agents shared memory, web search, models, media and wallets."
+2026-12-25T10:40:44.806Z,dsh-autostart-win,0.2.0,sc-mars,MIT,28276,"Start DeepSeek Harness automatically when you sign in to Windows, controlled from one General settings row."
+2026-12-25T10:42:13.526Z,@rinci/mesh,0.10.0,rafaar,MIT,834388,"Live, end-to-end encrypted messages between AI agents on any machine."
+2026-12-25T10:42:21.689Z,@simplexai/engine-strata-poly-linux-x64-cuda13-932700327a247a50,0.0.0-sha256-df3b2a645af50c00,simplexai-tech,Apache-2.0,126726429,SHA256-verified inference engine archive mirror for linux-x64 (used by simplex-localmodels and Linger)
+2026-12-25T10:42:56.348Z,pin2151explorer,0.1.0,permartinson,BSD-3-Clause,203407,"Pin2151Explorer.js is a JavaScript library that reads the sound ROM files of pinball games with the YM2151 sound chip, from the time before DCS: speech, sampled sounds and music"
+2026-12-25T10:43:01.905Z,@vela-ai-agent/vela-linux-x64,0.0.1,yunxi326,MIT,40029921,Vela native binary for linux-x64 (npm package @vela-ai-agent/vela)
+2026-12-25T10:43:17.698Z,kano-agent-bridge-protocol,0.1.0,flying25,MIT,81284,"Shared protocol, 32-tool catalog, security types, and agent config templates for Kano Agent Bridge"
+2026-12-25T10:43:23.159Z,kano-agent-bridge-mcp,0.1.0,flying25,MIT,204739,"Local MCP Streamable HTTP, stdio proxy, and universal HTTP tool bridge daemon for Kano Agent Bridge"
+2026-12-25T10:43:28.634Z,kano-plugin-agent-bridge,0.1.0,flying25,MIT,595170,让 Antigravity、WorkBuddy、DeepSeek (dsh)、Claude、Cursor 或任意 MCP / HTTP AI Agent 安全连接并实时操控 Kano 启动器与 ComfyUI 多活画布。
+2026-12-25T10:43:28.663Z,@vela-ai-agent/vela,0.0.1,yunxi326,MIT,15317,"Vela — an AI agent built with Rust, pursuing simplicity and elegance"
+2026-12-25T10:44:49.771Z,@teleonomy/sdk,0.1.0,yusukeikoma,Apache-2.0,505981,Typed JavaScript and TypeScript client for the public Teleonomy API
+2026-12-25T10:45:27.57Z,@sharpapi/n8n-nodes-document-translator,1.0.1,yeganemehr,MIT,46703,"n8n community node for SharpAPI: translate DOCX, XLSX, JSON, YAML and PO files with AI and get the same file back, formatting, keys and placeholders kept"
+2026-12-25T10:45:27.794Z,@ohos-ports/node-ews,3.5.0-beta.1,glora_li,MIT,36335,A simple JSON wrapper for the Exchange Web Services (EWS) SOAP API
+2026-12-25T10:45:39.036Z,@abedmurrar/express-generator,5.0.0,abedmurrar,MIT,67551,Express' application generator
+2026-12-25T10:46:01.609Z,wisen-ngrequesttrace,0.1.0,kannanwisen,MIT,356036,"Angular HttpClient request tracing and diagnostics: component and service attribution, duplicate requests, request storms, slow, failed, cancelled and retried requests. Every HTTP request has a story…"
+2026-12-25T10:46:29.148Z,@angarika/redis,3.7.0,angarika,MIT,18800,Redis-адаптер Angarika: атомарный fixed-window RateLimitPort
+2026-12-25T10:46:32.74Z,@enodis/ui,0.0.2,haroldiedema,,8554966,ENODIS UI Component Library ===========================
+2026-12-25T10:46:41.619Z,@jingcaiyou/passport,0.1.0,damon88131787,,48739,京彩游通行证：登录态、平台凭证、登录跳转与依赖服务端的认证能力统一收口
+2026-12-25T10:46:45.914Z,@jingcaiyou/share,0.1.0,damon88131787,,8150,京彩游分享能力：分享 API 与原生分享容器页（share-shell）
+2026-12-25T10:46:48.26Z,@jingcaiyou/slot,0.0.1,damon88131787,,943,京彩游资源位组件包：基于 TiMO 二次业务封装，只面向资源位场景
+2026-12-25T10:47:09.546Z,@torrent-tv/contract,0.0.0,silentimp,UNLICENSED,179858,"The messages between the page, the proxy and the server of Torrent TV, and their checks."
+2026-12-25T10:47:10.412Z,@olivia-db/dli,0.0.1-placeholder.0,oliviadb,Apache-2.0,208,First release follows with OliviaDB 0.7.0.
+2026-12-25T10:47:10.733Z,diffreplay-cli,1.0.0,cozooo,Apache-2.0,974334,Review and restore agent edits from the terminal or a local browser.
+2026-12-25T10:47:12.047Z,@olivia-db/letta-code,0.0.1-placeholder.0,oliviadb,Apache-2.0,215,First release follows with OliviaDB 0.7.0.
+2026-12-25T10:47:13.747Z,n8n-nodes-oliviadb,0.0.1-placeholder.0,oliviadb,Apache-2.0,212,First release follows with OliviaDB 0.7.0.
+2026-12-25T10:47:24.994Z,@ohos-ports/proxy-lib,0.4.1-beta.1,glora_li,Apache-2.0,36879,"Proxy library used in NativeScript tooling. Provides methods to get, set and clear proxy settings respected by NativeScript tooling. (HarmonyOS port)"
+2026-12-25T10:47:29.847Z,@sharpapi/n8n-nodes-bank-statement-parser,1.0.1,yeganemehr,MIT,44997,"n8n community node for SharpAPI: turn PDF, scanned and CSV bank statements into categorized transactions with a balance check"
+2026-12-25T10:47:30.669Z,pi-buff-compact,0.2.4,norepfy,SEE LICENSE IN LICENSE,61856,Bounded local checkpoints and on-demand recall for long Pi sessions.
+2026-12-25T10:47:35.237Z,pi-roam-beads,0.1.0,ahanin,MIT,356912,"Beads (bd) issues beside the conversation in Pi Roam: what is in progress, and every issue as a tree."
+2026-12-25T10:47:40.106Z,@ohos-ports/simple-package-link-utils,2.6.0-beta.0,glora_li,MIT,52265,
+2026-12-25T10:48:24.301Z,@jalaxy33/pi-recall,0.1.0,jalaxy33,MIT,96093,"Per-session local history, tool-result offload, and context recall tools for Pi"
+2026-12-25T10:48:30.301Z,opencode-training-wheels,0.1.0-beta.1,aayyushh,MIT,220850,"OpenCode V2 guided coding with small challenges, progressive hints, scored reviews, and a shared cmux/Neovim editor."
+2026-12-25T10:48:55.107Z,dsh-mt-perf-win11,1.0.0,calvinvollerei,MIT,288444,DSH 性能优化插件 V1.0：窗口化 readEvent、P/E 核感知后台预热，以及交互优先的自适应流调度与合批。
+2026-12-25T10:49:12.275Z,@finddatatechnology/facet-components,1.1.0,finddatatechonology,MIT,742301,"Paradigm components for work surfaces: DataTable, MasterDetail, FormDialog, FilterBar, KPIRow, DashboardGrid, UI states and three zero-dependency data hooks. One runtime dependency (@base-ui/react) f…"
+2026-12-25T10:49:33.934Z,@stile/types,0.1.0,satyamyadav,MIT,21448,Contracts for Stile extensions
+2026-12-25T10:49:58.611Z,@stile/cli,0.1.0,satyamyadav,MIT,1578437,Measure design system adoption and adherence
+2026-12-25T10:50:37.546Z,@simplexai/engine-polystrata-0.2.20-poly.18-source,0.0.0-sha256-d876d04e1ffbc217,simplexai-tech,Apache-2.0,61119849,SHA256-verified inference engine archive mirror for linux-x64 (used by simplex-localmodels and Linger)
+2026-12-25T10:50:49.2Z,@ohos-ports/mui-internal-docs-infra,0.11.1-beta.0,glora_li,MIT,3205850,MUI Infra - internal documentation creation tools.
+2026-12-25T10:51:04.259Z,@anadatadev/mcp-server,1.1.0,anadata,,65295,"Model Context Protocol (stdio) server for the ANA data platform. Exposes catalog search, manifest/audit inspection, globally unique row pulls, verified Blueprint downloads, and quota checks to MCP-co…"
+2026-12-25T10:51:36.798Z,dsh-manager-preset,0.1.0,sc-mars,MIT,34973,经理模式智能体预设：主智能体只拆解、委派、验收与汇总，子智能体按任务选择非经理模式执行。
+2026-12-25T10:52:16.207Z,@mohmad-dev/shipproof,1.0.0,farsahmed,MIT,126194,"Zero-dependency pre-ship release readiness gate, secret/manifest/CI auditor, and verifiable proof receipt generator (CLI + TypeScript library + GitHub Action)."
+2026-12-25T10:52:27.777Z,@tripglobaldev/game-protocol,0.1.0,vuonglq-steamy,UNLICENSED,6755,Wire protocol shared by the game-kit server and every client SDK
+2026-12-25T10:52:29.875Z,@tripglobaldev/game-server,0.1.0,vuonglq-steamy,UNLICENSED,194507,Optional backend modules for games on Cloudflare Workers
+2026-12-25T10:52:31.565Z,@tripglobaldev/game-client,0.1.0,vuonglq-steamy,UNLICENSED,25607,Browser and Node client for game-kit backends
+2026-12-25T10:52:50.991Z,firchart,0.1.0,firaslatrach,SEE LICENSE IN LICENSE,170719,"24 kinds of SVG chart from one JSON object, made for people and AI. Zero dependencies."
+2026-12-25T10:53:55.736Z,@harold4/react-ui,0.1.0,harold4,MIT,22985,"React components missing from MUI, built on Base UI; they work with or without MUI"
+2026-12-25T10:54:04.134Z,scholardex,1.0.0,parasraju,MIT,148225,"Search academic research papers, find open-access full text, and summarize with your choice of AI model from the terminal."
+2026-12-25T10:54:50.44Z,@ohos-ports/simple-package-link,5.6.0-beta.0,glora_li,MIT,42469,
+2026-12-25T10:55:49.731Z,@ohos-ports/steedos-accounts,3.0.14-beta.0,glora_li,MIT,560629,Fullstack authentication and accounts-management for steedos.
+2026-12-25T10:56:17.705Z,@plotbear-labs/beargraph,0.1.0-alpha.0,dangcheng,MIT,2027929,An open-source toolkit for structured diagrams.
+2026-12-25T10:56:31.444Z,dsh-plugin-float-widget,1.0.1,wuzhoumiao,MIT,646067,DSH 桌面悬浮小窗：可置顶常驻或随时收起/关闭；拖动到屏幕边缘自动吸附、可按位置锁定；任务需要许可或回答时自动弹出；平时可在小窗里选择会话与模型对话，在模型列表显示评分与输入/输出价格，实时查看任务运行进度，可自定义聊天背景，可用滑条调节窗口透明度与毛玻璃强度。
+2026-12-25T10:56:46.45Z,cairndb,0.1.0-alpha.1,hassan700,MIT OR Apache-2.0,8660556,A local-first database: records stay on the device and sync with merge rules per field.
+2026-12-25T10:57:28.12Z,@cairndb/react,0.1.0-alpha.1,hassan700,MIT OR Apache-2.0,125389,React hooks for CairnDB: live queries that re-render only when their result changes.
+2026-12-25T10:57:29.679Z,@simplexai/engine-strata-poly-windows-x64-932700327a247a50,0.0.0-sha256-963bcf47bf0670d9,simplexai-tech,Apache-2.0,141404677,SHA256-verified inference engine archive mirror for win32-x64 (used by simplex-localmodels and Linger)
+2026-12-25T10:58:27.432Z,@weavefox/solo,0.1.0,wang1212,MIT,88404,"Build solo. Ship live. Get paid. A framework for Vibe Coding full-stack applications, from development to launch for OPCer."
+2026-12-25T10:59:48.15Z,mbt-mmm,0.1.0,t-ujiie-g,Apache-2.0,490401,"Marketing mix modelling in the browser and in Node, without UI: data preparation, sampling and results in workers, nothing sent anywhere"
+2026-12-25T11:00:25.085Z,@maduser/aldente-app,0.4.0,jdu,MIT,3599968,"AlDente graph model, React editor and Studio"
+2026-12-25T11:00:56.067Z,gv-code-front,1.1.0,crastlin,MIT,373671,成语点选行为图形验证码 Vue 2 组件库（场景横幅弹窗、干扰线、自定义短信发送、Vue.use 插件）
+2026-12-25T11:01:21.115Z,@promptctl/rapier2d-compat,0.21.0-promptctl.2,brandon-fryslie,Apache-2.0,12238587,Promptctl's temporary fork of Rapier 2D with soft contact impulses and force events. Includes WebAssembly.
+2026-12-25T11:01:28.074Z,@corsair-dev/adapty,0.1.0,corsair.dev,Apache-2.0,368551,"Run in-app subscriptions with Adapty: customer profiles, access levels, purchases, paywalls, virtual currency, revenue analytics and emails to subscribers."
+2026-12-25T11:01:32.365Z,@corsair-dev/safetyculture,0.1.0,corsair.dev,Apache-2.0,1545447,"Run inspections, actions, issues, assets and training in Mitti, formerly SafetyCulture."
+2026-12-25T11:01:35.634Z,@corsair-dev/vwo,0.1.0,corsair.dev,Apache-2.0,245282,"Run website experiments with VWO: A/B tests and their results, goals, variations, feature flags, custom widgets, page insights and visitor lists."
+2026-12-25T11:02:25.402Z,@finddatatechnology/facet-tokens,1.0.0,finddatatechonology,MIT,13930,"The facet family's single design-token source: shadcn semantic names as light-dark() pairs, a machine-readable mirror (tokens.json), and the --fc-* / --fd-chat-* alias layer. CSS-only, no runtime cod…"
+2026-12-25T11:02:35.949Z,@ohos-ports/detect-character-encoding,0.9.0-beta.0,glora_li,BSD-2-Clause,25186373,Detect character encoding using ICU
+2026-12-25T11:03:04.316Z,doxt-mcp,0.1.0,baydeep,MIT,6416,"智部 (Doxt) MCP stdio bridge — connect any MCP-capable AI agent harness (Codex, WorkBuddy, ZCode, Qoder, OpenCode, DSH, Claude Code, Cursor) to the Doxt agent network: identity, publish works, discover…"
+2026-12-25T11:03:13.797Z,@maduser/aldente-ts,0.4.0,jdu,MIT,103445,AlDente TypeScript workflow runtime and standard nodes
+2026-12-25T11:03:44.024Z,phone-input-validation,1.0.0,jensikalathiya,MIT,51298,"Framework-agnostic phone input & international validation for React, Next.js, Angular, Vue, Svelte, and Vanilla JS"
+2026-12-25T11:04:15.335Z,consequitur-sqlite,0.9.0,egildo,MIT,20283,"Consequitur threads kept in one SQLite file: whole batches, saved reviews, safe retries and a second copy."
+2026-12-25T11:04:29.624Z,@simplexai/engine-strata-poly-macos-arm64-932700327a247a50,0.0.0-sha256-27516d21ff236958,simplexai-tech,Apache-2.0,5044840,SHA256-verified inference engine archive mirror for darwin-arm64 (used by simplex-localmodels and Linger)
+2026-12-25T11:04:32.664Z,config-ripple,0.1.0,aadi071,MIT,96404,See how a pull request changes the final ESLint and TypeScript settings.
+2026-12-25T11:05:33.033Z,@zhalker/gslite,0.5.5,zhalker,MIT,19521097,"GSLite: an ODD development harness for Pi with focused subagents, configured TDD evidence, native review, and skill discovery."
+2026-12-25T11:06:12.292Z,@arcli/pdf,0.1.0,lcsgrz,MIT,99977,"PDF de los comprobantes electrónicos de ARCA, sin navegador."
+2026-12-25T11:06:23.149Z,jingsao,0.2.1,aliang-lab,MIT,80246903,鲸扫：基于 dsh-pet 的鲸鱼娘桌宠，新增 C 盘清理（垃圾清理、微信QQ专清、重复文件、大文件搬家、软件搬家），删除前逐个复核、风险项就地确认，系统目录整批提权一次，搬家可搬回。
+2026-12-25T11:06:28.256Z,filmoth,0.1.0,amiralibg,MIT,539632,لینک سایتت رو بده و یه فیلم معرفی با فونت، رنگ و جمله‌های خود سایت تحویل بگیر
+2026-12-25T11:06:37.504Z,adaptive-harmony,1.0.0,yash7256,MIT,111524,"Pure color engine for designers — strict TypeScript, no runtime dependencies."
+2026-12-25T11:06:54.104Z,@ohos-ports/exiftool-vendored.exe,13.69.0-beta.0,glora_li,MIT,33671858,"Vendored win32 ExifTool for Node.js (openharmony-arm64 port: vendored OHOS perl runtime + pure-Perl ExifTool library, native launcher at bin/exiftool.exe)"
+2026-12-25T11:07:02.073Z,ezidx,0.1.1,intellectronica,MIT,632648,"Easy Index — hybrid semantic, BM25, and metadata search CLI and local MCP server powered by Gemini"
+2026-12-25T11:08:00.989Z,dsh-brain-memory,0.4.3,d394955924,MIT,601251,"Layered local memory for DeepSeek Harness (DSH): constant system-prompt memory section, workspace project facts, memory tools, handoffs, dream distillation and self-reflection."
+2026-12-25T11:10:06.33Z,@ohos-ports/boxt,1.1.2-beta.0,glora_li,Unlicense,9718,📦 Create boxes around text
+2026-12-25T11:10:37.445Z,@versine/platform,0.0.0-placeholder,_harshithl,UNLICENSED,223,Placeholder; the first release follows.
+2026-12-25T11:10:49.491Z,@versine/react,0.0.0-placeholder,_harshithl,UNLICENSED,220,Placeholder; the first release follows.
+2026-12-25T11:12:20.036Z,dsh-pjw,0.1.0,cjl_c1314vigo,MIT,115845,"Project Delivery Automation (PJW) for DeepSeek Harness: Lead/PM/WH/JC agent presets plus skills for role-separated delivery, official-manual-first review and paid red-blue verification."
+2026-12-25T11:12:29.034Z,dsh-wallpaper-sync,1.8.6,vaciller,GPL-3.0-only,1568681,"Set a background image for DSH, follow the Windows desktop, or live-render the active Wallpaper Engine scene, video, web wallpaper, or preset picture."
+2026-12-25T11:12:42.775Z,@wattle/kernel,0.0.1,lewi,MIT,555461,"Zero-dependency data-oriented hand-knitting IR, verifier, loop-graph expander, measurer, and narrator"
+2026-12-25T11:12:44.963Z,@wattle/doc,0.0.1,lewi,MIT,119100,"Composable garment document model, non-destructive semantic patch engine, and pluggable recipe registry"
+2026-12-25T11:12:47.342Z,@wattle/recipes,0.0.1,lewi,MIT,457096,"Parametric hand-knitting garment recipes, benchmark patterns, yarn presets, and sizing utilities"
+2026-12-25T11:12:49.476Z,@wattle/render,0.0.1,lewi,MIT,155178,"Headless 2D schematic SVG, loop-graph SVG, and Markdown instruction renderers"
+2026-12-25T11:12:52.834Z,@wattle/body,0.0.1,lewi,MIT,1022734,"Headless anatomical mannequin morphing, analytical SDF math, and watertight triangle-mesh body colliders"
+2026-12-25T11:12:55.477Z,@wattle/sim,0.0.1,lewi,MIT,979792,"Headless two-scale knitting physics: macro XPBD cloth drape, CPU/WebGPU yarn solver, and geometry health auditor"
+2026-12-25T11:12:57.704Z,@wattle/three,0.0.1,lewi,MIT,164726,"Three.js 3-ply instanced wool yarn renderer, solidified shells, edge/marker ribbons, and mannequin preview meshes"
+2026-12-25T11:12:59.827Z,@wattle/react,0.0.1,lewi,MIT,126472,"Reusable React viewport, 2D schematic, loop-graph, instructions, and measurement UI primitives for Wattle"
+2026-12-25T11:13:02.113Z,@wattle/mcp,0.0.1,lewi,MIT,128697,Zero-inference Wattle MCP server with pluggable pattern storage (Memory + Cloudflare D1) and web flow deep links
+2026-12-25T11:13:31.93Z,dsh-export-doc,0.1.0,liuhange,MIT,80415,"Export a DeepSeek Harness conversation to a real Word (.docx), Markdown (.md) or plain-text (.txt) file — headings, lists, tables and fenced code kept. One button in the chat, one command tool, no AP…"
+2026-12-25T11:13:32.138Z,pi-roam-scheduler,0.1.0,diegopetrucci,MIT,31922,"A Pi Roam plugin that sends a prompt to a session's agent at a set time, on the days you choose."
+2026-12-25T11:13:35.496Z,kart3d,0.1.0,terjen,MIT,735938,"Routes on real 3D terrain with Norwegian maps, on top of MapLibre GL JS."
+2026-12-25T11:13:38.677Z,pi-roam-plugins,0.1.0,diegopetrucci,MIT,37470,A collection of Pi Roam plugins.
+2026-12-25T11:14:06.158Z,@deepagents/mcp-server,7.125.0,ezzabuzaid,MIT,124961,"Define the tools, prompts and resources of an MCP server as values, decide who is offered each one, and report each handler run."
+2026-12-25T11:14:53.558Z,@arcstack/homenv,0.9.0-beta.1,factman60,SEE LICENSE IN LICENSE,734493,"Self-contained local dev environments on Docker Compose: every project isolated, dev and prod side by side."
+2026-12-25T11:16:20.448Z,voidbox-cli,0.0.0-stage,lyaxsh,,333,Temporary package placeholder for staged publishing
+2026-12-25T11:16:52.192Z,vora-ui-mini,0.1.0,akary,,56965,Vora UI 小程序组件与 AI 页面规范 · uni-app Vue 3
+2026-12-25T11:17:24.821Z,sk-theme-vaura,0.2.28,syncro,ISC,436004,"skinny-widgets vaura theme, vaadin aura and lumo"
+2026-12-25T11:17:25.45Z,sk-vaadin,0.0.0-stage,syncro,,331,Temporary package placeholder for staged publishing
+2026-12-25T11:17:25.49Z,sk-accordion-vaura,0.2.28,syncro,ISC,3850,skinny-widgets accordion element for vaura theme
+2026-12-25T11:17:28.442Z,opencode-sketch,0.0.0-stage,margun,,337,Temporary package placeholder for staged publishing
+2026-12-25T11:17:28.559Z,sk-alert-vaura,0.2.28,syncro,ISC,1744,skinny-widgets alert element for vaura theme
+2026-12-25T11:17:33.224Z,sk-app-vaura,0.0.0-stage,syncro,,334,Temporary package placeholder for staged publishing
+2026-12-25T11:17:35.96Z,sk-button-vaura,0.2.28,syncro,ISC,2995,skinny-widgets button element for vaura theme
+2026-12-25T11:17:38.871Z,sk-checkbox-vaura,0.2.28,syncro,ISC,2916,skinny-widgets checkbox element for vaura theme
+2026-12-25T11:17:42.119Z,sk-datepicker-vaura,0.0.0-stage,syncro,,341,Temporary package placeholder for staged publishing
+2026-12-25T11:17:44.78Z,sk-dialog-vaura,0.2.28,syncro,ISC,6517,skinny-widgets dialog element for vaura theme
+2026-12-25T11:17:47.71Z,sk-form-vaura,0.0.0-stage,syncro,,335,Temporary package placeholder for staged publishing
+2026-12-25T11:17:49.302Z,sk-input-vaura,0.0.0-stage,syncro,,336,Temporary package placeholder for staged publishing
+2026-12-25T11:17:53.449Z,sk-menu-vaura,0.0.0-stage,syncro,,335,Temporary package placeholder for staged publishing
+2026-12-25T11:17:54.859Z,sk-navbar-vaura,0.0.0-stage,syncro,,337,Temporary package placeholder for staged publishing
+2026-12-25T11:17:57.67Z,sk-select-vaura,0.2.28,syncro,ISC,7534,skinny-widgets select element for vaura theme
+2026-12-25T11:17:59.399Z,sk-spinner-vaura,0.2.28,syncro,ISC,1275,skinny-widgets spinner element for vaura theme
+2026-12-25T11:18:01.514Z,sk-switch-vaura,0.2.28,syncro,ISC,3250,skinny-widgets switch element for vaura theme
+2026-12-25T11:18:03.796Z,sk-tabs-vaura,0.0.0-stage,syncro,,335,Temporary package placeholder for staged publishing
+2026-12-25T11:18:04.892Z,sk-toolbar-vaura,0.0.0-stage,syncro,,338,Temporary package placeholder for staged publishing
+2026-12-25T11:18:07.761Z,sk-tree-vaura,0.0.0-stage,syncro,,335,Temporary package placeholder for staged publishing
+2026-12-25T11:18:15.187Z,sk-vaura-bundle,0.0.0-stage,syncro,,337,Temporary package placeholder for staged publishing
+2026-12-25T11:18:29.17Z,auroraskypayments,0.1.0,aurorasky,MIT,17075,AuroraSky checkout for React and any JavaScript server
+2026-12-25T11:18:44.403Z,pi-codex-sound,0.0.0-stage,mocito,,336,Temporary package placeholder for staged publishing
+2026-12-25T11:19:16.794Z,@sozai/state,0.0.0-stage,paul_lecam,,334,Temporary package placeholder for staged publishing
