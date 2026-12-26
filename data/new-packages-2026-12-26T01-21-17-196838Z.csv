@@ -1,0 +1,499 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-26T00:19:04.775Z,@rwjblue/ft891-sim,0.2.0,rwjblue,MIT,439056,"Prebuilt Node-API addon, freestanding WebAssembly module, and native CLIs for the clean-room Rust Yaesu FT-891 simulator"
+2026-12-26T00:19:06.914Z,@rwjblue/ft891-sim-darwin-arm64,0.2.0,rwjblue,MIT,19110554,Prebuilt darwin-arm64 native N-API addon and CLI binaries for @rwjblue/ft891-sim
+2026-12-26T00:19:08.917Z,@rwjblue/ft891-sim-darwin-x64,0.2.0,rwjblue,MIT,27220164,Prebuilt darwin-x64 native N-API addon and CLI binaries for @rwjblue/ft891-sim
+2026-12-26T00:19:10.969Z,@rwjblue/ft891-sim-linux-x64-gnu,0.2.0,rwjblue,MIT,29444862,Prebuilt linux-x64-gnu native N-API addon and CLI binaries for @rwjblue/ft891-sim
+2026-12-26T00:19:12.98Z,@rwjblue/ft891-sim-linux-arm64-gnu,0.2.0,rwjblue,MIT,20952388,Prebuilt linux-arm64-gnu native N-API addon and CLI binaries for @rwjblue/ft891-sim
+2026-12-26T00:20:56.186Z,@qubitstead/scan,1.0.0,qubitstead,MIT,14803,"Zero-dependency CLI for the QubitStead Solana Quantum Exposure Scanner. Read-only Mainnet check, no wallet connect."
+2026-12-26T00:21:35.172Z,komari-baileys,7.3.1,fanzadigital,MIT,24989950,WhatsApp Web API (Komari fork) — allows buttonsMessage carrying a locationMessage
+2026-12-26T00:22:02.557Z,razorize,0.1.0,vmouradev,UNLICENSED,1199752,Convert web UI libraries into Razor Class Libraries for Blazor Server
+2026-12-26T00:22:22.125Z,@piframe/ui,0.1.0,s3298321,MIT,215045,"Unified design system, tokens, icons, and React/DOM UI primitives for piframe and its extensions"
+2026-12-26T00:22:33.69Z,piframe-ask-questions,0.1.0,s3298321,MIT,69932,Structured interactive questions tool and inline chat card extension for Pi and piframe
+2026-12-26T00:22:37.605Z,@najimu/theme,0.1.0,aozame,MIT,58593,"The colors, sizes, spacing and typeface of Najimu, as CSS variables for a light and a dark theme"
+2026-12-26T00:22:40.13Z,@najimu/core,0.1.0,aozame,MIT,105111,"What the packages of Najimu share: the provider for the language, the theme and the look of an app, for React, Preact and hono/jsx"
+2026-12-26T00:22:40.49Z,piframe-awareness,0.1.0,s3298321,MIT,15342,Workspace awareness tools for Pi and piframe (currently open file and last 15 navigation turns)
+2026-12-26T00:22:42.243Z,@najimu/ui,0.1.0,aozame,MIT,3279515,"Accessible UI components for React, Preact and hono/jsx from one source"
+2026-12-26T00:22:44.371Z,@najimu/icons,0.1.0,aozame,MIT,996772,"Icons for Preact, React and hono/jsx, one component each: an app gets only those it imports"
+2026-12-26T00:22:46.26Z,@najimu/chat,0.1.0,aozame,MIT,776022,"Chats for React, Preact and hono/jsx: messages, replies of an assistant, voice and an emoji picker"
+2026-12-26T00:22:48.372Z,@najimu/media,0.1.0,aozame,MIT,748671,"Pictures, video, music, recording and cropping for React, Preact and hono/jsx"
+2026-12-26T00:22:50.682Z,@najimu/files,0.1.0,aozame,MIT,968525,"File lists, uploads, previews of tables, JSON and fonts, and comments on them, for React, Preact and hono/jsx"
+2026-12-26T00:22:52.785Z,@najimu/dashboard,0.1.0,aozame,MIT,408345,"Dashboards, boards, schedules, timelines and grids of cells for React, Preact and hono/jsx"
+2026-12-26T00:22:54.623Z,piframe-markdown,0.1.0,s3298321,MIT,1893355,"Live enhanced Markdown editor with KaTeX math, GFM tables, frontmatter, image paste/drop, and inline vector sketches for Pi and piframe"
+2026-12-26T00:22:54.82Z,@najimu/cards,0.1.0,aozame,MIT,171704,"Payment cards, member cards and tickets for React, Preact and hono/jsx"
+2026-12-26T00:22:56.783Z,@najimu/barcode,0.1.0,aozame,MIT,169816,"QR codes and barcodes for React, Preact and hono/jsx: drawn, and read with the camera"
+2026-12-26T00:22:58.95Z,@najimu/devtools,0.1.0,aozame,MIT,886552,"Parts for tools made by and for developers: frames, code that runs apart, devices, tools over a page, pictures and drawing, for React, Preact and hono/jsx"
+2026-12-26T00:23:01.116Z,@najimu/charts,0.1.0,aozame,MIT,501285,"Bar, line, stacked and scatter charts and a sparkline for Preact, React and hono/jsx, in the look of Najimu. They draw on a server, with no script for the hover"
+2026-12-26T00:23:01.833Z,piframe-memory,0.1.0,s3298321,MIT,78161,"Structured plaintext memory extension for Pi and piframe (user dossier, ongoing projects, knowledge base, and events)"
+2026-12-26T00:23:03.311Z,@najimu/maps,0.1.0,aozame,MIT,999487,"A map of the world for Preact, React and hono/jsx, in the look of Najimu: countries colored by a number, a kind or one by one, any part of the world or one country in the frame, any meridian in the m…"
+2026-12-26T00:23:05.466Z,@najimu/street-map,0.1.0,aozame,MIT,518335,"A street map for Preact, React and hono/jsx, in the look of Najimu: pins, groups of pins, where you are, and a field to choose a place, on OpenStreetMap or any other tiles, on top of MapLibre"
+2026-12-26T00:23:07.501Z,@najimu/markdown,0.1.0,aozame,MIT,2614056,"Markdown shown and written in the look of Najimu, for Preact, React and hono/jsx: a viewer that is safe for a text from anybody, an editor on a plain text field, and a rich text editor that gives Mar…"
+2026-12-26T00:23:09.521Z,@najimu/code,0.1.0,aozame,MIT,879897,"A code viewer and a diff viewer for Preact, React and hono/jsx, in the look of Najimu: colors for 36 languages, line numbers, and long files that stay light"
+2026-12-26T00:23:11.624Z,@najimu/pdf,0.1.0,aozame,MIT,622442,"A PDF viewer for Preact, React and hono/jsx, in the look of Najimu: pages, zoom, text to select and copy, and a download, on top of pdf.js"
+2026-12-26T00:23:13.667Z,@najimu/office,0.1.0,aozame,MIT,965980,"Viewers for Excel and Word files (xlsx, docx) for Preact, React and hono/jsx, in the look of Najimu, without another library"
+2026-12-26T00:23:16.034Z,@najimu/model,0.1.0,aozame,MIT,657041,"A viewer for 3D models (glTF, GLB, STL, OBJ, PLY, 3MF) for Preact, React and hono/jsx, in the look of Najimu, on top of three.js"
+2026-12-26T00:23:42.162Z,@ohos-ports/teambit-vue-aspect,0.0.659-beta.1,glora_li,Apache-2.0,41587,
+2026-12-26T00:23:47.013Z,piframe-opencourse-creator,0.1.0,s3298321,MIT,3904198,"Local-first OpenCourse authoring studio for Pi and piframe — manual and AI course creation, live preview, versioning, and ZIP export"
+2026-12-26T00:23:51.863Z,x402-quant-mcp,0.1.0,bsports,MIT,22563,"Anonymous MCP server for Quant x402 Intelligence: token safety, SEC reverse splits, Polymarket rewards, and Kalshi vs Polymarket sports prices, paid per call in Base USDC over x402 v2."
+2026-12-26T00:23:59.652Z,piframe-organizer,0.1.0,s3298321,MIT,562507,"Local-only, file-backed Purposes, Strategic Goals, and Tacticals Kanban workspace for Pi and piframe"
+2026-12-26T00:24:00.215Z,archplumb,1.0.0,jawadulhadi,MIT,144881,"Deterministic extract, drift, draw and report pipeline for backend architecture."
+2026-12-26T00:24:11.119Z,piframe-pdf,0.1.0,s3298321,MIT,1890078,PDF viewer extension for Pi and piframe powered by PDF.js
+2026-12-26T00:24:21.765Z,piframe-private,0.1.0,s3298321,MIT,130845,Post-quantum encrypted private files and folders for piframe vaults (unreadable by Pi sessions and external apps)
+2026-12-26T00:24:32.412Z,piframe-svg,0.1.0,s3298321,MIT,634412,SVG image viewer and code editor extension for Pi and piframe
+2026-12-26T00:24:36.868Z,@ohos-ports/parcel-runtime-webextension,2.16.4-beta.0,glora_li,MIT,9734,
+2026-12-26T00:24:42.513Z,piframe-text-editor,0.1.0,s3298321,MIT,831573,Plain-text and source code viewer & editor extension for Pi and piframe
+2026-12-26T00:24:49.959Z,sba-size-standards,0.1.0,joepring,CC0-1.0,145170,"The US Small Business Administration's size standard for all 979 NAICS industries from 13 CFR 121.201: the receipts, employee or asset limit at or below which a business counts as small, with the reg…"
+2026-12-26T00:26:33.604Z,@wherebox/sdk,0.1.1,agilek,MIT,268929,"TypeScript client for the Wherebox static locator-map image API: build and sign <img> URLs, render maps, typed errors. Runs in browsers, Node, Deno, Bun and edge runtimes."
+2026-12-26T00:26:38.485Z,@kumo-group/docs-ui,0.1.0,lijippy,,14991148,
+2026-12-26T00:27:28.683Z,@ohos-ports/expo-drag-drop-content-view,0.9.2-beta.1,glora_li,MIT,152656,A Superset of View which listens for dragged contents
+2026-12-26T00:28:16.657Z,@lumina-js/reactivity,0.7.0,mr_mjm,MIT,24355,Deep reactive state and fine-grained effects for Lumina.
+2026-12-26T00:28:40.569Z,@lumina-js/core,0.7.0,mr_mjm,MIT,139581,"Component runtime, decorators, bindings, directives, slots, DI and lifecycle for Lumina."
+2026-12-26T00:28:43.797Z,@lumina-js/compiler,0.7.0,mr_mjm,MIT,84652,Vite template compiler for Lumina components.
+2026-12-26T00:28:46.665Z,@lumina-js/router,0.7.0,mr_mjm,MIT,32370,Small history-based router for Lumina applications.
+2026-12-26T00:28:49.569Z,@lumina-js/i18n,0.7.0,mr_mjm,MIT,12055,Translation for Lumina applications.
+2026-12-26T00:28:52.56Z,@lumina-js/create,0.7.0,mr_mjm,MIT,13746,Creates a new Lumina project.
+2026-12-26T00:28:55.506Z,onhold-cli,0.1.0,mardenmeelo,MIT,106628,Run your Node.js app and see which outside service could freeze it by not answering.
+2026-12-26T00:30:15.101Z,nyxsynth-mcp,0.4.0,nyxsynth,MIT,93080,"Zero-dependency Node.js and TypeScript MCP server and SDK for AI agent spending caps, fail-closed HTTP 402 (x402) reservations, kill switches, Express/Next.js middleware, and post-quantum TLS CBOM ch…"
+2026-12-26T00:30:40.386Z,archivekodec,1.0.0-beta01,yuroyami,Apache-2.0,5576778,"Archive and compression formats in pure Kotlin, compiled to JavaScript: zip, 7z, tar, rar, gzip, zstd, brotli, xz and more."
+2026-12-26T00:31:45.039Z,@wtfalch/boards,0.0.0,wtfalch,MIT,297,Placeholder that claims the name. Real releases start at 0.1.0.
+2026-12-26T00:31:47.422Z,vibeaudio-light,0.1.0,kiril6,MIT,88797,Shows what your AI coding agents are doing on a smart bulb. A companion to vibeaudio.
+2026-12-26T00:31:53.523Z,@wtfalch/sources,0.0.0,wtfalch,MIT,300,Placeholder that claims the name. Real releases start at 0.1.0.
+2026-12-26T00:31:54.78Z,@rrmobile/local-replay,0.1.1,ahna92,MIT,1978414,Watch your mobile app's session replays on your own computer: receives rrmobile recordings and replays them in the browser. For development.
+2026-12-26T00:32:04.537Z,@wtfalch/dispatch,0.0.0,wtfalch,MIT,303,Placeholder that claims the name. Real releases start at 0.1.0.
+2026-12-26T00:32:41.301Z,homebridge-kwikset-halo-revived,1.0.0,aramadi,Apache-2.0,91254,"Homebridge plugin for Kwikset Halo locks, with real-time updates. A maintained fork of homebridge-kwikset-halo."
+2026-12-26T00:32:58.362Z,@seamlesshandover/mcp-server,1.0.0,akhil_pandey,MIT,12953,"MCP server for the Handover onboarding platform — lets AI agents manage projects, checklists, risks, and webhooks."
+2026-12-26T00:33:32.577Z,handover-mcp-server,1.0.2,akhil_pandey,MIT,13869,"MCP server for the Handover onboarding platform — lets AI agents manage projects, checklists, risks, and webhooks."
+2026-12-26T00:34:58.444Z,@ohos-ports/ember-data--build-infra,3.14.1-beta.1,glora_li,MIT,21445,The default blueprint for ember-data private packages. (HarmonyOS port: runtime dependency esm replaced by @ohos-ports/esm)
+2026-12-26T00:37:36.231Z,pulpweaver-fonts,1.5.3,cco3,CC0-1.0,51769272,"Public-domain fonts: Pulpweaver Serif, Garamond, Sans and Mono, each covering Latin, polytonic Greek and fully pointed Biblical Hebrew."
+2026-12-26T00:38:11.817Z,@ln80/product-console-cdk,0.13.2,redalaanait,MIT,47941,"CDK construct that deploys a Product Console: API, admin console, emails, CloudFront and DNS."
+2026-12-26T00:38:39.032Z,@hexplus/ubis-cli-win32-x64,0.1.0,hexplus,MIT,6940348,The ubis program for win32 x64
+2026-12-26T00:38:43.579Z,@hexplus/ubis-cli-darwin-x64,0.1.0,hexplus,MIT,7555584,The ubis program for darwin x64
+2026-12-26T00:38:43.917Z,n8n-nodes-dryprobe,0.1.0,bernieblume,MIT,20357,"n8n community node for DryProbe: verify email addresses over SMTP (single or batch, up to 100) and check account plan and quota."
+2026-12-26T00:38:47.602Z,@hexplus/ubis-cli-darwin-arm64,0.1.0,hexplus,MIT,7065210,The ubis program for darwin arm64
+2026-12-26T00:38:51.833Z,@hexplus/ubis-cli-linux-x64,0.1.0,hexplus,MIT,8848555,The ubis program for linux x64
+2026-12-26T00:38:55.944Z,@hexplus/ubis-cli-linux-arm64,0.1.0,hexplus,MIT,8117613,The ubis program for linux arm64
+2026-12-26T00:38:58.873Z,ubis-cli,0.1.0,hexplus,MIT,4840,"Finds, explains, corrects and verifies CSS in any project: the command ubis, as a prebuilt program"
+2026-12-26T00:39:01.72Z,vite-plugin-ubis,0.1.0,hexplus,MIT,12459,"Compiles the recipes of Ubis, .ubis.css files, in Vite's dev server and builds"
+2026-12-26T00:39:22.22Z,@neykoorz/baileys,8.0.9-rc19,neykoorz,MIT,9500580,A WebSockets library for interacting with WhatsApp Web
+2026-12-26T00:39:40.33Z,@loopfeedback/react-native,0.1.0,kzhang7,MIT,43158,"Shake the phone, say what went wrong, and your AI tool gets the report."
+2026-12-26T00:40:18.719Z,@tsnlint/core,1.0.0,don_verduyn,MIT,150520,"Lint rules on TypeScript 7 with ESLint's semantics, run on TypeScript 7's own API: rule sets named per folder in tsnlint.config.ts, directives, bulk suppressions, the tsnlint command, and the host an…"
+2026-12-26T00:40:26.485Z,@dev.hiconic/gm_configuration-assembly-model,2.0.4,tryptamic,,11393,
+2026-12-26T00:40:30.477Z,@dev.hiconic/gm_initializer-configuration-model,2.0.2,tryptamic,,3438,
+2026-12-26T00:40:33.355Z,@dev.hiconic/gm_temporal-model,2.0.2,tryptamic,,5627,
+2026-12-26T00:40:34.922Z,@dev.hiconic/gm_modeled-templates-model,2.0.10,tryptamic,,190772,
+2026-12-26T00:40:54.925Z,fanza-baileys,7.3.1,fanzadigital,MIT,24989946,WhatsApp Web API (Fanza fork) — allows buttonsMessage carrying a locationMessage
+2026-12-26T00:41:29.15Z,@formancy/vue,0.18.0,sharkysan,Apache-2.0,487403,Idiomatic Vue binding for the formancy form engine.
+2026-12-26T00:41:42.512Z,homebridge-neosmartblinds-revived,2.2.0,aramadi,ISC,50868,"NEO Smart Blinds for Homebridge: battery level, charging, real position and local control"
+2026-12-26T00:41:51.703Z,@ohos-ports/bookshop-astro-engine,3.20.0-beta.0,glora_li,MIT,35377,Bookshop frontend Astro renderer (HarmonyOS port)
+2026-12-26T00:41:52.364Z,@medeo-plugin/plugin-offline-pages,0.1.10,medeo_plguin,,116851,offline-pages plugin for Medeo (signed package)
+2026-12-26T00:42:45.195Z,@ohos-ports/openapi-to-graphql-cli,3.0.7-beta.1,glora_li,MIT,45223,CLI for turning APIs described by OpenAPI Specifications (OAS) into GraphQL interfaces
+2026-12-26T00:42:58.991Z,opencode-deskops,0.1.0,bydan,SEE LICENSE IN NOTICE,4794956,"A live, read-only pixel office for local OpenCode sessions."
+2026-12-26T00:43:17.459Z,@ohos-ports/react-native-database,0.3.3-beta.0,glora_li,MIT,16094,A nicer interface for the react native flavour of realm
+2026-12-26T00:43:53.105Z,@neomcps/cli-darwin-arm64,0.1.0,lseriousengineer,MIT,10074557,"The neomcps binary for macOS arm64, installed and run by @neomcps/cli."
+2026-12-26T00:43:58.237Z,@neomcps/cli-darwin-x64,0.1.0,lseriousengineer,MIT,10824207,"The neomcps binary for macOS x64, installed and run by @neomcps/cli."
+2026-12-26T00:44:03.034Z,@neomcps/cli-linux-arm64,0.1.0,lseriousengineer,MIT,10160024,"The neomcps binary for Linux arm64, installed and run by @neomcps/cli."
+2026-12-26T00:44:03.568Z,pi-herdr-agents-lite,0.1.0,mrsmithz,MIT,118944,Run and supervise standalone Pi agents in Legacy Herdr panes on Linux.
+2026-12-26T00:44:07.41Z,actions-sunset,0.1.0,bdmunnaua,MIT,53086,"Find and auto-fix outdated GitHub Actions: actions on deprecated Node runtimes, retired runner images and deprecated workflow commands. CLI, GitHub Action, MCP server and agent skill."
+2026-12-26T00:44:07.805Z,@neomcps/cli-linux-x64,0.1.0,lseriousengineer,MIT,10999692,"The neomcps binary for Linux x64, installed and run by @neomcps/cli."
+2026-12-26T00:44:12.739Z,@neomcps/cli-win32-x64,0.1.0,lseriousengineer,MIT,10991858,"The neomcps binary for Windows x64, installed and run by @neomcps/cli."
+2026-12-26T00:44:16.465Z,@neomcps/cli,0.1.0,lseriousengineer,MIT,11120,"Command line for neo (https://neomcps.com): sign in, manage domains and builds."
+2026-12-26T00:44:20.708Z,@neomcps/sdk,0.1.0,lseriousengineer,MIT,1038160,TypeScript client for neo's REST API and management MCP (https://app.neomcps.com).
+2026-12-26T00:44:43.169Z,node-tank-gauge,1.1.0,randaihsan,MIT,1360162,"Animated tank level gauge for industrial dashboards, SCADA and IoT monitoring. Vanilla JS, Web Component, React, Vue, Svelte and React Native, zero dependencies."
+2026-12-26T00:46:35.897Z,rebornstudio-city3d,1.0.0,reborn.ai,MIT,60527,공개 지도로 내 동네를 3D 로 짓고 길을 따라 달리는 세로 영상을 저장하는 클로드 코드 스킬을 넣어 줍니다. 촬영 · 영상 생성 AI · 인증키 없이 코드로 그립니다.
+2026-12-26T00:47:13.928Z,@get-snappy/dom-serialize,0.1.1,mfeckie,MIT,20590,"Zero-dependency DOM serializer capturing live form state, canvases, Shadow DOM, and CSSOM"
+2026-12-26T00:47:28.3Z,@drupal-js-sdk/entity,0.6.0,d34dman,ISC,46565,Drupal JavaScript SDK : Entity facade and loader
+2026-12-26T00:47:31.811Z,@drupal-js-sdk/jsonapi,0.6.0,d34dman,ISC,19111,Drupal JavaScript SDK : JSON:API Entity Adapter
+2026-12-26T00:47:40.58Z,@get-snappy/vitest,0.1.1,mfeckie,MIT,27348,Vitest adapter for Get Snappy visual regression testing (Browser Mode and jsdom/happy-dom)
+2026-12-26T00:47:48.152Z,@get-snappy/playwright,0.1.1,mfeckie,MIT,29760,Playwright adapter for Get Snappy visual regression snapshots
+2026-12-26T00:48:43.958Z,tokir,0.0.1,tokir,MIT,122800,"An ultra-compact, AI-first programming language (.tkr) that transpiles to TypeScript."
+2026-12-26T00:48:53.488Z,@tigaly/dsh-ecpan-mail,0.1.0,tigaly,MIT,131066,"Mail (IMAP) access for DeepSeek Harness: list folders and messages, read bodies and attachments, search, and toggle read state for a configured mailbox."
+2026-12-26T00:50:59.091Z,@qilin-agent/tool-registry-ptc,3.1.15-rc.3,kkutysllb,MIT,11711,Coding tool registry compatibility row; waits for the coding runtime and presents the registry through the generated coding SDK.
+2026-12-26T00:53:16.371Z,flaretune-manager,1.1.0,arctan303,MIT,597045,"Cross-platform local management companion for FlareTune instances (multi-source catalog, batch ingest, D1 backup/upgrade, Worker management)."
+2026-12-26T00:53:26.901Z,@handijitcom/engine-membership-courses-and-dues,1.0.0,ahmetilhn,MIT,11358736,"The Üye, kurs ve aidat engine of Han Dijit desktop programs: its modules on @handijitcom/engine-kit, the membership_ schema and the migration chain of the domain packages, records, operations and scr…"
+2026-12-26T00:53:49.79Z,survival-agent-mcp,1.0.0,pabloamazon,MIT,13176,"Zero-dependency MCP server for verified web audits, invoice/PDF data extraction, security code review, and landing copy — paid per call in Solana USDC (x402) or API key, with a free web audit preview."
+2026-12-26T00:54:14.466Z,@openp41ge/harness-compat-test-utils,1.0.0,tw050x,MIT,78224,"Checks a project's manifests and tool servers against what an openp41ge harness accepts, before they reach one."
+2026-12-26T00:54:16.279Z,@fontsource/40-yaks,6.0.0,lotusdevshack,OFL-1.1,14403,Self-host the 40 Yaks font.
+2026-12-26T00:54:16.29Z,@fontsource-variable/accent-mono,6.0.0,lotusdevshack,OFL-1.1,36387,Self-host the Accent Mono font.
+2026-12-26T00:54:16.333Z,@fontsource/accent-mono,6.0.0,lotusdevshack,OFL-1.1,177763,Self-host the Accent Mono font.
+2026-12-26T00:54:16.368Z,@fontsource/abstante,6.0.0,lotusdevshack,OFL-1.1,25358,Self-host the Abstante font.
+2026-12-26T00:54:16.3Z,@fontsource-variable/achieve,6.0.0,lotusdevshack,OFL-1.1,67766,Self-host the Achieve font.
+2026-12-26T00:54:16.405Z,@fontsource/achieve,6.0.0,lotusdevshack,OFL-1.1,245797,Self-host the Achieve font.
+2026-12-26T00:54:16.463Z,@fontsource-variable/ae-sans,6.0.0,lotusdevshack,OFL-1.1,2067178,Self-host the AE Sans font.
+2026-12-26T00:54:16.723Z,@fontsource/ae-sans,6.0.0,lotusdevshack,OFL-1.1,3056539,Self-host the AE Sans font.
+2026-12-26T00:54:23.852Z,@leeb150/specforge-core,0.1.0,leeb150,MIT,123571,Motor puro e isomórfico para generar especificaciones arquitectónicas de aplicaciones SaaS
+2026-12-26T00:54:29.314Z,@supatype/editor,0.31.0,supatype_nic,MIT,250107,"The Lexical rich text editor for Supatype RichText fields: the one Studio, AutoForm and your own app mount"
+2026-12-26T00:54:33.9Z,@leeb150/specforge-cli,0.1.0,leeb150,MIT,17153,CLI para generar especificaciones de arquitectura con @leeb150/specforge-core
+2026-12-26T00:54:37.384Z,@fontsource/alias-glyphic,6.0.0,lotusdevshack,OFL-1.1,47809,Self-host the Alias Glyphic font.
+2026-12-26T00:54:37.557Z,@fontsource/alisia,6.0.0,lotusdevshack,OFL-1.1,55164,Self-host the Alisia font.
+2026-12-26T00:54:37.588Z,@fontsource/arad,6.0.0,lotusdevshack,OFL-1.1,314556,Self-host the Arad font.
+2026-12-26T00:54:37.728Z,@fontsource-variable/arad,6.0.0,lotusdevshack,OFL-1.1,215348,Self-host the Arad font.
+2026-12-26T00:54:37.828Z,@fontsource/alias-glyphic-condensed,6.0.0,lotusdevshack,OFL-1.1,91369,Self-host the Alias Glyphic Condensed font.
+2026-12-26T00:54:37.82Z,@fontsource/alephbeis-sans,6.0.0,lotusdevshack,OFL-1.1,169484,Self-host the Alephbeis Sans font.
+2026-12-26T00:54:38.094Z,@fontsource-variable/annalen,6.0.0,lotusdevshack,OFL-1.1,187407,Self-host the Annalen font.
+2026-12-26T00:54:38.317Z,@fontsource/annalen,6.0.0,lotusdevshack,OFL-1.1,1008978,Self-host the Annalen font.
+2026-12-26T00:54:58.2Z,@fontsource/arede-display,6.0.0,lotusdevshack,OFL-1.1,192803,Self-host the Arede Display font.
+2026-12-26T00:54:58.627Z,@fontsource/asanova,6.0.0,lotusdevshack,OFL-1.1,88999,Self-host the Asanova font.
+2026-12-26T00:54:58.65Z,@fontsource-variable/arede-display,6.0.0,lotusdevshack,OFL-1.1,75672,Self-host the Arede Display font.
+2026-12-26T00:54:58.722Z,@fontsource-variable/arede-sans,6.0.0,lotusdevshack,OFL-1.1,317991,Self-host the Arede Sans font.
+2026-12-26T00:54:58.734Z,@fontsource/atlas-chirani,6.0.0,lotusdevshack,OFL-1.1,60426,Self-host the Atlas-Chirani font.
+2026-12-26T00:54:58.875Z,@fontsource/bailleul-roman,6.0.0,lotusdevshack,OFL-1.1,122598,Self-host the Bailleul Roman font.
+2026-12-26T00:54:59.031Z,@fontsource/arede-sans,6.0.0,lotusdevshack,OFL-1.1,1053338,Self-host the Arede Sans font.
+2026-12-26T00:54:59.362Z,@fontsource/basileous-gothic-chamfer,6.0.0,lotusdevshack,OFL-1.1,30138,Self-host the Basileous Gothic Chamfer font.
+2026-12-26T00:55:05.242Z,@supatype/visual-editor,0.31.0,supatype_nic,MIT,793546,"Page-side bridge for editing a Supatype site in place: block markers, an edit overlay, and live data from Studio"
+2026-12-26T00:55:18.792Z,@fontsource/basileous-gothic-textura,6.0.0,lotusdevshack,OFL-1.1,29862,Self-host the Basileous Gothic Textura font.
+2026-12-26T00:55:19.626Z,@fontsource/bebas-kai,6.0.0,lotusdevshack,OFL-1.1,33585,Self-host the Bebas Kai font.
+2026-12-26T00:55:19.638Z,@fontsource/basileous-mono-textura,6.0.0,lotusdevshack,OFL-1.1,37325,Self-host the Basileous Mono Textura font.
+2026-12-26T00:55:19.74Z,@fontsource/basileous-mono-chamfer,6.0.0,lotusdevshack,OFL-1.1,37577,Self-host the Basileous Mono Chamfer font.
+2026-12-26T00:55:19.927Z,@fontsource/because-we-create,6.0.0,lotusdevshack,OFL-1.1,61583,Self-host the Because We Create font.
+2026-12-26T00:55:20.047Z,@fontsource/because-we-connect,6.0.0,lotusdevshack,OFL-1.1,27165,Self-host the Because We Connect font.
+2026-12-26T00:55:20.15Z,@fontsource/because-we-build,6.0.0,lotusdevshack,OFL-1.1,23635,Self-host the Because We Build font.
+2026-12-26T00:55:20.246Z,@fontsource/because-we-learn,6.0.0,lotusdevshack,OFL-1.1,20535,Self-host the Because We Learn font.
+2026-12-26T00:55:39.492Z,@fontsource/because-we-mentor,6.0.0,lotusdevshack,OFL-1.1,23487,Self-host the Because We Mentor font.
+2026-12-26T00:55:40.288Z,@fontsource/because-we-organize,6.0.0,lotusdevshack,OFL-1.1,24298,Self-host the Because We Organize font.
+2026-12-26T00:55:40.638Z,@fontsource/bedford,6.0.0,lotusdevshack,OFL-1.1,31846,Self-host the Bedford font.
+2026-12-26T00:55:40.723Z,@fontsource/bezovka,6.0.0,lotusdevshack,OFL-1.1,132049,Self-host the Bezovka font.
+2026-12-26T00:55:40.896Z,@fontsource-variable/bezovka,6.0.0,lotusdevshack,OFL-1.1,54769,Self-host the Bezovka font.
+2026-12-26T00:55:40.922Z,@fontsource/blade-rounded,6.0.0,lotusdevshack,OFL-1.1,32898,Self-host the Blade rounded font.
+2026-12-26T00:55:40.931Z,@fontsource/cardboard-colin,6.0.0,lotusdevshack,OFL-1.1,126161,Self-host the Cardboard Colin font.
+2026-12-26T00:55:41.545Z,@fontsource/bitfolk-pixel,6.0.0,lotusdevshack,OFL-1.1,15280,Self-host the Bitfolk Pixel font.
+2026-12-26T00:55:51.215Z,@robostage/stageui,0.11.0,ohthias,MIT,629297,"Stage UI: a biblioteca de componentes do RoboStage para Next.js, Tailwind 4 e daisyUI 5."
+2026-12-26T00:56:00.353Z,@fontsource/cheerlights-pixel,6.0.0,lotusdevshack,OFL-1.1,21909,Self-host the CheerLights Pixel font.
+2026-12-26T00:56:01.514Z,@fontsource/cheerlights-pixel-led,6.0.0,lotusdevshack,OFL-1.1,22373,Self-host the CheerLights Pixel LED font.
+2026-12-26T00:56:01.61Z,@fontsource/cinzel-mk,6.0.0,lotusdevshack,OFL-1.1,236389,Self-host the Cinzel MK font.
+2026-12-26T00:56:01.79Z,@fontsource/cokova-pro-display,6.0.0,lotusdevshack,OFL-1.1,28341,Self-host the Cokova Pro Display font.
+2026-12-26T00:56:01.828Z,@fontsource/coddy-round,6.0.0,lotusdevshack,OFL-1.1,206683,Self-host the Coddy Round font.
+2026-12-26T00:56:01.83Z,@fontsource/cordova-hand-text,6.0.0,lotusdevshack,OFL-1.1,53410,Self-host the Cordova Hand Text font.
+2026-12-26T00:56:01.844Z,@fontsource/cordova-hand,6.0.0,lotusdevshack,OFL-1.1,40914,Self-host the Cordova Hand font.
+2026-12-26T00:56:02.264Z,@fontsource/cortado-sans,6.0.0,lotusdevshack,OFL-1.1,159184,Self-host the Cortado Sans font.
+2026-12-26T00:56:21.21Z,@fontsource-variable/cortado-sans,6.0.0,lotusdevshack,OFL-1.1,54236,Self-host the Cortado Sans font.
+2026-12-26T00:56:22.801Z,@fontsource/crimson-pro-cyr,6.0.0,lotusdevshack,OFL-1.1,243381,Self-host the Crimson Pro Cyr font.
+2026-12-26T00:56:22.845Z,@fontsource/cozunurluk,6.0.0,lotusdevshack,OFL-1.1,22485,Self-host the Cozunurluk font.
+2026-12-26T00:56:23.042Z,@fontsource-variable/cozunurluk,6.0.0,lotusdevshack,OFL-1.1,29071,Self-host the Cozunurluk font.
+2026-12-26T00:56:23.076Z,@fontsource/crooli-sans,6.0.0,lotusdevshack,OFL-1.1,785610,Self-host the Crooli Sans font.
+2026-12-26T00:56:23.084Z,@fontsource-variable/crooli-sans,6.0.0,lotusdevshack,OFL-1.1,179799,Self-host the Crooli Sans font.
+2026-12-26T00:56:23.109Z,@fontsource/couple-oa-note-8105,6.0.0,lotusdevshack,OFL-1.1,3530685,Self-host the Couple OA Note 8105 font.
+2026-12-26T00:56:23.514Z,@fontsource/couple-oa-todo,6.0.0,lotusdevshack,OFL-1.1,265789,Self-host the Couple OA Todo font.
+2026-12-26T00:56:32.122Z,@sendrhq/sendr-js,1.0.0,sendrhq,MIT,32372,Send email with Sendr from Node.js and TypeScript
+2026-12-26T00:56:42.328Z,@fontsource/crosspath-hand,6.0.0,lotusdevshack,OFL-1.1,36319,Self-host the Crosspath Hand font.
+2026-12-26T00:56:43.815Z,@fontsource/dasa,6.0.0,lotusdevshack,OFL-1.1,63121,Self-host the Dasa font.
+2026-12-26T00:56:43.825Z,@fontsource/cutenote,6.0.0,lotusdevshack,OFL-1.1,306551,Self-host the CuteNote font.
+2026-12-26T00:56:44.058Z,@fontsource/db-pixel,6.0.0,lotusdevshack,OFL-1.1,20615,Self-host the db-pixel font.
+2026-12-26T00:56:44.116Z,@fontsource/dialup-script,6.0.0,lotusdevshack,OFL-1.1,38825,Self-host the Dialup Script font.
+2026-12-26T00:56:44.253Z,@fontsource/dau-sans,6.0.0,lotusdevshack,OFL-1.1,829871,Self-host the Dau Sans font.
+2026-12-26T00:56:44.293Z,@fontsource/didactic,6.0.0,lotusdevshack,OFL-1.1,159994,Self-host the Didactic font.
+2026-12-26T00:56:44.428Z,@fontsource-variable/dau-sans,6.0.0,lotusdevshack,OFL-1.1,634112,Self-host the Dau Sans font.
+2026-12-26T00:57:03.567Z,@fontsource-variable/didactic,6.0.0,lotusdevshack,OFL-1.1,55748,Self-host the Didactic font.
+2026-12-26T00:57:04.577Z,@fontsource/dinh-tuong,6.0.0,lotusdevshack,OFL-1.1,229756,Self-host the Dinh Tuong font.
+2026-12-26T00:57:04.628Z,@fontsource-variable/dinh-tuong,6.0.0,lotusdevshack,OFL-1.1,124372,Self-host the Dinh Tuong font.
+2026-12-26T00:57:04.999Z,@fontsource/draft-grotesk,6.0.0,lotusdevshack,OFL-1.1,249943,Self-host the Draft Grotesk font.
+2026-12-26T00:57:05.234Z,@fontsource-variable/draft-grotesk,6.0.0,lotusdevshack,OFL-1.1,355605,Self-host the Draft Grotesk font.
+2026-12-26T00:57:05.319Z,@fontsource/dyekon-text,6.0.0,lotusdevshack,OFL-1.1,306009,Self-host the Dyekon Text font.
+2026-12-26T00:57:05.499Z,@fontsource/dyekon-mono,6.0.0,lotusdevshack,OFL-1.1,234600,Self-host the Dyekon Mono font.
+2026-12-26T00:57:05.594Z,@fontsource/dyekon,6.0.0,lotusdevshack,OFL-1.1,744625,Self-host the Dyekon font.
+2026-12-26T00:57:24.411Z,@fontsource/elastre,6.0.0,lotusdevshack,OFL-1.1,35797,Self-host the Elastre font.
+2026-12-26T00:57:25.424Z,@fontsource-variable/elastre,6.0.0,lotusdevshack,OFL-1.1,108528,Self-host the Elastre font.
+2026-12-26T00:57:25.734Z,@fontsource/eleko,6.0.0,lotusdevshack,OFL-1.1,322199,Self-host the Eleko font.
+2026-12-26T00:57:25.785Z,@fontsource-variable/eleko,6.0.0,lotusdevshack,OFL-1.1,123651,Self-host the Eleko font.
+2026-12-26T00:57:25.987Z,@fontsource/elounda,6.0.0,lotusdevshack,OFL-1.1,71568,Self-host the Elounda font.
+2026-12-26T00:57:26.114Z,@fontsource/facade,6.0.0,lotusdevshack,OFL-1.1,78261,Self-host the Facade font.
+2026-12-26T00:57:26.274Z,@fontsource/farid,6.0.0,lotusdevshack,OFL-1.1,81981,Self-host the Farid font.
+2026-12-26T00:57:26.357Z,@fontsource-variable/facade,6.0.0,lotusdevshack,OFL-1.1,39367,Self-host the Facade font.
+2026-12-26T00:57:45.667Z,@fontsource/fawzar-azhagu,6.0.0,lotusdevshack,OFL-1.1,154862,Self-host the Fawzar Azhagu font.
+2026-12-26T00:57:46.494Z,@fontsource/fawzar-kurumbu,6.0.0,lotusdevshack,OFL-1.1,71328,Self-host the Fawzar Kurumbu font.
+2026-12-26T00:57:46.603Z,@fontsource/fawzar-thullal,6.0.0,lotusdevshack,OFL-1.1,69863,Self-host the Fawzar Thullal font.
+2026-12-26T00:57:46.714Z,@fontsource/fawzar-thendral,6.0.0,lotusdevshack,OFL-1.1,89565,Self-host the Fawzar Thendral font.
+2026-12-26T00:57:46.926Z,@fontsource/ffwd-mono,6.0.0,lotusdevshack,OFL-1.1,395036,Self-host the FFWD Mono font.
+2026-12-26T00:57:47.328Z,@fontsource-variable/ffwd-sans,6.0.0,lotusdevshack,OFL-1.1,293366,Self-host the FFWD Sans font.
+2026-12-26T00:57:47.566Z,@fontsource-variable/ffwd-mono,6.0.0,lotusdevshack,OFL-1.1,119928,Self-host the FFWD Mono font.
+2026-12-26T00:57:47.635Z,@fontsource/ffwd-sans,6.0.0,lotusdevshack,OFL-1.1,1221035,Self-host the FFWD Sans font.
+2026-12-26T00:58:06.495Z,@fontsource/fluvent-mono,6.0.0,lotusdevshack,OFL-1.1,85555,Self-host the Fluvent Mono font.
+2026-12-26T00:58:07.193Z,@fontsource/fluvent-sans-serif,6.0.0,lotusdevshack,OFL-1.1,93682,Self-host the Fluvent Sans Serif font.
+2026-12-26T00:58:07.446Z,@fontsource-variable/fluvent-sans-serif,6.0.0,lotusdevshack,OFL-1.1,37108,Self-host the Fluvent Sans Serif font.
+2026-12-26T00:58:07.604Z,@fontsource-variable/fluvent-mono,6.0.0,lotusdevshack,OFL-1.1,35091,Self-host the Fluvent Mono font.
+2026-12-26T00:58:07.619Z,@fontsource/fluvent-serif,6.0.0,lotusdevshack,OFL-1.1,101984,Self-host the Fluvent Serif font.
+2026-12-26T00:58:07.921Z,@fontsource-variable/fluvent-serif,6.0.0,lotusdevshack,OFL-1.1,40692,Self-host the Fluvent Serif font.
+2026-12-26T00:58:08.456Z,@fontsource-variable/funever-sans-display,6.0.0,lotusdevshack,OFL-1.1,92584,Self-host the Funever Sans Display font.
+2026-12-26T00:58:08.634Z,@fontsource/funever-sans-display,6.0.0,lotusdevshack,OFL-1.1,348476,Self-host the Funever Sans Display font.
+2026-12-26T00:58:18.907Z,ranked-group-draw,0.1.0,takumi_dev,MIT,23034,Allocate places by ranked preferences without splitting families or groups.
+2026-12-26T00:58:27.489Z,@fontsource/genaminto,6.0.0,lotusdevshack,OFL-1.1,63204,Self-host the Genaminto font.
+2026-12-26T00:58:28.251Z,@fontsource/gitunik,6.0.0,lotusdevshack,OFL-1.1,13793,Self-host the Gitunik font.
+2026-12-26T00:58:28.472Z,@fontsource-variable/glf-alofon,6.0.0,lotusdevshack,OFL-1.1,30163,Self-host the GLF Alofon font.
+2026-12-26T00:58:28.543Z,@fontsource/glf-alofon,6.0.0,lotusdevshack,OFL-1.1,158487,Self-host the GLF Alofon font.
+2026-12-26T00:58:28.569Z,@fontsource/glf-amara,6.0.0,lotusdevshack,OFL-1.1,201067,Self-host the GLF Amara font.
+2026-12-26T00:58:29.089Z,@fontsource-variable/glf-amara,6.0.0,lotusdevshack,OFL-1.1,42349,Self-host the GLF Amara font.
+2026-12-26T00:58:29.419Z,@fontsource/glf-cikutra,6.0.0,lotusdevshack,OFL-1.1,196694,Self-host the GLF Cikutra font.
+2026-12-26T00:58:29.467Z,@fontsource-variable/glf-cikutra,6.0.0,lotusdevshack,OFL-1.1,40696,Self-host the GLF Cikutra font.
+2026-12-26T00:58:48.504Z,@fontsource/glf-grafem,6.0.0,lotusdevshack,OFL-1.1,685237,Self-host the GLF Grafem font.
+2026-12-26T00:58:48.815Z,@fontsource/glf-murca,6.0.0,lotusdevshack,OFL-1.1,59052,Self-host the GLF Murca font.
+2026-12-26T00:58:49.265Z,@fontsource/glf-tembana,6.0.0,lotusdevshack,OFL-1.1,29878,Self-host the GLF Tembana font.
+2026-12-26T00:58:49.502Z,@fontsource-variable/glf-murca,6.0.0,lotusdevshack,OFL-1.1,18302,Self-host the GLF Murca font.
+2026-12-26T00:58:49.817Z,@fontsource/gran,6.0.0,lotusdevshack,OFL-1.1,97295,Self-host the Gran font.
+2026-12-26T00:58:50.432Z,@fontsource/groef-sans,6.0.0,lotusdevshack,OFL-1.1,1403522,Self-host the Groef Sans font.
+2026-12-26T00:58:50.525Z,@fontsource/heliopause,6.0.0,lotusdevshack,OFL-1.1,38427,Self-host the Heliopause font.
+2026-12-26T00:58:50.587Z,@fontsource-variable/groef-sans,6.0.0,lotusdevshack,OFL-1.1,255385,Self-host the Groef Sans font.
+2026-12-26T00:58:55.56Z,oxlint-plugin-hono,0.1.1,sora0414,MIT,77066,"Oxlint plugin for Hono. Catch duplicate routes, invalid path parameters, and middleware mistakes before runtime."
+2026-12-26T00:59:09.356Z,@fontsource/heliopause-mono,6.0.0,lotusdevshack,OFL-1.1,41767,Self-host the Heliopause Mono font.
+2026-12-26T00:59:09.447Z,@fontsource/heptamythia,6.0.0,lotusdevshack,OFL-1.1,18227,Self-host the HeptaMythia font.
+2026-12-26T00:59:09.98Z,@fontsource/hibana,6.0.0,lotusdevshack,OFL-1.1,92610,Self-host the Hibana font.
+2026-12-26T00:59:10.42Z,@fontsource/hibana-sc,6.0.0,lotusdevshack,OFL-1.1,105632,Self-host the Hibana SC font.
+2026-12-26T00:59:10.53Z,@fontsource/hibiscus-sans,6.0.0,lotusdevshack,OFL-1.1,16747,Self-host the Hibiscus Sans font.
+2026-12-26T00:59:11.377Z,@fontsource/ilmek-yeni-yil-kanavice,6.0.0,lotusdevshack,OFL-1.1,25331,Self-host the Ilmek Yeni Yil Kanavice font.
+2026-12-26T00:59:11.429Z,@fontsource/ilmek-yeni-yil-orgu,6.0.0,lotusdevshack,OFL-1.1,25335,Self-host the Ilmek Yeni Yil Orgu font.
+2026-12-26T00:59:11.598Z,@fontsource/howl-shattered-grotesque,6.0.0,lotusdevshack,OFL-1.1,5131148,Self-host the Howl Shattered Grotesque font.
+2026-12-26T00:59:24.503Z,create-nativium,0.0.0,firatciftci,MIT,328,Creates a Nativium app. Not released yet.
+2026-12-26T00:59:30.585Z,@fontsource/inrond,6.0.0,lotusdevshack,OFL-1.1,2803536,Self-host the Inrond font.
+2026-12-26T00:59:30.772Z,@fontsource-variable/inrond,6.0.0,lotusdevshack,OFL-1.1,6675845,Self-host the Inrond font.
+2026-12-26T00:59:31.217Z,@fontsource/involta-volki,6.0.0,lotusdevshack,OFL-1.1,169284,Self-host the Involta Volki font.
+2026-12-26T00:59:31.2Z,@fontsource/javidnam,6.0.0,lotusdevshack,OFL-1.1,482975,Self-host the Javidnam font.
+2026-12-26T00:59:31.676Z,@fontsource/jiva-mono,6.0.0,lotusdevshack,OFL-1.1,14164,Self-host the Jiva Mono font.
+2026-12-26T00:59:32.306Z,@fontsource/kandilo,6.0.0,lotusdevshack,OFL-1.1,1374217,Self-host the Kandilo font.
+2026-12-26T00:59:32.498Z,@fontsource-variable/kandilo,6.0.0,lotusdevshack,OFL-1.1,2159623,Self-host the Kandilo font.
+2026-12-26T00:59:32.855Z,@fontsource/kandilo-mk,6.0.0,lotusdevshack,OFL-1.1,1372586,Self-host the Kandilo MK font.
+2026-12-26T00:59:52.008Z,@fontsource-variable/kandilo-sans,6.0.0,lotusdevshack,OFL-1.1,423543,Self-host the Kandilo Sans font.
+2026-12-26T00:59:52.01Z,@fontsource-variable/kandilo-mk,6.0.0,lotusdevshack,OFL-1.1,2152384,Self-host the Kandilo MK font.
+2026-12-26T00:59:52.108Z,@fontsource/kandilo-sans-mk,6.0.0,lotusdevshack,OFL-1.1,1602202,Self-host the Kandilo Sans MK font.
+2026-12-26T00:59:52.264Z,@fontsource/kandilo-sans,6.0.0,lotusdevshack,OFL-1.1,1602905,Self-host the Kandilo Sans font.
+2026-12-26T00:59:52.373Z,@fontsource-variable/kandilo-sans-mk,6.0.0,lotusdevshack,OFL-1.1,423520,Self-host the Kandilo Sans MK font.
+2026-12-26T00:59:53.175Z,@fontsource/kecks-pixel,6.0.0,lotusdevshack,OFL-1.1,12984,Self-host the Kecks Pixel font.
+2026-12-26T00:59:53.302Z,@fontsource/kerberos,6.0.0,lotusdevshack,OFL-1.1,1299153,Self-host the Kerberos font.
+2026-12-26T00:59:54.514Z,@fontsource-variable/kerberos,6.0.0,lotusdevshack,OFL-1.1,9908562,Self-host the Kerberos font.
+2026-12-26T01:00:13.082Z,@fontsource/korab-morph,6.0.0,lotusdevshack,OFL-1.1,27873,Self-host the Korab Morph font.
+2026-12-26T01:00:13.247Z,@fontsource/korab-reveal,6.0.0,lotusdevshack,OFL-1.1,43088,Self-host the Korab Reveal font.
+2026-12-26T01:00:13.265Z,@fontsource-variable/korab-morph,6.0.0,lotusdevshack,OFL-1.1,85509,Self-host the Korab Morph font.
+2026-12-26T01:00:13.297Z,@fontsource-variable/kestral-sans,6.0.0,lotusdevshack,OFL-1.1,2385978,Self-host the Kestral Sans font.
+2026-12-26T01:00:13.342Z,@fontsource/kestral-sans,6.0.0,lotusdevshack,OFL-1.1,2510519,Self-host the Kestral Sans font.
+2026-12-26T01:00:14.201Z,@fontsource/kozo,6.0.0,lotusdevshack,OFL-1.1,289523,Self-host the Kozo font.
+2026-12-26T01:00:14.481Z,@fontsource-variable/korab-reveal,6.0.0,lotusdevshack,OFL-1.1,270078,Self-host the Korab Reveal font.
+2026-12-26T01:00:15.881Z,@fontsource/kubet-mono,6.0.0,lotusdevshack,OFL-1.1,52973,Self-host the Kubet Mono font.
+2026-12-26T01:00:25.103Z,visit-time-fit,0.1.0,takumi_dev,MIT,22152,Find places you can still reach and finish visiting before closing.
+2026-12-26T01:00:34.083Z,@fontsource/kutti-tamil,6.0.0,lotusdevshack,OFL-1.1,430385,Self-host the Kutti Tamil font.
+2026-12-26T01:00:34.177Z,@fontsource-variable/lapidar-ewallee,6.0.0,lotusdevshack,OFL-1.1,66232,Self-host the Lapidar-Ewallee font.
+2026-12-26T01:00:34.292Z,@fontsource/lapidar-ewallee,6.0.0,lotusdevshack,OFL-1.1,153571,Self-host the Lapidar-Ewallee font.
+2026-12-26T01:00:34.384Z,@fontsource/laviacio-display,6.0.0,lotusdevshack,OFL-1.1,36159,Self-host the Laviacio Display font.
+2026-12-26T01:00:34.674Z,@fontsource/laviacio-text,6.0.0,lotusdevshack,OFL-1.1,40367,Self-host the Laviacio Text font.
+2026-12-26T01:00:34.983Z,@fontsource/lcd,6.0.0,lotusdevshack,OFL-1.1,64199,Self-host the LCD font.
+2026-12-26T01:00:35.181Z,@fontsource/legible-sans,6.0.0,lotusdevshack,OFL-1.1,497974,Self-host the Legible Sans font.
+2026-12-26T01:00:36.696Z,@fontsource/lesca,6.0.0,lotusdevshack,OFL-1.1,327211,Self-host the Lesca font.
+2026-12-26T01:00:55.313Z,@fontsource/lisa-la-grande,6.0.0,lotusdevshack,OFL-1.1,1018399,Self-host the Lisa la Grande font.
+2026-12-26T01:00:55.318Z,@fontsource/lisin-logic,6.0.0,lotusdevshack,OFL-1.1,164145,Self-host the Lisin Logic font.
+2026-12-26T01:00:55.328Z,@fontsource/lexica-ultralegible,6.0.0,lotusdevshack,OFL-1.1,132743,Self-host the Lexica Ultralegible font.
+2026-12-26T01:00:55.409Z,@fontsource/lisin-studio,6.0.0,lotusdevshack,OFL-1.1,166944,Self-host the Lisin Studio font.
+2026-12-26T01:00:55.418Z,@fontsource/lisin-cadre,6.0.0,lotusdevshack,OFL-1.1,170381,Self-host the Lisin Cadre font.
+2026-12-26T01:00:55.993Z,@fontsource/loetschberg,6.0.0,lotusdevshack,OFL-1.1,171165,Self-host the Lötschberg font.
+2026-12-26T01:00:56.041Z,@fontsource-variable/loetschberg,6.0.0,lotusdevshack,OFL-1.1,399769,Self-host the Lötschberg font.
+2026-12-26T01:00:57.688Z,@fontsource/m0-ink,6.0.0,lotusdevshack,OFL-1.1,46271,Self-host the M0 Ink font.
+2026-12-26T01:01:13.463Z,visit-reconciler,0.1.0,takumi_dev,MIT,26463,"Pair late and duplicate gate records, flag missing exits and review proposed corrections."
+2026-12-26T01:01:16.636Z,@fontsource/mathematical-sans,6.0.0,lotusdevshack,OFL-1.1,258217,Self-host the Mathematical Sans font.
+2026-12-26T01:01:16.649Z,@fontsource/maschine,6.0.0,lotusdevshack,OFL-1.1,23431,Self-host the Maschine font.
+2026-12-26T01:01:16.677Z,@fontsource/malini,6.0.0,lotusdevshack,OFL-1.1,545442,Self-host the Malini font.
+2026-12-26T01:01:16.765Z,@fontsource/m0-ink-punkt,6.0.0,lotusdevshack,OFL-1.1,44967,Self-host the M0 Ink Punkt font.
+2026-12-26T01:01:16.793Z,@fontsource-variable/malini,6.0.0,lotusdevshack,OFL-1.1,1045647,Self-host the Malini font.
+2026-12-26T01:01:16.882Z,scan-flow,0.1.0,takumi_dev,MIT,26573,"Queue decoded QR and badge scans with per-key suppression, retry limits and backpressure."
+2026-12-26T01:01:16.917Z,@fontsource/meandres,6.0.0,lotusdevshack,OFL-1.1,27847,Self-host the Meandres font.
+2026-12-26T01:01:17.044Z,@fontsource/mero-the-hero,6.0.0,lotusdevshack,OFL-1.1,185341,Self-host the Mero The Hero font.
+2026-12-26T01:01:18.528Z,@fontsource/mero-the-hero-dotted-a,6.0.0,lotusdevshack,OFL-1.1,27003,Self-host the Mero The Hero Dotted A font.
+2026-12-26T01:01:20.51Z,admission-rules,0.1.0,takumi_dev,MIT,29704,"Explain entry decisions using ticket windows, area limits, local calendars and re-entry history."
+2026-12-26T01:01:23.962Z,occupancy-engine,0.1.0,takumi_dev,MIT,27953,"Track live and historical headcounts with late arrivals, anonymous counts and stale-visit warnings."
+2026-12-26T01:01:27.512Z,group-admission,0.1.0,takumi_dev,MIT,28911,"Manage partial group entry, companion requirements, transfers and reversible check-ins."
+2026-12-26T01:01:31.206Z,attendance-credit,0.1.0,takumi_dev,MIT,23606,"Measure eligible attendance across overlapping sessions, breaks and reconnect gaps."
+2026-12-26T01:01:34.618Z,gate-queue-sim,0.1.0,takumi_dev,MIT,25134,Estimate gate count and waiting times from a repeatable arrival pattern or your own queue data.
+2026-12-26T01:01:37.682Z,@fontsource/mero-the-hero-dotted-b,6.0.0,lotusdevshack,OFL-1.1,29335,Self-host the Mero The Hero Dotted B font.
+2026-12-26T01:01:37.926Z,@fontsource/microma-jp,6.0.0,lotusdevshack,OFL-1.1,114016,Self-host the Microma JP font.
+2026-12-26T01:01:37.943Z,@fontsource/mimikro,6.0.0,lotusdevshack,OFL-1.1,71555,Self-host the Mimikro font.
+2026-12-26T01:01:38.002Z,@fontsource/moryarti-sans-limited,6.0.0,lotusdevshack,OFL-1.1,45527,Self-host the Moryarti Sans Limited font.
+2026-12-26T01:01:38.177Z,@fontsource/miyuscules,6.0.0,lotusdevshack,OFL-1.1,11739,Self-host the Miyuscules font.
+2026-12-26T01:01:38.334Z,@fontsource/molander,6.0.0,lotusdevshack,OFL-1.1,79649,Self-host the Molander font.
+2026-12-26T01:01:38.658Z,@fontsource/nambli,6.0.0,lotusdevshack,OFL-1.1,3931908,Self-host the Nambli font.
+2026-12-26T01:01:39.736Z,@fontsource/naskh-mono,6.0.0,lotusdevshack,OFL-1.1,145195,Self-host the Naskh Mono font.
+2026-12-26T01:01:58.582Z,@fontsource/naskh-mono-wide,6.0.0,lotusdevshack,OFL-1.1,135214,Self-host the Naskh Mono Wide font.
+2026-12-26T01:01:59.14Z,@fontsource/neosfera-display,6.0.0,lotusdevshack,OFL-1.1,163323,Self-host the Neosfera Display font.
+2026-12-26T01:01:59.195Z,@fontsource/neosfera-dither,6.0.0,lotusdevshack,OFL-1.1,313548,Self-host the Neosfera Dither font.
+2026-12-26T01:01:59.279Z,@fontsource/neosfera-condensed-sans,6.0.0,lotusdevshack,OFL-1.1,164139,Self-host the Neosfera Condensed Sans font.
+2026-12-26T01:01:59.313Z,@fontsource/neosfera-glitch,6.0.0,lotusdevshack,OFL-1.1,461996,Self-host the Neosfera Glitch font.
+2026-12-26T01:01:59.347Z,@fontsource/neosfera-dither-condensed,6.0.0,lotusdevshack,OFL-1.1,270596,Self-host the Neosfera Dither Condensed font.
+2026-12-26T01:02:00.089Z,@fontsource/neosfera-glitch-condensed,6.0.0,lotusdevshack,OFL-1.1,395984,Self-host the Neosfera Glitch Condensed font.
+2026-12-26T01:02:01.293Z,@fontsource/neosfera-sans,6.0.0,lotusdevshack,OFL-1.1,315781,Self-host the Neosfera Sans font.
+2026-12-26T01:02:03.835Z,alaric,0.1.0,jeremyace,UNLICENSED,630296,You set the goal. Alaric checks the work. Checks what your coding agent changed against how your app really behaved.
+2026-12-26T01:02:10.599Z,palunar,0.1.0,specimen_gold,MIT,28248,"Payments and subscriptions for browser extensions, web apps and dev tools. Built on Stripe."
+2026-12-26T01:02:19.446Z,@fontsource/neosfera-serif,6.0.0,lotusdevshack,OFL-1.1,329376,Self-host the Neosfera Serif font.
+2026-12-26T01:02:19.961Z,@fontsource/neun,6.0.0,lotusdevshack,OFL-1.1,53685,Self-host the Neun font.
+2026-12-26T01:02:20.265Z,@fontsource/nooga-mono,6.0.0,lotusdevshack,OFL-1.1,225116,Self-host the Nooga Mono font.
+2026-12-26T01:02:20.413Z,@fontsource-variable/neusis,6.0.0,lotusdevshack,OFL-1.1,1886941,Self-host the Neusis font.
+2026-12-26T01:02:20.592Z,@fontsource/neusis,6.0.0,lotusdevshack,OFL-1.1,1060801,Self-host the Neusis font.
+2026-12-26T01:02:20.761Z,@fontsource-variable/nt-somic,6.0.0,lotusdevshack,OFL-1.1,41259,Self-host the NT Somic font.
+2026-12-26T01:02:20.806Z,@fontsource/nt-somic,6.0.0,lotusdevshack,OFL-1.1,108741,Self-host the NT Somic font.
+2026-12-26T01:02:22.016Z,@fontsource/nyiakeng-puachue-hmong-future,6.0.0,lotusdevshack,OFL-1.1,61596,Self-host the Nyiakeng Puachue Hmong Future font.
+2026-12-26T01:02:33.279Z,@palunar/mcp,0.3.0,specimen_gold,MIT,89620,"Palunar MCP server: let Claude Code, Cursor or Claude Desktop manage your Palunar project."
+2026-12-26T01:02:40.129Z,@fontsource/nyiakeng-puachue-hmong-hand,6.0.0,lotusdevshack,OFL-1.1,192386,Self-host the Nyiakeng Puachue Hmong Hand font.
+2026-12-26T01:02:40.652Z,poolguyswag,0.2.0,brain404,Apache-2.0,332807,"See what is left in your coding-agent plans, and send each task to the right native CLI. No proxy. No config hacks."
+2026-12-26T01:02:40.658Z,@fontsource/nyiakeng-puachue-hmong-pen,6.0.0,lotusdevshack,OFL-1.1,204290,Self-host the Nyiakeng Puachue Hmong Pen font.
+2026-12-26T01:02:41.107Z,@fontsource/nyiakeng-puachue-hmong-pixel-16,6.0.0,lotusdevshack,OFL-1.1,25998,Self-host the Nyiakeng Puachue Hmong Pixel 16 font.
+2026-12-26T01:02:41.364Z,@fontsource/nyiakeng-puachue-hmong-pixel-8,6.0.0,lotusdevshack,OFL-1.1,25578,Self-host the Nyiakeng Puachue Hmong Pixel 8 font.
+2026-12-26T01:02:41.49Z,@fontsource/oak-sans,6.0.0,lotusdevshack,OFL-1.1,320625,Self-host the Oak Sans font.
+2026-12-26T01:02:41.646Z,@fontsource-variable/oak-sans,6.0.0,lotusdevshack,OFL-1.1,75378,Self-host the Oak Sans font.
+2026-12-26T01:02:42.184Z,@fontsource/octaeve-grotesk-a,6.0.0,lotusdevshack,OFL-1.1,633388,Self-host the Octaeve Grotesk A font.
+2026-12-26T01:02:42.614Z,@fontsource-variable/octaeve-grotesk-a,6.0.0,lotusdevshack,OFL-1.1,130515,Self-host the Octaeve Grotesk A font.
+2026-12-26T01:03:01.272Z,@fontsource/ode-sans,6.0.0,lotusdevshack,OFL-1.1,1202151,Self-host the Ode Sans font.
+2026-12-26T01:03:01.882Z,@fontsource-variable/ode-sans,6.0.0,lotusdevshack,OFL-1.1,1170023,Self-host the Ode Sans font.
+2026-12-26T01:03:01.938Z,@fontsource/old-timey-mono,6.0.0,lotusdevshack,OFL-1.1,168911,Self-host the Old Timey Mono font.
+2026-12-26T01:03:02.361Z,@fontsource/on-top,6.0.0,lotusdevshack,OFL-1.1,28317,Self-host the On Top font.
+2026-12-26T01:03:02.821Z,@fontsource/ornith-sans,6.0.0,lotusdevshack,OFL-1.1,2670418,Self-host the Ornith Sans font.
+2026-12-26T01:03:02.848Z,@fontsource-variable/ornith-sans,6.0.0,lotusdevshack,OFL-1.1,2556067,Self-host the Ornith Sans font.
+2026-12-26T01:03:03.003Z,@fontsource/ostsatz-antrieb,6.0.0,lotusdevshack,OFL-1.1,23165,Self-host the Ostsatz Antrieb font.
+2026-12-26T01:03:03.399Z,@fontsource/ostsatz-bildfunk,6.0.0,lotusdevshack,OFL-1.1,19561,Self-host the Ostsatz Bildfunk font.
+2026-12-26T01:03:13.713Z,@heytag/stylelint-config,0.0.1,lukas-becker,MIT,2780,Shared Stylelint config for heytag Tailwind 4 projects
+2026-12-26T01:03:22.122Z,@fontsource/ostsatz-blitzlicht,6.0.0,lotusdevshack,OFL-1.1,26765,Self-host the Ostsatz Blitzlicht font.
+2026-12-26T01:03:22.638Z,@fontsource/ostsatz-dessau,6.0.0,lotusdevshack,OFL-1.1,22733,Self-host the Ostsatz Dessau font.
+2026-12-26T01:03:22.679Z,@fontsource/ostsatz-buchkunst,6.0.0,lotusdevshack,OFL-1.1,44283,Self-host the Ostsatz Buchkunst font.
+2026-12-26T01:03:23.094Z,@fontsource/ostsatz-duett,6.0.0,lotusdevshack,OFL-1.1,23597,Self-host the Ostsatz Duett font.
+2026-12-26T01:03:23.671Z,@fontsource/ostsatz-export,6.0.0,lotusdevshack,OFL-1.1,23241,Self-host the Ostsatz Export font.
+2026-12-26T01:03:23.688Z,@fontsource/ostsatz-elfmeter,6.0.0,lotusdevshack,OFL-1.1,27909,Self-host the Ostsatz Elfmeter font.
+2026-12-26T01:03:23.737Z,@fontsource/ostsatz-fanfare,6.0.0,lotusdevshack,OFL-1.1,31073,Self-host the Ostsatz Fanfare font.
+2026-12-26T01:03:23.929Z,@fontsource/ostsatz-fibel,6.0.0,lotusdevshack,OFL-1.1,35725,Self-host the Ostsatz Fibel font.
+2026-12-26T01:03:42.911Z,@fontsource/ostsatz-flugplan,6.0.0,lotusdevshack,OFL-1.1,23845,Self-host the Ostsatz Flugplan font.
+2026-12-26T01:03:43.741Z,@fontsource/ostsatz-foyer,6.0.0,lotusdevshack,OFL-1.1,24809,Self-host the Ostsatz Foyer font.
+2026-12-26T01:03:43.764Z,@fontsource/ostsatz-gegenstrom,6.0.0,lotusdevshack,OFL-1.1,37177,Self-host the Ostsatz Gegenstrom font.
+2026-12-26T01:03:44.038Z,@fontsource/ostsatz-glanz,6.0.0,lotusdevshack,OFL-1.1,35333,Self-host the Ostsatz Glanz font.
+2026-12-26T01:03:44.252Z,@fontsource/ostsatz-gravur,6.0.0,lotusdevshack,OFL-1.1,25829,Self-host the Ostsatz Gravur font.
+2026-12-26T01:03:44.422Z,@fontsource/ostsatz-kaufhalle,6.0.0,lotusdevshack,OFL-1.1,26633,Self-host the Ostsatz Kaufhalle font.
+2026-12-26T01:03:44.613Z,@fontsource/ostsatz-klause,6.0.0,lotusdevshack,OFL-1.1,23249,Self-host the Ostsatz Klause font.
+2026-12-26T01:03:44.639Z,@fontsource/ostsatz-kiste,6.0.0,lotusdevshack,OFL-1.1,26605,Self-host the Ostsatz Kiste font.
+2026-12-26T01:03:46.996Z,@laros/ui,0.0.1,martibravo,MIT,392,Placeholder reserving @laros/ui for the upcoming Lit 3 + Zag.js web component library release.
+2026-12-26T01:04:03.63Z,@fontsource/ostsatz-konfekt,6.0.0,lotusdevshack,OFL-1.1,37821,Self-host the Ostsatz Konfekt font.
+2026-12-26T01:04:04.614Z,@fontsource/ostsatz-kraftwerk,6.0.0,lotusdevshack,OFL-1.1,23141,Self-host the Ostsatz Kraftwerk font.
+2026-12-26T01:04:04.678Z,@fontsource/ostsatz-lesesaal,6.0.0,lotusdevshack,OFL-1.1,24957,Self-host the Ostsatz Lesesaal font.
+2026-12-26T01:04:04.827Z,@fontsource/ostsatz-lausitz,6.0.0,lotusdevshack,OFL-1.1,28945,Self-host the Ostsatz Lausitz font.
+2026-12-26T01:04:04.884Z,@fontsource/ostsatz-leuchtpunkt,6.0.0,lotusdevshack,OFL-1.1,17337,Self-host the Ostsatz Leuchtpunkt font.
+2026-12-26T01:04:05.263Z,@fontsource/ostsatz-luftsprung,6.0.0,lotusdevshack,OFL-1.1,28001,Self-host the Ostsatz Luftsprung font.
+2026-12-26T01:04:05.267Z,@fontsource/ostsatz-leuchtreklame,6.0.0,lotusdevshack,OFL-1.1,35429,Self-host the Ostsatz Leuchtreklame font.
+2026-12-26T01:04:05.303Z,@fontsource/ostsatz-lichtspiel,6.0.0,lotusdevshack,OFL-1.1,28705,Self-host the Ostsatz Lichtspiel font.
+2026-12-26T01:04:24.491Z,@fontsource/ostsatz-masche,6.0.0,lotusdevshack,OFL-1.1,25869,Self-host the Ostsatz Masche font.
+2026-12-26T01:04:25.333Z,@fontsource/ostsatz-messwarte,6.0.0,lotusdevshack,OFL-1.1,21274,Self-host the Ostsatz Messwarte font.
+2026-12-26T01:04:25.519Z,@fontsource/ostsatz-mehrspur,6.0.0,lotusdevshack,OFL-1.1,31633,Self-host the Ostsatz Mehrspur font.
+2026-12-26T01:04:25.683Z,@fontsource/ostsatz-messzahl,6.0.0,lotusdevshack,OFL-1.1,22833,Self-host the Ostsatz Messzahl font.
+2026-12-26T01:04:26.048Z,@fontsource/ostsatz-raster-80,6.0.0,lotusdevshack,OFL-1.1,15959,Self-host the Ostsatz Raster 80 font.
+2026-12-26T01:04:26.234Z,@fontsource/ostsatz-reigen,6.0.0,lotusdevshack,OFL-1.1,28805,Self-host the Ostsatz Reigen font.
+2026-12-26T01:04:26.258Z,@fontsource/ostsatz-rennbahn,6.0.0,lotusdevshack,OFL-1.1,25989,Self-host the Ostsatz Rennbahn font.
+2026-12-26T01:04:26.317Z,@fontsource/ostsatz-register,6.0.0,lotusdevshack,OFL-1.1,24717,Self-host the Ostsatz Register font.
+2026-12-26T01:04:43.316Z,@pagebeep/cli,0.1.1,pageboyfyi,,25759,Set up Pagebeep for Claude Code
+2026-12-26T01:04:45.677Z,@fontsource/ostsatz-saison,6.0.0,lotusdevshack,OFL-1.1,25813,Self-host the Ostsatz Saison font.
+2026-12-26T01:04:46.506Z,@fontsource/ostsatz-seebad,6.0.0,lotusdevshack,OFL-1.1,22985,Self-host the Ostsatz Seebad font.
+2026-12-26T01:04:46.512Z,@fontsource/ostsatz-solist,6.0.0,lotusdevshack,OFL-1.1,25089,Self-host the Ostsatz Solist font.
+2026-12-26T01:04:46.877Z,@fontsource/ostsatz-schlaghose,6.0.0,lotusdevshack,OFL-1.1,28969,Self-host the Ostsatz Schlaghose font.
+2026-12-26T01:04:46.977Z,@fontsource/ostsatz-stellwerk,6.0.0,lotusdevshack,OFL-1.1,21845,Self-host the Ostsatz Stellwerk font.
+2026-12-26T01:04:47.06Z,@fontsource/ostsatz-stahlbau,6.0.0,lotusdevshack,OFL-1.1,19833,Self-host the Ostsatz Stahlbau font.
+2026-12-26T01:04:47.308Z,@fontsource/ostsatz-tanzabend,6.0.0,lotusdevshack,OFL-1.1,45633,Self-host the Ostsatz Tanzabend font.
+2026-12-26T01:04:47.386Z,@fontsource/ostsatz-trickfilm,6.0.0,lotusdevshack,OFL-1.1,34737,Self-host the Ostsatz Trickfilm font.
+2026-12-26T01:05:06.692Z,@fontsource/ostsatz-typenrad,6.0.0,lotusdevshack,OFL-1.1,19579,Self-host the Ostsatz Typenrad font.
+2026-12-26T01:05:07.426Z,@fontsource/ostsatz-wegweiser,6.0.0,lotusdevshack,OFL-1.1,73245,Self-host the Ostsatz Wegweiser font.
+2026-12-26T01:05:07.712Z,@fontsource/ostsatz-vorschub,6.0.0,lotusdevshack,OFL-1.1,20375,Self-host the Ostsatz Vorschub font.
+2026-12-26T01:05:07.974Z,@fontsource/ostsatz-wertzeichen,6.0.0,lotusdevshack,OFL-1.1,44561,Self-host the Ostsatz Wertzeichen font.
+2026-12-26T01:05:08.067Z,@fontsource/ostsatz-welle,6.0.0,lotusdevshack,OFL-1.1,25257,Self-host the Ostsatz Welle font.
+2026-12-26T01:05:08.086Z,@fontsource/ostsatz-zielfilm,6.0.0,lotusdevshack,OFL-1.1,24437,Self-host the Ostsatz Zielfilm font.
+2026-12-26T01:05:08.119Z,@pagebeep/mcp,0.1.2,pageboyfyi,,16611,Pagebeep notifications and decisions over MCP stdio
+2026-12-26T01:05:08.234Z,@fontsource-variable/ostsatz-wegweiser,6.0.0,lotusdevshack,OFL-1.1,29009,Self-host the Ostsatz Wegweiser font.
+2026-12-26T01:05:08.322Z,@fontsource/ostsatz-zuglauf,6.0.0,lotusdevshack,OFL-1.1,26733,Self-host the Ostsatz Zuglauf font.
+2026-12-26T01:05:28.058Z,@fontsource/ostsatz-zwinger,6.0.0,lotusdevshack,OFL-1.1,21725,Self-host the Ostsatz Zwinger font.
+2026-12-26T01:05:28.271Z,@fontsource/panamericana,6.0.0,lotusdevshack,OFL-1.1,26453,Self-host the Panamericana font.
+2026-12-26T01:05:28.695Z,@fontsource-variable/paperf,6.0.0,lotusdevshack,OFL-1.1,36373,Self-host the Paperf font.
+2026-12-26T01:05:28.797Z,@fontsource/paperf,6.0.0,lotusdevshack,OFL-1.1,137957,Self-host the Paperf font.
+2026-12-26T01:05:29.01Z,@fontsource/pentas-meong-seru,6.0.0,lotusdevshack,OFL-1.1,474868,Self-host the Pentas Meong Seru font.
+2026-12-26T01:05:29.021Z,@fontsource-variable/pentas-meong-seru,6.0.0,lotusdevshack,OFL-1.1,129198,Self-host the Pentas Meong Seru font.
+2026-12-26T01:05:29.299Z,@fontsource-variable/pentas-meong-seru-sc,6.0.0,lotusdevshack,OFL-1.1,155946,Self-host the Pentas Meong Seru SC font.
+2026-12-26T01:05:29.508Z,@fontsource/pentas-meong-seru-sc,6.0.0,lotusdevshack,OFL-1.1,569522,Self-host the Pentas Meong Seru SC font.
+2026-12-26T01:05:49.339Z,@fontsource/petricor,6.0.0,lotusdevshack,OFL-1.1,412254,Self-host the Petricor font.
+2026-12-26T01:05:49.491Z,@fontsource-variable/petricor,6.0.0,lotusdevshack,OFL-1.1,109688,Self-host the Petricor font.
+2026-12-26T01:05:49.694Z,@fontsource/petricor-caligrafia,6.0.0,lotusdevshack,OFL-1.1,388992,Self-host the Petricor Caligrafia font.
+2026-12-26T01:05:49.823Z,@fontsource/pixellari,6.0.0,lotusdevshack,OFL-1.1,16696,Self-host the Pixellari font.
+2026-12-26T01:05:49.989Z,@fontsource/pix-cyrillic,6.0.0,lotusdevshack,OFL-1.1,21848,Self-host the Pix Cyrillic font.
+2026-12-26T01:05:50.149Z,@fontsource-variable/petricor-caligrafia,6.0.0,lotusdevshack,OFL-1.1,143336,Self-host the Petricor Caligrafia font.
+2026-12-26T01:05:50.363Z,@fontsource/porto-faifo-mono,6.0.0,lotusdevshack,OFL-1.1,87506,Self-host the Porto Faifo Mono font.
+2026-12-26T01:05:50.857Z,@fontsource/porto-faifo-sans,6.0.0,lotusdevshack,OFL-1.1,211776,Self-host the Porto Faifo Sans font.
+2026-12-26T01:06:10.301Z,@fontsource/pow-grotesk,6.0.0,lotusdevshack,OFL-1.1,192660,Self-host the Pow Grotesk font.
+2026-12-26T01:06:10.364Z,@fontsource-variable/porto-faifo-sans,6.0.0,lotusdevshack,OFL-1.1,308850,Self-host the Porto Faifo Sans font.
+2026-12-26T01:06:10.632Z,@fontsource-variable/pow-grotesk,6.0.0,lotusdevshack,OFL-1.1,67826,Self-host the Pow Grotesk font.
+2026-12-26T01:06:10.716Z,@fontsource/puffy,6.0.0,lotusdevshack,OFL-1.1,36533,Self-host the Puffy font.
+2026-12-26T01:06:10.918Z,@fontsource/putnik,6.0.0,lotusdevshack,OFL-1.1,25659,Self-host the Putnik font.
+2026-12-26T01:06:11.071Z,@fontsource/qesper-display,6.0.0,lotusdevshack,OFL-1.1,13410,Self-host the Qesper Display font.
+2026-12-26T01:06:11.143Z,@fontsource/quaerite-regnum-dei,6.0.0,lotusdevshack,OFL-1.1,85621,Self-host the Quaerite Regnum Dei font.
+2026-12-26T01:06:11.732Z,@fontsource/quarry-digger,6.0.0,lotusdevshack,OFL-1.1,44434,Self-host the Quarry Digger font.
+2026-12-26T01:06:31.411Z,@fontsource/rapidarrows,6.0.0,lotusdevshack,OFL-1.1,43618,Self-host the RapidArrows font.
+2026-12-26T01:06:31.557Z,@fontsource-variable/qyrandar,6.0.0,lotusdevshack,OFL-1.1,395002,Self-host the Qyrandar font.
+2026-12-26T01:06:31.64Z,@fontsource/raidynas-pixel,6.0.0,lotusdevshack,OFL-1.1,15148,Self-host the Raidynas Pixel font.
+2026-12-26T01:06:31.813Z,@fontsource/qyrandar,6.0.0,lotusdevshack,OFL-1.1,1530941,Self-host the Qyrandar font.
+2026-12-26T01:06:32.195Z,@fontsource/readex-mono,6.0.0,lotusdevshack,OFL-1.1,162149,Self-host the Readex Mono font.
+2026-12-26T01:06:32.251Z,@fontsource/readex-mono-wide,6.0.0,lotusdevshack,OFL-1.1,161777,Self-host the Readex Mono Wide font.
+2026-12-26T01:06:32.33Z,@fontsource/risestarhand,6.0.0,lotusdevshack,OFL-1.1,64949,Self-host the RiseStarHand font.
+2026-12-26T01:06:32.575Z,@fontsource/rochona,6.0.0,lotusdevshack,OFL-1.1,223898,Self-host the Rochona font.
+2026-12-26T01:06:52.33Z,@fontsource/round-pegs,6.0.0,lotusdevshack,OFL-1.1,32002,Self-host the Round Pegs font.
+2026-12-26T01:06:52.907Z,@fontsource/ruh,6.0.0,lotusdevshack,OFL-1.1,41196,Self-host the RUH font.
+2026-12-26T01:06:53.014Z,@fontsource/roundo,6.0.0,lotusdevshack,OFL-1.1,171564,Self-host the Roundo font.
+2026-12-26T01:06:53.031Z,@fontsource/runtti,6.0.0,lotusdevshack,OFL-1.1,27908,Self-host the Runtti font.
+2026-12-26T01:06:53.112Z,@fontsource/sagitta,6.0.0,lotusdevshack,OFL-1.1,21409,Self-host the Sagitta font.
+2026-12-26T01:06:53.249Z,@fontsource/sans-normalcy,6.0.0,lotusdevshack,OFL-1.1,37967,Self-host the Sans Normalcy font.
+2026-12-26T01:06:53.317Z,@fontsource/sao-mai-tap-viet,6.0.0,lotusdevshack,OFL-1.1,215341,Self-host the Sao Mai Tap Viet font.
+2026-12-26T01:06:53.555Z,@fontsource/sao-mai-tap-viet-net-dut,6.0.0,lotusdevshack,OFL-1.1,183978,Self-host the Sao Mai Tap Viet Net Dut font.
+2026-12-26T01:07:13.216Z,@fontsource/satare-kufic,6.0.0,lotusdevshack,OFL-1.1,91122,Self-host the Satare KUFIC font.
+2026-12-26T01:07:14.025Z,@fontsource-variable/satare-kufic,6.0.0,lotusdevshack,OFL-1.1,20026,Self-host the Satare KUFIC font.
+2026-12-26T01:07:14.119Z,@fontsource/seiden-sans,6.0.0,lotusdevshack,OFL-1.1,47363,Self-host the Seiden Sans font.
+2026-12-26T01:07:14.125Z,@fontsource/scarlett,6.0.0,lotusdevshack,OFL-1.1,85639,Self-host the Scarlett font.
+2026-12-26T01:07:14.173Z,@fontsource/scripbook,6.0.0,lotusdevshack,OFL-1.1,79045,Self-host the Scripbook font.
+2026-12-26T01:07:14.316Z,@fontsource/sekil,6.0.0,lotusdevshack,OFL-1.1,20573,Self-host the Sekil font.
+2026-12-26T01:07:14.321Z,@fontsource/sewaka-display,6.0.0,lotusdevshack,OFL-1.1,24294,Self-host the Sewaka Display font.
+2026-12-26T01:07:14.48Z,@fontsource-variable/sekil,6.0.0,lotusdevshack,OFL-1.1,29089,Self-host the Sekil font.
+2026-12-26T01:07:34.467Z,@fontsource/sewaka-sans,6.0.0,lotusdevshack,OFL-1.1,129406,Self-host the Sewaka Sans font.
+2026-12-26T01:07:34.812Z,@fontsource/simplex-sans,6.0.0,lotusdevshack,OFL-1.1,30743,Self-host the Simplex Sans font.
+2026-12-26T01:07:35.006Z,@fontsource/shalymenov-block,6.0.0,lotusdevshack,OFL-1.1,117112,Self-host the Shalymenov Block font.
+2026-12-26T01:07:35.138Z,@fontsource/shaidur,6.0.0,lotusdevshack,OFL-1.1,118753,Self-host the Shaidur font.
+2026-12-26T01:07:35.245Z,@fontsource/siren-and-sailor,6.0.0,lotusdevshack,OFL-1.1,110384,Self-host the Siren and Sailor font.
+2026-12-26T01:07:35.272Z,@fontsource/skate-blade,6.0.0,lotusdevshack,OFL-1.1,52034,Self-host the Skate blade font.
+2026-12-26T01:07:35.42Z,@fontsource/slabmod,6.0.0,lotusdevshack,OFL-1.1,39046,Self-host the SlabMod font.
+2026-12-26T01:07:35.523Z,@fontsource/space-grotesk-fa,6.0.0,lotusdevshack,OFL-1.1,245178,Self-host the Space Grotesk FA font.
+2026-12-26T01:07:55.45Z,@fontsource-variable/space-grotesk-fa,6.0.0,lotusdevshack,OFL-1.1,80021,Self-host the Space Grotesk FA font.
+2026-12-26T01:07:55.585Z,@fontsource/square-bot-sans,6.0.0,lotusdevshack,OFL-1.1,1360202,Self-host the Square Bot Sans font.
+2026-12-26T01:07:55.914Z,@fontsource-variable/square-bot-sans,6.0.0,lotusdevshack,OFL-1.1,983048,Self-host the Square Bot Sans font.
+2026-12-26T01:07:56.152Z,@fontsource/tecnica-a,6.0.0,lotusdevshack,OFL-1.1,21790,Self-host the Tecnica A font.
+2026-12-26T01:07:56.239Z,@fontsource/tamil-terminal-mono,6.0.0,lotusdevshack,OFL-1.1,454021,Self-host the Tamil Terminal Mono font.
+2026-12-26T01:07:56.31Z,@fontsource/suginami-sans,6.0.0,lotusdevshack,OFL-1.1,19419,Self-host the Suginami Sans font.
+2026-12-26T01:07:56.352Z,@fontsource/tecnica-b,6.0.0,lotusdevshack,OFL-1.1,22370,Self-host the Tecnica B font.
+2026-12-26T01:07:56.401Z,@fontsource/stykhiia-text,6.0.0,lotusdevshack,OFL-1.1,65685,Self-host the Stykhiia Text font.
+2026-12-26T01:08:16.502Z,@fontsource/thimir-cut,6.0.0,lotusdevshack,OFL-1.1,354156,Self-host the Thimir Cut font.
+2026-12-26T01:08:16.65Z,@fontsource/tekitou-poem,6.0.0,lotusdevshack,OFL-1.1,3593504,Self-host the TekitouPoem font.
+2026-12-26T01:08:16.863Z,@fontsource/thyra-13,6.0.0,lotusdevshack,OFL-1.1,17745,Self-host the Thyra 13 font.
+2026-12-26T01:08:16.9Z,@fontsource/till-mono,6.0.0,lotusdevshack,OFL-1.1,23570,Self-host the Till Mono font.
+2026-12-26T01:08:17.005Z,@fontsource/till-text,6.0.0,lotusdevshack,OFL-1.1,27613,Self-host the Till Text font.
+2026-12-26T01:08:17.36Z,@fontsource/traf-typeface,6.0.0,lotusdevshack,OFL-1.1,53674,Self-host the Traf Typeface font.
+2026-12-26T01:08:17.623Z,@fontsource/toffee,6.0.0,lotusdevshack,OFL-1.1,1428517,Self-host the Toffee font.
+2026-12-26T01:08:17.632Z,@fontsource-variable/toffee,6.0.0,lotusdevshack,OFL-1.1,3306567,Self-host the Toffee font.
+2026-12-26T01:08:37.356Z,@fontsource/trafiko-sans,6.0.0,lotusdevshack,OFL-1.1,478671,Self-host the Trafiko Sans font.
+2026-12-26T01:08:37.986Z,@fontsource-variable/trafiko-sans,6.0.0,lotusdevshack,OFL-1.1,138270,Self-host the Trafiko Sans font.
+2026-12-26T01:08:38.243Z,@fontsource/tunel,6.0.0,lotusdevshack,OFL-1.1,126107,Self-host the Tunel font.
+2026-12-26T01:08:38.253Z,@fontsource/unhinged-hand,6.0.0,lotusdevshack,OFL-1.1,50841,Self-host the Unhinged Hand font.
+2026-12-26T01:08:38.276Z,@fontsource-variable/tunel,6.0.0,lotusdevshack,OFL-1.1,65091,Self-host the Tunel font.
+2026-12-26T01:08:38.312Z,@fontsource/tynecut-grotesk,6.0.0,lotusdevshack,OFL-1.1,538569,Self-host the Tynecut Grotesk font.
+2026-12-26T01:08:38.377Z,@fontsource/ulduz,6.0.0,lotusdevshack,OFL-1.1,24492,Self-host the Ulduz font.
+2026-12-26T01:08:38.392Z,@fontsource-variable/tynecut-grotesk,6.0.0,lotusdevshack,OFL-1.1,1910882,Self-host the Tynecut Grotesk font.
+2026-12-26T01:08:59.121Z,@fontsource/wattreya,6.0.0,lotusdevshack,OFL-1.1,41613,Self-host the Wattreya font.
+2026-12-26T01:08:59.531Z,@fontsource/vain,6.0.0,lotusdevshack,OFL-1.1,41247,Self-host the Vain font.
+2026-12-26T01:08:59.843Z,@fontsource/x5y8px-nega-tape,6.0.0,lotusdevshack,OFL-1.1,21525,Self-host the x5y8pxNegaTape font.
+2026-12-26T01:09:00.132Z,@fontsource/x5y8px-nega-clip,6.0.0,lotusdevshack,OFL-1.1,24569,Self-host the x5y8pxNegaClip font.
+2026-12-26T01:09:00.133Z,@fontsource/wend-tail,6.0.0,lotusdevshack,OFL-1.1,2538919,Self-host the Wend Tail font.
+2026-12-26T01:09:00.352Z,@fontsource-variable/wend-tail,6.0.0,lotusdevshack,OFL-1.1,605006,Self-host the Wend Tail font.
+2026-12-26T01:09:00.958Z,@fontsource/wend,6.0.0,lotusdevshack,OFL-1.1,2530592,Self-host the Wend font.
+2026-12-26T01:09:01.089Z,@fontsource-variable/wend,6.0.0,lotusdevshack,OFL-1.1,603531,Self-host the Wend font.
+2026-12-26T01:09:20.637Z,@fontsource/xoan,6.0.0,lotusdevshack,OFL-1.1,204897,Self-host the Xoan font.
+2026-12-26T01:09:21.062Z,@fontsource/zak-playful,6.0.0,lotusdevshack,OFL-1.1,198159,Self-host the Zak Playful font.
+2026-12-26T01:09:21.168Z,@fontsource/yfm,6.0.0,lotusdevshack,OFL-1.1,40233,Self-host the Y.F.M font.
+2026-12-26T01:09:21.224Z,@fontsource/yafta,6.0.0,lotusdevshack,OFL-1.1,51215,Self-host the Yafta font.
+2026-12-26T01:09:21.259Z,@fontsource/zak-sans,6.0.0,lotusdevshack,OFL-1.1,234773,Self-host the Zak Sans font.
+2026-12-26T01:09:21.294Z,@fontsource/xoan-net-dut,6.0.0,lotusdevshack,OFL-1.1,146906,Self-host the Xoan Net Dut font.
+2026-12-26T01:09:22.422Z,@fontsource/zutat-sans,6.0.0,lotusdevshack,OFL-1.1,309187,Self-host the Zutat Sans font.
+2026-12-26T01:09:22.764Z,@fontsource/zen-kaku-stencil,6.0.0,lotusdevshack,OFL-1.1,1394952,Self-host the Zen Kaku Stencil font.
+2026-12-26T01:10:07.946Z,oak-format,0.1.0,ctroncoso,Apache-2.0,38452161,"Reads the .oak diagram language and shows it in any web page: text in, diagram out."
+2026-12-26T01:11:47.805Z,trustedrouter,0.14.0,jperla,Apache-2.0,12086,CLI alias for @lore-hex/trusted-router
+2026-12-26T01:12:03.671Z,business-records-desk-mcp,0.4.0,farazdak,MIT,1316152,"Local-first deterministic double-entry accounting MCP server, Apache ECharts analytics, and desktop app"
+2026-12-26T01:14:44.659Z,@isaimartinez/es-mx,0.1.0,isaimartinez,MIT,190957,"A Mexican Spanish layer on top of any language model: it reads what people write, checks each reply and asks for a repair"
+2026-12-26T01:18:25.746Z,ciciflow,0.1.0,xiaohunqupo,MulanPSL-2.0,2301417,Generic Vue workflow component library built on @xyflow/vue
+2026-12-26T01:18:31.72Z,pi-actor-critic,0.3.1,olegbaryshnikov,MIT,926631,Minimalist Actor-Critic loop extension for pi-coding-agent with two persistent continuous sessions.
+2026-12-26T01:18:33.472Z,@ohos-ports/stacksjs-storage,0.0.0-stage,glora_li,,350,Temporary package placeholder for staged publishing
+2026-12-26T01:18:40.474Z,assay-dsh-plugin,0.1.0,makemehero008,Apache-2.0,323979,Assay (符验) completion gate and workbench plugin for DeepSeek Harness
+2026-12-26T01:20:59.938Z,dafeiyu-cinema,0.0.0-stage,jingwei12,,336,Temporary package placeholder for staged publishing
