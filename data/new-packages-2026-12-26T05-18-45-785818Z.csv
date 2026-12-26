@@ -1,0 +1,112 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-26T04:18:44.432Z,@peaceroad/markdown-it-attrs,5.0.1-p7d.1,peaceroad,MIT,93149,"Fork of markdown-it-attrs with fixes for nested lists, attribute delimiters and block boundaries."
+2026-12-26T04:18:58.903Z,@velvet-tiger/better-auth-oauth-provider,1.7.2801,velvet-tiger,MIT,681225,Better Auth's OAuth provider with one change for Lumen: reusing a refresh token ends only that token's connection.
+2026-12-26T04:19:11.974Z,@velvet-tiger/lumen-server,0.1.0,velvet-tiger,MIT,2870956,"The Lumen server: services, REST API, MCP endpoint, job worker, commands and core migrations."
+2026-12-26T04:19:20.24Z,@velvet-tiger/lumen-web,0.1.0,velvet-tiger,MIT,1653583,The Lumen web UI as a React library.
+2026-12-26T04:20:34.378Z,@mckrl/native,0.1.4,jusungp,MIT,1881,Optional standalone binary for the mckrl CLI
+2026-12-26T04:21:07.543Z,@jackylk/dsh-agentbase,0.3.7,jackylk,,47455,Try “Build a shared trip planner on AgentBase”. Confirm access in your browser when prompted.
+2026-12-26T04:21:16.312Z,@bolyra/adk,0.1.0,saneguy,Apache-2.0,84789,"Bolyra signed approvals for ADK TypeScript FunctionTool: the side effect runs only for a signed, argument-bound approval."
+2026-12-26T04:25:02.139Z,local-adb-autolink,0.3.8,man1415,MIT,45427,ADB 自动连接：自动找 adb 服务端口、自动连上手机 adbd（含 Android 11+ 无线调试的 TLS 端口），掉线后自动重连；首次或重新开关无线调试后，只需在面板填配对端口和 6 位配对码完成配对。
+2026-12-26T04:25:07.093Z,local-token-balance,1.3.0,man1415,MIT,204390,显示本轮 token 用量、峰谷价、耗额、缓存命中率和 DeepSeek 官方账号剩余额度的 dsh-go 原生插件。
+2026-12-26T04:25:37.663Z,erasable-codemod,0.0.1-alpha.0,itzvenkat,MIT,98231,"A zero-config, TypeScript-compiler-powered CLI that safely refactors non-erasable enums, class parameter properties, and legacy angle-bracket assertions so existing repos pass --erasableSyntaxOnly an…"
+2026-12-26T04:25:56.402Z,@sigmasd/blood-wasm,0.0.23,sigmasd,MIT,38283813,The Blood compiler as WebAssembly: check and run Blood programs in a web page
+2026-12-26T04:27:12.946Z,@datboi26/tuon,0.2.0,datboi26,MIT,51844,Parse Tu's Undulating Object Notation (TUON) into JSON using a dependency-free JavaScript library or CLI.
+2026-12-26T04:27:15.269Z,@mdspdf/cli-win32-x64,0.9.6,mdspdf,GPL-3.0-or-later,15687430,Prebuilt mdspdf static binary for x86_64-pc-windows-msvc
+2026-12-26T04:27:22.794Z,@mdspdf/cli-linux-x64-gnu,0.9.6,mdspdf,GPL-3.0-or-later,15775201,Prebuilt mdspdf static binary for x86_64-unknown-linux-gnu
+2026-12-26T04:27:32.345Z,@mdspdf/cli-linux-arm64-gnu,0.9.6,mdspdf,GPL-3.0-or-later,14304942,Prebuilt mdspdf static binary for aarch64-unknown-linux-gnu
+2026-12-26T04:27:38.525Z,@mdspdf/cli-darwin-arm64,0.9.6,mdspdf,GPL-3.0-or-later,12324682,Prebuilt mdspdf static binary for aarch64-apple-darwin
+2026-12-26T04:27:42.782Z,@mdspdf/cli,0.9.6,mdspdf,GPL-3.0-or-later,44468,"Fast, safe-by-default PDF navigation and reading CLI for AI Agents"
+2026-12-26T04:28:01.893Z,@kabledev/charsy,0.0.0,kabledev,MIT,289,coming soon
+2026-12-26T04:28:27.125Z,@kaproot/mcp,0.1.0-rc.7.desktop.1,kaproot,AGPL-3.0-only,41548719,Node.js launcher for the native Kaproot Rust MCP stdio server (no implicit downloads or install scripts).
+2026-12-26T04:29:35.309Z,dsh-background-progress,1.0.1,z23,MIT,210384,"A compact live background-job progress card with account balance and conversation spend estimate, plus an opt-in auto-resume Host plugin for successful jobs."
+2026-12-26T04:29:35.76Z,@ohos-ports/ledgerhq-zcash-utils,2.14.0-beta.0,glora_li,Apache-2.0,9112497,"HarmonyOS (openharmony/arm64) port of @ledgerhq/zcash-utils 2.14.0 — Native Zcash key derivation and shielded sync — Node.js (NAPI), napi-rs addon cross-compiled from source for aarch64-unknown-linux…"
+2026-12-26T04:31:18.526Z,nexus-ai-memory,6.4.0-rc.1,miaws,MIT,99814147,"One persistent memory for every AI agent you use: a self-hosted memory server, MCP server and command line"
+2026-12-26T04:31:49.611Z,@verdict-lang/runtime,0.8.0,suchenz,Apache-2.0,329264,"Runtime adapter for Verdict-generated Hono/Zod servers, safe egress, rate limiting, idempotency, redaction, SQLite, and PostgreSQL."
+2026-12-26T04:31:51.401Z,@verdict-lang/compiler,0.8.0,suchenz,Apache-2.0,1446713,"Verdict language lexer, parser, static checker, builtin QF_LIA + Z3 SMT verifier, spec-lock, and codegen."
+2026-12-26T04:31:53.251Z,@verdict-lang/audit,0.8.0,suchenz,Apache-2.0,671883,"Universal shadow-audit, schema/route importers, and drift detection for existing SaaS and web applications."
+2026-12-26T04:31:54.967Z,@verdict-lang/lsp,0.8.0,suchenz,Apache-2.0,135848,Stdio Language Server Protocol server for Verdict (.vrd) backend specifications with no external LSP-framework dependencies.
+2026-12-26T04:31:56.721Z,@verdict-lang/mcp,0.8.0,suchenz,Apache-2.0,125489,"MCP stdio server exposing Verdict verification, codegen, spec-lock, diagnostics, and examples to AI coding agents."
+2026-12-26T04:31:58.223Z,@verdict-lang/cli,0.8.0,suchenz,Apache-2.0,167566,"CLI for checking, locking, building, and serving MCP for Verdict (.vrd) backend specifications."
+2026-12-26T04:32:04.477Z,relxfw,0.1.0,relaxsin,MIT,1780370,إطار عمل عربي لبوتات واتساب على Baileys: أنظمة، بلقنات، كروت، صلاحيات، ومحرك اتصال
+2026-12-26T04:33:41.4Z,@ohos-ports/hydra,1.9.3-beta.1,glora_li,MIT,1139672,Hydra is a NodeJS light-weight library for building distributed computing applications such as microservices
+2026-12-26T04:35:27.496Z,@untser-123/dsh-smart-restart,0.4.1,untser-123,MIT,212210,DeepSeek Harness 的刷新与安全重启按钮，带原生风格的插件设置页。
+2026-12-26T04:35:53.628Z,guard-ai,0.1.1,haorongli,MIT,122038,"Vite-Plus style unified AI engineering guardrails CLI (gai): defineConfig, ESLint/oxlint/clang-tidy rules, runtime verification, and burn-in telemetry."
+2026-12-26T04:36:14.059Z,@ispa-tech/element-react-native,2026.12.13,malayvuong,MIT,504374,"iSPA Element for React Native: native components with the look, the names and the behaviour of the web ones."
+2026-12-26T04:36:52.813Z,chromium-mcp,2.0.0,sujith-himself,MIT,50070,"Zero-dependency, low-token native CDP MCP server and CLI for any Chromium-based browser."
+2026-12-26T04:37:14.735Z,@ohos-ports/png-img,5.0.1-beta.0,glora_li,MIT,3385236,PNG Image
+2026-12-26T04:37:43.799Z,relaxsin,0.1.0,relaxsin,MIT,1780386,إطار عمل عربي لبوتات واتساب على Baileys: أنظمة، بلقنات، كروت، صلاحيات، ومحرك اتصال
+2026-12-26T04:37:50.655Z,allways-six-way-reconcile-mcp,8.5.0,songsong13667288759,MIT,878302,"AllWays Reconcile Board V8 (T0 Data Insight) MCP stdio server for npx / Stdio(NPX) hosts such as Huawei Cloud AgentArts: 13 offline tools for six-way reconciliation, T0 Clear / T0 Settle six-ledger i…"
+2026-12-26T04:38:48.253Z,jive-resource-provider-task-board,0.1.0,chaine.dance,MIT,19645,"The Jive resource provider for task boards: boards and their tasks. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> packages implement it."
+2026-12-26T04:38:56.641Z,jive-resource-provider-skill-files,0.1.0,chaine.dance,MIT,25800,"The Jive resource provider for skill files: libraries of synced skills and their files. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> pack…"
+2026-12-26T04:39:09.002Z,jive-resource-provider-static-site-host,0.1.0,chaine.dance,MIT,20989,"The Jive resource provider for static site hosts: the sites they serve. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> packages implement i…"
+2026-12-26T04:39:12.361Z,jive-resource-provider-object-store,0.1.0,chaine.dance,MIT,26332,"The Jive resource provider for object stores: buckets a workflow reads objects from. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> package…"
+2026-12-26T04:39:35.364Z,relax.7,0.1.2,relaxsin,MIT,1796718,إطار عمل عربي لبوتات واتساب على Baileys: أنظمة، بلقنات، كروت، صلاحيات، ومحرك اتصال
+2026-12-26T04:41:04.526Z,research-team-cli,0.1.0,zhanruixin,MIT,715792,"Universal Agent-Native CLI (rsteam) for team and Research Mode workspaces, compatible with dsh-research-team-preset .research/ and runs/ formats."
+2026-12-26T04:41:41.113Z,@ohos-ports/ledgerhq-live-cli,26.13.0-beta.0,glora_li,,45438831,HarmonyOS (openharmony/arm64) port of @ledgerhq/live-cli — ledger-live CLI
+2026-12-26T04:42:07.083Z,e2e-analyzer,0.1.0,ma-eguchi,MIT,61581,"Inspect Playwright test suites and JSON reports locally, without running tests or loading project code."
+2026-12-26T04:42:42.295Z,@polinetwork/polinet.cc,0.1.0,toto04,GPL-3.0-only,89268,ts-rest contract and zod schemas of the polinet.cc URL shortener API
+2026-12-26T04:42:44.242Z,jive-resource-provider-classifier,0.1.0,chaine.dance,MIT,25646,"The Jive resource provider for classifiers: models a workflow asks to classify text. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> package…"
+2026-12-26T04:42:46.133Z,jive-resource-provider-compute,0.1.0,chaine.dance,MIT,63367,"The Jive compute provider defines workers that each run one task on a machine of their own and the filesystems they share. Compute connectors implement its resource types, permissions and functions."
+2026-12-26T04:42:47.751Z,jive-resource-provider-domain-host,0.1.0,chaine.dance,MIT,18573,"The Jive resource provider for domain hosts: DNS zones and their records. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> packages implement…"
+2026-12-26T04:42:56.567Z,jive-resource-provider-git-host,0.1.0,chaine.dance,MIT,68744,"The Jive resource provider for git hosts: organizations, their repositories and their pull requests. It declares each resource type with its validators, permissions and functions, and jive-connector-…"
+2026-12-26T04:45:15.147Z,@discoveraniket/workbench-ui,0.2.0,discoveraniket,,258509,"Reusable, generic VS Code-inspired workbench shell built with React, TypeScript, CSS Modules, and CSS custom properties."
+2026-12-26T04:46:16.072Z,@mochi-lang/bun,0.1.0,alanrsoares,MIT,24500,"Bun for Mochi: the loader of .mochi files, and bindings for the command line, HTTP servers, SQLite and the terminal."
+2026-12-26T04:46:22.307Z,@mochi-lang/cli,0.1.0,alanrsoares,MIT,32087,"The mochi command: compile, build, format and start a project."
+2026-12-26T04:46:25.825Z,@mochi-lang/codemod,0.1.0,alanrsoares,MIT,8439,Changes Mochi source files with a program.
+2026-12-26T04:46:28.996Z,@mochi-lang/compiler,0.1.0,alanrsoares,MIT,6606903,"The compiler of Mochi, a small functional language with full type inference, to JavaScript, TypeScript, WebAssembly and GLSL."
+2026-12-26T04:46:31.775Z,@mochi-lang/drizzle,0.1.0,alanrsoares,MIT,19002,"Runs the typed queries of Mochi with Drizzle, on SQLite and Postgres."
+2026-12-26T04:46:34.287Z,@cafenono/autofix-browser,0.1.1,cafenono,MIT,15317,Reports JavaScript errors from web apps to Autofix
+2026-12-26T04:46:34.874Z,@mochi-lang/dx,0.1.0,alanrsoares,MIT,58380,"The formatter of Mochi, and the answers for an editor."
+2026-12-26T04:46:38.069Z,@kinsueng/claude-serverless-xp,2026.12.38,kinsueng,UNLICENSED,32597276,Claude Serverless：插件化网关与可视化模型配置（内置运行时）
+2026-12-26T04:46:38.399Z,@mochi-lang/json,0.1.0,alanrsoares,MIT,5306,JSON values for Mochi.
+2026-12-26T04:46:40.677Z,@mochi-lang/node,0.1.0,alanrsoares,MIT,2778,"Files for Mochi programs, with the functions of Node."
+2026-12-26T04:46:42.843Z,@mochi-lang/plugin-preact,0.1.0,alanrsoares,MIT,4422,Preact components and hooks in Mochi.
+2026-12-26T04:46:45.672Z,@mochi-lang/plugin-re-reduced,0.1.0,alanrsoares,MIT,8450,State with re-reduced in Mochi.
+2026-12-26T04:46:48.498Z,@mochi-lang/plugin-styled-cva,0.1.0,alanrsoares,MIT,4123,Styled components with styled-cva in Mochi.
+2026-12-26T04:46:52.819Z,dsh-plugin-archived-session-cleanup,0.1.1,ouyin,MIT,27512,DSH 插件：隐藏会话，并让上下文洞察同步隐藏/移除；永久删除已归档会话。Hide sessions and permanently delete archived sessions for DSH.
+2026-12-26T04:46:54.851Z,@mochi-lang/query,0.1.0,alanrsoares,MIT,9491,"Typed queries for Mochi, as data, for a database of your choice."
+2026-12-26T04:46:56.927Z,@mochi-lang/runtime,0.1.0,alanrsoares,MIT,67288,The functions that TypeScript made from Mochi imports.
+2026-12-26T04:46:59.058Z,@mochi-lang/runtime-components,0.1.0,alanrsoares,MIT,11919,The parts of the Mochi runtime that a component uses.
+2026-12-26T04:47:01.085Z,@mochi-lang/test,0.1.0,alanrsoares,MIT,14010,"Tests and property tests in Mochi, for bun test."
+2026-12-26T04:47:03.41Z,@mochi-lang/vite-plugin,0.1.0,alanrsoares,MIT,14574,Loads .mochi files in Vite.
+2026-12-26T04:47:05.611Z,@mochi-lang/web,0.1.0,alanrsoares,MIT,52235,"The browser for Mochi: the page, canvas, WebGL, sound, storage and more."
+2026-12-26T04:48:19.561Z,petal-workspace,2.0.1,luckysolanki902,MIT,11729143,"Track coding agents across projects, find sessions waiting for input and review task evidence locally."
+2026-12-26T04:51:27.267Z,pythia-plugin,0.1.0-beta.1,p-hoffmann,Apache-2.0,2436333,Pythia — AI-assisted cohort design advisor for ATLAS v3.0 (talks to bao /chat backend)
+2026-12-26T04:51:29.534Z,pythia-agent,0.1.0-beta.1,p-hoffmann,Apache-2.0,2483200,"Pythia cohort design agent — trex agents-plugin (eve-layout), mounted at /plugins/ohdsi/pythia"
+2026-12-26T04:51:55.762Z,stratum-layout,0.1.1,tanishqk,MIT,377346,"Low-memory, high-performance layered (Sugiyama) graph layout engine compiled from Blood to WebAssembly — drop-in replacement for dagre and elkjs."
+2026-12-26T04:52:25.285Z,@agentliance/node,0.1.0,felaya,Apache-2.0,50640,"Zero-dependency remote node client for Agentliance — connect coding agents on any VPS, CI, or cloud VM over an end-to-end encrypted relay (MCP + ACP)"
+2026-12-26T04:53:05.192Z,@ohos-ports/ursa,0.9.4-beta.1,glora_li,Apache-2.0,1011457,RSA public/private key OpenSSL bindings for node and io.js
+2026-12-26T04:53:40.841Z,fudescript,0.1.0,kofujimura,MIT,473464,A drawing language for AI agents with programmable and shareable brushes
+2026-12-26T04:56:07.851Z,@rawasi/marketing,0.35.0,ammarmoh,MIT,121888,"What adverts bring: the channel a visit came by, consent before anything is measured, the platforms' tags in one script, campaign links, and (/server) telling Meta, TikTok, Snapchat, Google Analytics…"
+2026-12-26T04:57:07.571Z,@crypshift/node,0.2.0,pr00f0f,MIT OR Apache-2.0,20305465,Native Node.js and TypeScript bindings for the CrypShift Post-Quantum Crypto-Agility SDK
+2026-12-26T05:00:57.966Z,browser-audio-denoise,1.0.0,hongcsd,Apache-2.0,310384,"Zero-dependency browser & Node.js audio noise removal (RNNoise 48 kHz WASM + STFT DSP), Mid/Side vocal isolation, and 16-bit PCM WAV encoder."
+2026-12-26T05:01:37.949Z,@bananaflow/n8n-nodes-bananaflow,0.1.1,bananaflow,MIT,102191,"n8n nodes for Bananaflow, a voice AI platform: place phone calls with your AI agents and start workflows from the results"
+2026-12-26T05:02:13.714Z,kinsliy-cli,0.1.1,kinsliy,UNLICENSED,141318,平台账号 CLI：今日头条 login|logout|status|stats|works|fans|income，本地 session.json 保存登录态，全部走后台同源接口，供人和 AI 直接调用。
+2026-12-26T05:02:25.079Z,jive-connector-maple,0.1.0,chaine.dance,MIT,537838,"A Jive connector for Maple: observability provider (metrics, monitors, and logs) with one-tap browser device sign-in and sealed credentials."
+2026-12-26T05:03:54.801Z,@ai-sea/md-editor-session,0.1.0,thihy,GPL-3.0-only,47132,Storage-neutral edit session primitives for editors that accept both human and external changes.
+2026-12-26T05:04:11.729Z,@jukto/core,0.0.1,abdullahalasif,MIT,3073492,Shape and write Bangla and other complex scripts into PDFs that draw and copy correctly.
+2026-12-26T05:04:14.829Z,@jukto/pdf-lib,0.0.1,abdullahalasif,MIT,28167,Draw Bangla and other complex scripts with pdf-lib so they look right and copy right.
+2026-12-26T05:04:17.876Z,@jukto/jspdf,0.0.1,abdullahalasif,MIT,29169,Make jsPDF's text() draw and copy Bangla and other complex scripts correctly.
+2026-12-26T05:04:20.772Z,@jukto/pdfkit,0.0.1,abdullahalasif,MIT,46223,"Make PDFKit's text copy correctly, for Bangla and other complex scripts."
+2026-12-26T05:04:23.667Z,@jukto/server,0.0.1,abdullahalasif,MIT,19582,"Text shaping and font subsetting over HTTP, for PDF writers without HarfBuzz."
+2026-12-26T05:05:08.939Z,@fluxgantt/angular,0.1.0,thai-pc,MIT,110612,FluxGantt Angular wrapper — standalone <fg-gantt> component + injectFluxGantt function.
+2026-12-26T05:05:35.804Z,@ai-pier/plugin-eval,0.16.37,bfcode,MIT,1803455,"Official optional PierPlugin v1 coordinator & worker model evaluation plugin for AI Pier: 15-scenario coordinator state machine (N1-N5, S1-S7, C1-C3), W1-W4 code sandboxes, SQLite persistence, CLI, M…"
+2026-12-26T05:05:47.202Z,react-sticky-19,1.0.0,hari0701,MIT,21277,"A drop-in replacement for react-sticky that works with React 19 (fixes ""Expected Sticky to be mounted within StickyContainer""). Sticky headers and elements."
+2026-12-26T05:06:42.161Z,@adamblansett/ai-security-brain-mcp,0.4.0,adamblansett,MIT,12611,"Zero-dependency 10-tool stdio MCP server exposing AegisBrain graph queries, What-If simulation, SARIF 2.1.0 ingest/export, GitHub/AWS/Okta pull collectors, 5-agent investigations, dry-run patches, co…"
+2026-12-26T05:08:12.182Z,jive-resource-provider-backend-host,0.1.0,chaine.dance,MIT,23975,"The Jive resource provider for backend hosts: the servers an organization's code runs on, and their deployments. It declares each resource type with its validators, permissions and functions, and jiv…"
+2026-12-26T05:08:34.684Z,openapi-typekit,0.0.0-stage,dbriggs6,,337,Temporary package placeholder for staged publishing
+2026-12-26T05:08:37.136Z,jive-resource-provider-package-registry,0.1.0,chaine.dance,MIT,28276,"The Jive resource provider for package registries: organizations and their packages. It declares each resource type with its validators, permissions and functions, and jive-connector-<system> package…"
+2026-12-26T05:09:48.904Z,@ohos-ports/interflex-morpho,26.10.19-beta.0,glora_li,UNLICENSED,1943451,> Note: All commands below must be run from the root directory!
+2026-12-26T05:10:53.935Z,orimusu-broker,0.0.0-stage,shulovm,,336,Temporary package placeholder for staged publishing
+2026-12-26T05:10:58.682Z,@knowzai/openbot-memory,0.8.0,alexheadscarf,MIT,755543,"One memory for your OpenBot agents that you control: choose which Knowz vaults each agent can read or change, with rules for what is saved where"
+2026-12-26T05:11:07.222Z,@nickawrist/envctl,0.0.0,nickawrist,MIT,96449,TypeScript SDK for resolving encrypted local secrets managed by envctl
+2026-12-26T05:11:47.825Z,agy-lattice,0.1.1,l1keyneko,MIT,694158,Left sidebar workspace and conversation organizer plugin for Google Antigravity Desktop.
+2026-12-26T05:12:29.271Z,@ohos-ports/randy.tarampi-jsx,7.0.0-beta.1,glora_li,MIT,762588,Some common JSX components for www.randytarampi.ca
+2026-12-26T05:12:30.929Z,@regenic-ai/cursor-connector,0.1.9,regenic-ai,SEE LICENSE IN LICENSE,6492059,Open a local Cursor agent from the Regenic inbox.
+2026-12-26T05:12:31.381Z,@ykurilov/agent-chat-skin-rassvet,0.130.0,ykurilov,MIT,233386,"`@ykurilov/agent-chat-skin-rassvet` — скин Agent Chat SDK в дизайн-системе «Рассвет», договор `ChatSkin` [v43](../../docs/skin-v43.md). Собран из готовых деталей пакета [`@ykurilov/rassvet`](https://…"
+2026-12-26T05:12:47.943Z,@regenic-ai/dsh-connector,0.1.12,regenic-ai,SEE LICENSE IN LICENSE,685683,Bring DSH sessions into Regenic and hand work to DSH.
+2026-12-26T05:13:38.314Z,openapi-typekit-fetch,0.0.0-stage,dbriggs6,,343,Temporary package placeholder for staged publishing
+2026-12-26T05:14:03.687Z,dsh-vpn-exit-guard,0.3.2,xiaoxuxwy,MIT,76487,"Watches the VPN exit on a chosen Wi-Fi and disconnects that Wi-Fi when the exit no longer matches the selected region, node, or exact IP. Auto-detects installed and running VPN software and Clash-com…"
+2026-12-26T05:14:06.525Z,dsh-redact-panel,0.2.0,xiaoxuxwy,MIT,89356,"Local document redaction panel for DeepSeek Harness: toggle the redactor, list pending and already-redacted files, manage custom terms, and run batch masking for docx/xlsx/pdf/txt without sending con…"
+2026-12-26T05:14:57.945Z,dsh-idle-evict,0.1.0,gtdsj,MIT,97348,Idle-session eviction plugin for DeepSeek Harness: dispose idle top-level agents to release memory without losing session history.
+2026-12-26T05:18:04.514Z,chitrasaar,0.0.0-stage,nandivex-technologies,,332,Temporary package placeholder for staged publishing
