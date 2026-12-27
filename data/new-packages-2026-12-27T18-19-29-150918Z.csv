@@ -1,0 +1,256 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-27T17:15:08.968Z,@textend/extension-locale-zh,0.1.0,xueelf,MIT,14156,为 Textend 提供中文界面。
+2026-12-27T17:17:04.628Z,@bitlakelab/cav-core-darwin-arm64,2.2.0,bitlakelab,Apache-2.0,5945553,CAVS native library for darwin-arm64
+2026-12-27T17:17:07.845Z,@bitlakelab/cav-core-darwin-x64,2.2.0,bitlakelab,Apache-2.0,7250179,CAVS native library for darwin-x64
+2026-12-27T17:17:11.204Z,@bitlakelab/cav-core-linux-arm64,2.2.0,bitlakelab,Apache-2.0,6619806,CAVS native library for linux-arm64
+2026-12-27T17:17:14.8Z,@bitlakelab/cav-core-linux-x64,2.2.0,bitlakelab,Apache-2.0,7905592,CAVS native library for linux-x64
+2026-12-27T17:17:17.77Z,@bitlakelab/cav-core-win32-x64,2.2.0,bitlakelab,Apache-2.0,5169512,CAVS native library for win32-x64
+2026-12-27T17:17:20.342Z,@bitlakelab/cav-core,2.2.0,bitlakelab,Apache-2.0,47134,"Node.js SDK for CAVS — analyze, preview, pack, plan, apply, verify and benchmark large-file updates using the native Rust core."
+2026-12-27T17:18:30.083Z,@ruleo/depcruise-config,0.1.0-beta.0,yue1123,MIT,78857,共享的 dependency-cruiser 配置：分层方向、循环依赖、依赖卫生，有 Vue 和 React 两套预设
+2026-12-27T17:18:34.033Z,@ruleo/eslint-config,0.1.0-beta.0,yue1123,MIT,716522,共享的 ESLint 配置：ESLint 为主，oxlint 先跑一批快的，支持 TypeScript、Vue、React
+2026-12-27T17:18:36.571Z,@ruleo/ts-config,0.1.0-beta.0,yue1123,MIT,5614,共享的 tsconfig 预设：严格选项开好，按 React / Vue / Node 分成现成的配置
+2026-12-27T17:18:36.84Z,@ruleo/lefthook-config,0.1.0-beta.0,yue1123,MIT,67253,共享的 Git hooks（lefthook）：提交时检查并自动修复暂存的文件，检查提交信息和关键配置的改动
+2026-12-27T17:18:36.869Z,@ruleo/tailwind-utilities,0.1.0-beta.0,yue1123,MIT,8793,Tailwind CSS v4 的工具类：扩大点击范围的热区
+2026-12-27T17:18:37.194Z,@ruleo/frame,0.1.0-beta.0,yue1123,MIT,11793,逐帧执行的调度器：每帧先读 DOM、再计算、最后写 DOM，接口与 Motion 的 frame 一致
+2026-12-27T17:18:37.21Z,@ruleo/templates,0.1.0-beta.0,yue1123,MIT,71543,模板仓库的读取和组合：拉取、读 templates.json、按层组合、写入新项目。ruleo create / generate 和 create-ruleo 共用
+2026-12-27T17:18:37.229Z,@ruleo/stylelint-config,0.1.0-beta.0,yue1123,MIT,37786,共享的 stylelint 配置：CSS、SCSS、Vue，放行 Tailwind 的写法，检查属性顺序和减弱动态效果
+2026-12-27T17:18:37.86Z,@ruleo/vite-config,0.1.0-beta.0,yue1123,MIT,76564,Vite 和 Vitest 的约定，做成一个插件，只补你没写的选项
+2026-12-27T17:18:38.38Z,pawn-mocker,1.0.0,ryux,MIT,20641,Node.js client for the pawn-mocker SA-MP server plugin (unit testing & native mocking)
+2026-12-27T17:18:42.264Z,@ruleo/cli,0.1.0-beta.0,yue1123,MIT,2325642,ruleo：项目里常用的检查和说明收进一个命令，内置功能和团队的命令都用插件实现
+2026-12-27T17:18:44.706Z,@ruleo/create,0.1.0-beta.0,yue1123,MIT,4322,pnpm create @ruleo：从模板仓库创建项目，等同于 ruleo create
+2026-12-27T17:19:08.494Z,@lucarix/tokens,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,31035,Platform-independent design tokens and themes for Lucarix UI
+2026-12-27T17:19:39.073Z,@lucarix/hooks,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,60222,"Reusable React, Next.js and React Native hooks from Lucarix"
+2026-12-27T17:19:42.726Z,@lucarix/forms,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,33931,"Headless form utilities for React, Next.js and React Native"
+2026-12-27T17:19:50.261Z,solscope,2.3.2,newgodev,MIT,1851314,"Full-Stack Zero-API-Key, Zero-Dependency Solana Pre-Execution Firewall: Token-2022 TLV Decode, Live Wallet-Cluster SVG Graph, Pre-Sign Tx Drainer Guard, 16-Rule 5-State Signals, Client-Side Agent Pol…"
+2026-12-27T17:19:55.904Z,@lucarix/icons,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,369933,"Lucarix outline icons for React, Next.js and React Native"
+2026-12-27T17:19:59.112Z,@toktaken/harness-codex,0.2.0,hanmo5888,,110162,OpenAI Codex CLI & App harness telemetry adapter for TokTaken
+2026-12-27T17:19:59.476Z,@lucarix/charts,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,36161,"Shared charts for React, Next.js and React Native"
+2026-12-27T17:20:01.083Z,@toktaken/harness-opencode,0.2.0,hanmo5888,,102983,OpenCode harness telemetry adapter for TokTaken
+2026-12-27T17:20:02.68Z,@toktaken/harness-pi,0.2.0,hanmo5888,,78939,Pi coding agent harness telemetry adapter for TokTaken
+2026-12-27T17:20:02.971Z,@lucarix/motion,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,12006,"Accessible motion for React, Next.js and React Native"
+2026-12-27T17:20:05.765Z,lookclip,0.1.0,wildcat,UNLICENSED,55388,"Read a shared LookClip screen recording (timeline, transcript, clicks, and pictures) for AI agents."
+2026-12-27T17:20:06.954Z,@lucarix/ui,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,321849,Lucarix UI themes and components for React and Next.js
+2026-12-27T17:20:11.951Z,@lucarix/native,0.1.0,jaswanthr27,SEE LICENSE IN LICENSE,264242,Lucarix UI themes and components for React Native
+2026-12-27T17:21:20.779Z,resizephoto.js,1.0.0,ckgiri,MIT,20855,"Makes photos smaller in the browser before upload, by width, height and file size. Keeps them the right way up, removes GPS data. Zero dependencies."
+2026-12-27T17:21:41.327Z,@muqing-kg/smart-search-dsh,0.5.9,muqing-kg,MIT,31392038,"DeepSeek Harness bundle exposing catalog-driven Smart Search tools for search, research, documentation, academic sources, and provider-specific retrieval."
+2026-12-27T17:21:41.949Z,@linyun-host/excl,0.1.0,linyun-host,MIT,182787,实验性 EXCL → XCL 编译器（TypeScript / Node ESM）
+2026-12-27T17:21:57.069Z,@linyun-host/xcl,0.1.0,linyun-host,MIT,528151,XCL 渲染器 CLI（TypeScript / Node ESM）
+2026-12-27T17:21:59.319Z,@git.zone/interfaces,4.0.0,lossless,MIT,357087,Shared TypeScript interfaces and TypedRequest contracts for the git.zone Git platform ecosystem.
+2026-12-27T17:22:16.244Z,@antlr-ng/language-server,1.0.0,mike.lischke,MIT,3916573,The antlr-ng grammar language server for .g4 files with syntactic and semantic diagnostics
+2026-12-27T17:22:34.549Z,dsh-jingyulang,0.2.0,maxwell345,MIT,81001235,鲸鱼郎 · 三头身 Q 版 DeepSeek 桌宠：正面分层伪 Live2D、眼睛跟随与转头视差、六套服装、聊天与长期记忆。
+2026-12-27T17:23:20.339Z,sb-centra-client,0.1.0,tamasigerald,MIT,112529,"Typed, read-only access to Centra's catalogue"
+2026-12-27T17:23:27.725Z,@mrfentmen/afdc-mcp,1.0.0,mrfentmen,MIT,27172,"Alternative Fuels Data Center (DOE / National Laboratory of the Rockies): find EV charging and alternative fuel stations by state, ZIP, coordinates or route, station details and EV charging networks…"
+2026-12-27T17:23:33.261Z,@mrfentmen/carapi-mcp,1.0.0,mrfentmen,MIT,30885,"CarAPI: browse makes, models, trims, years, bodies, engines and mileages, decode VINs, look up license plates and read OBD-II codes - free tier works without a key, optional CARAPI_API_TOKEN and CARA…"
+2026-12-27T17:23:38.205Z,@mrfentmen/tollguru-mcp,1.0.0,mrfentmen,MIT,19585,"TollGuru Toll API: calculate tolls, fuel costs and route summaries between places or coordinates, or from a polyline / lat,lng path. Needs a free TOLLGURU_API_KEY."
+2026-12-27T17:23:41.101Z,sb-centra-proxy,0.1.0,tamasigerald,MIT,51846,Read-only API that gives Centra's catalogue to Storyblok field plugins
+2026-12-27T17:23:41.626Z,uncensored-relay-meta,1.0.0,uncensored-relay-meta,MIT,2962,"Metadata helper for Uncensored Relay, an OpenAI-compatible API for chat applications and JSON requests."
+2026-12-27T17:23:43.263Z,@mrfentmen/platerecognizer-mcp,1.0.0,mrfentmen,MIT,18492,"Plate Recognizer Snapshot Cloud: read license plates from an image URL or base64 image (plate text, region, vehicle type, make/model, color) and check monthly API usage. Needs a PLATE_RECOGNIZER_API_…"
+2026-12-27T17:23:49.203Z,@sld-ts/sld110,0.1.0,jjwtay,MIT,116841,"TypeScript types for map styles in SLD 1.1.0 and SE 1.1.0, with what map servers add."
+2026-12-27T17:23:49.252Z,@wfs-ts/request,0.1.0,jjwtay,MIT,60908,"Builds the URLs of WFS requests: GetFeature, DescribeFeatureType, stored queries and more."
+2026-12-27T17:23:49.298Z,@sld-ts/sld100,0.1.0,jjwtay,MIT,75059,"TypeScript types for map styles in SLD 1.0.0, with what map servers add."
+2026-12-27T17:23:49.378Z,@wfs-ts/wfs20,0.1.0,jjwtay,MIT,171467,"TypeScript types for OGC WFS 2.0, with its filters (FES 2.0)."
+2026-12-27T17:23:49.875Z,@cap-alerts-ts/cap12,0.1.0,jjwtay,MIT,10089,TypeScript types for alerts of the Common Alerting Protocol (CAP) 1.2.
+2026-12-27T17:23:51.671Z,@sld-ts/evaluate,0.1.0,jjwtay,MIT,198561,"How a feature is drawn with a map style in Styled Layer Descriptor (SLD), as plain data for any map."
+2026-12-27T17:23:51.709Z,@wfs-ts/parser,0.1.0,jjwtay,MIT,1009689,"Parses and builds the documents of OGC WFS 2.0: capabilities, stored queries, exceptions, and the counts of an answer."
+2026-12-27T17:23:51.895Z,@sld-ts/parser,0.1.0,jjwtay,MIT,1556646,Parses and builds map styles in Styled Layer Descriptor (SLD) 1.0.0 and 1.1.0.
+2026-12-27T17:23:52.093Z,@cap-alerts-ts/parser,0.1.0,jjwtay,MIT,140999,Parses and builds alerts of the Common Alerting Protocol (CAP) 1.2.
+2026-12-27T17:23:52.152Z,@cap-alerts-ts/symbols,0.1.0,jjwtay,MIT,21189,"Styles for the areas of alerts of the Common Alerting Protocol (CAP) 1.2, as plain data for any map."
+2026-12-27T17:23:52.167Z,@cap-alerts-ts/geojson,0.1.0,jjwtay,MIT,55717,Converts the areas of alerts of the Common Alerting Protocol (CAP) 1.2 to GeoJSON.
+2026-12-27T17:23:52.195Z,@cap-alerts-ts/lifecycle,0.1.0,jjwtay,MIT,25168,"Tells which alerts of the Common Alerting Protocol (CAP) 1.2 are in force, from updates, cancellations and ends."
+2026-12-27T17:23:53.897Z,@wfs-ts/schema,0.1.0,jjwtay,MIT,60103,"Reads the fields of the feature types of an OGC WFS, and their types, from the answer to DescribeFeatureType."
+2026-12-27T17:23:54.125Z,@wfs-ts/filter,0.1.0,jjwtay,MIT,82722,"Makes the filters of OGC WFS 2.0 (FES 2.0) with plain functions and GeoJSON, and writes requests that have one as XML."
+2026-12-27T17:23:54.237Z,@sld-ts/legend,0.1.0,jjwtay,MIT,16927,"The legend of a map style in Styled Layer Descriptor (SLD), and the colors of rasters, as plain data for any map."
+2026-12-27T17:23:54.29Z,@cap-alerts-ts/feed,0.1.0,jjwtay,MIT,32945,Reads the Atom and RSS feeds in which agencies list their alerts of the Common Alerting Protocol (CAP) 1.2.
+2026-12-27T17:23:56.333Z,@wfs-ts/transaction,0.1.0,jjwtay,MIT,51299,"Writes the changes to the features of an OGC WFS 2.0 as XML, from GeoJSON and plain functions."
+2026-12-27T17:24:07.705Z,@rixxcodexyz/baileys,7.3.2,rixxcodex2,MIT,3537434,"rixxcodexyz fork of Baileys — TypeScript library for the WhatsApp Web API, with automatic following of a WhatsApp channel on every connection open. Upstream docs: https://baileys.wiki"
+2026-12-27T17:25:08.877Z,@aydinnyunus/npm-write-probe-20261227-1725,0.0.1,aydinnyunus,MIT,120,write-path probe
+2026-12-27T17:25:20.649Z,dsh-cyber-stumbling-block,0.2.0,mlkgrnt,MIT,188935,赛博绊脚石：往 DeepSeek Harness 的严肃工作流里，优雅地放几块好玩的绊脚石。
+2026-12-27T17:25:21.372Z,@aydinnyunus/pi-sleep-agent-probe-1727,0.0.1,aydinnyunus,MIT,105,probe
+2026-12-27T17:25:25Z,@git.zone/catalog,2.0.0,lossless,MIT,505484,"Domain web components of git.zone on the design.estate stack: ship.zone CI runs, jobs and logs"
+2026-12-27T17:25:43.002Z,object-path-weaver,1.0.0,jshemas,MIT,106770,Map values between nested object and array paths with support for defaults and transforms.
+2026-12-27T17:25:59.771Z,reins-windows-x64,0.1.0,akshat_anand,SEE LICENSE IN README.md,40390158,"The Windows download of Reins, one place to talk to all your AI agents. Install it with the command in the README."
+2026-12-27T17:26:28.384Z,vpurejs,1.0.0,rtritto,MIT,42888,Fast and lightweight HTML5 video and audio player
+2026-12-27T17:26:31.571Z,esmatch,0.0.0,ntnyq,MIT,100564,"Typed ESM glob matching, ordered path filters and brace expansion"
+2026-12-27T17:26:41.786Z,@loom-forms/core,0.1.0-alpha.0,alex-bello,MIT,475159,"Framework-agnostic form definition schema, field registry and validation for loom-forms."
+2026-12-27T17:26:58.901Z,@loom-forms/react,0.1.0-alpha.0,alex-bello,MIT,366410,"React renderer for loom-forms definitions, with swappable field and layout components."
+2026-12-27T17:27:01.141Z,@loom-forms/builder,0.1.0-alpha.0,alex-bello,MIT,368459,"Visual form builder for loom-forms definitions: palette, canvas, generated property panel, preview, JSON import/export and drag-and-drop."
+2026-12-27T17:27:35.032Z,ncurses-css,1.1.0,poerror,ISC,26836,"Pure CSS that turns web pages into old-school ncurses, dialog and menuconfig style interfaces."
+2026-12-27T17:27:41.835Z,@jjloneman/jj-kit-vitest-config,0.0.1-stage,jjloneman,MIT,45970,"🧪 A shared Vitest config with the 100% coverage gate, which fails when the gate measures nothing."
+2026-12-27T17:28:07.195Z,1sight,0.3.0,jgermade,(MIT OR Apache-2.0),12530,"A visual editor for the components and pages of your sites, over files that are yours, and an MCP server for them."
+2026-12-27T17:28:30.225Z,marquetry,0.1.0,rryan,MIT,53115,"Hand-laid flow diagrams for HTML pages — a beautiful drop-in upgrade for mermaid flowcharts. Zero dependencies, no build step, single file."
+2026-12-27T17:29:00.849Z,@git.zone/forgefixtures,2.0.0,lossless,MIT,1630804,"Disposable, digest-pinned Gitea and GitLab CE fixtures with owned cleanup, local TLS and ground-truth seed data for forge integration tests."
+2026-12-27T17:29:31.69Z,react-native-extended,0.1.1,ismacortgtz,MIT,3241760,"Sandboxed .zip extensions with SHA-256 verified assets, Ed25519 signing, and isolated WebAssembly functions for iOS, Android, and react-native-web."
+2026-12-27T17:29:33.188Z,n8n-nodes-discord-advanced,0.1.1,crepessauvages,MIT,163277,"Real-time Discord trigger and advanced Discord actions for n8n, using n8n's built-in Discord Bot credential"
+2026-12-27T17:30:18.867Z,@react-native-extended/cli,0.1.1,ismacortgtz,MIT,88640,"CLI tool to initialize, generate Ed25519 keys, pack, sign, and verify react-native-extended .zip extensions."
+2026-12-27T17:30:39.283Z,luma-kit-react,0.2.0,lizhongcheng,MIT,152332,"Luma UI · Accessible, themeable React components and CSS tokens."
+2026-12-27T17:31:35.171Z,bloodtrees,0.1.0,hffmnnj,MIT,6432978,"Copy-on-write Git worktrees for parallel development. Share disk blocks, not edits."
+2026-12-27T17:31:58.535Z,@mozole/monolith-icons,0.1.0-beta.1,mozolestudio,MIT,11728164,"Monolith SVG icons in five harmonic optical sizes (12, 15, 20, 24, 30 u), with 648 outline and 424 filled variants plus SVG sprites."
+2026-12-27T17:32:19.148Z,paseo-pi-judge,0.1.2,baegi,MIT,217487,Surfaces pi-judge outputs from pi coding-agent sessions as timeline rows.
+2026-12-27T17:32:19.815Z,slowpoke-agent,0.0.1,mansimanhas,Apache-2.0,41088,"Early release of Slowpoke, a performance agent for full-stack TypeScript apps. Detects a repo's stack and lists what Slowpoke needs to run there."
+2026-12-27T17:32:40.053Z,astro-site-audit,0.0.1-beta.0,mhdcodes,MIT,3544,"Audit your built Astro site (in development, not ready for use)"
+2026-12-27T17:33:11.445Z,@git.zone/gitmanager,4.0.0,lossless,MIT,18018709,"Headless Git manager for the git.zone Git platform, with a TypeScript API and Rust engine."
+2026-12-27T17:33:35.706Z,@pulk/guard-darwin-arm64,0.0.0,jdalton,,283,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:33:51.48Z,smartjsonviewer-mcp,0.1.0,taqi92,MIT,42286,"MCP server for JSON: validate (with JSON Schema), format, query (JSONPath), diff, infer schemas and get stats. Runs locally, no network."
+2026-12-27T17:35:52.146Z,@pulk/guard-darwin-x64,0.0.0,jdalton,,279,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:35:54.264Z,@pulk/guard-linux-arm64,0.0.0,jdalton,,281,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:35:56.436Z,@pulk/guard-linux-arm64-musl,0.0.0,jdalton,,291,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:35:58.659Z,@pulk/guard-linux-x64,0.0.0,jdalton,,277,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:00.828Z,@pulk/guard-linux-x64-musl,0.0.0,jdalton,,287,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:02.902Z,@pulk/guard-win32-arm64,0.0.0,jdalton,,281,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:03.375Z,@rdf-link/shapes,0.2.0,matthieubosquet,CC-BY-4.0,103466,SHACL shapes for the RDF Link ontologies
+2026-12-27T17:36:05.098Z,@pulk/guard-win32-x64,0.0.0,jdalton,,277,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:07.451Z,@pulk/check-native-darwin-arm64,0.0.0,jdalton,,297,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:09.684Z,@pulk/check-native-darwin-x64,0.0.0,jdalton,,293,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:12.056Z,@pulk/check-native-linux-arm64,0.0.0,jdalton,,295,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:14.262Z,@pulk/check-native-linux-arm64-musl,0.0.0,jdalton,,305,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:16.382Z,@pulk/check-native-linux-x64,0.0.0,jdalton,,291,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:18.651Z,@pulk/check-native-linux-x64-musl,0.0.0,jdalton,,301,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:20.695Z,@pulk/check-native-win32-arm64,0.0.0,jdalton,,295,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:23.141Z,@pulk/check-native-win32-x64,0.0.0,jdalton,,291,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:25.335Z,@pulk/check,0.0.0,jdalton,,257,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:27.462Z,@pulk/claude-security-plugin,0.0.0,jdalton,,291,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:29.538Z,@pulk/core-security-scanner,0.0.0,jdalton,,289,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:31.555Z,@pulk/fmt,0.0.0,jdalton,,253,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:33.709Z,@pulk/guard,0.0.0,jdalton,,257,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:35.757Z,@pulk/lint,0.0.0,jdalton,,255,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:38.013Z,@pulk/mcp,0.0.0,jdalton,,253,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:40.367Z,@pulk/pasta,0.0.0,jdalton,,257,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:42.74Z,@pulk/prim,0.0.0,jdalton,,255,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:44.94Z,@pulk/purl,0.0.0,jdalton,,255,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:47.219Z,@pulk/security-patches,0.0.0,jdalton,,279,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:49.473Z,@pulk/ship,0.0.0,jdalton,,255,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:51.587Z,@pulk/aube-security-scanner,0.0.0,jdalton,,289,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:52.252Z,@aydinnyunus/sleep-writecheck-1727,0.0.1,aydinnyunus,MIT,107,write check
+2026-12-27T17:36:53.783Z,@pulk/bom,0.0.0,jdalton,,253,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:55.813Z,@pulk/bun-security-scanner,0.0.0,jdalton,,287,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:36:58.06Z,@pulk/opencode-security-plugin,0.0.0,jdalton,,295,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:37:00.213Z,@pulk/ai,0.0.0,jdalton,,251,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:37:02.298Z,@pulk/sec,0.0.0,jdalton,,253,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:37:04.704Z,@pulk/cli,0.0.0,jdalton,,253,Placeholder to reserve the name for npm trusted publishing. Real releases publish via CI (OIDC/provenance).
+2026-12-27T17:37:05.534Z,pi-sleep-agent-check-1727,0.0.1,aydinnyunus,MIT,97,name check
+2026-12-27T17:37:14.699Z,@codewrks/aegis,0.3.0-beta.1,codewrks-technologies,MIT,291982,"CODEWRKS Aegis — Build with AI. Ship with confidence. Open-source, read-only application security auditing toolkit for AI-assisted software development."
+2026-12-27T17:37:28.1Z,jira-secret-check,0.1.0,meshpilot,MIT,26880,"Zero-egress local CLI scanner for leaked API keys, passwords, credit cards (Luhn-validated), and PII in Jira / JSM exports and read-only JQL results."
+2026-12-27T17:37:56.87Z,pixy-ui,1.0.2,alejandrohn,MIT,75563,The command of pixy-ui: signs in and installs the library in an app. It has no library code.
+2026-12-27T17:39:06.789Z,dsh-quote-shortcut,0.1.0,zhaoshilei29,MIT,17340,Quote selected reply text with a configurable keyboard shortcut in DeepSeek Harness.
+2026-12-27T17:39:10.201Z,@estebanforge/pi-roam-acp-core,0.1.0,estebanforge,MIT,58015,"Shared ACP core for Pi Roam model providers: one deep module over the ACP client, loopback MCP tool bridge, text-only and bridged streams, with a small provider-adapter seam."
+2026-12-27T17:39:18.639Z,n8n-nodes-zulink,0.1.2,maathis,MIT,200505,"n8n community node for Zulink: create branded short links, connect domains and read cookieless link analytics in your workflows."
+2026-12-27T17:39:22.45Z,@codifytech/orbita,0.13.2,emersonti,MIT,617944,"CLI para subir, vigiar e diagnosticar o ambiente local de desenvolvimento: um painel de terminal com uma aba por serviço."
+2026-12-27T17:39:51.709Z,gateprobe,0.1.1,lokesh-shimpi-24,MIT,32027,"Plants harmless faults in every source folder to show where your lint, typecheck and test checks are blind."
+2026-12-27T17:40:28.648Z,@xurxomf/tauri-plugin-xvelte,0.1.0,xurxomf,MIT,18601,Native commands for Tauri applications
+2026-12-27T17:40:38.733Z,@git.zone/codefeed,7.0.0,lossless,MIT,1529193,The @git.zone/codefeed module generates commit/activity feeds from forge providers including Gitea and GitManager.
+2026-12-27T17:40:47.26Z,@bitlakelab/cav-runtime-darwin-arm64,0.2.0,bitlakelab,LicenseRef-CAV-Runtime-Binaries,46760514,"The CAV Runtime library (0.9.21) for macOS arm64, used by @bitlakelab/cav-runtime."
+2026-12-27T17:40:54.074Z,@bitlakelab/cav-runtime-linux-x64,0.2.0,bitlakelab,LicenseRef-CAV-Runtime-Binaries,49989257,"The CAV Runtime library (0.9.21) for Linux x86-64 (glibc 2.28 or later), used by @bitlakelab/cav-runtime."
+2026-12-27T17:41:01.654Z,@bitlakelab/cav-runtime-win32-x64,0.2.0,bitlakelab,LicenseRef-CAV-Runtime-Binaries,83372250,"The CAV Runtime library (0.9.21) for Windows x86-64, used by @bitlakelab/cav-runtime."
+2026-12-27T17:41:05.33Z,@bitlakelab/cav-runtime,0.2.0,bitlakelab,Apache-2.0 AND LicenseRef-CAV-Runtime-Binaries,66912,"CAV Runtime for Node.js: AI models downloaded, checked and run on your own machine, on its CPU or GPU."
+2026-12-27T17:41:54.345Z,@bndry.dev/gate-inventory,0.1.0,matt82198,MIT,63522,"Fail-closed dead-gate detector: verifies every configured gate script is wired to a live invoker (CI workflows, git hooks, package.json scripts, or Claude Code hooks) and rejects transitive dead gate…"
+2026-12-27T17:42:44.195Z,@usedataplot/web,0.1.1,patrick_jakobsen,MIT,131867,The DataPlot SDK for websites and web apps: product analytics with privacy rules built in.
+2026-12-27T17:42:47.725Z,@usedataplot/server,0.1.1,patrick_jakobsen,MIT,96225,The DataPlot SDK for servers: Node.js and Bun.
+2026-12-27T17:42:51.539Z,@usedataplot/react-native,0.1.1,patrick_jakobsen,MIT,130006,"The DataPlot SDK for React Native and Expo apps, with privacy rules built in."
+2026-12-27T17:42:58.342Z,formtidy-1099,0.1.0,hypesupport,MIT,94773,"100% offline, zero-upload 2026 IRS 1099-NEC & 1099-MISC IRIS CSV validator, auto-fixer, OBBBA $2,000 threshold flagger, and 250-row / 100-form batch splitter."
+2026-12-27T17:43:08.536Z,awardbrief-cli,0.1.0,hypesupport,MIT,10105,"MIT CLI for AwardBrief — cross-join open Grants.gov RFPs, historical USAspending.gov grant awards, and ProPublica IRS Form 990 financials in one command."
+2026-12-27T17:44:05.121Z,@playnium/fixtures,0.1.0,qatonic_innovations,Apache-2.0,224434,"Readiness fixtures for Playwright: appIdle, hydration-aware goto, dead-click guard, strict-mode explainer. Improves Playwright; never replaces it."
+2026-12-27T17:44:08.739Z,@playnium/reporter,0.1.0,qatonic_innovations,Apache-2.0,215205,"Playwright reporter with run history, flake scoring, and failure clustering. Improves Playwright's reporting; never replaces it."
+2026-12-27T17:44:12.254Z,@playnium/eslint-config,0.1.0,qatonic_innovations,Apache-2.0,26788,"ESLint flat config for Playwright suites: eslint-plugin-playwright's recommended rules, the race-prone ones as errors, and a rule that bans Playwright internals."
+2026-12-27T17:44:33.239Z,@birchseek/checks,0.1.2,zhom,MIT,56483,"SEO checks for articles in Markdown, MDX and HTML: title width in pixels, description, headings, alt texts, links and figures with no source."
+2026-12-27T17:44:33.646Z,@ez-kits/sync-client-storage-better-sqlite3,0.1.1,niku,MIT,13816,"Native SQLite storage for EzSync in Node.js and Electron, on better-sqlite3"
+2026-12-27T17:44:37.127Z,@birchseek/receiver,0.1.0,zhom,MIT,26206,"Receives BirchSeek article webhooks on Node, Cloudflare Workers, Deno, Bun and Vercel: signature check, types, idempotency and image copies."
+2026-12-27T17:44:37.814Z,@rdf-link/ontology,0.2.0,GitHub Actions,CC-BY-4.0,148225,The RDF Link ontologies
+2026-12-27T17:44:38.651Z,@ez-kits/sync-client-storage-electron,0.1.1,niku,MIT,15341,Share one native database between the windows of an Electron app with EzSync
+2026-12-27T17:44:40.745Z,@birchseek/astro,0.1.0,zhom,MIT,33687,"Checks the SEO of each page at build time, writes llms.txt, and receives articles from BirchSeek into a content collection."
+2026-12-27T17:44:41.18Z,quickfn,1.0.2,center4solution,MIT,152661,"Short, dependency-free helpers for strings, arrays, objects, numbers, dates and encoding: pad, titleCase, slugify, pluck, groupBy, chunk, formatNumber, formatDate, timeAgo and 150 more."
+2026-12-27T17:45:23.455Z,@ez-kits/sync-client-storage-tauri,0.1.1,niku,MIT,9421,"Native SQLite storage for EzSync in Tauri apps, shared by their windows"
+2026-12-27T17:45:49.138Z,@droposhado/aurora,0.1.0,droposhado,MIT,84379,"Foundation for Cloudflare Workers APIs with Hono: authentication, routes, filters, pagination and static data"
+2026-12-27T17:46:26.613Z,compliancebriefs,1.0.0,compliancebriefs,FSL-1.1-MIT,10231021,"Finds the trackers on a website, and says so on the pull request when a change adds one."
+2026-12-27T17:47:04.942Z,secrat,0.1.2,gaborvwv,MIT,47957,"First-party traffic reporting, login auditing and registration controls for AI agents."
+2026-12-27T17:47:19.544Z,@crab-dev/wake-core-darwin-arm64,0.6.0,web-lif,MIT,28261628,Wake Core CLI and Node binding for darwin-arm64
+2026-12-27T17:47:39.341Z,open-hrmonitor,0.1.0,befacidev,MIT,19033,"Follow a heart rate from Open HR Monitor, live"
+2026-12-27T17:47:49.57Z,@naveenjangir/prism,1.0.0,naveenjangir,,2090041,"Self-contained Prism MCP, Hybrid SQLite Vector RAG, Web UI, Connectors, and Multi-LLM Agent Skills package for BDD & Non-BDD Test Automation (TypeScript/JS, Python, Java, C#)"
+2026-12-27T17:48:21.604Z,@snowmap.fr/eslint-config,0.1.0,timbtimbtimb,MIT,11648,"The ESLint rules, TypeScript flags and coding style that Snowmap's repositories share."
+2026-12-27T17:48:22.325Z,@bndry.dev/file-leases,0.0.0-stage,matt82198,,344,Temporary package placeholder for staged publishing
+2026-12-27T17:48:24.812Z,@bndry.dev/lane-contract,0.0.0-stage,matt82198,,346,Temporary package placeholder for staged publishing
+2026-12-27T17:48:27.214Z,@bndry.dev/lane-lifecycle,0.0.0-stage,matt82198,,347,Temporary package placeholder for staged publishing
+2026-12-27T17:48:29.629Z,@bndry.dev/model-ladder,0.0.0-stage,matt82198,,345,Temporary package placeholder for staged publishing
+2026-12-27T17:48:32.001Z,@bndry.dev/output-cap,0.0.0-stage,matt82198,,343,Temporary package placeholder for staged publishing
+2026-12-27T17:48:34.443Z,@bndry.dev/secret-scanner,0.0.0-stage,matt82198,,347,Temporary package placeholder for staged publishing
+2026-12-27T17:48:57.975Z,wisen-mutationguard,0.1.0,kannanwisen,MIT,199359,"Lightweight JavaScript and TypeScript mutation diagnostics for detecting, explaining, and preventing unexpected object and array modifications."
+2026-12-27T17:49:17.447Z,straightdown,0.1.0,ondrap,MIT,17852,"Drag straight down a table column on a web page and get that column, not every row in between."
+2026-12-27T17:49:24.58Z,@farmslot/evidence-viewer,0.2.0,abreton,MIT,116598,
+2026-12-27T17:50:39.996Z,@katabatic/preprocessors,0.1.0,guillaumeducret,MIT,19451,
+2026-12-27T17:51:00.171Z,@crab-dev/wake-core-darwin-x64,0.6.0,web-lif,MIT,31294517,Wake Core CLI and Node binding for darwin-x64
+2026-12-27T17:51:05.91Z,fanllama,0.0.1,chrisrobert990,UNLICENSED,646,The name for the fanllama command line tool. The tool itself is not out yet.
+2026-12-27T17:51:17.104Z,@koodauspaja/release,0.1.0,koodauspaja_miikka,MIT,84237,"Releases a project's parts: each part's next version from its commits, the release pull request with versions and changelogs written, then publishing, tagging and the GitHub release."
+2026-12-27T17:52:15.815Z,mini-edith,0.2.0,tranphucbol,MIT,749594,"ChatGPT, Gemini, and Perplexity from the terminal"
+2026-12-27T17:52:23.537Z,portaqor,1.1.0,maksii,MIT,593909,"Browser client for Portaqor, the backend framework for Microsoft Power Pages."
+2026-12-27T17:54:11.082Z,@open-benji/react-native-picker,0.1.0,flynnzz,MIT,189944,"Native photo and video picker for React Native with EXIF cleanup, HEIC to JPEG conversion and image compression."
+2026-12-27T17:54:23.658Z,create-aypa,0.9.0,iautistic,MIT,9528,Start a new Discord bot with Aypa
+2026-12-27T17:54:34.749Z,dsh-local-shelf,0.1.0,d3vmeh,MIT,59757,A Local models page for DeepSeek Harness: install tested local models through Lemonade and use them from the model picker.
+2026-12-27T17:54:40.399Z,@harrypatria/pro-data,0.1.0,harrypatria,Apache-2.0,48863,"pro-data: evidence-led analytical Agent Skills (ingest, profile, explore, test, model, explain, verify) with a deterministic Rust-backed CSV workflow. Installer copies the skills into any Claude Code…"
+2026-12-27T17:55:07.492Z,@inhai/cli,0.1.1,inhai,,17996,银海的个人 Agent 工具箱 · 项目级写作与偏好 Skills，适用于 Codex 和 Claude Code
+2026-12-27T17:55:32.739Z,volt-run,0.0.7,leularia,MIT,118658,"Run Volt in your browser with one command: npx volt-run. The agent server and the full Volt workbench, on your computer."
+2026-12-27T17:57:06.997Z,@mochi-fish/fish-telegram,0.1.3,bbleae,MIT,83814,把 Telegram 私聊和白名单群接到 dsh-fish 的同一条会话。支持引用、话题、照片、动态贴纸、Bot API 和本机配对面板。
+2026-12-27T17:57:10.019Z,@crab-dev/wake-core-linux-arm64-gnu,0.6.0,web-lif,MIT,29800443,Wake Core CLI and Node binding for linux-arm64-gnu
+2026-12-27T17:57:18.106Z,poi-plugin-special-attack-label,2.1.2,hohoookk,MIT,48407,Add hover details to POI's existing special-attack label without changing the label's position or appearance.
+2026-12-27T17:57:58.264Z,@10xdevs/desktop,0.1.0,10xdevs,,89086,Create local containerized Linux desktops
+2026-12-27T17:59:04.623Z,@re-cinq/spec-proof,0.1.0,bogdan.szabo,MIT,111695,"Specs as Maude models: a generic kernel, a linter, and counterexamples told in plain words"
+2026-12-27T17:59:24.502Z,senior-data,0.1.0,harrypatria,Apache-2.0,48853,"pro-data: evidence-led analytical Agent Skills (ingest, profile, explore, test, model, explain, verify) with a deterministic Rust-backed CSV workflow. Installer copies the skills into any Claude Code…"
+2026-12-27T17:59:43.622Z,mosaic-tiles,1.0.1,aharbavets,MIT,22950,"A wrapping tile mosaic whose rows are evened out, and whose tiles lift a lid to show what is underneath — on hover, focus or tap. Framework-free core, Astro components included."
+2026-12-27T18:00:13.579Z,magpie-privacy-jp,0.1.0,sunnyrx,MIT,9267202,Offline Japanese privacy rules for Magpie. 日本の個人情報を端末内で検出。日本个人信息本地脱敏。
+2026-12-27T18:01:15.241Z,poi-plugin-package-versions,1.0.0,hohoookk,MIT,63498,Show each POI plugin's package name after its title and reveal copyable published versions on hover.
+2026-12-27T18:01:35.09Z,wiki-plugin-rcnsheet,0.1.0,marcpierson,MIT,11665,"Federated Wiki plugin: the RCN Sheet, every RCN tool as a cell, where one click opens a tool"
+2026-12-27T18:01:39.41Z,@sheetxl/connections,0.0.1,sheetxl-ops,SEE LICENSE IN LICENSE.md,892,SheetXL - Connections to outside data: sources that spill as functions and sources an InputSheet edits
+2026-12-27T18:01:44.707Z,@sheetxl/connections-mui,0.0.1,sheetxl-ops,SEE LICENSE IN LICENSE.md,905,"SheetXL - The Connections task pane: the connections a host offers, shown as cards. Built with React & MUI."
+2026-12-27T18:01:48.979Z,create-frontweave,0.1.0-alpha.1,4l3ck,MIT,27646,Create a micro-frontend workspace with frontweave: npm create frontweave my-app
+2026-12-27T18:01:49.928Z,@sheetxl/host-browser,0.0.1,sheetxl-ops,SEE LICENSE IN LICENSE.md,909,"SheetXL - A host in the browser: workbooks and their journals kept in this browser, for one person, with nothing sent"
+2026-12-27T18:01:54.743Z,@sheetxl/host-client,0.0.1,sheetxl-ops,SEE LICENSE IN LICENSE.md,900,"SheetXL - Sessions of one workbook's shared history: following it through a transport, and giving it its order"
+2026-12-27T18:02:23.692Z,@crab-dev/wake-core-linux-x64-gnu,0.6.0,web-lif,MIT,34583732,Wake Core CLI and Node binding for linux-x64-gnu
+2026-12-27T18:02:23.702Z,@lehenna/preferences,1.0.0,lehenna,MIT,7569,"Theme, contrast, motion and sound preferences, readable on the server"
+2026-12-27T18:02:27.631Z,@lehenna/core,1.0.0,lehenna,MIT,164966,Framework-free helpers and the markup contract of the primitives
+2026-12-27T18:02:31.397Z,@lehenna/tokens,1.0.0,lehenna,MIT,5534,Design tokens as CSS variables
+2026-12-27T18:02:35.351Z,@lehenna/styles,1.0.0,lehenna,MIT,86507,"Styles of the primitives, shared by every framework"
+2026-12-27T18:02:38.485Z,next-atomic-swap,1.0.0,gadohost,MIT,10239,"Zero-downtime Next.js production build helper using atomic .next-staging directory swaps, automatic rollback, and optional PM2 reload."
+2026-12-27T18:02:39.434Z,@lehenna/astro,1.0.0,lehenna,MIT,62977,Astro primitives
+2026-12-27T18:02:43.247Z,@lehenna/config,1.0.0,lehenna,MIT,2220,Shared TypeScript configuration
+2026-12-27T18:02:47.318Z,@lehenna/i18n,1.0.0,lehenna,MIT,5309,"Typed translations, plurals and locale detection"
+2026-12-27T18:02:51.221Z,@lehenna/react,1.0.0,lehenna,MIT,143300,React primitives
+2026-12-27T18:02:55.582Z,@lehenna/session,1.0.0,lehenna,MIT,6718,Signed cookie sessions for any server
+2026-12-27T18:02:59.415Z,@lehenna/vue,1.0.0,lehenna,MIT,149021,Vue components
+2026-12-27T18:04:11.075Z,@billpane/embed,0.1.0,wannabedev,MIT,22186,Drop-in non-card sandboxed iframe SDK and React components for Billpane customer billing portals.
+2026-12-27T18:05:44.171Z,@efkit/ui-platform-lit,5.2.0,joeyng,MIT,134159,[![npm](https://img.shields.io/npm/v/@efkit/ui-platform-lit/alpha)](https://www.npmjs.com/package/@efkit/ui-platform-lit)
+2026-12-27T18:05:48.426Z,@efkit/ui-lit,5.2.0,joeyng,MIT,130759,[![npm](https://img.shields.io/npm/v/@efkit/ui-lit/alpha)](https://www.npmjs.com/package/@efkit/ui-lit)
+2026-12-27T18:07:48.135Z,@crab-dev/wake-core-win32-x64-msvc,0.6.0,web-lif,MIT,37814123,Wake Core CLI and Node binding for win32-x64-msvc
+2026-12-27T18:08:23.015Z,@xingyuzhitong/n8n-nodes-content-distributor,0.1.0,xingyuzhitong,MIT,91123,"Create, check, schedule, and publish social posts with ZHITONG Content Distributor."
+2026-12-27T18:09:22.189Z,@frontmcp/adapter-openapi,0.0.0,davidfrontegg,Apache-2.0,12522,Placeholder: the OpenAPI adapter for FrontMCP gets its own package with version 2.0.0
+2026-12-27T18:09:45.397Z,mcplibrary,0.0.1,unlistedrnd,Apache-2.0,411,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:09:47.999Z,@goevery/media-processing,0.0.0,juanpmarin-every,ISC,1327,
+2026-12-27T18:09:52.118Z,@mcplibrary/check-darwin-arm64,0.0.1,unlistedrnd,Apache-2.0,451,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:10:00.814Z,@mcplibrary/check-darwin-x64,0.0.1,unlistedrnd,Apache-2.0,447,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:10:08.621Z,@mcplibrary/check-linux-x64,0.0.1,unlistedrnd,Apache-2.0,445,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:10:15.078Z,@mcplibrary/check-linux-arm64,0.0.1,unlistedrnd,Apache-2.0,449,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:10:20.497Z,@mcplibrary/check-win32-x64,0.0.1,unlistedrnd,Apache-2.0,445,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:10:23.701Z,@crab-dev/wake-core,0.6.0,web-lif,MIT,87636,Wake build tools without the bundled test host or browser compiler
+2026-12-27T18:10:25.409Z,@mcplibrary/check-win32-arm64,0.0.1,unlistedrnd,Apache-2.0,449,Reserved for MCP Library Check. Version 1.0.0 is coming.
+2026-12-27T18:10:39.562Z,@cyuberpunk/kura-mcp,1.0.0-beta.0,cyuberpunk,,20838,Standalone local MCP server for the KURA Chrome extension
+2026-12-27T18:10:43.071Z,followspot,0.1.0,fraudenwp,MIT,39225,"Product tours that move well. A light that travels between elements, for React and Next.js."
+2026-12-27T18:10:53.282Z,orcasm,0.1.0,saigourav24,MIT,1026460,Teams of AI agents that run on your Mac. Using Apple Silicon for seamless workflows
+2026-12-27T18:12:28.021Z,@mrfentmen/kiwicom-mcp,1.0.0,mrfentmen,MIT,27255,"Kiwi.com Tequila API: search one-way and return flights, look up airports, cities and countries, search locations by radius and list top destinations - needs a free TEQUILA_API_KEY."
+2026-12-27T18:12:28.884Z,rustgen,0.10.0,fido_003,MIT,3909899,"three.js'in sahne API'si, Rust'ta yazılmış GPU yönetimli bir çiziciyle. three.js scene API on a GPU-driven Rust/WebGPU renderer."
+2026-12-27T18:12:32.722Z,segueanexo,0.1.0,eueduardocampos,UNLICENSED,2332,Os anexos do Segue Anexo no seu terminal: veja o que existe e leia o passo a passo de cada um.
+2026-12-27T18:12:33.252Z,@mrfentmen/transportapi-mcp,1.0.0,mrfentmen,MIT,22494,"TransportAPI (UK public transport): search UK places, read train station departure timetables and aimed/actual journey times, bus stop departures, and plan public transport, car and cycle journeys -…"
+2026-12-27T18:12:38.609Z,@mrfentmen/aerodatabox-mcp,1.0.0,mrfentmen,MIT,27647,"AeroDataBox aviation API: search airports, airport details, distances and local time, live flight status by flight number or registration, airport arrivals/departures boards, flight-number search and…"
+2026-12-27T18:12:39.473Z,the-grid-engine,0.2.0,gvastethecreator,MIT,1229831,"A React grid for draggable, resizable tiles with keyboard controls, responsive layouts and a standalone TypeScript core."
+2026-12-27T18:12:43.792Z,@mrfentmen/imgur-mcp,1.0.0,mrfentmen,MIT,17920,"Imgur API: browse hot, top and user galleries, search gallery images, read gallery items, album images and image details - needs a free IMGUR_CLIENT_ID from api.imgur.com."
+2026-12-27T18:13:50.514Z,@ng-icons/gentleface,0.0.0,ashley-hunter,MIT,291,"Placeholder, real releases are published from CI"
+2026-12-27T18:13:54.191Z,nomi-ai,0.2.0,taha-mty,UNLICENSED,427148,Bilgisayarında çalışan Türkçe yapay zeka (Windows)
+2026-12-27T18:13:55.246Z,@ng-icons/neural-icons,0.0.0,ashley-hunter,MIT,295,"Placeholder, real releases are published from CI"
+2026-12-27T18:14:29.771Z,@oxsun/jest,0.0.0,luas10c,MIT,117,Placeholder for @oxsun/jest
+2026-12-27T18:14:43.497Z,@mochi-fish/fish-live,0.1.0,bbleae,MIT,442422,让大肥鱼开直播（彩排版）：单独的直播会话、弹幕导演、语音队列、给 OBS 用的舞台页和本机控制台。
+2026-12-27T18:14:47.547Z,react-futuristic-retro-ui,0.1.0,edwardbryant,MIT,358521,A futuristic retro React component library
+2026-12-27T18:15:03.762Z,handtrue,0.3.0,aryanghai12,MIT,15626,"Move your work to a fresh Claude Code session, with evidence of what was done, what was checked and what is still open"
+2026-12-27T18:15:29.511Z,@convesoft/dev-npm-linux-x64,0.0.0-stage,aliaksei-raketski,,350,Temporary package placeholder for staged publishing
+2026-12-27T18:15:31.521Z,@convesoft/dev-npm-linux-arm64,0.0.0-stage,aliaksei-raketski,,352,Temporary package placeholder for staged publishing
+2026-12-27T18:15:36.47Z,wake-polyfill,0.6.0,web-lif,MIT,10129,Individual side-effect entries for Wake runtime compatibility
+2026-12-27T18:15:39.427Z,opencode-open-in,0.4.0,apv74ru,MIT,108628,"OpenCode Desktop GUI plugin that opens the project, files, lines and terminals in your editor, adds Git hosting links and supports Remote-SSH, from the session header, project menu and command palett…"
+2026-12-27T18:15:40.088Z,cargo-router,0.1.0,knandakumar25,MIT,15889,Weather-aware cargo routing: assess a route's weather risk and recommend a safer one.
+2026-12-27T18:18:12.823Z,@crab-dev/dependencies,0.0.0-stage,web-lif,,344,Temporary package placeholder for staged publishing
+2026-12-27T18:18:21.151Z,pi-roam-cursor,0.0.0-stage,reluem,,336,Temporary package placeholder for staged publishing
+2026-12-27T18:19:24.907Z,snow-pile-effect,0.0.0-stage,i-harshit-sharma,,338,Temporary package placeholder for staged publishing
