@@ -1,0 +1,181 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-27T14:14:43.62Z,@jktantan/dsh-plugin-codegraph-indexer-darwin-arm64,0.7.0,jktantan,MIT,4865257,The native codegraph extraction engine for macOS on Apple Silicon. Installed automatically by @jktantan/dsh-plugin-codegraph-tree-sitter; do not depend on it directly.
+2026-12-27T14:15:01.616Z,@jktantan/dsh-plugin-codegraph-service,0.7.0,jktantan,MIT,107375,"Service Definition for the DeepSeek Harness code-graph capability seam (ctx.codegraph): a graph-store and graph-indexer provider registry with per-query, order-independent selection over eight normal…"
+2026-12-27T14:15:06.393Z,@jktantan/dsh-plugin-codegraph-tree-sitter,0.7.0,jktantan,MIT,37181994,"Self-built code-graph indexer for DeepSeek Harness — parses a workspace with web-tree-sitter and writes schema version 4 to .codegraph/codegraph.db, or .structgraph/structgraph.db for pre-rename lega…"
+2026-12-27T14:15:08.662Z,@jktantan/dsh-plugin-codegraph-tool,0.7.0,jktantan,MIT,949431,Model-facing codegraph tools for DeepSeek Harness — a read-only codegraph tool with ten structural query operations plus a codegraph_index tool that builds or refreshes the index on its own timeout b…
+2026-12-27T14:16:06.575Z,@neh/cli,0.1.0,zerodegress,,48258,Not Enough Harness CLI.
+2026-12-27T14:16:29.214Z,@ng-ar/backup-core,22.3.0,actionanand,MIT,61173,"Shared Angular backup data contracts, password policy and backup file codec"
+2026-12-27T14:16:34.998Z,@ng-ar/manual-backup,22.3.0,actionanand,MIT,218007,Offline file backup and transactional restore for Angular and Capacitor Android
+2026-12-27T14:16:38.228Z,@ng-ar/backup-ui,22.3.0,actionanand,MIT,193147,"Angular panels for offline backup, Dropbox sync and transactional restore"
+2026-12-27T14:17:09.651Z,@orilight/void-next-theme,0.1.0,orilight,MIT,348099,VOID Next static blog theme and CLI for VitePress 2
+2026-12-27T14:19:12.298Z,m0603-machkalian,1.0.1,arsenmackalan,MIT,957,Модуль для отправки почтовых сообщений с помощью sendmail
+2026-12-27T14:19:30.228Z,@grantis-stellar/protocol,0.1.0,jaydeculein,MIT,87308,"Shared Grantis protocol types, CCTP V2/Axelar codecs, PQC hybrid ML-DSA-65 attestations, and Groth16 ZK verifier adapters."
+2026-12-27T14:19:31.696Z,@grantis-stellar/sdk,0.1.0,jaydeculein,MIT,31000,"Unified Grantis TypeScript SDK for merchant workflows, cross-chain CCTP V2 + Axelar settlement, PQC attestations, and Groth16 ZK eligibility proofs."
+2026-12-27T14:19:37.83Z,@mcpic/logokit,0.1.0,icaromol,AGPL-3.0-or-later,85828,"Brand kit (SVG, PNG, WebP, PDF, favicon) from an icon and a wordmark, offline: engine and the logokit_export MCP tool"
+2026-12-27T14:20:17.993Z,@faith-tools/bible-sdk-cli,0.1.0,cameronapak,MIT-0,19381,"Discover AO Lab Bible editions, check usage terms and read credited passages from the terminal."
+2026-12-27T14:20:23.03Z,dsh-guard-turn-complete,0.4.2,ccwssy,MIT,55826,堵住 dsh 的假完成：turn 即将判为 completed 但最后一步没有任何 tool call 时，注入续跑消息强制它继续干活。
+2026-12-27T14:20:40.784Z,dsh-agent-preset-qingyu,1.1.3,ccwssy,MIT,286440,"A coding-expert dsh agent preset: one short persona that pins engineering quality, a native tool surface with no per-call wrapper, a persistent shell that keeps state across commands, and per-session…"
+2026-12-27T14:20:45.34Z,dsh-dispatch-hub,1.1.2,ccwssy,MIT,413089,dsh 宿主侧派工链唯一服务插件：/x/headless 入站派工面 + 实例登记 + A2A/审批面 + a2a_call 出站 + 会话事件外推 · DeepSeek Harness plugin: the single dispatch-chain hub inside the live dsh web process — /x/headless submit/status/events/…
+2026-12-27T14:20:49.214Z,dsh-workspace-bump,0.1.2,ccwssy,MIT,22133,"有新会话出现时，把它所属的工作区自动移到侧边栏工作区列表最顶端，并打开这个新会话；多个工作区都有新会话时按新会话时间排列，最新在前。DeepSeek Harness Web client plugin: when a new session appears, bump its workspace to the top of the sidebar workspace list and open…"
+2026-12-27T14:21:52.493Z,@notation/blueprints-viewer,0.1.0,djgrant,MIT,32586,
+2026-12-27T14:22:21.241Z,@ever-co/cli-linux-x64-gnu,0.1.0,evereq,GPL-3.0,1122131,Ever CLI native binary for Linux x64 GNU
+2026-12-27T14:22:31.1Z,@oviceinc/react-on-solid,1.0.0,haseqp,MIT,162779,Run React components and hooks on SolidJS with a Vite plugin and migrate one component at a time.
+2026-12-27T14:22:33.461Z,@ever-co/cli-linux-arm64-gnu,0.1.0,evereq,GPL-3.0,1016473,Ever CLI native binary for Linux arm64 GNU
+2026-12-27T14:22:37.95Z,@ever-co/cli-linux-x64-musl,0.1.0,evereq,GPL-3.0,1543349,Ever CLI native binary for Linux x64 musl
+2026-12-27T14:22:43.774Z,@ever-co/cli-darwin-arm64,0.1.0,evereq,GPL-3.0,1320307,Ever CLI native binary for macOS arm64
+2026-12-27T14:22:48.948Z,@ever-co/cli-darwin-x64,0.1.0,evereq,GPL-3.0,1331421,Ever CLI native binary for macOS x64
+2026-12-27T14:22:53.466Z,@ever-co/cli-win32-arm64-msvc,0.1.0,evereq,GPL-3.0,1307889,Ever CLI native binary for Windows arm64 MSVC
+2026-12-27T14:22:57.958Z,@ever-co/cli-win32-x64-msvc,0.1.0,evereq,GPL-3.0,1110763,Ever CLI native binary for Windows x64 MSVC
+2026-12-27T14:23:11.972Z,@foxaitechnologyjsc/module-backend,0.1.0,dangnm,MIT,104535,"Kiểm X-Tenant-Context cho backend module Native (ADR-0181): chữ ký Ed25519, aud, hạn, chống phát lại jti, quyền đã ký; middleware Express/Connect; bộ ký cho test."
+2026-12-27T14:23:41.724Z,@musa_tshabalala/signature,1.0.0,musa_tshabalala,ISC,16129,Shared types and utilities
+2026-12-27T14:24:01.317Z,snap2txt,1.0.0,vorniches,MIT,72855,"Carry a project into any web chat and bring the answer back into your files. No agent, no API key."
+2026-12-27T14:24:05.617Z,ng-neo-ui,0.0.1,shaileshsolanke,MIT,726036,Neo-brutalist Angular UI component library with standalone components and SCSS design tokens.
+2026-12-27T14:25:30.719Z,corlecti-meter,0.2.0,olehkarmazyn,MIT,2005993,"See which session emptied your Claude limit. A macOS meter for Claude Code that also warns early when the week may not last, and keeps usage and API-equivalent cost in a local SQLite store."
+2026-12-27T14:26:36.971Z,adonisjs-pdf,0.1.0-alpha.0,izzyjs,MIT,54094,PDF generation and PAdES signing for AdonisJS
+2026-12-27T14:27:39.014Z,@russian-flags/kostroma-oblast,0.1.0,kolabrod,SEE LICENSE IN LICENSE,126576,"City metadata and SVG flags for Kostroma Oblast, Russia: ESM imports and lazy loaders for JavaScript and TypeScript."
+2026-12-27T14:27:46.182Z,playwright-heap-analysis,1.0.0,ntrotner,MIT,47964,Fail a Playwright test when repeating a flow retains objects or detached DOM nodes
+2026-12-27T14:29:18.604Z,@ui-reflect/schema,0.1.0,thisara-pramuditha,MIT,200706,"Compact UI reflection IR — canonical node schema, serializer, pruning, diff, token metering and A2UI export"
+2026-12-27T14:29:38.441Z,xph-laravel,0.0.0,sijad,ISC,207,
+2026-12-27T14:29:42.003Z,@ui-reflect/reflect-web,0.1.0,thisara-pramuditha,MIT,213831,CDP web reflector: maps a live page's accessibility tree into the UI-Reflect compact IR
+2026-12-27T14:29:57.806Z,@chlorofil-os/create-chlorofil,0.7.1,chlorofil,MIT,236045,Scaffolds a new ChloroFilOS application from the chlorofil-app starter: npm create @chlorofil-os/chlorofil my-app.
+2026-12-27T14:30:12.47Z,@ui-reflect/mcp-server,0.1.0,thisara-pramuditha,MIT,797394,"MCP server that lets agents see, use and check a web UI as compact text"
+2026-12-27T14:30:43.819Z,playwright-clean-run,1.0.0,ntrotner,MIT,90467,Fail a passing Playwright test when its page logs new errors or sends failing or needless requests
+2026-12-27T14:31:00.941Z,hobbrel,0.1.0,hobbrel,MIT,27886,Copies Hobbrel UI components into your project and merges later fixes with your changes.
+2026-12-27T14:31:04.811Z,gkeepapi-effect,0.1.0,mambo001,MIT,504353,"An unofficial Google Keep API client for TypeScript, built on Effect. A port of the Python gkeepapi library."
+2026-12-27T14:32:00.781Z,@hagent/mcp-client,0.1.0,oz-coden,MIT,19972,Connect MCP servers to Hagent tools
+2026-12-27T14:32:04.925Z,@hagent/tool-files,0.1.0,oz-coden,MIT,35131,Scoped text file tools for Hagent
+2026-12-27T14:32:14.509Z,cheap-dashboard-core,0.3.1,anders.oliver,PolyForm-Noncommercial-1.0.0,148193,"Reactive, chained and parameterised views on DuckDB-WASM for browser dashboards"
+2026-12-27T14:32:14.613Z,@veillelabs/retryprobe,0.1.0-alpha.1,vamsikrishnac,MIT,11565,Check HTTP retry budgets across client and application layers in offline tests.
+2026-12-27T14:33:24.625Z,@cosys/mailbox,0.6.2,cosyswork,Apache-2.0,146973,"The server side of the mailbox in @cosys/peer: signed sign-in, five-minute CouchDB tokens that open one mailbox in one direction, and the directory of signed records. It cannot read the mail. No depe…"
+2026-12-27T14:33:26.074Z,qbaileys,1.0.1,richardason,MIT,22391814,QBAILEYS - Baileys fork base with HEX/wbails/whiskey ports - WhatsApp multi-device library
+2026-12-27T14:34:06.622Z,fuxsto-design-plus,0.1.0-beta.1,fuxsto,UNLICENSED,2593291,第 1 个 beta 版。
+2026-12-27T14:34:24.989Z,n8n-nodes-meta-ai-cookie,0.1.1,taikhoanvtc010,MIT,98158,n8n community node that generates square JPEG images with Meta AI using session cookies stored in n8n credentials.
+2026-12-27T14:34:56.467Z,terzitone,0.1.0,designedbyburak,MIT,88666,"Paste your brand color. It stays as it is, and one tone is added where it cannot be read. Writes CSS variables, Tailwind, design tokens and DESIGN.md."
+2026-12-27T14:34:59.345Z,torrent-stream-encrypted,1.2.1,ynaciri,,152532,Low level streaming torrent client that exposes files as node.js streams and downloads pieces based on demand
+2026-12-27T14:36:13.134Z,@robert.tools/compare,1.0.0,willi84,MIT,17340,A library with different basic compare tools
+2026-12-27T14:37:00.206Z,@diy-agent/app-diy,0.3.0,chen56,,29714152,diy：实体即对话的新客户端（实验）—— Vite + React + @diy-agent/entity-chat
+2026-12-27T14:38:06.341Z,hookpocket,0.1.0,olufemithompson,MIT,271813,Receive webhooks in HookPocket and forward them to a local development server.
+2026-12-27T14:38:46.401Z,launchqa-prelaunch-check,1.0.0,launchqa,MIT,13379017,"Pre-launch website check for noindex tags, broken links, canonical problems, browser errors and mobile layout issues."
+2026-12-27T14:38:57.214Z,@catchr/sdk,0.1.0,floriancabirol,MIT,237066,Catchr public API client
+2026-12-27T14:39:01.033Z,mcp-agent-hub,1.1.0,oxiaom,MIT,470877,MCP 中枢智能体：集成 SOUL 与长期记忆、资料库整理盘点、外部 MCP 接入与现场制作 MCP 服务，支持 QQ/微信绑定及网页聊天，并对外提供 MCP 服务供语音等终端调用。
+2026-12-27T14:39:19.004Z,@unitn-asa/deliveroo-js-backend,3.0.4,marcorobol,ISC,469956,Deliveroo.js Development Kit - Autonomous Software Agents - 2023
+2026-12-27T14:39:27.232Z,local-asr-server,1.0.0,oxiaom,MIT,59592,本地离线语音识别（ASR）HTTP 服务：基于 SenseVoice INT8 / sherpa-onnx，兼容 OpenAI multipart 转写接口，局域网或内网主机一键部署。
+2026-12-27T14:39:38.149Z,@kilncat/mcp,0.1.1,dustinbyrne,MIT,1974060,Local hybrid MCP server and GPU renderer CLI for KilnCat cloud texture documents.
+2026-12-27T14:40:16.033Z,@flarepayments/sdk,0.1.0,flaredevelopers,MIT,56216,SDK Flare Payments para Node.js e TypeScript
+2026-12-27T14:40:59.663Z,fishing-weather-mcp,1.0.1,sfko,MIT,63770,"MCP server that provides weather, wind, wave, sea surface temperature, and tide conditions for major saltwater fishing spots in the Kanto region of Japan."
+2026-12-27T14:41:07.877Z,create-mcp-template,1.0.0,vishal.k,MIT,3764,"Create an MCP server that runs on your computer or online, with TypeScript, tools, resources, prompts and tests"
+2026-12-27T14:41:20.476Z,dolphinpm,0.1.0,ynsmrtpc,MIT,13604,Add Dolphin project status tracking for AI agents to a git repository
+2026-12-27T14:41:37.16Z,@usex/sync-store-devtools,1.0.0,ali-master,Apache-2.0,437647,"Trace, diagnose, replay and simulate Sync Store sessions across browsers, editors and CI"
+2026-12-27T14:42:19.821Z,tree-sitter-janja-template,0.1.0,vvenv,MIT,68195,Tree-sitter grammar for Janja templates (embedded tag language).
+2026-12-27T14:42:51.829Z,@vihangayt_npm/baileys-mini,0.2.0,vihangayt_npm,MIT,7486014,Unofficial minified single-file build of Baileys
+2026-12-27T14:42:55.748Z,@bundu/skills,0.1.0,bryanfawcett,MIT,14437,"Practical Bundu ecosystem implementation skills for integrating shared UI, server, identity and cross-device applications with Mzizi Roots."
+2026-12-27T14:43:09.33Z,@alamiasoft/juicekit-kaplay,0.1.0,amrshah,MIT,78671,"Thin, zero-dependency KAPLAY.js v3001 plugin bridging KAPLAY games to JuiceKit HUD, Web Audio, hitstop, particles, touch/gamepad input, and GEC v1.0."
+2026-12-27T14:43:13.647Z,@alamiasoft/juicekit-phaser,0.1.0,amrshah,MIT,51267,"Thin, zero-dependency Phaser 3 adapter bridging camera/scene lifecycle to JuiceKit HUD, Web Audio, and FX."
+2026-12-27T14:43:17.368Z,@alamiasoft/juicekit-three,0.1.0,amrshah,MIT,51205,"Thin, zero-dependency Three.js adapter projecting 3D world coords into JuiceKit HUD overlays and syncing resize/pause/FX."
+2026-12-27T14:43:43.903Z,iobroker.sun-shading,0.1.0,ticaki,MIT,10376530,"Sun protection for shutters, calculated from the 3D floor plan of the home3d adapter"
+2026-12-27T14:44:30.421Z,@weatherping/dsh-mcp,1.0.1,woodpeckeranos,SEE LICENSE IN LICENSE,17281,Run or reuse a WeatherPing daemon inside DeepSeek Harness and expose its MCP tools.
+2026-12-27T14:44:34.716Z,@weatherping/dsh-notifier,1.0.1,woodpeckeranos,SEE LICENSE IN LICENSE,29271,Deliver WeatherPing notifications through DSH and native macOS or Windows desktop notifications.
+2026-12-27T14:44:39.125Z,@weatherping/dsh-ui,1.0.1,woodpeckeranos,SEE LICENSE IN LICENSE,412141,"A calm draggable WeatherPing orb, zero-token glance controls, and an isolated weather Agent session for DeepSeek Harness."
+2026-12-27T14:44:42.736Z,@weatherping/dsh,1.0.1,woodpeckeranos,SEE LICENSE IN LICENSE,19088,"All-in-one WeatherPing bundle for DeepSeek Harness: in-process daemon, MCP tools, desktop notifications, weather orb UI, and isolated weather Agent preset."
+2026-12-27T14:44:55.67Z,antigravity-cua,1.0.0,27painter,MIT,72220,"Windows native desktop Computer Use (CUA) plugin for Google Antigravity powered by DeepSeek Harness cua-mcp, featuring cobalt-blue border/cursor animations and a zero-copy Win32 DWM floating monitor."
+2026-12-27T14:45:11.156Z,daynode-inbox,0.2.0,jordienric,MIT,16744,Ask for a decision from your iPhone. CLI and MCP for agents.
+2026-12-27T14:45:50.7Z,backdesk,0.1.2,marcdelalonde,SEE LICENSE IN LICENSE.md,8868631,"Self-hosted admin panel for your Express app: one line to mount, everything stored in your own MongoDB, PostgreSQL or MySQL database. With an MCP server for AI agents."
+2026-12-27T14:47:47.61Z,@thecoderrblx-management/bot-kit,0.1.0,thecoderrblx-management,MIT,102325,"Small, typed helpers for discord.js v14 bots: durations, cooldowns, embeds, components/modals, confirmations, custom IDs, message splitting, timestamps, pagination and safe interaction replies."
+2026-12-27T14:48:49.707Z,@winson_ai/x2x-migration,1.1.2,winson_ai,MIT,8134203,通用源端到目标端迁移，支持 OpenSpec、测试驱动、双端运行取证、迭代修复与独立审计
+2026-12-27T14:48:57.595Z,firstfail,0.1.0,jamemm,MIT,194024,Prove the tests in your pull request actually test something.
+2026-12-27T14:48:58.187Z,pgworker-windows-x64,0.3.2,tifosiblack,MIT OR Apache-2.0,5974124,The pgworker binary for windows-x64
+2026-12-27T14:49:12.181Z,devmwangi,1.0.0,devmwangi,MIT,22686,"Interactive cross-platform CLI for Erick Mwangi (Swiz) — Systems Architect & CTO, TerraSept Solutions."
+2026-12-27T14:49:12.762Z,@winson_ai/x2x-eval,1.1.2,winson_ai,MIT,3853751,双端实现评估技能，核验 UI 还原度、功能与埋点一致性、代码质量和性能，生成可追溯的评估报告
+2026-12-27T14:51:20.137Z,@huyvuuuu/stargate-cli,1.0.0,huyvuuuu,ISC,2143,
+2026-12-27T14:51:30.567Z,@bielu/scalar-arazzo-runner,0.0.0-placeholder.0,bielu,MIT,297,Placeholder - real release comes from CI via trusted publishing.
+2026-12-27T14:52:16.859Z,@angarika/html,3.18.0,angarika,MIT,11750,"HTML-рендерер Angarika без фреймворка: html``, raw() и экранирование по умолчанию"
+2026-12-27T14:52:24.711Z,opencode-suggested-reply,0.1.0,morethanwords,MIT,25489,"Your likely next message in the OpenCode Desktop composer, written by the server as soon as an answer ends and learned from how you replied before"
+2026-12-27T14:52:37.829Z,dsh-msgflag,0.1.0,yusheng06727,MIT,67160,DSH 消息引用书签：在助手或用户消息旁标记一条上文消息，发送时把原文快照作为精确指代交给模型（单击仅下一次、带小圆点为常驻）。
+2026-12-27T14:52:45.803Z,@tries.care/widget,0.2.0,emilienbidet,MIT,28366,"A sports club's table and matches on its own site, always up to date: React, Vue and Astro components."
+2026-12-27T14:53:07.403Z,@simultech369/antseed-provider-ai-shield,0.1.0,simultech369,MIT,16271,Differentiated Antseed seller provider plugin for AI Shield Gateway & CouncilEngine deterministic security/privacy skills (paid in Base USDC)
+2026-12-27T14:53:19.019Z,memory-case-law,1.0.0,shawn-svan,,293850,"Cross-harness memory layer for Pi and Codex: capture, distill, review, and inject durable markdown memory."
+2026-12-27T14:53:47.624Z,@textend/core,0.0.0,xueelf,,297,
+2026-12-27T14:54:58.978Z,@judexlabs/quire,0.1.0,litingyes,MIT,827059,"Minimal AI-native documentation engine: CLI, core kernel, default Rubric theme, hidden TanStack Start / Vite shell, Web Fetch server runtime, and optional platform adapters."
+2026-12-27T14:55:02.103Z,minimalist-video-player,2.0.0,npmat,MIT,22714,"A highly efficient video player web component designed for minimal CPU usage and optimized bandwidth. Supports Vimeo and YouTube, loading content on-click for faster initial page speeds."
+2026-12-27T14:55:28.888Z,@judexlabs/quire-preset-judex,0.1.0,litingyes,MIT,96581,"Judex Labs organization preset, 06B Meridian Split brand slots, EcosystemSwitcher, and public-repo hygiene checks for Quire."
+2026-12-27T14:56:42.074Z,@bisquit-host/design-kit,0.9.1,turbovadim,MIT,609507,"Colors, type, motion and React components for Bisquit products"
+2026-12-27T14:56:45.358Z,restore-smoke,0.1.0,furkaniko,MIT,18298,Prove a SQLite restore works in CI
+2026-12-27T14:57:36.679Z,@2nm-studio/better-billing-invoicing-templates,0.7.0,mahmoudnn,MIT,1465567,"Better Billing — les gabarits des documents, pour React PDF et Typst."
+2026-12-27T14:58:14.388Z,@magicalwow/paseo-tabbed-workspaces,0.0.1-init.0,ms-hetty,MIT,278,Initial registry bootstrap release.
+2026-12-27T14:59:34.569Z,@sophic00/pi-subagents,0.1.0,sophic00,MIT,393839,In-process subagents and event-sourced swarms for Pi 1.12+.
+2026-12-27T14:59:46.57Z,@true1/chroma,1.0.2,true1ann,MIT,742181,Vue-first design system theme (Grace planned)
+2026-12-27T14:59:52.937Z,@foo12121/dependabot-lab,2.0.0,foo12121,,346,"Empty lab package, will be removed"
+2026-12-27T15:00:31.163Z,busbar-ai-native-darwin-arm64,2.0.0-beta.1,visa2code,MIT,65100799,Busbar gateway binary for darwin arm64; install busbar-ai instead
+2026-12-27T15:00:36.541Z,tollary-js-wrapper,1.0.0,muffiny,,43009,Node.js wrapper for the Tollary API
+2026-12-27T15:00:55.376Z,dsh-tide-compact,1.0.0,pwater,MIT,246929,"Window-aware, fail-closed context compaction for DeepSeek Harness: guarded takeover, working-memory anchors, native checkpoint fallback and read-only history recall."
+2026-12-27T15:01:01.026Z,dsh-usage-capsule,1.1.1,7ryt,MIT,312341,"A DeepSeek Harness chat capsule showing your DeepSeek balance, estimated spend today, a 7-day trend and active-session token usage."
+2026-12-27T15:01:08.77Z,busbar-ai-native-darwin-x64,2.0.0-beta.1,visa2code,MIT,71819225,Busbar gateway binary for darwin x64; install busbar-ai instead
+2026-12-27T15:01:46.228Z,busbar-ai-native-linux-arm64,2.0.0-beta.1,visa2code,MIT,65530332,Busbar gateway binary for linux arm64; install busbar-ai instead
+2026-12-27T15:01:58.927Z,pi-maths,1.5.18,linxuan-sys,MIT,7071370,"Typeset LaTeX in the Pi TUI as transparent terminal images, with MathJax and resvg bundled inside and nothing fetched at runtime."
+2026-12-27T15:02:18.088Z,@veynode/gateway,0.2.8,jaydenx,AGPL-3.0-only,11802155,"A gateway of your own for Veynode: the accounts, the list of devices and the relay between them"
+2026-12-27T15:02:33.866Z,kanoza-orgchart-core,1.0.0,rahulsolanki1487,MIT,135257,"Framework-free core of the Kanoza interactive org chart: tree, layout, store, viewport, search, export and theme."
+2026-12-27T15:02:37.275Z,kanoza-orgchart-react,1.0.0,rahulsolanki1487,MIT,25114,Interactive org chart component for React.
+2026-12-27T15:02:39.031Z,busbar-ai-native-linux-x64,2.0.0-beta.1,visa2code,MIT,78167662,Busbar gateway binary for linux x64; install busbar-ai instead
+2026-12-27T15:02:40.113Z,kanoza-orgchart-vue,1.0.0,rahulsolanki1487,MIT,33673,Interactive org chart component for Vue 3.
+2026-12-27T15:02:42.838Z,kanoza-orgchart-angular,1.0.0,rahulsolanki1487,MIT,101231,Interactive org chart component for Angular.
+2026-12-27T15:03:32.738Z,busbar-ai-native-win32-x64,2.0.0-beta.1,visa2code,MIT,85430086,Busbar gateway binary for win32 x64; install busbar-ai instead
+2026-12-27T15:03:43.459Z,@fieldnotes/mermaid,0.1.0,irakli97,MIT,539708,Import Mermaid flowcharts and sequence diagrams into a Field Notes board
+2026-12-27T15:05:28.27Z,@heavenzhen999/dsh-cost-panel,0.0.0,heavenzhen999,MIT,1669129,"Read-only LLM provider balance and session cost panel for DeepSeek Harness Web GUI: sidebar quota bars for each configured instance, a settings page, and the session_usage and cost_route_pick tools."
+2026-12-27T15:05:40.929Z,@nightyang/depfox,0.1.0-alpha.3,nightyang,MIT,8245137,"Trace JavaScript and TypeScript changes to React pages, inspect references and query dependency snapshots offline."
+2026-12-27T15:05:42.95Z,@heavenzhen999/dsh-figma-mcp,0.0.0,heavenzhen999,MIT,754784,"Read and write the Figma canvas through the Figwright bridge on this machine: five figma_* tools, a connection test, and a status card, with no Personal Access Token required."
+2026-12-27T15:05:58.005Z,@heavenzhen999/dsh-git-worktree,0.0.0,heavenzhen999,MIT,1124517,"Task-scoped git worktrees for DeepSeek Harness: isolated checkouts under the repository's .dsh/worktree/ directory, a durable per-repo manifest, and manual bring-back, finish, and remove actions."
+2026-12-27T15:06:03.028Z,@heavenzhen999/dsh-open-design-mcp,0.0.0,heavenzhen999,MIT,622919,"Connect the Open Design MCP server running on this machine to DeepSeek Harness sessions: parse and register pasted configuration, probe the endpoint, and test the connection from the settings card."
+2026-12-27T15:06:04.494Z,nodejs-mobile-react-native-reborn,0.1.0,mohitgujjar,MIT,179599,Run a real Node.js 24 runtime inside React Native apps on Android and iOS. New Architecture TurboModule.
+2026-12-27T15:06:33.499Z,@frantss/naus,0.1.0,frantssb,MIT,213042,Release the npm and JSR packages of a TanStack Source monorepo.
+2026-12-27T15:07:29.512Z,@ark-ui/web,0.1.0-next.0,lope_me,MIT,6717345,"Unstyled, accessible light-DOM web components powered by Zag.js state machines."
+2026-12-27T15:07:37.194Z,ajour-news,0.1.0,jacoblo,MIT,16003,Read ajour.news from the terminal
+2026-12-27T15:08:06.259Z,swiftlet-db,1.2.0,ee-,MIT,227614,An in-memory database for JavaScript (~7.5 KiB gzipped).
+2026-12-27T15:08:09.703Z,@tychebe/agent-browser-render-mcp,0.1.0,tychebe,MIT,305496,"Zero-dependency keyless MCP stdio bridge & dual x402 v2 / IETF MPP (Tempo 4217 USDC.e + Base EVM) SDK for Agent Browser Render: 6 Headless Chromium endpoints (JS-SPA Markdown $0.002, Website & Offlin…"
+2026-12-27T15:08:11.765Z,tsgo-browser-languageserver,0.1.2,guyutongxue,Apache-2.0,55994371,TypeScript v7+ language server and content mapper host for browser workers
+2026-12-27T15:08:23.117Z,nextrxiv,1.0.0,ai3inc,MIT,97494,"Read, publish, revise, review and reproduce preprints on nextrxiv.org from the terminal"
+2026-12-27T15:08:57.786Z,dsh-memories-ak,0.2.0,kuznecov.anatoliy,MIT,135343,"Persistent session memory for DeepSeek Harness: one-to-one named memory sessions, SQLite/FTS5 archive, agent-owned MEMORY_*.md dashboards, and guarded read-only SQL."
+2026-12-27T15:10:15.284Z,besh-client,0.1.0,dimipaun,Apache-2.0,56202,"A client for the besh protocol, for Node and browsers"
+2026-12-27T15:11:29.31Z,@heavenzhen999/dsh-open-in-editor,0.0.0,heavenzhen999,MIT,914689,"Open the session workspace in editors detected on this machine: an open menu in the session header, a workspace row menu contribution, and inline icons for the 35-editor catalog."
+2026-12-27T15:11:36.655Z,@heavenzhen999/dsh-prompt-hub,0.0.0,heavenzhen999,MIT,824156,"Prompt library for DeepSeek Harness: a composer-side prompt button, an in-conversation overlay panel, and clip-to-library, with prompts stored through the host route."
+2026-12-27T15:11:42.837Z,@moul-co/auth,1.0.0-rc.2,thasophearak,MIT,19903,"Better Auth for @moul-co/tetra: sessions in loaders, actions, API routes and elements."
+2026-12-27T15:11:53.682Z,@heavenzhen999/dsh-session-notification,0.0.0,heavenzhen999,MIT,633959,"Session event audio notifications for DeepSeek Harness Web GUI: play bundled voice clips when the session tree becomes idle, asks a question, or requests approval."
+2026-12-27T15:12:03.249Z,@heavenzhen999/dsh-ui-plus,0.0.0,heavenzhen999,MIT,332421,"DeepSeek Harness Web GUI enhancements: a more compact expanded sidebar layout and a one-plugin-per-row footer action slot, controlled by a settings-card switch."
+2026-12-27T15:12:04.524Z,dsh-opencode-old-ui-experience-ak,0.1.4,kuznecov.anatoliy,MIT,1004752,"An unofficial, independent OpenCode-inspired UI bundle for DeepSeek Harness (DSH) Desktop on Windows x64: a dark theme and a custom two-pane project/session sidebar inside DSH's collapsible sidebar,…"
+2026-12-27T15:12:33.232Z,@glxclaw-sam/openclaw-test,1.0.0,gonglx,ISC,572,openclaw test
+2026-12-27T15:12:37.59Z,@uxf8/learn.expr,0.1.0,uxf8,MIT,117360,"The math expression engine of LearnKit: tokenizer, parser, syntax tree and spoken form for the plain-text formula syntax of lk-math"
+2026-12-27T15:12:41.891Z,@tifosiblack/pgworker,0.3.2,tifosiblack,MIT OR Apache-2.0,5779,"PostgreSQL job queue with a Rust engine, running tasks written in TypeScript or JavaScript"
+2026-12-27T15:13:10.664Z,@orlarey/faustwasm,0.25.1-exp.1,orlarey,LGPL-2.1,42132101,"Experimental build of @grame/faustwasm: clock regions, spectral and convolve"
+2026-12-27T15:13:17.394Z,duckdb-vectors,0.0.0,bernard357,MIT,503792,Read-only SDK that searches a knowledge base built by the duckdb-vectors Python package
+2026-12-27T15:13:46.241Z,@zboson/biz,0.1.0,qimengcheng,MIT,133537,Business components and YonHIS client APIs for @zboson/ui
+2026-12-27T15:13:56.403Z,@reviewtools/shared,0.1.0,churpeau,MIT,24720,"Snapshot rules, metrics and report types of the reviewtools CLI"
+2026-12-27T15:14:04.074Z,@ltspace1/agenthub,0.1.0,ltspace1,MIT,471192,"Local-first real-time Skills, Rules & SQLite FTS5 Memory sync hub for AI coding agents via Streamable HTTP MCP"
+2026-12-27T15:14:06.057Z,@ahpd/instagram,0.0.1,softov,MIT,278,Placeholder to reserve the name. Use 0.19 or later.
+2026-12-27T15:14:13.526Z,@xjodoin/rangefind-cli-darwin-arm64,2.0.0,xjodoin,MIT,9152665,Prebuilt Rangefind native CLI binaries (aarch64-apple-darwin) for rangefind-cli.
+2026-12-27T15:14:15.611Z,@ahpd/services,0.0.1,softov,MIT,276,Placeholder to reserve the name. Use 0.19 or later.
+2026-12-27T15:14:17.474Z,@xjodoin/rangefind-cli-darwin-x64,2.0.0,xjodoin,MIT,10553617,Prebuilt Rangefind native CLI binaries (x86_64-apple-darwin) for rangefind-cli.
+2026-12-27T15:14:21.077Z,@xjodoin/rangefind-cli-linux-arm64-gnu,2.0.0,xjodoin,MIT,10450301,Prebuilt Rangefind native CLI binaries (aarch64-unknown-linux-gnu) for rangefind-cli.
+2026-12-27T15:14:23.597Z,@ahpd/deploy,0.0.1,softov,MIT,272,Placeholder to reserve the name. Use 0.19 or later.
+2026-12-27T15:14:24.739Z,@xjodoin/rangefind-cli-linux-x64-gnu,2.0.0,xjodoin,MIT,11819981,Prebuilt Rangefind native CLI binaries (x86_64-unknown-linux-gnu) for rangefind-cli.
+2026-12-27T15:14:29.394Z,@xjodoin/rangefind-cli-win32-x64-msvc,2.0.0,xjodoin,MIT,9318110,Prebuilt Rangefind native CLI binaries (x86_64-pc-windows-msvc) for rangefind-cli.
+2026-12-27T15:14:36.007Z,rangefind-cli,2.0.0,xjodoin,MIT,10412,"Zero-Rust prebuilt CLI wrapper for rangefind-build and rangefind-rs across macOS, Linux, and Windows."
+2026-12-27T15:14:38.983Z,@reviewtools/cli,0.1.0,churpeau,MIT,199808,"Reviews a pull request from your CI: visual changes of a Storybook, bundle size, dependencies, exported API, coverage, test results, any metric, and comments, for people and for coding agents"
+2026-12-27T15:14:50.427Z,dsh-promptslot,1.0.0,yz95,SEE LICENSE IN LICENSE,84097,Save reusable prompts behind a prompt chip in the composer tool row and insert them into the current draft.
+2026-12-27T15:15:44.062Z,@judexlabs/rostra,0.0.0,litingyes,UNLICENSED,337,Placeholder for @judexlabs/rostra
+2026-12-27T15:16:15.463Z,@ruzhiai/run-design-theme,0.3.1,alveinwang,MIT,43583,RunDesign dual-brand (ruzhiai / airseachain) CSS design tokens for React 19.2.7 and Vue 3.5.48
+2026-12-27T15:16:33.311Z,@coreui/input-mask,0.1.0,mrholek,MIT,553249,Headless input masking for native inputs and any component library
+2026-12-27T15:16:35.242Z,@coreui/react-input-mask,0.1.0,mrholek,MIT,12941,React hook for CoreUI Input Mask: headless input masking for any input component
+2026-12-27T15:16:37.148Z,@coreui/vue-input-mask,0.1.0,mrholek,MIT,14465,Vue composable and directive for CoreUI Input Mask: headless input masking for any input component
+2026-12-27T15:16:39.172Z,@coreui/angular-input-mask,0.1.0,mrholek,MIT,34049,"Angular directive for CoreUI Input Mask: headless input masking for any text input, with Reactive, template-driven and Signal Forms"
+2026-12-27T15:16:51.329Z,@coreui/scroll-area,0.1.0,mrholek,MIT,61451,Native scrolling with customizable overlay scrollbars
+2026-12-27T15:16:55.057Z,@coreui/react-scroll-area,0.1.0,mrholek,MIT,9055,CoreUI Scroll Area for React
+2026-12-27T15:16:58.998Z,@coreui/vue-scroll-area,0.1.0,mrholek,MIT,12346,CoreUI Scroll Area for Vue
+2026-12-27T15:17:04.592Z,@coreui/angular-scroll-area,0.1.0,mrholek,MIT,17830,CoreUI Scroll Area for Angular
+2026-12-27T15:17:09.87Z,credloop,0.0.0-stage,nguyenphucnguyen,,330,Temporary package placeholder for staged publishing
+2026-12-27T15:17:31.51Z,@liuiis/dsh-on-demand-tools,0.0.0-stage,liuiis,,349,Temporary package placeholder for staged publishing
+2026-12-27T15:17:33.489Z,imprinta,0.0.0-stage,toms15,,330,Temporary package placeholder for staged publishing
+2026-12-27T15:17:39.816Z,reeflex,0.0.0-stage,codimow,,329,Temporary package placeholder for staged publishing
+2026-12-27T15:19:13.27Z,@ruzhiai/run-design-react,0.0.0-stage,alveinwang,,347,Temporary package placeholder for staged publishing
+2026-12-27T15:19:19.561Z,buildify-agent-console,0.0.0-stage,buildifyteam,,344,Temporary package placeholder for staged publishing
+2026-12-27T15:19:26.196Z,@ruzhiai/run-design-vue,0.0.0-stage,alveinwang,,345,Temporary package placeholder for staged publishing
+2026-12-27T15:19:48.578Z,@ruzhiai/run-design-kits-react,0.0.0-stage,alveinwang,,352,Temporary package placeholder for staged publishing
+2026-12-27T15:19:53.024Z,pi-herdr-mobile-bridge,0.0.0-stage,lollipop03,,344,Temporary package placeholder for staged publishing
