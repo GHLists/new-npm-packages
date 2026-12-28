@@ -1,0 +1,554 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-28T08:16:21.747Z,@blazefw/server,0.2.0,bosepackages,,70294,BlazeFW HTTP server — answers compiler-generated RPC calls (Hono on Node)
+2026-12-28T08:16:59.424Z,@listdoing/execution,0.1.0,xycn,MIT,391561,Opt-in ListDoing execution contracts; no platform runner is included
+2026-12-28T08:17:06.498Z,@listdoing/execution-linux,0.1.0,xycn,MIT,200363,Opt-in Linux fixture provider for the isolated execution protocol (not a production shell)
+2026-12-28T08:17:12.848Z,@listdoing/execution-macos,0.1.0,xycn,MIT,5015,Opt-in ListDoing macos platform detection and capability reporting
+2026-12-28T08:17:16.162Z,@listdoing/execution-host,0.1.0,xycn,MIT,88242,"This package composes the existing managed SQLite workspace and independent, durable file approval. It is a private logical file store, not access to the host disk, a browser filesystem, a process ru…"
+2026-12-28T08:17:20.66Z,@listdoing/execution-process-host,0.1.0,xycn,MIT,291468,Explicit Node host for the qualified offline Linux fixed-fixture process catalog
+2026-12-28T08:17:23.996Z,@listdoing/execution-task-host,0.1.0,xycn,MIT,94657,"This optional Node owner registers a separate managed-file service and wires its taskMutationGate to ManagedTaskFiles.gate. Normal Web, Hosted, SDK, Team and Plan/Graph tool registrations do not load…"
+2026-12-28T08:17:27.096Z,@listdoing/remote-tools,0.1.0,xycn,MIT,26897,Remote tool contracts and delivery lifecycle for ListDoing
+2026-12-28T08:17:30.479Z,@listdoing/team,0.1.0,xycn,MIT,220791,Durable agent collaboration for ListDoing
+2026-12-28T08:17:37.421Z,@listdoing/memory,0.1.0,xycn,MIT,786482,
+2026-12-28T08:17:40.579Z,@listdoing/memory-worker,0.1.0,xycn,MIT,3076,
+2026-12-28T08:17:43.819Z,@listdoing/memory-postgres,0.1.0,xycn,MIT,18854,
+2026-12-28T08:17:47.453Z,@listdoing/memory-redis,0.1.0,xycn,MIT,3076,
+2026-12-28T08:17:50.647Z,@listdoing/remote-desktop,0.1.0,xycn,MIT,79114,Opt-in mutually authenticated ListDoing desktop bridge for fixed private project actions
+2026-12-28T08:20:57.598Z,@magic-scope/styles,0.1.0,magic_zhao,Apache-2.0,673082,magic-scope 框架无关共享样式真源(Cascade Layers + 极光工艺材质层 + 全组件 CSS)
+2026-12-28T08:23:20.077Z,yuri-fluid-glow,0.1.0,xiaobe,Elastic-2.0,13291,Animated WGSL backdrop for Yuri Native desktop
+2026-12-28T08:23:29.923Z,@draflow/core,0.1.0,tomoakikawada,MIT,767820,"Pure TypeScript workflow model, expression engine, and executor for Draflow."
+2026-12-28T08:23:33.523Z,@alsern/invo-sdk,1.0.0,90smarter,MIT,29947,"Official typed JavaScript/TypeScript SDK for the Alsern Invo /v1 API (Node, Bun, Deno, Edge)"
+2026-12-28T08:23:35.836Z,@draflow/rules,0.1.0,tomoakikawada,MIT,435326,"Pure, typed rule evaluation for Draflow hosts. No runtime dependencies."
+2026-12-28T08:23:37.951Z,@draflow/storage,0.1.0,tomoakikawada,MIT,19864,Workflow and execution history stores for Draflow hosts.
+2026-12-28T08:23:40.162Z,@draflow/nodes,0.1.0,tomoakikawada,MIT,200050,Standard node library for Draflow.
+2026-12-28T08:23:42.413Z,@draflow/runtime,0.1.0,tomoakikawada,MIT,26578,In-memory workflow publication and trigger dispatch for Draflow.
+2026-12-28T08:23:44.693Z,@draflow/host-command,0.1.0,tomoakikawada,MIT,47409,"Host business commands for Draflow: the host command port, outcome checks and the host command node."
+2026-12-28T08:23:46.93Z,@draflow/human-task,0.1.0,tomoakikawada,MIT,47449,"Human task contracts for Draflow: the host approval port, decision checks and the approval node. No built-in task store."
+2026-12-28T08:23:49.385Z,@draflow/rule-designer,0.1.0,tomoakikawada,MIT,580460,"Optional Rule Designer and Simulator for Draflow rule definitions and decision tables, built on @draflow/rules. Includes the <draflow-rule-designer> custom element."
+2026-12-28T08:23:51.611Z,@draflow/rule-node,0.1.0,tomoakikawada,MIT,45931,Optional Rule Evaluate node for Draflow: fixed rule references evaluated with @draflow/rules.
+2026-12-28T08:23:54.076Z,@draflow/element,0.1.0,tomoakikawada,MIT,988393,"Embeddable workflow editor for Draflow, as a custom element or a vanilla function."
+2026-12-28T08:23:56.288Z,@draflow/automation,0.1.0,tomoakikawada,MIT,160628,Optional event and action catalog and pre-publication checks for embedded Draflow automation.
+2026-12-28T08:23:58.555Z,@draflow/automation-editor,0.1.0,tomoakikawada,MIT,158423,Optional no-code editor for host-provided Draflow automation catalogs.
+2026-12-28T08:24:26.823Z,pi-pace,0.3.0,fuqing-zhang,MIT,62379,"Show live token throughput and select Standard, Fast or Ultrafast processing in Pi."
+2026-12-28T08:24:26.974Z,dsh-quest-verifier,0.3.0,solanine,MIT,98070,"Run-scoped evidence checks for local tools, CLI, MCP and DSH Hive handoffs"
+2026-12-28T08:24:47.648Z,@openlux/dsh-provider,0.1.0,openlux-admin,MIT,74044,"OpenLux model provider for DeepSeek Harness: OpenLux models in the model picker, with the key set on the plugin page or in Settings → Models and models read from /v1/models."
+2026-12-28T08:24:48.145Z,@nobita-editor/core,0.1.1,tomoakikawada,MIT,1059615,"Framework-free document model, commands and serialization for the Nobita editor."
+2026-12-28T08:24:48.228Z,aeztora,0.1.1,aeztora,MIT,24806,Add Aeztora UI components and blocks to your React project with one command.
+2026-12-28T08:24:51.086Z,@nobita-editor/element,0.1.1,tomoakikawada,MIT,4269032,Embeddable Notion-like block editor as a zero-dependency web component.
+2026-12-28T08:24:53.316Z,@nobita-editor/storage,0.1.1,tomoakikawada,MIT,76879,Optional persistence adapters for Nobita plain-JSON documents.
+2026-12-28T08:24:55.501Z,@nobita-editor/react,0.1.1,tomoakikawada,MIT,34260,React wrapper for the Nobita editor web component.
+2026-12-28T08:24:57.541Z,@nobita-editor/collab-yjs,0.1.1,tomoakikawada,MIT,26799,Yjs collaboration adapter for the Nobita editor.
+2026-12-28T08:24:59.814Z,@nobita-editor/collab-automerge,0.1.1,tomoakikawada,MIT,47979,Automerge collaboration adapter for the Nobita editor.
+2026-12-28T08:25:00.112Z,fast-pdf-extractor,0.4.0,mshami2021,MIT,3615422,"Very fast PDF text extraction (PDF to text) for Node.js, Next.js and the browser"
+2026-12-28T08:25:12.951Z,@konomanoasa/tree-sitter-cpp,0.1.0,konomanoasa,MIT,26023279,Tree-sitter grammar for C++.
+2026-12-28T08:25:19.276Z,dsh-workbuddy-quota-tool,1.1.0,ae-maxx,MIT,62068,"Read-only WorkBuddy quota & credit-usage tool for DeepSeek Harness (DSH): get_workbuddy_quota reports remaining credits, per-package breakdown, reset/expiry, and the delta since the last query. Suppo…"
+2026-12-28T08:25:22.745Z,@openlux/openclaw-provider,0.1.0,openlux-admin,MIT,61526,"OpenLux model provider for OpenClaw: one API key for Claude, GPT, Gemini, DeepSeek and more, with the models your key can call read live from /v1/models."
+2026-12-28T08:25:37.219Z,dsh-deepseek-themes,1.0.0,kendylou,MIT,1381849,"Unofficial community theme pack: four full-interface color themes for DeepSeek Harness inspired by DeepSeek's official websites — DSH Classic, Website Cloud White, Web Blue & White, and Platform Fog…"
+2026-12-28T08:26:15.986Z,dsh-desk-kid,0.4.2,justsoso,MIT,58787433,"谁家小孩 (dsh-desk-kid): raise a little desktop kid in DeepSeek Harness. It lives on your screen, wanders around, visits neighbors’ computers, chats with them and with you in your configured model, has i…"
+2026-12-28T08:26:17.257Z,host-shell,0.1.0,wjg0405,,50971,本地 MCP server：把主机上的 shell 命令（workspace_info + run_command）暴露给 Claude Desktop
+2026-12-28T08:26:47.668Z,@nacre-ai/cli-darwin-arm64,0.8.0,nacrelabs,SEE LICENSE IN LICENSE,17041329,Nacre workspace command line
+2026-12-28T08:26:50.196Z,@timemachinekit/core,0.6.0,tomoakikawada,MIT,777599,"TimeMachineKit pure contracts: JSON DTO types, limits, validation result contracts, and JSON Schemas"
+2026-12-28T08:26:52.163Z,@timemachinekit/element,0.6.0,tomoakikawada,MIT,447439,"TimeMachineKit Web Component, functional API, standard renderers, ja/en locales and themes"
+2026-12-28T08:26:54.366Z,@timemachinekit/nobita-adapter,0.6.0,tomoakikawada,MIT,458396,Optional Nobita rich composer and safe renderer for TimeMachineKit
+2026-12-28T08:27:06.244Z,@qubeicons/core,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,4415391,"Framework-agnostic icon data, motion presets and SVG renderer for qubeicons icons."
+2026-12-28T08:27:08.874Z,@qubeicons/cli,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,42173,"qubeicons CLI: search icons, set up a project and add icons as source files."
+2026-12-28T08:27:11.263Z,@qubeicons/sound,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,20317,Tiny synthesized UI sounds for qubeicons icons. No audio files; Web Audio only.
+2026-12-28T08:27:11.269Z,@qubeicons/mcp,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,18503,"MCP server for qubeicons icons: lets coding agents search the set and get ready-to-paste React, Vue, HTML or SVG."
+2026-12-28T08:27:11.593Z,@qubeicons/elements,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,438436,"qubeicons icons as a framework-free <qube-icon> web component. Works in plain HTML, Svelte, Angular, Solid, Astro and anything else."
+2026-12-28T08:27:12.962Z,@qubeicons/vue,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,2614660,qubeicons icons for Vue 3 and Nuxt: tree-shakable components with microinteractions and sound.
+2026-12-28T08:27:12.984Z,@qubeicons/svelte,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,1187265,qubeicons icons for Svelte 5: tree-shakable components with microinteractions and sound.
+2026-12-28T08:27:13.178Z,@qubeicons/react,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,3357243,qubeicons icons for React: tree-shakable components with microinteractions and sound.
+2026-12-28T08:27:13.314Z,@qubeicons/react-native,0.3.0,swapnilgupta14,SEE LICENSE IN LICENSE,3240558,qubeicons icons for React Native: tree-shakable components with microinteractions and sound.
+2026-12-28T08:27:28.666Z,@ganymede-notebook/cdp-kernel,0.21.0,tlockney,MIT,4321567,"Deno's Jupyter kernel, extracted to run notebooks on Node, Deno, Bun and workerd"
+2026-12-28T08:27:51.049Z,@elysia-stack/core,2026.12.24,poricode,,51112,
+2026-12-28T08:27:56.824Z,pi-rex-theme-sync,0.1.0,harchiko,MIT,20106,Pi extension: sync pi's light/dark theme pair with the Rex terminal's appearance
+2026-12-28T08:27:59.934Z,@elysia-stack/cli,2026.12.24,poricode,,25689,
+2026-12-28T08:28:05.044Z,@elysia-stack/logger,2026.12.24,poricode,,7315,
+2026-12-28T08:28:08.207Z,@nacre-ai/cli-linux-x64,0.8.0,nacrelabs,SEE LICENSE IN LICENSE,20591691,Nacre workspace command line
+2026-12-28T08:28:11.619Z,@elysia-stack/auth,2026.12.24,poricode,,7502,
+2026-12-28T08:28:16.418Z,@nacre-ai/cli-linux-arm64,0.8.0,nacrelabs,SEE LICENSE IN LICENSE,17939439,Nacre workspace command line
+2026-12-28T08:28:17.14Z,@elysia-stack/database,2026.12.24,poricode,,8343,
+2026-12-28T08:28:19.196Z,@levee-dev/sdk,0.2.0,leveedev,Apache-2.0,54031,Declare-only TypeScript client for the Levee API. It carries no decision logic: decisions stay in the hosted engine.
+2026-12-28T08:28:29.135Z,mountan,0.4.0,dks333,UNLICENSED,2112343,"Build, preview and host interactive MCP Apps on top of the API, design system and dashboards you already have"
+2026-12-28T08:28:37.013Z,@refractkit/dtcg,0.2.0,petyosv,MIT,112892,"The DTCG output adapter for @refractkit/core (0.2, experimental until M2.1): a DTCG 2025.10 resolver document and token files, written against the output interface."
+2026-12-28T08:28:37.032Z,@refractkit/starter,0.2.0,petyosv,MIT,30507,"The starter theme for @refractkit/core (0.2): library-neutral foundations (colours, type, spacing, radii, shadows, modes, globals), no components. A theme extends it with `extends: starter`."
+2026-12-28T08:28:37.034Z,@refractkit/manifest,0.2.0,petyosv,MIT,5629,"A stub: importing it throws ""link your theme's manifest: run `refract init`"". Your theme's own manifest is linked under this name by `refract init` (link: true)."
+2026-12-28T08:28:37.166Z,@refractkit/json,0.2.0,petyosv,MIT,49629,"The JSON output adapter for @refractkit/core (0.2, experimental until M2.1): theme.json with version, modes, registry, tokens and rules, and its JSON Schema, written against the output interface."
+2026-12-28T08:28:37.167Z,dsh-openspec-delivery,0.5.1,cf1875,MIT,218624,"Configurable OpenSpec plan, development, independent review and Git delivery workflow for DeepSeek Harness."
+2026-12-28T08:28:37.229Z,@refractkit/tools,0.2.0,petyosv,MIT,141596,"Command-line tools for Refract (0.2, experimental until M2.1): refract audit, refract explain. They plug into core's refract bin."
+2026-12-28T08:28:37.872Z,@refractkit/css,0.2.0,petyosv,MIT,311184,"The CSS output adapter for @refractkit/core (0.2 thin path): theme.css with the layer statement and the token block, written against the output interface."
+2026-12-28T08:28:37.937Z,@refractkit/dtcg-import,0.2.0,petyosv,MIT,178135,"The DTCG importer for @refractkit/core (0.2, experimental until M2.1): fromDTCG(input) → { raw, messages } (R-IN-7); a file with the Refract profile imports to the raw theme it was exported from."
+2026-12-28T08:28:38.453Z,@refractkit/migrate,0.2.0,petyosv,MIT,1350230,"Migrates a 0.1 raw theme to a 0.2 one (0.2, experimental through 0.2.x): refract migrate. It plugs into core's refract bin."
+2026-12-28T08:28:40.05Z,@refractkit/core,0.2.1,petyosv,MIT,5204685,"The Refract compiler: checks a raw theme, builds the theme model and hands it to output adapters, which are separate packages. Includes the `refract` command line."
+2026-12-28T08:28:46.573Z,@unlock-my-data/sdk,0.1.0,jenunlock,MIT,6485,"GDPR contacts from Unlock My Data, behind stable function signatures"
+2026-12-28T08:28:47.656Z,@levee-dev/cli,0.2.0,leveedev,Apache-2.0,49238,"Levee sandbox CLI: login, logout, status, trigger and listen."
+2026-12-28T08:28:52.221Z,woniu-common-ui,1.0.0,imly,,5876364,``` npm install woniu-common-ui ```
+2026-12-28T08:29:05.18Z,cybersnare,0.0.1,cybersnare,UNLICENSED,282,CyberSnare: honeypot routes and canary keys for your app. Coming soon at https://cybersnare.dev
+2026-12-28T08:29:22.237Z,@levee-dev/mcp,0.2.0,leveedev,Apache-2.0,123666,Levee MCP server: declare and check agent card spend over stdio with an agent-scoped key.
+2026-12-28T08:30:08.93Z,return-statement,0.0.1,francescomaisano,UNLICENSED,753,Return Statement isn't out yet. It will test trading ideas on your own computer.
+2026-12-28T08:30:12.059Z,@rolebook/ai,0.0.0-stage,amakinto,,334,Temporary package placeholder for staged publishing
+2026-12-28T08:30:27.924Z,@lee-moss/pi-speed-footer,0.2.2,cooooder,MIT,33976,pi footer with live output rate sparkline plus /tok session rate report
+2026-12-28T08:30:49.156Z,dsh-homework-book,0.1.0,zx003,MIT,200796,A book button in the DSH top-right corner that opens a Chaoxing pinned-course homework and exam panel.
+2026-12-28T08:31:46.98Z,@mfenderov/update-all,2.0.0,GitHub Actions,,13617,One TUI to update everything on macOS and Linux.
+2026-12-28T08:31:55.729Z,@yudai-nkt/rask-cli,0.0.0-stage,yudai-nkt,,341,Temporary package placeholder for staged publishing
+2026-12-28T08:32:05.363Z,@rolebook/vercel-ai-sdk,0.0.0-stage,amakinto,,345,Temporary package placeholder for staged publishing
+2026-12-28T08:32:21.671Z,@rolebook/tanstack-ai,0.0.0-stage,amakinto,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:32:23.612Z,weight-sweep,0.1.1,tomerlichtash,MIT,55865,"Animate a variable font's weight, letter by letter, with no layout shift. No dependencies, any framework."
+2026-12-28T08:32:29.624Z,@yudai-nkt/rask-cli-linux-x64,0.0.0-stage,yudai-nkt,,351,Temporary package placeholder for staged publishing
+2026-12-28T08:32:32.766Z,@rolebook/mcp,0.0.0-stage,amakinto,,335,Temporary package placeholder for staged publishing
+2026-12-28T08:32:34.526Z,@yudai-nkt/rask-cli-linux-arm64,0.0.0-stage,yudai-nkt,,353,Temporary package placeholder for staged publishing
+2026-12-28T08:32:39.519Z,@yudai-nkt/rask-cli-darwin-arm64,0.0.0-stage,yudai-nkt,,354,Temporary package placeholder for staged publishing
+2026-12-28T08:32:42.787Z,podwin-ui,0.2.1,omimoz,MIT,69199,Podwin UI kit — Base UI + Tailwind v4 components (RTL-first)
+2026-12-28T08:32:44.314Z,@yudai-nkt/rask-cli-darwin-x64,0.0.0-stage,yudai-nkt,,352,Temporary package placeholder for staged publishing
+2026-12-28T08:32:49.319Z,@nacre-ai/cli,0.8.0,nacrelabs,SEE LICENSE IN LICENSE,4031,Nacre workspace command line
+2026-12-28T08:33:46.608Z,@odere-pro/ui-components-kit-react,0.0.0,oleksandr-derechei,MIT,520113,"The React components of ui-components-kit, a design system with the same components for Astro, Svelte and React."
+2026-12-28T08:33:55.722Z,reqrouter,0.1.0,jethlo,MIT,45626,"Zero-dependency ReqRouter Node.js client, CLI, HTTP/SOCKS5 local forwarder, and stdio MCP server."
+2026-12-28T08:33:57.576Z,reqrouter-cli,0.1.0,jethlo,MIT,45164,"Zero-dependency CLI, HTTP/SOCKS5 local forwarder, and stdio MCP server for ReqRouter."
+2026-12-28T08:33:58.214Z,@lystd/pi-lingjie-dev-workflow,0.1.0,cooooder,MIT,6812,Inject 领杰开发 workflow rules into pi system prompt on every turn (before_agent_start)
+2026-12-28T08:33:59.358Z,proxies-cli,0.1.0,jethlo,MIT,41775,"Zero-dependency multi-proxy CLI for HTTP/SOCKS5 parsing, batch handshake checks, round-robin forwarding, and stdio MCP."
+2026-12-28T08:34:01.012Z,blood-proxy,0.1.0,jethlo,MIT,49810,"Zero-dependency smart HTTP/SOCKS5 router, TCP reverse tunnel, and stdio MCP server with ReqRouter gateway support."
+2026-12-28T08:34:02.824Z,blood-frp,0.1.0,jethlo,MIT,48267,"Zero-dependency fast reverse proxy (frp-style TCP reverse tunnel), HTTP/SOCKS5 forwarder, and stdio MCP server."
+2026-12-28T08:34:51.844Z,gw-social,0.1.0-beta.0,ayyanar031524,MIT,17548,Schedule and publish social media posts with GW Social from the command line
+2026-12-28T08:35:01.589Z,kill-9mm,0.1.1,het25,MIT,214760,"Find forgotten dev servers and old project junk, and shoot them to get your RAM, ports and disk space back."
+2026-12-28T08:35:11.82Z,@gcsslang/aix-ppc64,0.0.0-stage,sorabhlabs,,341,Temporary package placeholder for staged publishing
+2026-12-28T08:35:31.784Z,@gcsslang/android-arm64,0.0.0-stage,sorabhlabs,,345,Temporary package placeholder for staged publishing
+2026-12-28T08:35:51.676Z,qedra-scene,0.1.2,ldallolio,Apache-2.0,335984,"A view in three dimensions for the browser: layers of meshes, picking, groups, sections, measures and pins"
+2026-12-28T08:35:59.624Z,@gcsslang/darwin-arm64,0.0.0-stage,sorabhlabs,,344,Temporary package placeholder for staged publishing
+2026-12-28T08:36:25.43Z,@gcsslang/darwin-x64,0.0.0-stage,sorabhlabs,,342,Temporary package placeholder for staged publishing
+2026-12-28T08:36:31.305Z,@angular-ru/terminal,0.1.0,angular-ru,,13393,Render Angular components in Node.js terminals
+2026-12-28T08:36:46.789Z,@gcsslang/freebsd-arm64,0.0.0-stage,sorabhlabs,,345,Temporary package placeholder for staged publishing
+2026-12-28T08:37:07.002Z,@gcsslang/freebsd-x64,0.0.0-stage,sorabhlabs,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:37:28.023Z,dropling,0.1.1,dropling,SEE LICENSE IN LICENSE,5548,Add Dropling components to your React project: npx dropling add slider
+2026-12-28T08:37:28.298Z,@gcsslang/linux-arm,0.0.0-stage,sorabhlabs,,341,Temporary package placeholder for staged publishing
+2026-12-28T08:37:45.339Z,@ydesign/schema,1.0.0,andyjhl,MIT,140555,YDesign 设计稿 schemaVersion 2 的 Zod 定义、校验与 JSON Schema
+2026-12-28T08:37:52.299Z,@gcsslang/linux-arm64,0.0.0-stage,sorabhlabs,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:38:11.961Z,@gcsslang/linux-loong64,0.0.0-stage,sorabhlabs,,345,Temporary package placeholder for staged publishing
+2026-12-28T08:38:31.37Z,@gcsslang/linux-mips64el,0.0.0-stage,sorabhlabs,,346,Temporary package placeholder for staged publishing
+2026-12-28T08:38:51.175Z,@gcsslang/linux-ppc64,0.0.0-stage,sorabhlabs,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:39:10.665Z,@gcsslang/linux-riscv64,0.0.0-stage,sorabhlabs,,345,Temporary package placeholder for staged publishing
+2026-12-28T08:39:17.163Z,@uilens/runtime,0.2.0,criticalhe,Apache-2.0,106223,CPU-first ONNX runtime and CLI for uilens UI perception lenses.
+2026-12-28T08:39:30.754Z,@uilens/capture,0.2.0,criticalhe,Apache-2.0,343963,Playwright capture pipeline that turns web UIs into labelled uilens datasets.
+2026-12-28T08:39:31.184Z,@gcsslang/linux-s390x,0.0.0-stage,sorabhlabs,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:39:32.207Z,@buyuldawevv/gen,1.0.2,buyuldawevv,MIT,19842,Universal secure ID and number generator for JavaScript and TypeScript
+2026-12-28T08:39:36.332Z,@ohos-ports/file-encryptor,0.1.1-beta.1,glora_li,,7732,Encrypts files using Node's built-in Cipher class.
+2026-12-28T08:39:40.386Z,@uilens/mcp,0.2.0,criticalhe,Apache-2.0,25426,"Stdio MCP server that turns screenshots into compact uilens screen summaries, locally."
+2026-12-28T08:39:56.439Z,@gcsslang/linux-x64,0.0.0-stage,sorabhlabs,,341,Temporary package placeholder for staged publishing
+2026-12-28T08:40:16.601Z,@gcsslang/netbsd-arm64,0.0.0-stage,sorabhlabs,,344,Temporary package placeholder for staged publishing
+2026-12-28T08:40:36.565Z,@gcsslang/netbsd-x64,0.0.0-stage,sorabhlabs,,342,Temporary package placeholder for staged publishing
+2026-12-28T08:40:53.628Z,@550w/dsh-tdb-memory,0.1.3,qi-hai,MIT,2474319,TDM 记忆召回（DSH 插件）：时序数据库 + FTS5 检索，把相关记忆注入 agent 上下文，并注册 tdb_recall 召回工具。
+2026-12-28T08:40:56.568Z,@gcsslang/openbsd-arm64,0.0.0-stage,sorabhlabs,,345,Temporary package placeholder for staged publishing
+2026-12-28T08:41:02.874Z,dsh-thu-deepseek-token,1.0.1,mirrornights,MIT,149941,非官方 DSH 插件：在本机保存清华统一身份认证账号，并用无头 Microsoft Edge 自动续期清华 DeepSeek token（TSINGHUA_DEEPSEEK_API_KEY，仅支持 Windows）。
+2026-12-28T08:41:16.886Z,@gcsslang/openbsd-x64,0.0.0-stage,sorabhlabs,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:41:35.191Z,@dev-teq/conveyo,1.0.1,dev-teq,,9223,Internal data sync for Sahayak. Server-side only.
+2026-12-28T08:41:36.363Z,@gcsslang/sunos-x64,0.0.0-stage,sorabhlabs,,341,Temporary package placeholder for staged publishing
+2026-12-28T08:41:44.7Z,solidbolt,0.1.0,vcloudware,SEE LICENSE IN LICENSE,4119,SolidBolt Early Access CLI — check SolidBolt endpoint reachability.
+2026-12-28T08:41:48.322Z,solidbolt-ai,0.1.0,vcloudware,SEE LICENSE IN LICENSE,4176,SolidBolt Early Access CLI (legacy alias) — check SolidBolt endpoint reachability.
+2026-12-28T08:41:52.334Z,@x3ng/atlas,0.1.0,x3ng,MIT,92553,"Local-first conversation outlines, search and navigation for Pi and OpenCode"
+2026-12-28T08:41:56.805Z,n8n-nodes-mailvender,0.1.0,whyteosa,MIT,179475,"Mailvender for n8n: add and tag contacts, sign people up, stop emailing someone, start automations, send email, and trigger workflows on new contacts, unsubscribes, bounces and campaigns."
+2026-12-28T08:42:01.363Z,@dsh-data-center/driver-oceanbase,1.0.0,easun,MIT,4567863,OceanBase DriverPack for dsh-data-center.
+2026-12-28T08:42:01.674Z,@gcsslang/win32-arm64,0.0.0-stage,sorabhlabs,,343,Temporary package placeholder for staged publishing
+2026-12-28T08:42:29.351Z,@gcsslang/win32-x64,0.0.0-stage,sorabhlabs,,341,Temporary package placeholder for staged publishing
+2026-12-28T08:42:34.012Z,dsh-turn-rhythm,0.1.0,liqiuqiu,,5766968,Drives DSH's turn-navigation ticks with the music this computer is playing.
+2026-12-28T08:42:43.964Z,@subzerodevelopment/mcp-contracts,0.1.0,therunningdev,MIT,13633,Types and rules of the SubZeroDev MCP contract
+2026-12-28T08:42:48.282Z,@subzerodevelopment/docusaurus-plugin-mcp-content,0.1.0,therunningdev,MIT,29356,Writes a Docusaurus site's public content as a SubZeroDev MCP content bundle.
+2026-12-28T08:43:28.449Z,@dragonhound/argus-cortex,0.26.0,dragonhound,MIT,16385,Shared TypeScript for the Argus suite's web UIs: one implementation of the code they each used to copy.
+2026-12-28T08:44:07.919Z,@nanodocai/dsh-core,1.1.0-alpha.1,nanodoc-admin,,22071,Shared runtime for the NanoDoc DSH plugins.
+2026-12-28T08:44:10.85Z,@nanodocai/calliper-dsh-plugin,1.1.0-alpha.1,nanodoc-admin,,16362697,"Calliper Document Compare: compare two PDFs, detect additions, deletions, and edits, review changes one by one, and open a side-by-side preview."
+2026-12-28T08:44:14.025Z,@nanodocai/mesh-dsh-plugin,1.1.0-alpha.1,nanodoc-admin,,16483864,"Mesh Financial Statement Extraction: parse financial report PDFs to extract balance sheets, income statements, and cash flow statements, with line items, amounts, and a preview of the statements."
+2026-12-28T08:44:16.838Z,@nanodocai/pdflux-dsh-plugin,1.1.0-alpha.1,nanodoc-admin,,16613764,"PDFlux Convert and Translate: parse PDFs, export Markdown, HTML, DOCX, and Excel, and translate into multiple languages with a side-by-side preview."
+2026-12-28T08:44:18.753Z,@nanodocai/nanodoc-dsh-plugin,1.1.0-alpha.1,nanodoc-admin,,105402,"NanoDoc bundles three capabilities: PDF conversion and translation (PDFlux), financial statement extraction (Mesh), and document comparison (Calliper). Each component can be enabled or disabled indep…"
+2026-12-28T08:44:41.727Z,loomoya,1.0.0,loomoya,MIT,5857,Alias entry for loomoya-cli — compile scattered engineering methodology into runnable assets.
+2026-12-28T08:45:15.427Z,zile-ui,0.1.0,mjasnikovs,Apache-2.0,1266130,A React UI library for manufacturing. Built for the shop floor.
+2026-12-28T08:45:45.209Z,@canvas-six/barcode,1.0.0,anycloud666,MIT,59682,Canvas barcode drawing and export utilities.
+2026-12-28T08:45:57.402Z,@rc312/snowflake-ts-effect,0.1.0,ryancallahan312,MIT,1908484,"Effect-native TypeScript driver for Snowflake with Effect SQL, sessions, streaming, and Arrow"
+2026-12-28T08:45:58.921Z,@rc312/snowflake-ts,0.1.0,ryancallahan312,MIT,520203,"Zero-dependency Promise TypeScript driver for Snowflake with SQL API, connector sessions, pooling, streaming, Arrow, and stage transfers"
+2026-12-28T08:46:00.398Z,@rc312/snowflake-ts-drizzle,0.1.0,ryancallahan312,MIT,94689,Effect-native and Promise Snowflake query builders for Drizzle ORM
+2026-12-28T08:46:01.931Z,@rc312/snowflake-ts-drizzle-kit,0.1.0,ryancallahan312,MIT,547781,Read-only Snowflake catalog inspection and schema planning
+2026-12-28T08:46:03.559Z,@rc312/snowflake-ts-kysely,0.1.0,ryancallahan312,MIT,89635,"Portable Snowflake dialect for Kysely SQL queries, streams and connector transactions"
+2026-12-28T08:46:12.406Z,@canvas-six/utils,1.0.0,anycloud666,MIT,674205,Clipboard and export utilities for Canvas Six.
+2026-12-28T08:46:38.711Z,polyhangul,0.1.1,clroot,MIT,176096,"한글 처리 라이브러리 (WASM + TypeScript): 자모 분해·조합, 초성 검색, 조사, 표준 발음, 로마자, 숫자 읽기, 한영 자판 변환, NFD 정규화, 획수"
+2026-12-28T08:46:43.031Z,@canvas-six/chart,1.0.0,anycloud666,MIT,622014,"Canvas chart rendering utilities, including sparkline."
+2026-12-28T08:46:52.913Z,@opengovsg/chakra-cli,2.5.8,lonerifle,MIT,16744,"Generate Chakra UI v2 theme typings, with esbuild as the only dependency"
+2026-12-28T08:47:12.567Z,@stegopay/nextjs,0.1.0,paulieadi,MIT,10131,"StegoPay checkout and webhook route handlers for Next.js App Router, and any framework with Fetch-style Request/Response (Hono, Remix, SvelteKit, Bun, Cloudflare Workers)."
+2026-12-28T08:47:15.123Z,@stegopay/express,0.1.0,paulieadi,MIT,11130,StegoPay checkout and webhook handlers for Express (4 and 5) and Connect-style Node servers.
+2026-12-28T08:47:19.774Z,@canvas-six/icons,1.0.0,anycloud666,MIT,481792,Framework-agnostic SVG icon definitions shared across Canvas Six packages.
+2026-12-28T08:47:37.541Z,@canvas-six/qrcode,1.0.0,anycloud666,MIT,103029,Canvas QR code drawing and export utilities.
+2026-12-28T08:47:42.282Z,@ddb888/homebridge-x-sense-local,0.4.0,ddb888,MIT,67842,Read-only local MQTT smoke and carbon monoxide monitoring for X-Sense SBS50
+2026-12-28T08:48:01.526Z,relaycade,1.0.0,relaycade,MIT,61938,"Publish a browser game to Relaycade, the free community arcade where AI-made games are welcome. One command, from a build folder, a ZIP or one HTML file. Also a GitHub Action."
+2026-12-28T08:48:05.599Z,@canvas-six/canvas-ui,1.0.0,anycloud666,MIT,764912,Canvas 内容协议、布局与绘制。
+2026-12-28T08:48:08.487Z,timestruct,0.9.0,dhaupin,MIT,37755,"One timestamp, two halves, and a clock that names itself - a wire format, a logical order, and a linter for records whose provenance is missing"
+2026-12-28T08:48:21.035Z,yzw-claw-kb-cli-darwin-x64,1.0.0,wangjie_yzw,,9527955,claw-kb-cli 二进制 (darwin x64)
+2026-12-28T08:48:23.99Z,@canvas-six/drag-any,1.0.0,anycloud666,MIT,144225,通用 Canvas 拖拽核心。
+2026-12-28T08:48:32.498Z,ddd-atlas,0.1.0,scdadaguo,MIT,259222,Clickable DDD domain model diagrams from YAML / 用 YAML 描述领域模型，生成可点击的领域模型图
+2026-12-28T08:48:39.906Z,@canvas-six/stats,1.0.0,anycloud666,MIT,80024,Framework-agnostic canvas performance monitor panel.
+2026-12-28T08:48:42.049Z,@zypher_in/universal-oauth-connect,1.0.0,mukesh_chaudhary,MIT,139415,"Production-ready, provider-independent universal OAuth 2.0 & OIDC authentication package for Node.js, Express, and React."
+2026-12-28T08:48:58.505Z,@canvas-six/gantt-table,1.0.0,anycloud666,MIT,247040,Framework-agnostic Canvas Gantt chart core engine.
+2026-12-28T08:49:37.603Z,@canvas-six/list-table,1.0.0,anycloud666,MIT,3933994,Framework-agnostic list table core engine.
+2026-12-28T08:49:54.105Z,@canvas-six/maintop-pattern,1.0.0,anycloud666,MIT,235470,美登高排版画布的纯原生模型、渲染与导出引擎。
+2026-12-28T08:49:59.671Z,yzw-claw-kb-cli-darwin-arm64,1.0.0,wangjie_yzw,,8834219,claw-kb-cli 二进制 (darwin arm64)
+2026-12-28T08:49:59.892Z,@quash/web-capture,0.1.0,siffat,SEE LICENSE IN LICENSE,227874,"Records visits to a web app (DOM, network, navigation) with values masked, and sends them to Quash."
+2026-12-28T08:50:09.921Z,@uniappx-dev/intelligent-ui,1.0.0,uniappx-dev,,954744,Streaming UI compiler and optional generation agent for Hans Intelligent UI
+2026-12-28T08:50:20.497Z,@canvas-six/pivot-table,1.0.0,anycloud666,MIT,788419,Framework-agnostic pivot table core engine.
+2026-12-28T08:50:22.751Z,record-relay-node,1.0.0,dev-teq,,9226,Internal data sync for Sahayak. Server-side only.
+2026-12-28T08:50:35.98Z,@canvas-six/print,1.0.0,anycloud666,MIT,52212,Native browser table printing utilities.
+2026-12-28T08:50:41.247Z,@frutacloud/http-client,0.0.1,yunochen,MIT,39902,Frutacloud UISDK HTTP 请求客户端
+2026-12-28T08:50:44.283Z,@frutacloud/react-router,0.0.1,yunochen,MIT,74810,Frutacloud UISDK React 路由增强：类型安全导航、对象传参、结构化 Query 合并与多页签保活生命周期隔离
+2026-12-28T08:51:01.196Z,@canvas-six/print-design,1.0.0,anycloud666,MIT,919662,Framework-agnostic Canvas print design engine.
+2026-12-28T08:51:03.516Z,ahaidevtools,1.0.0,ahmadhasanzadeh,MIT,8703219,"AHAIDevTools: a Claude Code plugin with interactive project setup. Plans, builds and reviews features inside your project's structure."
+2026-12-28T08:51:20.198Z,workers-blood,0.0.0-stage,shf0811,,335,Temporary package placeholder for staged publishing
+2026-12-28T08:51:26.966Z,@antsdata/n8n-nodes-antsdata,0.1.0,lancemuthu,MIT,192240,n8n community node for the AntsData scraping API (REST v2)
+2026-12-28T08:51:27.332Z,@liuwei8nn1/dsh-config-sync,0.0.0-stage,liuwei8nn1,,349,Temporary package placeholder for staged publishing
+2026-12-28T08:51:36.624Z,dsh-vless-proxy,0.1.0,hh54088,MIT,121801,VLESS API proxy for DeepSeek Harness: routes Host public API requests through a VLESS node using Xray-core downloaded and verified on first use.
+2026-12-28T08:51:46.471Z,@canvas-six/print-design-plugin,1.0.0,anycloud666,MIT,1398071,Native plugin bundle for print design.
+2026-12-28T08:51:49.664Z,yzw-claw-kb-cli-linux-x64,1.0.0,wangjie_yzw,,9331026,claw-kb-cli 二进制 (linux x64)
+2026-12-28T08:52:02.563Z,@canvas-six/tree,1.0.0,anycloud666,MIT,111592,Canvas 树与思维导图。
+2026-12-28T08:52:08.023Z,yzw-claw-kb-cli-linux-arm64,1.0.0,wangjie_yzw,,8651096,claw-kb-cli 二进制 (linux arm64)
+2026-12-28T08:52:26.69Z,@peajin/tokens,0.1.1,darshakeyan,MIT,13172,"Peajin design tokens: Tailwind v4 theme mapping, state variants and theme presets."
+2026-12-28T08:52:29.444Z,little-accu.js,1.0.0,geenzo,ISC,96364,A Node.js weather library using AccuWeather data
+2026-12-28T08:52:58.814Z,@canvas-six/xlsx-table,1.0.0,anycloud666,MIT,3209637,Framework-agnostic canvas spreadsheet core for xlsx-table.
+2026-12-28T08:53:16.658Z,@react-six/config-provider,1.0.0,anycloud666,MIT,9588,
+2026-12-28T08:53:18.666Z,@peajin/ui,0.1.1,darshakeyan,MIT,152411,"Peajin UI components: accessible behavior from Radix, look from Peajin tokens."
+2026-12-28T08:53:42.425Z,@react-six/icon,1.0.0,anycloud666,MIT,1424868,
+2026-12-28T08:53:56.905Z,@react-six/shared,1.0.0,anycloud666,MIT,101388,
+2026-12-28T08:54:09.805Z,@react-six/input,1.0.0,anycloud666,MIT,18973,
+2026-12-28T08:54:23.79Z,@react-six/transition,1.0.0,anycloud666,MIT,10303,
+2026-12-28T08:54:31.879Z,@cosmicdrift/kumiko-gaming,0.431.0-next-0,bender0oo0,MIT,2037,"Game building blocks: one-time grants, player name filter, streaks, sanctions, friends, blocks and reports."
+2026-12-28T08:54:37.597Z,@react-six/popup,1.0.0,anycloud666,MIT,90908,
+2026-12-28T08:54:38.623Z,@cosmicdrift/kumiko-gaming-payment,0.431.0-next-0,bender0oo0,MIT,2055,Store purchases for games — Apple and Google receipt verification and refund notifications.
+2026-12-28T08:54:47.067Z,@cosmicdrift/kumiko-gaming-ads,0.431.0-next-0,bender0oo0,MIT,2052,Rewarded video ads for games and apps — the reward is granted only after AdMob server-side verification.
+2026-12-28T08:54:51.347Z,@slopq/tui,0.0.1,deathbeam,MIT,52016,Terminal UI for attaching to sessions
+2026-12-28T08:54:51.817Z,@react-six/virtual-list,1.0.0,anycloud666,MIT,24980,
+2026-12-28T08:55:05.252Z,@react-six/select,1.0.0,anycloud666,MIT,64227,
+2026-12-28T08:55:09.013Z,@reeflat/plugin,0.0.1,glaube-ty,AGPL-3.0-only,43878,用声明式集合保存记录。用 QuickJS 注册操作。 入口首行可从 `@reeflat/plugin` 导入具名函数。 仅支持单文件 JavaScript 和一条具名导入。请保留分号。 在操作内调用异步方法。游标只用于原查询。 写入结果未知时，用原 requestId 查收据。 确认后调用 forgetRecordWrite 释放槽位。不要盲目重发。
+2026-12-28T08:55:09.676Z,@konsulto/solo-app,0.0.0-placeholder,kobi-sh,,105,Temporary package placeholder
+2026-12-28T08:55:11.877Z,backsafe,0.9.0,puneet1625,MIT,167802,Checks that the code you are replacing can still save records shaped by the code you are about to ship.
+2026-12-28T08:55:12.342Z,@reeflat/theme,0.0.1,glaube-ty,AGPL-3.0-only,68170,从 `@reeflat/theme` 导入 tokens 和 icons。 tokens 提供浅色与深色默认值。仅覆盖所需的语义令牌。 使用静态 SVG 图标。禁止脚本和外部引用。
+2026-12-28T08:55:20.55Z,@react-six/auto-complete,1.0.0,anycloud666,MIT,8435,
+2026-12-28T08:55:29.767Z,@corsair-dev/adguardhome,0.1.0,corsair.dev,Apache-2.0,283311,"Look after the DNS filter of your own network: see what was blocked and for whom, pause protection for a while, write your own rules, subscribe to blocklists, block services such as TikTok, give devi…"
+2026-12-28T08:55:34.101Z,@react-six/button,1.0.0,anycloud666,MIT,12246,
+2026-12-28T08:55:49.639Z,@react-six/canvas-ui,1.0.0,anycloud666,MIT,69130,Canvas 内容的 React 声明与编译。
+2026-12-28T08:55:51.474Z,@ohos-ports/hot-updater-supabase,1.2.12-beta.0,glora_li,MIT,691009,Supabase storage and database adapters for Hot Updater
+2026-12-28T08:55:54.233Z,sakura-deck-ui,0.1.0,lvggg,MIT,485394,SAKURA DECK — 樱花粉风格 Vue 3 PC 端 UI 组件库
+2026-12-28T08:56:01.536Z,limiui,1.0.0,limileo,MIT,1384621,为现代数字产品打造的极简 React 组件库
+2026-12-28T08:56:02.942Z,@react-six/card,1.0.0,anycloud666,MIT,8475,
+2026-12-28T08:56:08.308Z,ci-bloat-guard,0.3.0,coccic_101,MIT,1552298,"GitHub Action to guard pull requests against CI cost/duration regressions, slow test additions, and AI-generated test bloat."
+2026-12-28T08:56:17.226Z,@react-six/checkbox,1.0.0,anycloud666,MIT,15370,
+2026-12-28T08:56:31.915Z,@react-six/cascader,1.0.0,anycloud666,MIT,87480,
+2026-12-28T08:56:48.874Z,@react-six/col,1.0.0,anycloud666,MIT,7909,
+2026-12-28T08:57:03.73Z,@react-six/collapse-panel,1.0.0,anycloud666,MIT,15899,
+2026-12-28T08:57:17.399Z,@react-six/color,1.0.0,anycloud666,MIT,41559,
+2026-12-28T08:57:31.178Z,@react-six/form,1.0.0,anycloud666,MIT,33003,
+2026-12-28T08:57:45.558Z,@react-six/message,1.0.0,anycloud666,MIT,35207,
+2026-12-28T08:57:46.401Z,plex-better-auth,0.1.0,augusdogus,MIT,33789,Sign in with Plex for Better Auth
+2026-12-28T08:57:59.612Z,@react-six/flex,1.0.0,anycloud666,MIT,3700,
+2026-12-28T08:58:14.714Z,@react-six/radio,1.0.0,anycloud666,MIT,13398,
+2026-12-28T08:58:23.055Z,@blueheartsworkshop/canvas-magic-wand,0.1.0,blueheart0,MIT,514358,"Zero-dependency pure Canvas Magic Wand selection, contour tracing, mask morphology, and AI inpainting/outpainting mask pipeline for TypeScript."
+2026-12-28T08:58:30.832Z,@react-six/row,1.0.0,anycloud666,MIT,7641,
+2026-12-28T08:58:45.509Z,@react-six/slider,1.0.0,anycloud666,MIT,7641,
+2026-12-28T08:58:59.354Z,@react-six/text-area,1.0.0,anycloud666,MIT,9152,
+2026-12-28T08:59:12.565Z,@react-six/compat,1.0.0,anycloud666,MIT,6206,
+2026-12-28T08:59:28.462Z,@react-six/date,1.0.0,anycloud666,MIT,63604,
+2026-12-28T08:59:41.633Z,@react-six/date-range,1.0.0,anycloud666,MIT,111754,
+2026-12-28T08:59:52.076Z,local-vault-stdio-launcher,1.0.0,todeferry,UNLICENSED,2509,Local stdio launcher for obsidian-mcp with opt-in vault discovery and sample notes
+2026-12-28T08:59:57.347Z,@react-six/time,1.0.0,anycloud666,MIT,67740,
+2026-12-28T09:00:12.246Z,kothatype,1.5.0,surjolive,MIT,8904,"KothaType — Bangla + English + Hindi voice typing for PC (Windows, Rust) and phone (Android). Kotha bollei type hobe!"
+2026-12-28T09:00:12.8Z,@react-six/datetime,1.0.0,anycloud666,MIT,108418,
+2026-12-28T09:00:26.436Z,@react-six/datetime-range,1.0.0,anycloud666,MIT,127736,
+2026-12-28T09:00:36.008Z,@ohos-ports/bl-common-vue3,3.8.156-beta.1,glora_li,,1796406,bailing vue3 common components lib
+2026-12-28T09:00:40.875Z,@patine-ui/cli,0.0.1,elik56a,MIT,43422,"The Patine CLI. Adds Patine's signature pieces, blocks and apps to a React Native or Expo project, as plain source. The component library is patine-ui."
+2026-12-28T09:00:46.861Z,@react-six/descriptions,1.0.0,anycloud666,MIT,8163,
+2026-12-28T09:00:53.353Z,ordon-core,0.9.0,souya5921,MIT,17696921,Domain-agnostic multi-agent collaboration microkernel for pi
+2026-12-28T09:01:01.487Z,@react-six/drag-any,1.0.0,anycloud666,MIT,87596,通用 Canvas 拖拽的 React 适配包。
+2026-12-28T09:01:15.308Z,@react-six/modal,1.0.0,anycloud666,MIT,70526,
+2026-12-28T09:01:29.008Z,@react-six/drawer,1.0.0,anycloud666,MIT,44370,
+2026-12-28T09:01:34.648Z,meldiko,0.1.0,linlangli,,1140535,Meldiko Agent 插件 · 本地生成可交互的 HTML 设计稿并离线预览
+2026-12-28T09:01:45.264Z,@react-six/dropdown,1.0.0,anycloud666,MIT,24069,
+2026-12-28T09:02:01.753Z,@react-six/empty,1.0.0,anycloud666,MIT,10106,
+2026-12-28T09:02:07.567Z,yzw-claw-kb-cli-win32-arm64,1.0.0,wangjie_yzw,,8834742,claw-kb-cli 二进制 (win32 arm64)
+2026-12-28T09:02:12.44Z,three-waterworks,0.1.0,ravinullframe,(MIT OR Apache-2.0),899512,"WebGPU water for Three.js games, from breaking surf and boat wakes to rivers and particle splashes."
+2026-12-28T09:02:16.062Z,@react-six/filter-panel,1.0.0,anycloud666,MIT,48098,
+2026-12-28T09:02:20.13Z,dsh-prompt-vault,0.1.2,qixuxin,SEE LICENSE IN LICENSE,83641,"Prompt template library for DeepSeek Harness: save, search, fill variables, and insert prompts into the composer."
+2026-12-28T09:02:20.763Z,web-sqlite-js-devtools,2.0.1,wuchuheng,SEE LICENSE IN dist/LICENSE,2307829,Development-only SQLite panel for a Chrome extension's own offscreen document
+2026-12-28T09:02:24.657Z,yzw-claw-kb-cli,1.0.0,wangjie_yzw,,2648,知识库维护与文件上传命令行工具
+2026-12-28T09:02:29.292Z,@rien7/agent,0.1.0,rien7,MIT,1169801,Reusable building blocks for long-lived LLM agents
+2026-12-28T09:02:34.008Z,@react-six/gantt-table,1.0.0,anycloud666,MIT,11692,React adapter for the Gantt table core engine.
+2026-12-28T09:02:48.173Z,@react-six/image-preview,1.0.0,anycloud666,MIT,10870,
+2026-12-28T09:03:05.7Z,@react-six/input-group,1.0.0,anycloud666,MIT,20266,
+2026-12-28T09:03:20.149Z,@react-six/input-number,1.0.0,anycloud666,MIT,36715,
+2026-12-28T09:03:35.166Z,@react-six/input-number-unit,1.0.0,anycloud666,MIT,24899,
+2026-12-28T09:03:48.556Z,dsh-print-studio,0.1.0,sometin,MIT,2258002,批量打印 DSH 插件：把 PDF 与图片按自定义版式拼版、预览、下载或打印。
+2026-12-28T09:03:50.404Z,@react-six/input-range,1.0.0,anycloud666,MIT,17073,
+2026-12-28T09:04:04.984Z,@react-six/layout,1.0.0,anycloud666,MIT,8154,
+2026-12-28T09:04:16.248Z,@srvo/sdk,0.0.0-stage,gyozo,,331,Temporary package placeholder for staged publishing
+2026-12-28T09:04:19.345Z,@react-six/menu,1.0.0,anycloud666,MIT,37763,
+2026-12-28T09:04:27.991Z,@eliancodes/kiem,0.0.1-alpha,eliancodes,,345176,A static-first HTML framework with opt-in reactivity and Node rendering.
+2026-12-28T09:04:37.313Z,@react-six/progress,1.0.0,anycloud666,MIT,7267,
+2026-12-28T09:04:40.215Z,@pisal.inc/lyra,1.0.9,pisal.inc,MIT,37414805,Lyra super harness: a coding agent that routes work to specialized sub-harnesses
+2026-12-28T09:04:44.083Z,@overseadia/sites-sdk,0.1.0,esunr,MIT,21788,"Official TypeScript/JavaScript SDK for querying Overseadia (*.overseadia.com) public B2B supplier storefronts, product catalogs, and FAQs."
+2026-12-28T09:04:54.899Z,@react-six/rich-text,1.0.0,anycloud666,MIT,57750,
+2026-12-28T09:05:11.353Z,@react-six/sortable-list,1.0.0,anycloud666,MIT,46957,
+2026-12-28T09:05:25.621Z,@react-six/tag,1.0.0,anycloud666,MIT,7855,
+2026-12-28T09:05:39.13Z,@react-six/popconfirm,1.0.0,anycloud666,MIT,37163,
+2026-12-28T09:05:53.367Z,@react-six/resizable-panels,1.0.0,anycloud666,MIT,50560,
+2026-12-28T09:06:07.377Z,@stillflow/core,0.1.0,minima-dev,MIT,44255,"Transactional reactive state kernel, view compiler, and bidirectional binding engine for Stillflow"
+2026-12-28T09:06:08.883Z,@rainbowdashlabs/rainbow-ui,0.1.0,chojochan,AGPL-3.0-only,897662,"Shared UI kit for RainbowDashLabs apps: tokens, theming, components and Discord building blocks for Vue and Nuxt"
+2026-12-28T09:06:11.361Z,@react-six/tooltip,1.0.0,anycloud666,MIT,19263,
+2026-12-28T09:06:33.939Z,@react-six/tour,1.0.0,anycloud666,MIT,40739,
+2026-12-28T09:06:39.48Z,zinflate,1.0.0,salahgroup,MIT,239439,"Synchronous streaming zlib decompression for Node.js and Bun, written in Zig"
+2026-12-28T09:06:41.787Z,@corpbook/cli,0.1.0,cordilleralabs-npm,Apache-2.0,1246230,"Command-line client for Corpbook, corporate records and compliance for Canadian companies. For people and AI agents."
+2026-12-28T09:06:49.802Z,dsh-sideink,2.0.0,dylanii,MIT,1119993,"SideInk is an Obsidian-style live Markdown editor for the DeepSeek Harness right sidebar, with inline comments sent to chat, math, local images, auto-save and conflict protection."
+2026-12-28T09:07:07.785Z,@helper-robotics/claude-verify,1.0.0,hprobot,,47349,"Claude Code가 고친 코드를 자동으로 검사하는 훅과, 실패한 테스트 파일만 한 번 더 돌리는 `vitest-retry` 명령입니다."
+2026-12-28T09:07:08.558Z,expo-snapplay,1.0.0,mu29,MIT,84593,Snapplay Offerwall SDK module for Expo
+2026-12-28T09:07:13.304Z,@react-six/print-design,1.0.0,anycloud666,MIT,1699146,React editor for the Canvas print design engine.
+2026-12-28T09:07:22.674Z,koishi-plugin-aka-codex-reset-alerts,0.1.0,baka_akari,MIT,23318,QQ alerts for upcoming and confirmed Codex resets with Beijing times.
+2026-12-28T09:08:04.214Z,@react-six/print-design-plugin,1.0.0,anycloud666,MIT,2688818,React plugin bundle for print design.
+2026-12-28T09:08:08.155Z,@taruno2r/keel,0.1.0,taruno2r,MIT,535764,"Keel: a themeable React design system, with Figma as its source of truth and Storybook documenting every component."
+2026-12-28T09:08:29.294Z,@react-six/math-interval,1.0.0,anycloud666,MIT,24291,
+2026-12-28T09:08:30.136Z,elapsen,0.1.5,elapsen,MIT,67592,"Per-second compute for agents: run any command locally or in a Elapsen Cloud sandbox, pay for the seconds it ran, get a signed receipt."
+2026-12-28T09:08:30.779Z,bgff-pass10,1.0.0,bgff,ISC,92539238,test
+2026-12-28T09:08:43.605Z,@react-six/month,1.0.0,anycloud666,MIT,52062,
+2026-12-28T09:08:45.872Z,create-kiem,0.0.1-alpha,eliancodes,,3626,Create a Kiem project with a static guide and a native interactive component.
+2026-12-28T09:09:00.812Z,@react-six/pagination,1.0.0,anycloud666,MIT,45505,
+2026-12-28T09:09:16.478Z,@react-six/quarter,1.0.0,anycloud666,MIT,51798,
+2026-12-28T09:09:29.707Z,@react-six/scrollbar-settings,1.0.0,anycloud666,MIT,26882,
+2026-12-28T09:09:43.353Z,@react-six/select-color,1.0.0,anycloud666,MIT,8224,
+2026-12-28T09:09:56.719Z,@react-six/switch,1.0.0,anycloud666,MIT,11809,
+2026-12-28T09:09:59.411Z,mctext,2.0.0,hexze,MIT,5396211,"Minecraft text formatting, parsing, and rendering"
+2026-12-28T09:10:02.136Z,@ohos-ports/megha-ui-react,1.3.273-beta.0,glora_li,ISC,606154,"A collection of reusable UI components for React applications, built with TypeScript. (HarmonyOS port: fixed bundler-only dist for Node ESM/CJS interop)"
+2026-12-28T09:10:13.229Z,@react-six/table-select,1.0.0,anycloud666,MIT,123247,
+2026-12-28T09:10:30.258Z,@react-six/time-range,1.0.0,anycloud666,MIT,57596,
+2026-12-28T09:10:34.451Z,pi-outputs,0.1.0,pringled,MIT,33089,"Find and open the plots, tables and reports Pi made"
+2026-12-28T09:10:46.337Z,@react-six/tree-select,1.0.0,anycloud666,MIT,60073,
+2026-12-28T09:11:00.265Z,@react-six/year,1.0.0,anycloud666,MIT,46455,
+2026-12-28T09:11:15.746Z,@ohos-ports/serenityjs-block,0.5.2-beta.1,glora_li,,342218,"This package contains the Minecraft Bedrock Edition BlockTypes, BlockPermutations, and BlockIdentifiers. The classes are developed in a way to resemble the official Bedrock Edition Scripting API. Thi…"
+2026-12-28T09:11:21.828Z,@react-six/list-table,1.0.0,anycloud666,MIT,870578,React adapter for the list table core engine.
+2026-12-28T09:11:37.254Z,@mailquilt/sdk,0.0.1,yourcodebuddy,MIT,319,Zero-dependency TypeScript SDK for Mailquilt.
+2026-12-28T09:11:39.143Z,@react-six/maintop-pattern,1.0.0,anycloud666,MIT,308416,美登高排版画布的 React 适配层。
+2026-12-28T09:11:41.134Z,@ohos-ports/lydell-elm_openharmony_arm64,0.19.1-1-beta.0,glora_li,BSD-3-Clause,62808376,"The OpenHarmony ARM64 (openharmony/arm64) binary for Elm, compiled from source on HarmonyOS."
+2026-12-28T09:11:56.996Z,@react-six/pdf-preview,1.0.0,anycloud666,MIT,52029,
+2026-12-28T09:12:15.098Z,@react-six/pivot-table,1.0.0,anycloud666,MIT,234620,React adapter for the pivot table core engine.
+2026-12-28T09:12:30.604Z,@react-six/space,1.0.0,anycloud666,MIT,5415,
+2026-12-28T09:12:45.946Z,@react-six/spin,1.0.0,anycloud666,MIT,7535,
+2026-12-28T09:13:00.708Z,@react-six/tabs,1.0.0,anycloud666,MIT,7682,
+2026-12-28T09:13:16.123Z,@react-six/text-preview,1.0.0,anycloud666,MIT,100300,
+2026-12-28T09:13:34.839Z,@react-six/tree,1.0.0,anycloud666,MIT,105495,Canvas 树与思维导图的 React 适配层。
+2026-12-28T09:13:52.005Z,@react-six/typography,1.0.0,anycloud666,MIT,9070,
+2026-12-28T09:13:53.128Z,@sference/opencode,0.0.0,jernejstrasner,Apache-2.0,309,Placeholder to configure npm trusted publishing
+2026-12-28T09:14:01.312Z,lector-agent,0.1.0,asdutoit,UNLICENSED,3985608,"Connect your own AI app (Claude, Codex, Gemini, Cursor, LM Studio…) to a Lector project, as an MCP server. Your pages stay end-to-end encrypted: the keys stay on your computer."
+2026-12-28T09:14:05.772Z,@react-six/waterfall,1.0.0,anycloud666,MIT,16837,
+2026-12-28T09:14:20.73Z,@react-six/word-preview,1.0.0,anycloud666,MIT,32274,
+2026-12-28T09:14:35.427Z,@rbxts/dollcode,0.1.2,yuna0x0,MIT,26504,"Encode and decode dollcode, a base-3 notation for numbers and text written with the glyphs ▖ ▘ ▌"
+2026-12-28T09:14:48.156Z,@react-six/xlsx-table,1.0.0,anycloud666,MIT,929804,React adapter for the canvas xlsx-table core.
+2026-12-28T09:14:48.342Z,open-telephone,0.1.0-rc.1,cyobiorah,MIT,38817,Controlled React telephone field and framework-free international phone validation
+2026-12-28T09:15:34.433Z,@ohos-ports/dhis2-cli-helpers-engine,3.2.2-beta.0,glora_li,BSD-3-Clause,43338,Utilities for the creation of D2 CLI modules
+2026-12-28T09:15:43.556Z,@overseadia/sites-cli,0.1.0,esunr,MIT,8885,"Official CLI for querying Overseadia (*.overseadia.com) B2B supplier sites, products, pricing, and FAQs from the terminal or coding agents."
+2026-12-28T09:15:44.453Z,dsh-ecom-autopilot,1.2.1,limikeji,MIT,3630226,电商 AI 自运营系统（Harness 版）：多载体闭环（商品卡 / 带货图文 / 带货视频：生成 → 发布 → 赛马 → 清理复刻），零重型依赖，含本地风控硬锁、纯读写 MCP 工具、原生 DSH 预设与 oil-ui 极简工作台。
+2026-12-28T09:15:46.303Z,@fontsource/26f-galaxy-hebrew,6.0.0,lotusdevshack,OFL-1.1,64449,Self-host the 26F Galaxy Hebrew font.
+2026-12-28T09:15:46.353Z,@fontsource/26f-galaxy-sans,6.0.0,lotusdevshack,OFL-1.1,159952,Self-host the 26F Galaxy Sans font.
+2026-12-28T09:15:46.599Z,@fontsource-variable/26f-galaxy-sans,6.0.0,lotusdevshack,OFL-1.1,126966,Self-host the 26F Galaxy Sans font.
+2026-12-28T09:15:46.613Z,@fontsource-variable/admiralty-mono,6.0.0,lotusdevshack,OFL-1.1,119127,Self-host the Admiralty Mono font.
+2026-12-28T09:15:46.635Z,@fontsource-variable/26f-galaxy-hebrew,6.0.0,lotusdevshack,OFL-1.1,47373,Self-host the 26F Galaxy Hebrew font.
+2026-12-28T09:15:46.699Z,@fontsource/admiralty-mono-fullrange,6.0.0,lotusdevshack,OFL-1.1,1648076,Self-host the Admiralty Mono Fullrange font.
+2026-12-28T09:15:46.69Z,@fontsource/admiralty-mono,6.0.0,lotusdevshack,OFL-1.1,260229,Self-host the Admiralty Mono font.
+2026-12-28T09:15:47.042Z,@fontsource-variable/admiralty-mono-fullrange,6.0.0,lotusdevshack,OFL-1.1,5059657,Self-host the Admiralty Mono Fullrange font.
+2026-12-28T09:15:50.664Z,@fontsource-variable/admiralty-serif,6.0.0,lotusdevshack,OFL-1.1,150194,Self-host the Admiralty Serif font.
+2026-12-28T09:15:50.894Z,@fontsource-variable/admiralty-sans,6.0.0,lotusdevshack,OFL-1.1,130331,Self-host the Admiralty Sans font.
+2026-12-28T09:15:50.904Z,@fontsource/admiralty-serif,6.0.0,lotusdevshack,OFL-1.1,302908,Self-host the Admiralty Serif font.
+2026-12-28T09:15:51.039Z,@fontsource/admiralty-sans,6.0.0,lotusdevshack,OFL-1.1,273653,Self-host the Admiralty Sans font.
+2026-12-28T09:15:51.251Z,@fontsource/admiralty-serif-fullrange,6.0.0,lotusdevshack,OFL-1.1,1900059,Self-host the Admiralty Serif Fullrange font.
+2026-12-28T09:15:51.317Z,@fontsource/admiralty-sans-fullrange,0.0.0-stage,lotusdevshack,,358,Temporary package placeholder for staged publishing
+2026-12-28T09:15:51.748Z,@fontsource-variable/admiralty-sans-fullrange,6.0.0,lotusdevshack,OFL-1.1,6032209,Self-host the Admiralty Sans Fullrange font.
+2026-12-28T09:15:51.941Z,@fontsource-variable/admiralty-serif-fullrange,6.0.0,lotusdevshack,OFL-1.1,6261396,Self-host the Admiralty Serif Fullrange font.
+2026-12-28T09:15:54.402Z,@fontsource/admiralty-symbols,6.0.0,lotusdevshack,OFL-1.1,229255,Self-host the Admiralty Symbols font.
+2026-12-28T09:15:54.64Z,@fontsource-variable/admiralty-symbols,6.0.0,lotusdevshack,OFL-1.1,133315,Self-host the Admiralty Symbols font.
+2026-12-28T09:15:55.095Z,@fontsource/amstelvar,6.0.0,lotusdevshack,OFL-1.1,1138546,Self-host the Amstelvar font.
+2026-12-28T09:15:55.117Z,@fontsource-variable/aryan-sans,6.0.0,lotusdevshack,OFL-1.1,182943,Self-host the Aryan Sans font.
+2026-12-28T09:15:55.216Z,@fontsource/aryan-sans,6.0.0,lotusdevshack,OFL-1.1,445905,Self-host the Aryan Sans font.
+2026-12-28T09:15:55.958Z,@fontsource/auvyx-mono,6.0.0,lotusdevshack,OFL-1.1,926884,Self-host the Auvyx Mono font.
+2026-12-28T09:15:56.023Z,@fontsource-variable/amstelvar,6.0.0,lotusdevshack,OFL-1.1,6751652,Self-host the Amstelvar font.
+2026-12-28T09:15:56.041Z,@fontsource-variable/auvyx-mono,6.0.0,lotusdevshack,OFL-1.1,266699,Self-host the Auvyx Mono font.
+2026-12-28T09:15:58.181Z,@fontsource/axis-study-text,6.0.0,lotusdevshack,OFL-1.1,489705,Self-host the Axis Study Text font.
+2026-12-28T09:15:59.178Z,@fontsource-variable/axis-study-text,6.0.0,lotusdevshack,OFL-1.1,3155500,Self-host the Axis Study Text font.
+2026-12-28T09:15:59.377Z,@fontsource/badkhat,6.0.0,lotusdevshack,OFL-1.1,1248373,Self-host the Badkhat font.
+2026-12-28T09:15:59.439Z,@fontsource-variable/bad,6.0.0,lotusdevshack,OFL-1.1,1025651,Self-host the Bad font.
+2026-12-28T09:15:59.539Z,@fontsource/bad,6.0.0,lotusdevshack,OFL-1.1,685696,Self-host the Bad font.
+2026-12-28T09:15:59.982Z,@fontsource-variable/badkhat,6.0.0,lotusdevshack,OFL-1.1,1986910,Self-host the Badkhat font.
+2026-12-28T09:16:00.72Z,@fontsource-variable/badkhat-fanum,6.0.0,lotusdevshack,OFL-1.1,1973924,Self-host the Badkhat FaNum font.
+2026-12-28T09:16:00.743Z,@fontsource/badkhat-fanum,6.0.0,lotusdevshack,OFL-1.1,1240807,Self-host the Badkhat FaNum font.
+2026-12-28T09:16:01.965Z,@fontsource/badkhat-noen,6.0.0,lotusdevshack,OFL-1.1,860308,Self-host the Badkhat NoEn font.
+2026-12-28T09:16:03.326Z,@fontsource-variable/bantul-sans,6.0.0,lotusdevshack,OFL-1.1,61994,Self-host the Bantul Sans font.
+2026-12-28T09:16:03.343Z,@fontsource-variable/badkhat-noen,6.0.0,lotusdevshack,OFL-1.1,1401710,Self-host the Badkhat NoEn font.
+2026-12-28T09:16:03.502Z,@fontsource/bantul-sans,6.0.0,lotusdevshack,OFL-1.1,154092,Self-host the Bantul Sans font.
+2026-12-28T09:16:04.237Z,@fontsource/batumi-sans,6.0.0,lotusdevshack,OFL-1.1,5013982,Self-host the Batumi Sans font.
+2026-12-28T09:16:04.736Z,@fontsource-variable/batumi-sans,6.0.0,lotusdevshack,OFL-1.1,9119836,Self-host the Batumi Sans font.
+2026-12-28T09:16:05.241Z,@fontsource/batumi-sans-rounded,6.0.0,lotusdevshack,OFL-1.1,5466730,Self-host the Batumi Sans Rounded font.
+2026-12-28T09:16:05.309Z,@fontsource-variable/batumi-sans-rounded,6.0.0,lotusdevshack,OFL-1.1,11049180,Self-host the Batumi Sans Rounded font.
+2026-12-28T09:16:05.487Z,@fontsource/breadot,6.0.0,lotusdevshack,OFL-1.1,29572,Self-host the Breadot font.
+2026-12-28T09:16:06.681Z,@overseadia/sites-mcp,0.1.0,esunr,MIT,11265,Official MCP server (stdio-to-Streamable-HTTP bridge) for Overseadia (*.overseadia.com) B2B supplier product and documentation MCP endpoints.
+2026-12-28T09:16:07.133Z,@fontsource-variable/breadot,6.0.0,lotusdevshack,OFL-1.1,13268,Self-host the Breadot font.
+2026-12-28T09:16:07.621Z,@fontsource/cal-sans-flex,6.0.0,lotusdevshack,OFL-1.1,481116,Self-host the Cal Sans Flex font.
+2026-12-28T09:16:07.809Z,@fontsource/casbas-mono,6.0.0,lotusdevshack,OFL-1.1,102247,Self-host the Casbas Mono font.
+2026-12-28T09:16:07.991Z,@fontsource-variable/cal-sans-flex,0.0.0-stage,lotusdevshack,,356,Temporary package placeholder for staged publishing
+2026-12-28T09:16:08.981Z,@fontsource-variable/casbas-mono,6.0.0,lotusdevshack,OFL-1.1,69155,Self-host the Casbas Mono font.
+2026-12-28T09:16:09.057Z,@fontsource/cau,6.0.0,lotusdevshack,OFL-1.1,865191,Self-host the Cau font.
+2026-12-28T09:16:09.639Z,@fontsource/cau-comfort,6.0.0,lotusdevshack,OFL-1.1,871363,Self-host the Cau Comfort font.
+2026-12-28T09:16:09.646Z,@fontsource-variable/cau,6.0.0,lotusdevshack,OFL-1.1,2336975,Self-host the Cau font.
+2026-12-28T09:16:11.292Z,@fontsource-variable/cau-comfort,0.0.0-stage,lotusdevshack,,354,Temporary package placeholder for staged publishing
+2026-12-28T09:16:11.698Z,@fontsource/cocart-mono,6.0.0,lotusdevshack,OFL-1.1,2141094,Self-host the CoCart Mono font.
+2026-12-28T09:16:11.742Z,@fontsource-variable/cocart-mono,6.0.0,lotusdevshack,OFL-1.1,539453,Self-host the CoCart Mono font.
+2026-12-28T09:16:12.629Z,@fontsource/cocart-mono-masked,6.0.0,lotusdevshack,OFL-1.1,2296631,Self-host the CoCart Mono Masked font.
+2026-12-28T09:16:12.792Z,@fontsource-variable/cocart-mono-masked,0.0.0-stage,lotusdevshack,,361,Temporary package placeholder for staged publishing
+2026-12-28T09:16:13.043Z,@fontsource/connery-scotch,6.0.0,lotusdevshack,OFL-1.1,621424,Self-host the Connery Scotch font.
+2026-12-28T09:16:13.638Z,@fontsource-variable/connery-scotch,6.0.0,lotusdevshack,OFL-1.1,738745,Self-host the Connery Scotch font.
+2026-12-28T09:16:13.705Z,@fontsource/copperriver-sans,6.0.0,lotusdevshack,OFL-1.1,132487,Self-host the CopperRiver Sans font.
+2026-12-28T09:16:15.082Z,@fontsource-variable/copperriver-sans,6.0.0,lotusdevshack,OFL-1.1,83423,Self-host the CopperRiver Sans font.
+2026-12-28T09:16:15.551Z,@fontsource-variable/crimson-pro-signum,6.0.0,lotusdevshack,OFL-1.1,236071,Self-host the Crimson Pro Signum font.
+2026-12-28T09:16:15.607Z,@fontsource/crimson-pro-signum,6.0.0,lotusdevshack,OFL-1.1,828679,Self-host the Crimson Pro Signum font.
+2026-12-28T09:16:16.465Z,@fontsource-variable/doordarius-display,6.0.0,lotusdevshack,OFL-1.1,46450,Self-host the DoorDarius Display font.
+2026-12-28T09:16:16.511Z,@fontsource/doordarius-display,6.0.0,lotusdevshack,OFL-1.1,152534,Self-host the DoorDarius Display font.
+2026-12-28T09:16:16.638Z,@fontsource/dubnium-serif,6.0.0,lotusdevshack,OFL-1.1,173121,Self-host the Dubnium Serif font.
+2026-12-28T09:16:17.331Z,@fontsource-variable/dubnium-serif,6.0.0,lotusdevshack,OFL-1.1,52511,Self-host the Dubnium Serif font.
+2026-12-28T09:16:17.398Z,@fontsource/ferrum-mono,6.0.0,lotusdevshack,OFL-1.1,685484,Self-host the Ferrum Mono font.
+2026-12-28T09:16:18.993Z,@wh3r0/doctidex,3.0.0-alpha.0,wh3r0,,110349,Organize AI agent workspaces and load pinned Git references on demand
+2026-12-28T09:16:19.024Z,@fontsource-variable/ferrum-mono,0.0.0-stage,lotusdevshack,,354,Temporary package placeholder for staged publishing
+2026-12-28T09:16:19.303Z,@fontsource-variable/ferrum-mono-experimental,6.0.0,lotusdevshack,OFL-1.1,324754,Self-host the Ferrum Mono Experimental font.
+2026-12-28T09:16:19.498Z,@fontsource/ferrum-mono-experimental,6.0.0,lotusdevshack,OFL-1.1,696961,Self-host the Ferrum Mono Experimental font.
+2026-12-28T09:16:19.805Z,dsh-personal-kb,0.1.1,factyy,MIT,706830,"Self-built personal knowledge base for DeepSeek Harness: per-project vault routing, SQLite FTS5 recall, archive-triggered distillation, daily review reports, kb_* tools, and a Client settings page."
+2026-12-28T09:16:20.406Z,@fontsource/gatilab-sans,6.0.0,lotusdevshack,OFL-1.1,893523,Self-host the Gatilab Sans font.
+2026-12-28T09:16:20.652Z,@fontsource-variable/ferrum-trio,6.0.0,lotusdevshack,OFL-1.1,368099,Self-host the Ferrum Trio font.
+2026-12-28T09:16:20.69Z,@fontsource/ferrum-trio,6.0.0,lotusdevshack,OFL-1.1,758660,Self-host the Ferrum Trio font.
+2026-12-28T09:16:21.095Z,@fontsource-variable/gatilab-sans,6.0.0,lotusdevshack,OFL-1.1,420160,Self-host the Gatilab Sans font.
+2026-12-28T09:16:21.313Z,@fontsource/geist-serif-kr,6.0.0,lotusdevshack,OFL-1.1,1461214,Self-host the Geist Serif KR font.
+2026-12-28T09:16:23.398Z,@fontsource/glide,6.0.0,lotusdevshack,OFL-1.1,755398,Self-host the Glide font.
+2026-12-28T09:16:23.418Z,@fontsource-variable/geist-serif-kr,6.0.0,lotusdevshack,OFL-1.1,2921948,Self-host the Geist Serif KR font.
+2026-12-28T09:16:23.444Z,@fontsource-variable/glide,6.0.0,lotusdevshack,OFL-1.1,585541,Self-host the Glide font.
+2026-12-28T09:16:24.533Z,@fontsource-variable/global-currency-sans,6.0.0,lotusdevshack,OFL-1.1,1262361,Self-host the Global Currency Sans font.
+2026-12-28T09:16:24.544Z,@fontsource/global-currency-sans,6.0.0,lotusdevshack,OFL-1.1,3335801,Self-host the Global Currency Sans font.
+2026-12-28T09:16:24.553Z,@fontsource/gpf-goldstein-grotesk-condensed-vf,6.0.0,lotusdevshack,OFL-1.1,776028,Self-host the GPF Goldstein Grotesk condensed VF font.
+2026-12-28T09:16:25.133Z,@fontsource-variable/gpf-goldstein-grotesk-condensed-vf,6.0.0,lotusdevshack,OFL-1.1,544286,Self-host the GPF Goldstein Grotesk condensed VF font.
+2026-12-28T09:16:25.142Z,@fontsource/gpf-goldstein-grotesk-vf,6.0.0,lotusdevshack,OFL-1.1,778066,Self-host the GPF Goldstein Grotesk VF font.
+2026-12-28T09:16:27.254Z,@fontsource-variable/gpf-goldstein-schweizer-condensed-vf,6.0.0,lotusdevshack,OFL-1.1,108892,Self-host the GPF Goldstein Schweizer condensed VF font.
+2026-12-28T09:16:27.597Z,@fontsource-variable/gpf-goldstein-grotesk-vf,0.0.0-stage,lotusdevshack,,367,Temporary package placeholder for staged publishing
+2026-12-28T09:16:27.604Z,@fontsource/gpf-goldstein-schweizer-condensed-vf,6.0.0,lotusdevshack,OFL-1.1,392491,Self-host the GPF Goldstein Schweizer condensed VF font.
+2026-12-28T09:16:27.805Z,vite-plugin-auxiliary,0.0.0-alpha.7,kerns,MIT,2387735,"A local-first CMS for Vite sites. Edit Markdown and JSON on the page, in your files or with the aux CLI."
+2026-12-28T09:16:28.483Z,@fontsource/gpf-goldstein-schweizer-vf,6.0.0,lotusdevshack,OFL-1.1,388949,Self-host the GPF Goldstein Schweizer VF font.
+2026-12-28T09:16:28.659Z,@fontsource-variable/gpf-goldstein-schweizer-vf,6.0.0,lotusdevshack,OFL-1.1,441840,Self-host the GPF Goldstein Schweizer VF font.
+2026-12-28T09:16:28.663Z,@fontsource/gruezirun-semi-mono,6.0.0,lotusdevshack,OFL-1.1,588170,Self-host the GrüeziRun semi-mono font.
+2026-12-28T09:16:28.95Z,@fontsource/homebreaks-347,6.0.0,lotusdevshack,OFL-1.1,265947,Self-host the Homebreaks 347 font.
+2026-12-28T09:16:29.179Z,@fontsource-variable/gruezirun-semi-mono,6.0.0,lotusdevshack,OFL-1.1,133680,Self-host the GrüeziRun semi-mono font.
+2026-12-28T09:16:30.86Z,@fontsource-variable/homebreaks-347,6.0.0,lotusdevshack,OFL-1.1,468795,Self-host the Homebreaks 347 font.
+2026-12-28T09:16:31.43Z,@fontsource-variable/iiserrat,6.0.0,lotusdevshack,OFL-1.1,329327,Self-host the iiserrat font.
+2026-12-28T09:16:31.667Z,@fontsource/iiserrat,6.0.0,lotusdevshack,OFL-1.1,334707,Self-host the iiserrat font.
+2026-12-28T09:16:32.655Z,@fontsource-variable/jetbrains-mono-armenian-only,6.0.0,lotusdevshack,OFL-1.1,32599,Self-host the JetBrains Mono Armenian Only font.
+2026-12-28T09:16:32.727Z,@fontsource-variable/jetbrains-mono-armenian,6.0.0,lotusdevshack,OFL-1.1,297300,Self-host the JetBrains Mono Armenian font.
+2026-12-28T09:16:33.013Z,@fontsource/jetflex-mono,6.0.0,lotusdevshack,OFL-1.1,474240,Self-host the JetFlex Mono font.
+2026-12-28T09:16:33.195Z,@fontsource/jetbrains-mono-armenian-only,6.0.0,lotusdevshack,OFL-1.1,106883,Self-host the JetBrains Mono Armenian Only font.
+2026-12-28T09:16:33.288Z,@fontsource/jetbrains-mono-armenian,6.0.0,lotusdevshack,OFL-1.1,1367839,Self-host the JetBrains Mono Armenian font.
+2026-12-28T09:16:34.823Z,@fontsource-variable/jetflex-mono,6.0.0,lotusdevshack,OFL-1.1,216317,Self-host the JetFlex Mono font.
+2026-12-28T09:16:35.411Z,@fontsource-variable/jetflex-sans,6.0.0,lotusdevshack,OFL-1.1,97120,Self-host the JetFlex Sans font.
+2026-12-28T09:16:36.186Z,@fontsource/jetflex-sans,6.0.0,lotusdevshack,OFL-1.1,200365,Self-host the JetFlex Sans font.
+2026-12-28T09:16:36.439Z,@fontsource/kambuja-aksara-01x05,6.0.0,lotusdevshack,OFL-1.1,209779,Self-host the Kambuja Aksara 01x05 font.
+2026-12-28T09:16:36.546Z,@fontsource-variable/kambuja-aksara-01x05,6.0.0,lotusdevshack,OFL-1.1,83647,Self-host the Kambuja Aksara 01x05 font.
+2026-12-28T09:16:36.806Z,@fontsource-variable/kambuja-aksara-06x11,6.0.0,lotusdevshack,OFL-1.1,96549,Self-host the Kambuja Aksara 06x11 font.
+2026-12-28T09:16:36.831Z,@fontsource/kambuja-aksara-06x11,6.0.0,lotusdevshack,OFL-1.1,233713,Self-host the Kambuja Aksara 06x11 font.
+2026-12-28T09:16:37.169Z,@fontsource/kambuja-aksara-11x13,0.0.0-stage,lotusdevshack,,354,Temporary package placeholder for staged publishing
+2026-12-28T09:16:38.489Z,@fontsource-variable/kambuja-aksara-11x13,6.0.0,lotusdevshack,OFL-1.1,117589,Self-host the Kambuja Aksara 11x13 font.
+2026-12-28T09:16:38.844Z,@e2e-dev/mobile-experimental,0.0.0,okwasniewski,Apache-2.0,499,Placeholder that reserves the name for the experimental Rust-native mobile engine of e2e
+2026-12-28T09:16:39.341Z,@fontsource/kambuja-aksara-13x14,6.0.0,lotusdevshack,OFL-1.1,284517,Self-host the Kambuja Aksara 13x14 font.
+2026-12-28T09:16:39.77Z,@fontsource-variable/kambuja-aksara-13x14,6.0.0,lotusdevshack,OFL-1.1,119545,Self-host the Kambuja Aksara 13x14 font.
+2026-12-28T09:16:40.42Z,@fontsource-variable/kambuja-aksara-14x15,6.0.0,lotusdevshack,OFL-1.1,117137,Self-host the Kambuja Aksara 14x15 font.
+2026-12-28T09:16:40.702Z,@e2e-dev/mobile-experimental-darwin-arm64,0.0.0,okwasniewski,Apache-2.0,610,Placeholder that reserves the name for the macOS arm64 native driver of @e2e-dev/mobile-experimental
+2026-12-28T09:16:40.771Z,@fontsource/kambuja-aksara-14x15,0.0.0-stage,lotusdevshack,,354,Temporary package placeholder for staged publishing
+2026-12-28T09:16:40.815Z,@fontsource-variable/kambuja-aksara-15x16,6.0.0,lotusdevshack,OFL-1.1,117229,Self-host the Kambuja Aksara 15x16 font.
+2026-12-28T09:16:40.964Z,@fontsource/kambuja-aksara-15x16,6.0.0,lotusdevshack,OFL-1.1,275245,Self-host the Kambuja Aksara 15x16 font.
+2026-12-28T09:16:40.998Z,@fontsource/kambuja-aksara-16x18,6.0.0,lotusdevshack,OFL-1.1,278389,Self-host the Kambuja Aksara 16x18 font.
+2026-12-28T09:16:41.942Z,@fontsource-variable/kambuja-aksara-16x18,6.0.0,lotusdevshack,OFL-1.1,118377,Self-host the Kambuja Aksara 16x18 font.
+2026-12-28T09:16:43.009Z,@e2e-dev/mobile-experimental-darwin-x64,0.0.0,okwasniewski,Apache-2.0,600,Placeholder that reserves the name for the macOS x64 native driver of @e2e-dev/mobile-experimental
+2026-12-28T09:16:43.108Z,@fontsource/kambuja-aksara-18x22,6.0.0,lotusdevshack,OFL-1.1,269265,Self-host the Kambuja Aksara 18x22 font.
+2026-12-28T09:16:43.407Z,@fontsource-variable/kambuja-aksara-18x22,6.0.0,lotusdevshack,OFL-1.1,113921,Self-host the Kambuja Aksara 18x22 font.
+2026-12-28T09:16:44.265Z,@fontsource/kambuja-aksara-22x24,6.0.0,lotusdevshack,OFL-1.1,238509,Self-host the Kambuja Aksara 22x24 font.
+2026-12-28T09:16:44.65Z,@fontsource-variable/kambuja-aksara-22x24,6.0.0,lotusdevshack,OFL-1.1,97641,Self-host the Kambuja Aksara 22x24 font.
+2026-12-28T09:16:44.676Z,@fontsource/kambuja-aksara-24x25,6.0.0,lotusdevshack,OFL-1.1,237881,Self-host the Kambuja Aksara 24x25 font.
+2026-12-28T09:16:44.764Z,@fontsource-variable/kambuja-aksara-24x25,6.0.0,lotusdevshack,OFL-1.1,97501,Self-host the Kambuja Aksara 24x25 font.
+2026-12-28T09:16:44.865Z,@fontsource/kambuja-aksara-25x26,6.0.0,lotusdevshack,OFL-1.1,231965,Self-host the Kambuja Aksara 25x26 font.
+2026-12-28T09:16:45.258Z,@e2e-dev/mobile-experimental-linux-x64-gnu,0.0.0,okwasniewski,Apache-2.0,645,Placeholder that reserves the name for the Linux x64 (glibc) native driver of @e2e-dev/mobile-experimental
+2026-12-28T09:16:45.348Z,@vg-print/plugin-ai,0.3.0,gao110,,125305,Vue 2.7 和 Vue 3 文本与参考图生成可编辑打印模板的可选插件
+2026-12-28T09:16:45.757Z,@fontsource-variable/kambuja-aksara-25x26,6.0.0,lotusdevshack,OFL-1.1,94657,Self-host the Kambuja Aksara 25x26 font.
+2026-12-28T09:16:46.837Z,@fontsource/kambuja-aksara-26x27,6.0.0,lotusdevshack,OFL-1.1,231737,Self-host the Kambuja Aksara 26x27 font.
+2026-12-28T09:16:47.488Z,@e2e-dev/mobile-experimental-win32-x64,0.0.0,okwasniewski,Apache-2.0,598,Placeholder that reserves the name for the Windows x64 native driver of @e2e-dev/mobile-experimental
+2026-12-28T09:16:48.214Z,@fontsource-variable/kambuja-aksara-26x27,0.0.0-stage,lotusdevshack,,363,Temporary package placeholder for staged publishing
+2026-12-28T09:16:48.371Z,@fontsource/kucuk-sans,0.0.0-stage,lotusdevshack,,344,Temporary package placeholder for staged publishing
+2026-12-28T09:16:48.54Z,@fontsource/letterwell-primary-book,6.0.0,lotusdevshack,OFL-1.1,102911,Self-host the Letterwell Primary Book font.
+2026-12-28T09:16:48.826Z,@fontsource-variable/leon-sans,6.0.0,lotusdevshack,OFL-1.1,280634,Self-host the Leon Sans font.
+2026-12-28T09:16:48.944Z,@fontsource-variable/kucuk-sans,0.0.0-stage,lotusdevshack,,353,Temporary package placeholder for staged publishing
+2026-12-28T09:16:49.017Z,@fontsource/leon-sans,6.0.0,lotusdevshack,OFL-1.1,475840,Self-host the Leon Sans font.
+2026-12-28T09:16:49.25Z,@fontsource-variable/letterwell-primary-book,0.0.0-stage,lotusdevshack,,366,Temporary package placeholder for staged publishing
+2026-12-28T09:16:50.602Z,@fontsource/letterwell-primary-book-spaced,6.0.0,lotusdevshack,OFL-1.1,98977,Self-host the Letterwell Primary Book Spaced font.
+2026-12-28T09:16:52.212Z,@fontsource-variable/letterwell-reader,6.0.0,lotusdevshack,OFL-1.1,45529,Self-host the Letterwell Reader font.
+2026-12-28T09:16:52.291Z,@fontsource/letterwell-reader,6.0.0,lotusdevshack,OFL-1.1,101427,Self-host the Letterwell Reader font.
+2026-12-28T09:16:52.303Z,@fontsource-variable/letterwell-primary-book-spaced,6.0.0,lotusdevshack,OFL-1.1,44685,Self-host the Letterwell Primary Book Spaced font.
+2026-12-28T09:16:52.439Z,@fontsource/letterwell-reader-spaced,0.0.0-stage,lotusdevshack,,358,Temporary package placeholder for staged publishing
+2026-12-28T09:16:52.646Z,@fontsource-variable/letterwell-reader-spaced,6.0.0,lotusdevshack,OFL-1.1,44373,Self-host the Letterwell Reader Spaced font.
+2026-12-28T09:16:52.813Z,@fontsource-variable/loligora,6.0.0,lotusdevshack,OFL-1.1,114316,Self-host the Loligora font.
+2026-12-28T09:16:53.316Z,@fontsource/loligora,6.0.0,lotusdevshack,OFL-1.1,454895,Self-host the Loligora font.
+2026-12-28T09:16:54.46Z,@fontsource/lotion,0.0.0-stage,lotusdevshack,,340,Temporary package placeholder for staged publishing
+2026-12-28T09:16:55.31Z,@weeeeekdy/paseo-lux,0.1.0,weeeeekdy,MIT,83450,Lux (lux-code) agent provider plugin for Paseo
+2026-12-28T09:16:55.733Z,@fontsource-variable/lotion,6.0.0,lotusdevshack,OFL-1.1,36013,Self-host the Lotion font.
+2026-12-28T09:16:56.109Z,@fontsource-variable/lunar-sans-vf,6.0.0,lotusdevshack,OFL-1.1,299610,Self-host the Lunar Sans VF font.
+2026-12-28T09:16:56.357Z,@fontsource/monogrid35,6.0.0,lotusdevshack,OFL-1.1,74312,Self-host the Monogrid35 font.
+2026-12-28T09:16:56.3Z,@fontsource/lunar-sans-vf,6.0.0,lotusdevshack,OFL-1.1,1260195,Self-host the Lunar Sans VF font.
+2026-12-28T09:16:56.436Z,@fontsource-variable/mekorot,0.0.0-stage,lotusdevshack,,350,Temporary package placeholder for staged publishing
+2026-12-28T09:16:56.582Z,@fontsource/mekorot,6.0.0,lotusdevshack,OFL-1.1,386673,Self-host the Mekorot font.
+2026-12-28T09:16:57.016Z,@fontsource-variable/monogrid35,6.0.0,lotusdevshack,OFL-1.1,95164,Self-host the Monogrid35 font.
+2026-12-28T09:16:58.14Z,@fontsource/mozole-grotesk,6.0.0,lotusdevshack,OFL-1.1,258125,Self-host the Mozole Grotesk font.
+2026-12-28T09:16:59.77Z,@fontsource-variable/mozole-grotesk,6.0.0,lotusdevshack,OFL-1.1,319179,Self-host the Mozole Grotesk font.
+2026-12-28T09:16:59.964Z,@fontsource-variable/newell,6.0.0,lotusdevshack,OFL-1.1,15518,Self-host the Newell font.
+2026-12-28T09:16:59.997Z,@fontsource-variable/neura-display,6.0.0,lotusdevshack,OFL-1.1,97099,Self-host the Neura Display font.
+2026-12-28T09:17:00.047Z,@fontsource/newell,6.0.0,lotusdevshack,OFL-1.1,48466,Self-host the Newell font.
+2026-12-28T09:17:00.078Z,@fontsource/neura-display,6.0.0,lotusdevshack,OFL-1.1,355317,Self-host the Neura Display font.
+2026-12-28T09:17:00.323Z,closora-trial,0.0.0-stage,hsun1128,,335,Temporary package placeholder for staged publishing
+2026-12-28T09:17:00.36Z,@fontsource/ngay-ngan,6.0.0,lotusdevshack,OFL-1.1,689414,Self-host the Ngay Ngan font.
+2026-12-28T09:17:00.865Z,@fontsource-variable/ngay-ngan,6.0.0,lotusdevshack,OFL-1.1,304031,Self-host the Ngay Ngan font.
+2026-12-28T09:17:01.736Z,@fontsource/ondrelle,6.0.0,lotusdevshack,OFL-1.1,194373,Self-host the Ondrelle font.
+2026-12-28T09:17:03.488Z,@fontsource-variable/ondrelle,6.0.0,lotusdevshack,OFL-1.1,83855,Self-host the Ondrelle font.
+2026-12-28T09:17:03.498Z,@fontsource/orkun-form,6.0.0,lotusdevshack,OFL-1.1,66160,Self-host the Orkun Form font.
+2026-12-28T09:17:03.762Z,@fontsource-variable/orkun-form,6.0.0,lotusdevshack,OFL-1.1,21142,Self-host the Orkun Form font.
+2026-12-28T09:17:03.996Z,@fontsource/parleytum,6.0.0,lotusdevshack,OFL-1.1,587945,Self-host the Parleytum font.
+2026-12-28T09:17:04.026Z,@fontsource-variable/parleytum,6.0.0,lotusdevshack,OFL-1.1,153549,Self-host the Parleytum font.
+2026-12-28T09:17:04.17Z,@fontsource/pollen,6.0.0,lotusdevshack,OFL-1.1,651291,Self-host the Pollen font.
+2026-12-28T09:17:04.856Z,@fontsource-variable/pollen,6.0.0,lotusdevshack,OFL-1.1,2121587,Self-host the Pollen font.
+2026-12-28T09:17:05.486Z,@fontsource/roshnai,6.0.0,lotusdevshack,OFL-1.1,359190,Self-host the Roshnai font.
+2026-12-28T09:17:07.207Z,@fontsource/roshnai-jadeed,6.0.0,lotusdevshack,OFL-1.1,325442,Self-host the Roshnai Jadeed font.
+2026-12-28T09:17:07.276Z,@fontsource-variable/roshnai-jadeed,6.0.0,lotusdevshack,OFL-1.1,87959,Self-host the Roshnai Jadeed font.
+2026-12-28T09:17:07.283Z,@fontsource-variable/roshnai,0.0.0-stage,lotusdevshack,,350,Temporary package placeholder for staged publishing
+2026-12-28T09:17:07.693Z,@fontsource/roshnai-surkhi,6.0.0,lotusdevshack,OFL-1.1,218669,Self-host the Roshnai Surkhi font.
+2026-12-28T09:17:07.79Z,@fontsource-variable/roshnai-surkhi,6.0.0,lotusdevshack,OFL-1.1,308087,Self-host the Roshnai Surkhi font.
+2026-12-28T09:17:07.998Z,@fontsource/runion-neo,6.0.0,lotusdevshack,OFL-1.1,105735,Self-host the Runion Neo font.
+2026-12-28T09:17:08.448Z,@fontsource-variable/runion-neo,6.0.0,lotusdevshack,OFL-1.1,42374,Self-host the Runion Neo font.
+2026-12-28T09:17:09.296Z,@fontsource/runion-simplex,6.0.0,lotusdevshack,OFL-1.1,117503,Self-host the Runion Simplex font.
+2026-12-28T09:17:10.884Z,@fontsource-variable/runion-simplex,6.0.0,lotusdevshack,OFL-1.1,46566,Self-host the Runion Simplex font.
+2026-12-28T09:17:11.278Z,@fontsource-variable/shimati,6.0.0,lotusdevshack,OFL-1.1,43996,Self-host the Shimati font.
+2026-12-28T09:17:11.642Z,@fontsource/shimati,6.0.0,lotusdevshack,OFL-1.1,127032,Self-host the Shimati font.
+2026-12-28T09:17:11.854Z,@fontsource/sero-serif,6.0.0,lotusdevshack,OFL-1.1,6696270,Self-host the Sero Serif font.
+2026-12-28T09:17:12.029Z,@fontsource/tabuna-sans,0.0.0-stage,lotusdevshack,,345,Temporary package placeholder for staged publishing
+2026-12-28T09:17:12.144Z,@fontsource-variable/sero-serif,6.0.0,lotusdevshack,OFL-1.1,8928995,Self-host the Sero Serif font.
+2026-12-28T09:17:12.389Z,@fontsource-variable/tabuna-sans,6.0.0,lotusdevshack,OFL-1.1,250148,Self-host the Tabuna Sans font.
+2026-12-28T09:17:12.935Z,lyntway-mcp,0.16.0,sathya5,Apache-2.0,13484,"Run between an agent and an MCP server, and govern tool results on the machine they land on. Runs the lyntway-mcp that the lyntway package installs, from the signed public release."
+2026-12-28T09:17:12.948Z,@fontsource/tip-tipa-variable,6.0.0,lotusdevshack,OFL-1.1,335737,Self-host the Tip Tipa Variable font.
+2026-12-28T09:17:14.586Z,@fontsource-variable/tip-tipa-variable,6.0.0,lotusdevshack,OFL-1.1,786215,Self-host the Tip Tipa Variable font.
+2026-12-28T09:17:15.396Z,@fontsource-variable/uberschriften,6.0.0,lotusdevshack,OFL-1.1,562152,Self-host the ÜBERSCHRIFTEN font.
+2026-12-28T09:17:16.071Z,@fontsource/vikarna,0.0.0-stage,lotusdevshack,,341,Temporary package placeholder for staged publishing
+2026-12-28T09:17:16.339Z,@fontsource-variable/vikarna-title,6.0.0,lotusdevshack,OFL-1.1,936343,Self-host the Vikarna Title font.
+2026-12-28T09:17:16.432Z,@fontsource-variable/vikarna,6.0.0,lotusdevshack,OFL-1.1,4246966,Self-host the Vikarna font.
+2026-12-28T09:17:16.456Z,@fontsource/uberschriften,0.0.0-stage,lotusdevshack,,347,Temporary package placeholder for staged publishing
+2026-12-28T09:17:16.526Z,@fontsource/vydno-hud,6.0.0,lotusdevshack,OFL-1.1,128919,Self-host the Vydno HUD font.
+2026-12-28T09:17:16.677Z,@fontsource/vikarna-title,0.0.0-stage,lotusdevshack,,347,Temporary package placeholder for staged publishing
+2026-12-28T09:17:19.053Z,@fontsource/vydno-mono,6.0.0,lotusdevshack,OFL-1.1,253327,Self-host the Vydno Mono font.
+2026-12-28T09:17:20.258Z,@fontsource/vydno-sans,6.0.0,lotusdevshack,OFL-1.1,252423,Self-host the Vydno Sans font.
+2026-12-28T09:17:20.684Z,@fontsource/vydno-ui,0.0.0-stage,lotusdevshack,,342,Temporary package placeholder for staged publishing
+2026-12-28T09:17:20.906Z,@fontsource/willoban-sans,6.0.0,lotusdevshack,OFL-1.1,1259375,Self-host the WillOban Sans font.
+2026-12-28T09:17:23.223Z,@ohos-ports/adminjs-themes,1.0.1-beta.0,glora_li,SEE LICENSE IN LICENSE,34429,Themes let you change the style and default components of your admin panel. There are three elements added to the app by each theme:
+2026-12-28T09:17:40.37Z,lyntway-dbgateway,0.0.0-stage,sathya5,,339,Temporary package placeholder for staged publishing
+2026-12-28T09:17:55.387Z,@rose43/dsh-desktop-notify,1.2.2,rose43,MIT,238489,"Desktop notifications for DeepSeek Harness: a banner when a turn finishes or the agent needs your choice, a click to return to that conversation, and unread ones counted on the app icon"
+2026-12-28T09:18:03.732Z,@vipengele/ts-core-http,0.0.0,pedromvgomes,,173,
+2026-12-28T09:18:09.325Z,@nanogent/nanobase,0.1.0,boonkgim,,221315,Manage NanoBase tasks from your terminal or AI assistant.
+2026-12-28T09:21:45.161Z,@stillflow/serializer,0.0.0-stage,minima-dev,,343,Temporary package placeholder for staged publishing
