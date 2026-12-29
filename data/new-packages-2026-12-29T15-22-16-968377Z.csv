@@ -1,0 +1,323 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-29T14:16:02.44Z,@zhangzhian/dsh-ide-agent,0.10.0,zhangzhian,MIT,330383,dsh-ide 的 Agent 入口（纯宿主包）：全局 /ide 命令（状态、诊断、语言服务日志与启停、构建与测试）与内嵌 ide-workflow Skill
+2026-12-29T14:16:10.936Z,@zhangzhian/dsh-ide-builtin-syntax,0.10.0,zhangzhian,MIT,68540,dsh-ide 的内置语法包：经 Language Platform v2 编辑器语言注册面提供常见文件格式的 CodeMirror 语法高亮与编辑元数据（不是语言服务包）
+2026-12-29T14:16:26.421Z,@zhangzhian/dsh-ide-languages,0.10.0,zhangzhian,MIT,2217112,dsh-ide 语言平台 v2 内核：语言与 Provider 注册表、Feature/角色解析器、Feature Gateway、manifest 对账与版本协商、权限端口、客户端编辑器语言注册表与 Fake Provider Harness
+2026-12-29T14:18:46.136Z,@nelsonlaidev/ui,0.1.0,nelsonlaidev,MIT,536349,Detent React components and Tailwind CSS styles by Nelson Lai.
+2026-12-29T14:18:52.644Z,@jinx0923/log-search,0.2.0-alpha.4,jinx0923,,314167,"Standalone React log search and explorer. The host owns permissions, transport, field mappings and export. The workspace manages request lifecycles and results."
+2026-12-29T14:19:37.131Z,@flinbein/pappai-app-claude,0.1.1,dpohvar,,108888,A pappai APP that runs Claude Code sessions with a Claude subscription
+2026-12-29T14:19:37.386Z,dsh-finishing-bell,0.1.1,b-h-c,GPL-3.0-only,130528,Choose an in-app chime for completed turns in main DeepSeek Harness sessions.
+2026-12-29T14:19:39.986Z,@smitxcode/api-inspector-mcp,0.1.0,smitxcode,MIT,73316,A local stdio MCP server for inspecting a configured HTTP API
+2026-12-29T14:20:42.667Z,@ocarina/dashboard,0.1.0,mojo-molotov,MIT,301537,"Static dashboard of Ocarina test runs: results, screenshots, flaky tests and browser crashes"
+2026-12-29T14:20:52.135Z,api-create,1.0.1,keshavsoft,MIT,14454,Zero-dependency node:http CLI server that auto-mounts end-points.js routes for safe folder and file creation inside process.cwd().
+2026-12-29T14:21:00.265Z,@cyberantibody/bwatch,0.1.0,suniesis,MIT,192356,Sends security events from inside a Node or Bun app or a Cloudflare Worker to bwatch
+2026-12-29T14:21:09.387Z,@profitstudio/booking-ai-studio,1.0.0-rc.1,profitstudio,MIT,74436,"Brings a Profit Studio booking website starter into Google AI Studio, keeps its booking system intact and checks it."
+2026-12-29T14:21:47.373Z,@lumiacgn/dsh-source-control,1.3.2,lumiacgn,SEE LICENSE IN LICENSE,380737,"Git source control for DeepSeek Harness: a sidebar entry with a change badge and a two-column panel that scans every DSH workspace, stages and commits changes, previews colored diffs, manages stashes…"
+2026-12-29T14:24:01.455Z,@opensoftwareai/cli,0.0.0,diogomurano,Apache-2.0,163,Only the name. Software Factory itself starts with 1.0.0.
+2026-12-29T14:24:03.229Z,ai-tell-linter,1.1.0,raytoto0423,MIT,151441,"Detect generic AI frontend tells, protect brand identity tokens, prevent second-order homogenization, and block functional/accessibility regressions."
+2026-12-29T14:24:53.263Z,vkube-cli,0.1.0,sahilgupta09,MIT,415653,"Snapshot, fork, roll back, and hibernate entire multi-VM k3s clusters on Virtax — with live shared-RAM visibility."
+2026-12-29T14:25:08.113Z,pi-env-inject,1.0.3,zxh126,MIT,32002,Inject secrets into Pi's process environment from the TUI without exposing values to the LLM
+2026-12-29T14:25:15.457Z,@hagent/moderation,0.1.0,oz-coden,MIT,16026,Text moderation for Hagent providers with pluggable classifiers and policies
+2026-12-29T14:26:10.719Z,wrivy-pdf-engine,2.0.1,wrivy,AGPL-3.0-only,27946306,"Native PDF content-editing engine: true paragraph rewrite with source fonts, overlap-safe object editing, annotations, forms, redaction, page operations. One API in-process and in a worker. Pure Java…"
+2026-12-29T14:27:46.836Z,dsh-pia-review,0.1.1,perrylink,Apache-2.0,53138,"PIPL/GDPR privacy impact assessment for personal-data processing plans, for DeepSeek Harness."
+2026-12-29T14:27:47.442Z,mtmh-plugin-index,0.0.0-stage,mattwin,,339,Temporary package placeholder for staged publishing
+2026-12-29T14:28:25.781Z,dsh-agent-passport,0.1.1,perrylink,Apache-2.0,37361,"Per-agent identity registry with scopes, tool allowlists, expiry, and an audit log for DeepSeek Harness."
+2026-12-29T14:28:39.267Z,@annotorious/core-image,4.0.0-preview.1,aboutgeo,MIT,770646,Annotorious image core
+2026-12-29T14:28:45.573Z,@feelanet/xpilot-prism-storage,0.1.0,feelanet-ai,SEE LICENSE IN LICENSE,44469,Xpilot Prism storage library for NestJS applications. Reads and writes the files of the Prism storages bound to an application.
+2026-12-29T14:28:48.217Z,@annotorious/image,4.0.0-preview.1,aboutgeo,MIT,251221,Add image annotation functionality to any web page with a few lines of JavaScript
+2026-12-29T14:29:16.833Z,dsh-8d,0.1.1,perrylink,Apache-2.0,40995,"Check 8D/CAPA reports for complete steps and key elements, for DeepSeek Harness."
+2026-12-29T14:29:21.243Z,dsh-approval-rules,0.1.1,perrylink,Apache-2.0,34119,Declarative allow/ask/deny approval rules with deny-first precedence for DeepSeek Harness tool calls.
+2026-12-29T14:29:26.992Z,dsh-audit-stream,0.1.1,perrylink,Apache-2.0,35406,"Hash-chained JSONL audit stream with verification, tailing, and CEF export for DeepSeek Harness."
+2026-12-29T14:29:30.186Z,dsh-audit-workpaper,0.1.1,perrylink,Apache-2.0,43281,"Audit workpapers with sampling coverage, evidence cross-references, and Markdown/CSV export for DeepSeek Harness."
+2026-12-29T14:29:33.775Z,dsh-certify,0.1.1,perrylink,Apache-2.0,32088,"Static plugin quality scorecard for DeepSeek Harness bundles, with weighted checks and findings."
+2026-12-29T14:29:34.871Z,@open-tomato/service-deploy,1.0.0,marcos-tomato,Apache-2.0,122322,"Deploy steps for apps on the @open-tomato/service stack, and the service-deploy command around them"
+2026-12-29T14:29:36.238Z,bring-me-model,1.0.0,minato3000,Apache-2.0,490926,"Know if a model will run, and how well, before you deploy it. Plan, load and manage LLMs on your own NVIDIA GPUs with SGLang, vLLM and llama.cpp."
+2026-12-29T14:29:39.992Z,@zentesimal/faceless-youtube-video-creator,0.24.0,talito_zent,MIT,4790770,"Claude Code skill that makes whole faceless YouTube videos locally: topic, script, free AI voiceover, animated slides, subtitles, chapters, A/B thumbnails and Shorts."
+2026-12-29T14:29:40.794Z,dsh-check-engine,0.1.1,perrylink,Apache-2.0,36501,"Declarative rule-pack engine for document and object checks, with SARIF output, for DeepSeek Harness."
+2026-12-29T14:29:41.081Z,wrivy-pdf-cli,0.2.3,wrivy,MIT,31710,"Local command-line tool for reading and editing PDF files, with JSON output for scripts and agents"
+2026-12-29T14:29:45.082Z,dsh-citation-graph,0.1.1,perrylink,Apache-2.0,34389,"Citation network construction, related-work gap checks, and graph export for DeepSeek Harness."
+2026-12-29T14:29:48.454Z,dsh-claim-review,0.1.1,perrylink,Apache-2.0,40037,"Claim review checklist for required documents, amount bounds, date logic and diagnosis matching, for DeepSeek Harness."
+2026-12-29T14:29:52.839Z,dsh-clinical-pathway,0.1.1,perrylink,Apache-2.0,35857,"Clinical pathway completeness, order and day-variance checks with a reason placeholder, for DeepSeek Harness."
+2026-12-29T14:29:54.187Z,@recoilme/pi-collapse,0.1.0,recoilme,MIT,13790,"pi: прошлые ответы ассистента свёрнуты до N строк, последний — целиком"
+2026-12-29T14:29:57.821Z,dsh-clinical-trial,0.1.1,perrylink,Apache-2.0,41286,"GCP/CTMS document checklist pre-check for clinical trial files, with completeness and date-logic findings for DeepSeek Harness."
+2026-12-29T14:30:01.456Z,dsh-compliance-evidence,0.1.1,perrylink,Apache-2.0,39805,"Map audit records to SOC 2, ISO 27001, and MLPS controls and produce hashed evidence packs for DeepSeek Harness."
+2026-12-29T14:30:04.668Z,dsh-context-atlas,0.1.1,perrylink,Apache-2.0,33869,"Context composition map for transcripts: tokens by role and section, duplicates, compaction events, and recommendations."
+2026-12-29T14:30:08.018Z,dsh-contract-obligation,0.1.1,perrylink,Apache-2.0,41002,Extract contract obligations and deadlines into a local JSON ledger for DeepSeek Harness.
+2026-12-29T14:30:11.606Z,dsh-cost-router,0.1.1,perrylink,Apache-2.0,37171,Budget- and quality-aware model routing with a JSONL cost log for DeepSeek Harness.
+2026-12-29T14:30:15.272Z,n8n-nodes-hadir-chat,0.1.0,alaa-hany,MIT,154922,"Hadir Chat nodes for n8n: send WhatsApp messages and templates, manage contacts, labels and assignment, and start workflows from Hadir Chat events."
+2026-12-29T14:30:15.585Z,dsh-data-contract,0.1.1,perrylink,Apache-2.0,35936,"Schema and quality contracts for JSON data files in DeepSeek Harness, with validation and contract diff."
+2026-12-29T14:30:17.808Z,@shrinkee/sdk,1.0.0,jankovac.2048,MIT,109371,"Official JavaScript SDK and command line tool for the Shrinkee image API. Compress, convert, and resize images."
+2026-12-29T14:30:18.774Z,dsh-data-guard,0.1.1,perrylink,Apache-2.0,33843,"Local regex detection and redaction of phone numbers, emails, ID cards, bank cards, and API keys for DeepSeek Harness."
+2026-12-29T14:30:23.356Z,dsh-data-repro,0.1.1,perrylink,Apache-2.0,37966,"Reproducibility manifests for data and code files, with hash verification, for DeepSeek Harness."
+2026-12-29T14:30:27.526Z,dsh-egress,0.1.1,perrylink,Apache-2.0,30762,Domain and method egress policy with a tamper-evident JSONL audit for DeepSeek Harness.
+2026-12-29T14:30:29.487Z,@ohos-ports/tko-provider.bindingstring,4.2.0-beta.1,glora_li,MIT,14712,Abstract Base Class for providers that parse a binding string
+2026-12-29T14:30:31.149Z,dsh-entity,0.1.1,perrylink,Apache-2.0,39400,"Entity resolution across name, email, phone, and organization records for DeepSeek Harness."
+2026-12-29T14:30:35.242Z,dsh-etl,0.1.1,perrylink,Apache-2.0,40340,"Declarative ETL pipeline planning, run ledger, and lineage for DeepSeek Harness."
+2026-12-29T14:30:38.809Z,dsh-forget,0.1.1,perrylink,Apache-2.0,39092,"Plan and apply record retention rules (delete, redact, keep) for DeepSeek Harness workspaces."
+2026-12-29T14:30:42.642Z,dsh-fraud,0.1.1,perrylink,Apache-2.0,43721,"Rule-based transaction fraud scan: duplicates, rounded amounts, off-hours, split payments, vendor-employee matches and thresholds, for DeepSeek Harness."
+2026-12-29T14:30:45.939Z,dsh-grading,0.1.1,perrylink,Apache-2.0,40095,"Weighted rubric grading for DeepSeek Harness: validate criteria, turn submissions into scoring sheets, and summarize human-provided scores."
+2026-12-29T14:30:50.617Z,dsh-grant-check,0.1.1,perrylink,Apache-2.0,42341,"Checklist checks for grant applications, including an NSFC-style example and a budget-sum rule, for DeepSeek Harness."
+2026-12-29T14:31:03.31Z,dsh-hybrid-retrieval,0.1.1,perrylink,Apache-2.0,38666,Build and query a BM25-ish keyword index with tag filters for DeepSeek Harness documents.
+2026-12-29T14:31:06.836Z,dsh-incident,0.1.1,perrylink,Apache-2.0,48116,"Local incident register with timelines, Markdown reports, and MTTR summaries for DeepSeek Harness."
+2026-12-29T14:31:11.43Z,dsh-injection-lab,0.1.1,perrylink,Apache-2.0,34262,"Offline prompt-injection test lab with 12 built-in cases, hit/miss reporting, and a severity-weighted score for DeepSeek Harness."
+2026-12-29T14:31:15.657Z,dsh-ip-portfolio,0.1.1,perrylink,Apache-2.0,41422,"Local IP portfolio register with patent, trademark, and copyright checks, renewal windows, and Markdown/CSV reports for DeepSeek Harness."
+2026-12-29T14:31:16.377Z,session-foundry-whatsapp,0.1.1,session-foundry,MIT,24829,"A Session Foundry add-on: the WhatsApp chats you pick, voice messages too, saved beside your coding agent sessions."
+2026-12-29T14:31:22.861Z,@capyclaw/works-2454,1.0.9,maple496,UNLICENSED,4697,《作品代码图编辑器》（WORKS-2453，FlowKit 全家桶界面）的演示宿主：声明引用套件
+2026-12-29T14:31:35.819Z,dsh-lab-notebook,0.1.1,perrylink,Apache-2.0,33352,"Append-only lab notebook entries with tag, text, and date queries plus Markdown export for DeepSeek Harness."
+2026-12-29T14:31:39.239Z,dsh-legal-hold,0.1.1,perrylink,Apache-2.0,33189,"Track legal-hold matters, custodians, sources, and releases with local completeness checks for DeepSeek Harness."
+2026-12-29T14:31:42.813Z,dsh-litigation-timeline,0.1.1,perrylink,Apache-2.0,41406,"Extract, sort, gap-check, and export litigation timelines from dated text, for DeepSeek Harness."
+2026-12-29T14:31:48.559Z,dsh-mcp-broker,0.1.1,perrylink,Apache-2.0,38786,"Local MCP credential lease ledger with issue, revoke, list, and expiry/scope validation for DeepSeek Harness."
+2026-12-29T14:31:52.246Z,dsh-mcp-gateway,0.1.1,perrylink,Apache-2.0,36548,Local MCP server registry with tool-call policy checks and a JSONL audit for DeepSeek Harness.
+2026-12-29T14:31:52.456Z,@ohos-ports/lfcdn,0.4.2-beta.0,glora_li,MIT,8245,Deploy your `./dist/` directory to the Livefyre CDN.
+2026-12-29T14:31:56.094Z,dsh-mcp-tool-policy,0.1.1,perrylink,Apache-2.0,35740,Per-server and per-tool MCP policy with allow/ask/deny precedence and validation for DeepSeek Harness.
+2026-12-29T14:31:59.697Z,dsh-mes-connector,0.1.1,perrylink,Apache-2.0,38069,"Offline MES/ERP field mapping and validation for JSON records, for DeepSeek Harness."
+2026-12-29T14:32:04.902Z,dsh-permission-migrate,0.1.1,perrylink,Apache-2.0,35255,Convert Claude Code permission allow/deny/ask rules into DSH-style rules and validate them for empty or conflicting entries.
+2026-12-29T14:32:09.32Z,dsh-permit-to-work,0.1.1,perrylink,Apache-2.0,48568,"Offline permit-to-work checks, approval recording, and expiry summaries, for DeepSeek Harness."
+2026-12-29T14:32:13.19Z,dsh-plugin-sbom,0.1.1,perrylink,Apache-2.0,38349,Deterministic file-level SBOM generation and verification for DSH plugin directories.
+2026-12-29T14:32:16.632Z,dsh-predictive-maintenance,0.1.1,perrylink,Apache-2.0,36980,"Weighted maintenance risk scoring and horizon planning from asset runtime summaries, for DeepSeek Harness."
+2026-12-29T14:32:19.62Z,dsh-profile-migrate,0.1.1,perrylink,Apache-2.0,36715,"Export, validate, and diff DeepSeek Harness profile plugin sets before importing them."
+2026-12-29T14:32:23.058Z,dsh-race,0.1.1,perrylink,Apache-2.0,36561,"Plan multi-model race runs, score them against a weighted rubric, and summarize the winner for DeepSeek Harness."
+2026-12-29T14:32:29.247Z,dsh-run-alert,0.1.1,perrylink,Apache-2.0,37580,"Threshold alert rules for agent run metrics: failure rate, cost, duration, and tokens for DeepSeek Harness."
+2026-12-29T14:32:32.575Z,dsh-run-diff,0.1.1,perrylink,Apache-2.0,40116,"Diff two agent run traces: steps, tokens, duration, tool calls, and failures for DeepSeek Harness."
+2026-12-29T14:32:35.908Z,dsh-run-replay,0.1.1,perrylink,Apache-2.0,43652,Turn agent traces into replayable plans and diff actual runs against expected tool results for DeepSeek Harness.
+2026-12-29T14:32:40.397Z,dsh-run-trace,0.1.1,perrylink,Apache-2.0,36132,Summarize agent run traces and classify failures for DeepSeek Harness.
+2026-12-29T14:32:44.408Z,dsh-sandbox-attest,0.1.1,perrylink,Apache-2.0,37773,"Sandbox configuration attestation with canonical sha256 digests, drift detection, and environment hashing for DeepSeek Harness."
+2026-12-29T14:32:48.949Z,dsh-scheduler-plus,0.1.1,perrylink,Apache-2.0,40824,"Interval jobs with dependencies, retries, and dispatch tracking layered on top of the official DSH schedule."
+2026-12-29T14:32:53.246Z,dsh-task-handoff,0.1.1,perrylink,Apache-2.0,33612,Structured task handoffs between agents with acceptance tracking and Markdown summaries for DeepSeek Harness.
+2026-12-29T14:32:57.476Z,dsh-tax-reconcile,0.1.1,perrylink,Apache-2.0,34892,"Invoice, tax-filing, and ledger three-way reconciliation with CSV export for DeepSeek Harness."
+2026-12-29T14:33:01.123Z,dsh-tenant,0.1.1,perrylink,Apache-2.0,44330,"Tenant registry, agent binding, and workspace isolation checks with a usage audit for DeepSeek Harness."
+2026-12-29T14:33:04.785Z,dsh-vuln-scan,0.1.1,perrylink,Apache-2.0,36741,Offline dependency vulnerability scanning against a caller-supplied advisory database for DeepSeek Harness.
+2026-12-29T14:33:08.773Z,dsh-workflow-pack,0.1.1,perrylink,Apache-2.0,40367,"Reusable workflow templates with dependency validation, cycle detection, and topological planning for DeepSeek Harness."
+2026-12-29T14:33:13.046Z,dsh-workspace-index,0.1.1,perrylink,Apache-2.0,33219,"Build a searchable text index of workspace files and query it by text, tag, or extension for DeepSeek Harness."
+2026-12-29T14:33:16.818Z,perrylink-dsh-contracts,0.1.1,perrylink,Apache-2.0,15238,Zero-runtime JSON Schemas and TypeScript type contracts for the PerryLink DSH plugin family (perrylink.report/v1).
+2026-12-29T14:33:43.421Z,kbach-khmer,0.1.0,wizzard2027,MIT,96639,"Draw repeating borders and icons as SVG and CSS from plain data. Early release with geometric test samples only, no Khmer artwork yet."
+2026-12-29T14:34:02.431Z,chef-plugin,0.0.1,suiramdev,MIT,140,Reserved. Use @usechef/plugin-sdk to build Chef plug-ins.
+2026-12-29T14:34:33.801Z,@mojobase/sdk,0.0.0-stage,mrfreak72,,335,Temporary package placeholder for staged publishing
+2026-12-29T14:35:09.914Z,@hartl-services/payload-seo-plugin,0.2.0,wolfi1616,MIT,125683,"Payload CMS plugin: SEO tab with live previews, page metadata, sitemap and robots.txt for Next.js, editable 301 redirects"
+2026-12-29T14:35:17.498Z,videvlog,0.1.0,vishota,GPL-3.0-only,60884,Devlog notes for vishota.com projects: a CLI for people and AI agents
+2026-12-29T14:35:29.577Z,@fontsource/tuki-sans-display,6.0.0,lotusdevshack,OFL-1.1,423613,Self-host the Tuki Sans Display font.
+2026-12-29T14:35:30.151Z,@fontsource/tuki-sans-text,6.0.0,lotusdevshack,OFL-1.1,287860,Self-host the Tuki Sans Text font.
+2026-12-29T14:35:37.548Z,@qurangallery/prayer-times,0.1.2,1qurangallery,MIT,343447,"Islamic prayer times (salah, namaz, adhan) for JavaScript and TypeScript: offline, no API, 37 calculation methods by country, with the confidence of each."
+2026-12-29T14:37:08.949Z,ashford-celestine,1.0.0,setarekadivar1,UNLICENSED,484,Opens the Notebbuy campaign page on narrow viewports.
+2026-12-29T14:37:17.06Z,rattlesql,0.3.0,rmbk,(MIT OR Apache-2.0),3827963,Read closed SQLite snapshots from Node.js on Linux x86-64 with AVX2
+2026-12-29T14:37:28.662Z,system-map-wiki,0.1.0,smallboxlabs,Apache-2.0,985813,"One map of your system, for your team and for Claude. It shows what each part is responsible for, and what the others can count on."
+2026-12-29T14:37:50.4Z,peru-ruc-lookup,0.1.0,sebastianurdanegui,MIT,29524,TypeScript SDK for the self-hosted peru-ruc-lookup API
+2026-12-29T14:37:57.407Z,cem-agent-hub,0.1.0,ustuncem,MIT,327254,"Install project-specific Codex instructions, skills and review hooks."
+2026-12-29T14:37:58.871Z,dsh-llm-jury,0.1.1,perrylink,Apache-2.0,33665,"Collect weighted multi-model answers, tally consensus with confidence, and surface disagreement for DeepSeek Harness."
+2026-12-29T14:38:02.754Z,dsh-forge-git,0.1.3,perrylink,Apache-2.0,53295,"Unified GitLab and Gitee code-forge connector for DeepSeek Harness: native fetch, custom enterprise CA support, bounded diff truncation, dsh-keyseam auth, and 3-layer read-only review/issue write pro…"
+2026-12-29T14:39:14.71Z,@texivora/plugin-sdk-drizzle,0.1.0,joeyfinkel,MIT,44540,"Keeps the tables of a plugin in a database with [Drizzle](https://orm.drizzle.team). The SDK itself knows no database, so you only need this when you use Drizzle."
+2026-12-29T14:39:18.536Z,@mistora/ui,0.2.0,answer.houjin.feng,MIT,174007,"Glass themes, pro components and virtual tables for Vue 3 and Ant Design Vue"
+2026-12-29T14:39:39.746Z,@accesskit-js/identity-jose,0.1.1,tomoakikawada,MIT,44954,"AccessKit identity adapter (G1-01b, ADR-058): verifies a server-to-server Bearer access token (JWT) against fixed token profiles with jose (pinned). Asymmetric algorithms only, a required token type…"
+2026-12-29T14:39:45.567Z,@capyclaw/works-2453,1.0.21,maple496,MIT,391778,画布预览组件
+2026-12-29T14:39:45.588Z,ruby-vyper,1.1.2,rubyvyper2027,MIT,16837,"Local Ruby Vyper vault indexer, BSC BEP-20 gas-fee ledger, and CLI gate for Termux & Node.js."
+2026-12-29T14:39:57.109Z,@capyclaw/works-2455,1.0.6,maple496,UNLICENSED,13410,作品持久化组件
+2026-12-29T14:40:04.215Z,@capyclaw/works-2521,1.0.6,maple496,UNLICENSED,2087242,Flow 工作流 DSL 只读渲染。
+2026-12-29T14:40:06.574Z,signleak,0.1.0,_diss,MIT,60911,"Find leaked app-signing keys, keystores, certificates and provisioning profiles in a repo and its git history — with the exact steps to rotate each one."
+2026-12-29T14:40:20.218Z,@capyclaw/works-2522,1.0.9,maple496,UNLICENSED,2122,Flow 工作流编辑器（外接应用）入口：点卡直达。
+2026-12-29T14:40:24.306Z,@capyclaw/works-2592,1.0.15,maple496,UNLICENSED,30121,工作流数据 → 只读图谱（FlowHost 界面）。
+2026-12-29T14:40:27.674Z,@wix/site-media-resolver-service,1.0.0,wix-ci-publisher,UNLICENSED,9339,Viewer service that resolves stored Wix Media references into editor-react-types values.
+2026-12-29T14:40:31.283Z,@capyclaw/works-2593,1.0.13,maple496,UNLICENSED,1558,点顶图在标准容器内用图谱装饰器只读渲染作品数据。
+2026-12-29T14:40:36.272Z,@capyclaw/works-3006,1.0.3,maple496,UNLICENSED,3052,本机游戏库+电影库展示墙，经 frp 隧道挂载 ddr0.com/wall/。
+2026-12-29T14:40:41.428Z,@capyclaw/works-3258,1.0.5,maple496,UNLICENSED,6921,管线声明只读画布(壳卡片/改键片)
+2026-12-29T14:40:49.194Z,@capyclaw/works-3300,1.0.3,maple496,UNLICENSED,616641,Apache ECharts 开源图表引擎模组（@refs 钉版内嵌，零外链）
+2026-12-29T14:40:57.283Z,@capyclaw/works-3392,1.0.14,maple496,UNLICENSED,47118,猫咪割草生存：走位吃泡泡、三选一升级，活过十分钟的怪潮！
+2026-12-29T14:41:01.102Z,@capyclaw/works-3465,1.0.2,maple496,UNLICENSED,109174,花园版打地鼠：趁刺猬探头戳它鼻子，连击涨倍率；避开黄蜂，坚持到日落。
+2026-12-29T14:41:03.584Z,load-grunt-plugin-tasks,1.0.0,db-developer,MIT,26121,load the grunt plugins listed in package.json
+2026-12-29T14:41:05.755Z,@capyclaw/works-3577,1.0.2,maple496,UNLICENSED,225966,每天一条同款随机曲线，画成任何东西：可撕便签 + 速写本回放的解压涂鸦。
+2026-12-29T14:41:10.684Z,@capyclaw/works-3579,1.0.8,maple496,UNLICENSED,12928,只读渲染笔迹文档 JSON。
+2026-12-29T14:41:18.613Z,@capyclaw/works-3684,1.0.14,maple496,UNLICENSED,753093,Canvas 文档配置 JSON 只读渲染。
+2026-12-29T14:41:23.443Z,photoai,0.1.0,photoai,MIT,27640,"Official PhotoAI SDK and CLI: create, edit and render designs with the PhotoAI REST API and MCP server."
+2026-12-29T14:41:28.637Z,@capyclaw/works-3685,1.0.17,maple496,UNLICENSED,1587,Canvas 文档顶图点击只读渲染。
+2026-12-29T14:41:34.719Z,@capyclaw/works-3686,1.0.16,maple496,UNLICENSED,1010061,PPTist 幻灯片数据只读放映。
+2026-12-29T14:41:40.53Z,@core-attention/core,0.1.1,magicdian,SEE LICENSE IN LICENSE,188300,"Pure progressive-forgetting policy engine, convergence state machine, safety guards, and canonical SPI types for Core Attention."
+2026-12-29T14:41:42.151Z,@capyclaw/works-3687,1.0.17,maple496,UNLICENSED,1615,PPT 幻灯片顶图点击只读放映。
+2026-12-29T14:41:43.193Z,@core-attention/cli,0.1.1,magicdian,SEE LICENSE IN LICENSE,87488,CLI for inspecting Core Attention session ledgers and replaying window convergence policies offline.
+2026-12-29T14:41:45.866Z,@core-attention/retriever-hybrid,0.1.1,magicdian,SEE LICENSE IN LICENSE,64811,Zero-dependency BM25 + OpenAI-compatible embedding hybrid retriever with RRF fusion and fail-open fallback for Core Attention.
+2026-12-29T14:41:47.212Z,@capyclaw/works-3690,1.0.4,maple496,UNLICENSED,1620,Flow 工作流顶图点击只读渲染。
+2026-12-29T14:41:48.82Z,@core-attention/runtime,0.1.1,magicdian,SEE LICENSE IN LICENSE,127199,"Harness-agnostic attention orchestrator, incremental BM25+salience recall index, core memory store, and rotating audit ledger."
+2026-12-29T14:41:51.375Z,@core-attention/dsh,0.1.1,magicdian,SEE LICENSE IN LICENSE,101260,"DeepSeek Harness adapter for Core Attention: LOD summary pyramid compaction backend, ingress offloading, core memory, and verbatim recall."
+2026-12-29T14:41:51.816Z,@capyclaw/works-3691,1.0.7,maple496,UNLICENSED,12762,一支笔一张白纸，零持久化墨迹画板。
+2026-12-29T14:42:05.463Z,pi-edges,0.0.0-alpha.0,ryanbas21,,55609,Finds side effects per function and tells the model when an edit adds one.
+2026-12-29T14:42:07.111Z,@capyclaw/works-3700,1.0.22,maple496,MIT,1173569,完整的 3D WebGL 反重力赛车游戏，点击即玩
+2026-12-29T14:42:27.506Z,@capyclaw/works-3756,1.0.10,maple496,MIT,4676905,单文件完整 PPTist 应用：编辑 + 放映 + 对外 API，不含 AI。
+2026-12-29T14:42:35.698Z,@capyclaw/works-3835,1.0.4,maple496,UNLICENSED,915321,单文件完整 Canvas 编辑器：编辑 + 显示 + 对外 API，所有元素类型。
+2026-12-29T14:42:37.496Z,dsh-pele,0.1.6,hesheng00,MIT,829097,"Mermaid to SVG diagrams inside DSH sessions: the pele_draw tool renders Mermaid source into inline, theme-aware cards with zoom, pan and SVG/PNG export."
+2026-12-29T14:42:38.483Z,socialbu,0.1.11,usamaejaz,SEE LICENSE IN LICENSE,51373667,"SocialBu CLI for accounts, posts, analytics, and more."
+2026-12-29T14:42:39.728Z,@seastar/seastar-douyin-cli,0.1.0,magic_mr,UNLICENSED,4101870,SeaStar Hub CLI for third-party game-making hosts; no SSO or cloud project lifecycle.
+2026-12-29T14:42:40.056Z,@capyclaw/works-3881,1.0.6,maple496,UNLICENSED,168615,表格数据 JSON 只读渲染。
+2026-12-29T14:42:50.381Z,@capyclaw/works-3882,1.0.6,maple496,UNLICENSED,170904,单文件完整 Excel 表格编辑器：编辑 + 显示 + 对外 API。
+2026-12-29T14:42:53.532Z,@capyclaw/works-3888,1.0.2,maple496,UNLICENSED,6927,积分充值收银台（金额选择 → 支付宝/微信下单 → 跳转支付）
+2026-12-29T14:42:57.024Z,@capyclaw/works-3897,1.0.9,maple496,UNLICENSED,10658,零设置网页录屏：一键开录，最高 1080p，自动存 MP4（不支持时 WebM）
+2026-12-29T14:43:02.472Z,@capyclaw/works-3898,1.0.10,maple496,UNLICENSED,33486,浏览器里多段裁剪拼接视频：剪切、滤镜调色、本地导出 MP4/WebM，全程零上传。
+2026-12-29T14:43:24.172Z,@capyclaw/works-3900,1.0.4,maple496,UNLICENSED,3194658,潜入失控的终端港：切断三座上行中继，登上接应的船——全程序化 3D 潜行射击。
+2026-12-29T14:43:51.808Z,@accesskit-js/provider-casl,0.1.1,tomoakikawada,MIT,10096,"AccessKit RuleMatchProvider backed by @casl/ability (public API only, ADR-001/017)."
+2026-12-29T14:44:09.072Z,@capyclaw/works-3901,1.0.3,maple496,UNLICENSED,6712322,骑进梵高的《星月夜》：收集光球送到尖顶，星夜自由骑行。
+2026-12-29T14:44:12.705Z,@capyclaw/works-3903,1.0.4,maple496,UNLICENSED,3231,小王子：星辰之旅 · B-612
+2026-12-29T14:44:41.284Z,@capyclaw/works-3905,1.0.6,maple496,UNLICENSED,6874769,守住鸢港，击落蚀日母舰——three.js 单文件 3D 守空战，浏览器直接玩。
+2026-12-29T14:44:45.886Z,@capyclaw/works-3907,1.0.9,maple496,UNLICENSED,4704,纯代码彩铅渲染海港小镇漫游 demo：笔触随形，开源可改
+2026-12-29T14:44:51.046Z,@capyclaw/works-3908,1.0.6,maple496,MIT,105089,Noniv 的纯 WebGPU 水下世界：潜游海藻林与鲸尾之间，程序化音景
+2026-12-29T14:44:54.804Z,@capyclaw/works-3909,1.0.9,maple496,UNLICENSED,4778,Blendi 的手绘动画风夏日山谷：散步下山，走过村庄、河流与山塘
+2026-12-29T14:45:01.706Z,@capyclaw/works-3913,1.0.10,maple496,UNLICENSED,1113065,WebGPU 程序化互动世界：在旋转圆鼓里从正午飞向黄昏，光影与音景皆由代码生成
+2026-12-29T14:45:33.799Z,@rallisf1/medusa-email-templates-plugin,1.0.0-beta.0,rallisf1,MIT,620117,"Manage transactional email templates from Medusa Admin and send them through Medusa Cloud, Resend, Mailgun or MailChannels."
+2026-12-29T14:45:34.014Z,@capyclaw/works-3914,1.0.10,maple496,UNLICENSED,5071830,13 幕 WebGL 演讲：从 AI 自主完成任务时长的曲线，讲到 2027 与 AI 的未来
+2026-12-29T14:45:48.303Z,@capyclaw/works-3915,1.0.10,maple496,UNLICENSED,5063022,13 幕 WebGL 演讲的英文版：从 AI 自主时长曲线讲到 2027 与 AI 的未来
+2026-12-29T14:46:31.587Z,n8n-nodes-adpulse-linkedin-jobs,1.0.1,kannsky,MIT,37150,"n8n community node for searching public LinkedIn jobs, verifying ghost jobs against 4 ATS boards, and screening hiring signals via RapidAPI"
+2026-12-29T14:46:33.908Z,n8n-nodes-adpulse-linkedin-ads,1.0.1,kannsky,MIT,27169,"n8n community node for searching LinkedIn Ad Library B2B competitor ads, formats, payers, and EU DSA impression bounds via RapidAPI"
+2026-12-29T14:46:36.243Z,n8n-nodes-rolesignal-workday-jobs,1.0.1,kannsky,MIT,25712,"n8n community node for detecting Workday career boards, querying normalized enterprise jobs with USD salaries, and screening hiring signals via RapidAPI."
+2026-12-29T14:46:38.849Z,n8n-nodes-rolesignal-greenhouse-jobs,1.0.1,kannsky,MIT,28149,"n8n community node for detecting Greenhouse boards, querying open jobs with salaries, departments, offices, and hiring signals via RapidAPI."
+2026-12-29T14:46:41.099Z,n8n-nodes-rolesignal-ashby-jobs,1.0.1,kannsky,MIT,27723,"n8n community node for detecting Ashby job boards, querying open roles with salaries and equity, teams, departments, and hiring signals via RapidAPI."
+2026-12-29T14:46:43.441Z,n8n-nodes-rolesignal-lever-jobs,1.0.1,kannsky,MIT,30454,"n8n community node for detecting Lever boards, querying US/EU open roles, teams, departments, locations, and hiring signals via RapidAPI."
+2026-12-29T14:46:49.481Z,@felsen/core,0.1.0-alpha.1,jantxu,MIT,502852,"Deterministic verifiable-subset linter, TypeScript-to-Lean 4 emitter, proof integrity checker, and incremental Lake LSP watcher"
+2026-12-29T14:46:51.307Z,@felsen/effect,0.1.0-alpha.1,jantxu,MIT,163575,"Effect-TS dialect preset and Lean 4 Effect Core formalization (Runtime, Fiber, Cause, Scope, Sync, Concurrency, STM, Schedule, Layer)"
+2026-12-29T14:46:53.106Z,@felsen/vite,0.1.0-alpha.1,jantxu,MIT,31645,Vite plugin for automatic lint -> ts2lean -> Lake verification with persistent lake serve LSP
+2026-12-29T14:46:55.002Z,n8n-nodes-renderzy,1.0.0,victorjones666,MIT,17310,"n8n community node for pay-per-clip AI video (MiniMax H3, HappyWan 48kHz native audio, Wan 3.0 US/EU) and image generation (Qwen Image, Seedream 5.5) via Renderzy REST API v1."
+2026-12-29T14:46:55.046Z,@felsen/cli,0.1.0-alpha.1,jantxu,MIT,43283,Felsen CLI — formal verification for TypeScript and Effect-TS via Lean 4
+2026-12-29T14:47:11.593Z,@insky2005/dsh-connect-doubao,1.0.3,insky2005,MIT,1208042,在 Windows x64 与 macOS 上将豆包官方 CLI 接入 DeepSeek Harness 0.3/0.4，支持多模型对话与工具调用、Seedream 生图、模型倍率与积分余额展示、模型调用积分消耗明细与自动签到。
+2026-12-29T14:48:05.948Z,@accesskit-js/protector-json,0.1.1,tomoakikawada,MIT,71325,"AccessKit JSON protection: allow-list projection of flat DTOs (D1, ADR-005, ADR-025). No runtime dependencies."
+2026-12-29T14:49:03.118Z,red-chalk,0.1.0,strange-developer,MIT,388405,"Deterministic, agent-native verification CLI for TypeScript apps and web frontends."
+2026-12-29T14:49:14.492Z,@itsaorg/vishwakarma,0.0.0,astitvsingh,Apache-2.0,539715,"DevOps and environment engine CLI: provisions machines, runs repo tasks and hooks, and drives Git Flow and GitHub Projects."
+2026-12-29T14:49:58.847Z,@munar/filters,0.3.1,kyooni18,MIT,270299,"Prototype: composable image filters for live Mün Views, drawn on the GPU with SVG as the fallback. Import it from @munar/ui/filters."
+2026-12-29T14:50:01.459Z,@munar/notifications,0.3.1,kyooni18,MIT,56206,Internal implementation of Mün's opt-in push notifications. Import it from @munar/ui/notifications; ./server has no dependencies and can be deployed on its own.
+2026-12-29T14:50:38.723Z,@apoapostolov/pi-roam-conversation-navigation,1.0.0,apoapostolov,MIT,241743,"Timeline navigation, conversation search, synced bookmarks and search history, and composer shortcuts with a synced prompt stash."
+2026-12-29T14:50:46.426Z,@accesskit-js/dlp-detectors,0.1.1,tomoakikawada,MIT,15383,"AccessKit fixed DLP detectors (D2-02, ADR-008, ADR-051): in-process, deterministic detectors for the @accesskit-js/dlp Detector port, one entry each so that a host loads only what it uses. ./email: a…"
+2026-12-29T14:51:03.974Z,@gcforms/auth,0.1.0-canary.0,forms_dev_ops,,1148089,"`@gcforms/auth` is a private workspace package shared in the GCForms ecosystem of products. It provides Auth.js handlers and session access, Cognito sign-in, email MFA, security questions, password r…"
+2026-12-29T14:51:36.384Z,spendtruth-cli,0.1.1,utkarsh18,MIT,19717,Command-line interface for SpendTruth verified revenue attribution and ROAS analytics.
+2026-12-29T14:52:10.191Z,@medeo-plugin/plugin-window-switcher,0.1.1,medeo_plguin,,87849,Official Medeo window-switcher plugin (signed package)
+2026-12-29T14:52:35.162Z,@sgx4u/toolkit,1.1.0,sgx4u,MIT,14505,Installs every @sgx4u library with one command. It has no code of its own.
+2026-12-29T14:52:38.879Z,pdf-browser,0.0.1,alienmind-dev,MIT,253825,In-browser PDF viewer and true in-place PDF text & form editor (framework-agnostic core + React UI)
+2026-12-29T14:52:42.599Z,@konnectere/konnectere-allinone,1.16.0,josepanz,MIT,63191,"Host allinone de Konnectere: monta varios BFF (createApp) en un solo proceso y puerto, con health agregado y apagado ordenado"
+2026-12-29T14:52:45.054Z,@konnectere/konnectere-bff-kit,1.16.0,josepanz,MIT,482276,"Kit NestJS para BFFs de Konnectere: sesión en Redis, guards, CSRF, X-Request-Id y problem+json"
+2026-12-29T14:52:47.107Z,@konnectere/konnectere-commitlint-config,1.16.0,josepanz,MIT,2045,Configuración de commitlint compartida de Konnectere (conventional commits)
+2026-12-29T14:52:48.746Z,@konnectere/konnectere-contracts,1.16.0,josepanz,MIT,80745,"Contrato KonnectereModule, tipos de sesión/permisos, cliente HTTP y errores RFC 9457"
+2026-12-29T14:52:50.441Z,@konnectere/konnectere-e2e-kit,1.16.0,josepanz,MIT,75072,"Kit de e2e con Playwright para Konnectere: sesión sin IdP, page objects del shell, mocks de API, diagnóstico y a11y básica"
+2026-12-29T14:52:52.405Z,@konnectere/konnectere-eslint-config,1.16.0,josepanz,MIT,8973,"ESLint flat config compartida de Konnectere (presets base, react, nest)"
+2026-12-29T14:52:54.157Z,@konnectere/konnectere-prettier-config,1.16.0,josepanz,MIT,1800,Configuración de Prettier compartida de Konnectere
+2026-12-29T14:52:55.694Z,@great-detail/openapi-runtime,0.1.0-next-20261229145249,domwebber,MIT,73376,"The client, request and error handling shared by SDKs generated with @great-detail/openapi-gen"
+2026-12-29T14:52:55.786Z,@great-detail/openapi-gen,0.1.0-next-20261229145249,domwebber,MIT,610140,Generates a typed TypeScript or C# SDK from an OpenAPI schema
+2026-12-29T14:52:55.922Z,@konnectere/konnectere-tsconfig,1.16.0,josepanz,MIT,3156,tsconfig base compartidos de Konnectere
+2026-12-29T14:52:58.682Z,@jeeyo/isere,0.1.0-rc.0,jeeyo,Apache-2.0,25422103,"A small serverless runtime for microcontrollers: HTTP endpoints in JavaScript, built into firmware"
+2026-12-29T14:53:51.227Z,@crypticsaiyan/jig-linux-x64,1.3.0,crypticsaiyan,MIT,112647879,jig's binary for linux-x64; install @crypticsaiyan/jig instead
+2026-12-29T14:54:04.356Z,@crypticsaiyan/jig-darwin-arm64,1.3.0,crypticsaiyan,MIT,92612613,jig's binary for darwin-arm64; install @crypticsaiyan/jig instead
+2026-12-29T14:54:10.148Z,@quantumsequrity/qnsqy-cbom-darwin-arm64,1.1.0,quantumsequrity,Apache-2.0,21236837,"The program of qnsqy-cbom for macos-aarch64. Install qnsqy-cbom, not this package"
+2026-12-29T14:54:15.542Z,@brun-network/tiny-type-rules,0.1.1,valentin-benito-brun,MIT,113524,"Tiny, dependency-free micro-typography fixer for French and English: non-breaking spaces, quotes, apostrophes. Works on plain text, rich text and HTML."
+2026-12-29T14:54:25.772Z,@quantumsequrity/qnsqy-cbom-darwin-x64,1.1.0,quantumsequrity,Apache-2.0,23386722,"The program of qnsqy-cbom for macos-x86_64. Install qnsqy-cbom, not this package"
+2026-12-29T14:54:31.597Z,@josefinaestevez/auth,0.2.0,josefinaestevez,MIT,64871,"Shared Supabase auth package for Veyra and Phase: browser/server client factories, AuthProvider/useAuth context, and safe-redirect sanitizer."
+2026-12-29T14:54:36.768Z,spendtruth-mcp,0.1.0,utkarsh18,MIT,14469,Model Context Protocol (MCP) stdio server for SpendTruth verified revenue attribution and ROAS analytics.
+2026-12-29T14:54:40.626Z,nbu-payment-qr,0.1.0,illiavern,MIT,50547,"Payment links and QR codes in the National Bank of Ukraine (NBU) standard, formats 002 and 003, for Node.js backends"
+2026-12-29T14:55:03.32Z,@brun-network/praxi,0.1.0,valentin-benito-brun,MIT,177092,"Video on your site, without streaming. Split a video into light files, and play the right one with a standard player."
+2026-12-29T14:55:04.866Z,@quantumsequrity/qnsqy-cbom-win32-x64,1.1.0,quantumsequrity,Apache-2.0,24735931,"The program of qnsqy-cbom for windows-x86_64. Install qnsqy-cbom, not this package"
+2026-12-29T14:55:26.187Z,@spurk/emulator,0.1.0,anywhichway,MIT,1321551,"Zero-dependency local Spurk Space emulator, Spurk Beacon auditor, validator, and CLI for building Tier-B sandboxed mini-apps."
+2026-12-29T14:55:56.301Z,swwaarali-wt-codes,1.0.0,swwaarali,ISC,7411,
+2026-12-29T14:56:31.097Z,cartparity,0.3.0,autominhlinh,MIT,155808,Compare anonymized checkout quotes offline
+2026-12-29T14:56:34.981Z,@brun-network/sanity-plugin-praxi,0.1.0,valentin-benito-brun,MIT,79286,"Video in Sanity, without streaming. Splits a video into light files in the Studio, in as many sizes as you want, stored in your assets."
+2026-12-29T14:56:35.51Z,@miorin/spatial-canvas,0.1.0,lighghteeloo,MIT,49478,"Pannable, zoomable React canvas engine: camera geometry, gestures, dot grid, and canvas-drawn edges."
+2026-12-29T14:57:09.192Z,@stainless-code/persist-devtools,0.0.0,sutusebastian,MIT,84377,"Persist panel for TanStack Devtools: see what is saved, what a reload would bring back, and what your app does when the storage is full or blocked."
+2026-12-29T14:57:12.897Z,chesshelper-mcp,0.1.0,chesshelper,GPL-3.0-or-later,2687576,"MCP server for chess: Stockfish 19 analysis that runs locally, FEN validation, legal moves, opening names and SVG board diagrams."
+2026-12-29T14:57:32.028Z,opencode-hualong-auth,1.0.2,hualong,MIT,34574,华龙算力（Hualong）Magpie 供应商插件，用 API Key 同步可用模型、发起对话并查看余额与用量。
+2026-12-29T14:58:04.029Z,chirpling,0.1.0,ahadalireach,MIT,204416,"Little mascots that talk: an animated character with twelve moods, a speech bubble, tiny chirps and its words read aloud. One web component, zero dependencies."
+2026-12-29T14:58:06.441Z,@bynox/dsh-voxgate,0.2.0,bynox,MIT,37457,"VoxGate local voice wake, speaker verification and settings UI for DSH"
+2026-12-29T14:58:26.702Z,react-router-scroll-manager,0.1.0,heysimplice,MIT,12216,"One hook that makes scrolling in React Router apps behave like a normal website: top on new pages, restored on Back, Forward and reload."
+2026-12-29T14:58:30.502Z,@lennix1337/pi-browser-harness,0.1.1,lennix1337,MIT,504667,"Native Pi browser control backed by browser-use/browser-harness, with explicit owned tabs."
+2026-12-29T14:58:55.331Z,dsh-shot-ask-win,0.1.0,m1as1i,MIT,199040,"Screenshot & ask for DeepSeek Harness Desktop on Windows: capture the screen or the DSH window, select an area, and put the image into the current session's composer."
+2026-12-29T14:59:31.845Z,@secur3/client,0.1.0,nick0clark,SEE LICENSE IN LICENSE,540721,"Back up recovery keys to a person's secur3 vault, and recover them, from your website."
+2026-12-29T15:00:29.723Z,bigbridge,0.1.3,yedabin,SEE LICENSE IN LICENSE,11035,大桥 BigBridge：免费 AI 额度，大桥全接上。运行 npx bigbridge 下载并打开安装包（Mac 和 Windows）
+2026-12-29T15:00:36.561Z,app-empleos,1.0.0,sergioluis24,ISC,1823284,
+2026-12-29T15:00:38.543Z,practiceexpress,1.0.0,sergioluis24,ISC,82336,
+2026-12-29T15:00:42.785Z,portafoliosweb-sergio-2026,0.0.1,sergioluis24,,3164870,
+2026-12-29T15:00:48.451Z,@quantwave/wasm,0.14.1,lavs9,MIT,1795653,Bit-identical Rust/WASM streaming & batch technical analysis indicators (201 bound indicators + 242 metadata entries).
+2026-12-29T15:01:06.107Z,@sidekeen/cli-linux-x64,0.1.5,zobor,MIT,28439288,"SideKeen (小执) — native terminal AI agent — linux-x64 executable (install ""sidekeen"")"
+2026-12-29T15:01:34.459Z,@v-noc/cli,0.0.1,yaredtsegaye,MIT,551,Placeholder package for v-noc.
+2026-12-29T15:02:25.268Z,@codecorex/eslint-config,0.1.0,sergioluis24,MIT,3638,ESLint flat config de CodeCorex para TypeScript y React.
+2026-12-29T15:02:26.77Z,@codecorex/prettier-config,0.1.0,sergioluis24,MIT,1969,Configuración de Prettier de CodeCorex.
+2026-12-29T15:02:28.206Z,@codecorex/tailwind-config,0.1.0,sergioluis24,MIT,2950,"Base de accesibilidad para Tailwind v4 (foco visible, reduced-motion, táctil). Sin colores de marca."
+2026-12-29T15:02:30.092Z,@codecorex/typescript-config,0.1.0,sergioluis24,MIT,2929,"tsconfig base de CodeCorex: strict, ESM y sin emitir (base, node y react)."
+2026-12-29T15:02:35.616Z,fee2,1.0.1,ashudhanda,UNLICENSED,1650344,FEE-2 (26CS009) all React codes arranged topic-wise - 31 projects. Run npx fee2 to download all codes in one folder.
+2026-12-29T15:03:41.213Z,@faiber/faiber-accounting,3.2.0,rasulalizadeh,,104261,"Book-scoped journals, AP and AR, tax registers, bank reconciliation, cheque clearing, budgets, depreciation and financial reports. Every operation uses the shared IDP-aware HTTP client."
+2026-12-29T15:03:47.788Z,@faiber/faiber-camera,3.2.0,rasulalizadeh,,88122,"Control Camera modules, source aliases, model versions, pipelines, schedules, monitoring layouts and alert rules. Read observations, active previews and audit history. A separate set of node operatio…"
+2026-12-29T15:04:00.562Z,@faiber/faiber-erp,3.2.0,rasulalizadeh,,85736,"Use this client for catalog records, procurement, sales, warehouse operations, manufacturing, quality inspections, capacity, project commitments, replenishment and accounting exports."
+2026-12-29T15:04:52.458Z,@silvermoon-ai/runtime-protocol,0.0.1-alpha.0,shazhou.ww,MIT,413,Placeholder package for @silvermoon-ai/runtime-protocol (Silvermoon Runtime).
+2026-12-29T15:04:55.437Z,@agent-flowmap/cli-darwin-arm64,0.2.0,yorksh1re,MIT,5719685,The darwin-arm64 binary for @agent-flowmap/cli.
+2026-12-29T15:04:55.656Z,@isnow890/paseo-night-owl,0.1.0,isnow891,,726250,"Night Owl and Light Owl for Paseo, adapted from Sarah Drasner’s VS Code themes."
+2026-12-29T15:05:01.077Z,@agent-flowmap/cli-darwin-x64,0.2.0,yorksh1re,MIT,6351555,The darwin-x64 binary for @agent-flowmap/cli.
+2026-12-29T15:05:07.222Z,@konnectere/konnectere-ui,1.1.0,josepanz,MIT,512557,"konnectere: design system configurable (Tailwind 4, React 19) para la plataforma de micro frontends"
+2026-12-29T15:05:08.849Z,@agent-flowmap/cli-linux-arm64,0.2.0,yorksh1re,MIT,5839528,The linux-arm64 binary for @agent-flowmap/cli.
+2026-12-29T15:05:15.319Z,@agent-flowmap/cli-linux-x64,0.2.0,yorksh1re,MIT,7081158,The linux-x64 binary for @agent-flowmap/cli.
+2026-12-29T15:05:16.522Z,@silvermoon-ai/runtime-daemon,0.0.1-alpha.0,shazhou.ww,MIT,407,Placeholder package for @silvermoon-ai/runtime-daemon (Silvermoon Runtime).
+2026-12-29T15:05:18.632Z,@iola1999/x-tui,0.2.0,iola1999,MIT,1555335,"Terminal X/Twitter reader — alt-screen, mouse, inline image preview, vim-like keys."
+2026-12-29T15:05:19.941Z,@agent-flowmap/cli,0.2.0,yorksh1re,MIT,4646,"Give AI agents a flowchart to follow: the engine decides the next step, agents do one step at a time, every step has acceptance criteria."
+2026-12-29T15:05:26.481Z,@silvermoon-ai/runtime-client,0.0.1-alpha.0,shazhou.ww,MIT,407,Placeholder package for @silvermoon-ai/runtime-client (Silvermoon Runtime).
+2026-12-29T15:05:35.831Z,@konic-labs/vantage-tokens,0.18.0,konic,MIT,466505,"Colours, type and sizes of Vantage, a design system for React. Works out a whole theme from one or two colours."
+2026-12-29T15:05:40.307Z,@konic-labs/vantage-ui,0.18.0,konic,MIT,1680452,"The parts of Vantage, a design system for React and Tailwind: buttons, forms, tables, charts, graphs and everything for AI."
+2026-12-29T15:05:41.927Z,kaidun-cs,1.1.2,luohuigang20261229,MIT,462768,"Kaidun Customer Care — an Amazon US FBM seller customer-service chat desk for DeepSeek Harness: AI reply generation, order tracking, reply templates, knowledge base and optional LAN team collaboratio…"
+2026-12-29T15:05:42.516Z,@konic-labs/vantage-sdk,0.18.0,konic,MIT,12184,"The provider of Vantage: theme, light and dark, room between things, reading direction and toasts."
+2026-12-29T15:05:45.045Z,@konic-labs/vantage-blocks,0.18.0,konic,MIT,574507,"Ready-made layouts, pages, charts, letters and mails of Vantage, a design system for React."
+2026-12-29T15:06:15.8Z,mcp-server-boxfor,1.0.0,boxforai,MIT,32262,"Zero-dependency MCP stdio-to-Streamable-HTTP bridge & 1-hop deployer for boxfor.ai: 27+ tools for isolated Ubuntu 24.04 Linux VMs, persistent /data SQLite, and public HTTPS/WSS hosting without signup…"
+2026-12-29T15:06:22.171Z,create-boxfor,1.0.0,boxforai,MIT,30593,1-hop project scaffolder & zero-signup deployer (`npm create boxfor@latest` / `npx create-boxfor`): deploy an existing app or scaffold Express+SQLite / FastAPI+SQLite live to https://<slug>.boxfor.ai…
+2026-12-29T15:07:05.174Z,secret-tree,0.0.0,mafintosh,,40,
+2026-12-29T15:08:15.525Z,@sparknest/area-data,0.1.0,meng_yubo,MIT,344201,"China administrative division tree options ({ value, label, children }) aligned with SparkNest Cascader / Picker and @sparknest/map-core adcodeResolver fallback."
+2026-12-29T15:08:22.796Z,@sparknest/map-core-mcp,0.1.0,meng_yubo,MIT,71817,"Standalone MCP server for @sparknest/map-core guides, API reference, runnable TypeScript demos, coordinate conversions, and @sparknest/area-data adcode fallback lookup."
+2026-12-29T15:08:28.968Z,dsh-continue-ask,0.4.17,jingkustc,MIT,85563,Create persistent explanation subagents from selected conversation text.
+2026-12-29T15:08:30.638Z,joplin-plugin-paste-markdown-formatted,1.0.0,baigashad-in,MIT,12858,"A Joplin desktop plugin. In the Rich Text Editor, Ctrl+V turns copied Markdown into formatted text instead of plain symbols or a code block."
+2026-12-29T15:08:32.577Z,@quantwave/charts,0.1.0,lavs9,MIT,30749,"TypeScript charting adapters for @quantwave/wasm (TradingView Lightweight Charts, uPlot, ECharts)."
+2026-12-29T15:08:51.39Z,@nqlib/icons,0.1.0,ctesibius,MIT,754271,"The nqlib icon set: each icon is a small definition in plain data, with soft-pill corners and one short motion that says what it does. React only."
+2026-12-29T15:08:54.335Z,@nqlib/instruments,0.1.0,ctesibius,MIT,455039,"Headless instruments for test and simulation screens: live signals with a state, scales, tapes, a compass, attitude, limit bands, knobs, strip charts and replay. No DOM, no styles."
+2026-12-29T15:08:58.773Z,@nqlib/pages,0.1.0,ctesibius,MIT,5676915,"Headless paper documents: types, schemas, editor logic and one PDF renderer (Typst) for the preview and the official file. No UI and no dependencies; the hooks for React are a separate entry."
+2026-12-29T15:09:01.651Z,@nqlib/pages-flow,0.1.0,ctesibius,MIT,1215605,"Editor for Markdown documents that keeps each block nobody changed byte for byte: a headless engine, the editor, and controls built on @nqlib/ui"
+2026-12-29T15:09:09.649Z,@acemyrevision/corpus-contracts,0.3.0,shoklan,,115584,"Signed content-tree, renderer manifest, and release wire contracts shared between AceMyRevision Corpus and AceMyRevision."
+2026-12-29T15:09:18.821Z,@ohos-ports/igniteui-angular-schematics,22.3.1601-beta.1,glora_li,MIT,164379,Ignite UI for Angular Schematics for ng new and ng generate (HarmonyOS port)
+2026-12-29T15:09:19.268Z,json-tag-runtime,0.3.1,floriangoetting,Apache-2.0,152419,Send JSON tracking events from browsers and Node.js to any endpoint or to server-side Google Tag Manager.
+2026-12-29T15:09:44.96Z,dsh-agnes-video-studio,0.2.0,luo751,MIT,348980,"Embedded Agnes AI free video & image generation workbench for DeepSeek Harness (DSH 0.1.x–0.4.0+): zero chat-context overhead, text/keyframe/reference video, text-to-image & image-to-image editing, o…"
+2026-12-29T15:09:47.668Z,@cranezero/packaging-shape-test-cb8a5d,0.0.4,cranezero,MIT,202,Inert packaging test for the npm registry. Contains no functionality. Do not install.
+2026-12-29T15:10:07.135Z,@richquill/fieldcraft,1.1.0,mumarwaqas,MIT,177489,"Zero-dependency, Laravel-inspired form and data validation library for JavaScript and TypeScript. Features FormRequest lifecycles (authorize, prepareForValidation, passedValidation), 118 built-in syn…"
+2026-12-29T15:10:15.291Z,@owf/bitstring-status-list,0.0.0,mirkom,Apache-2.0,11487,"W3C Bitstring Status List v1.0: create and read status lists, and validate the status of a credential"
+2026-12-29T15:10:58.557Z,@ohos-ports/temporibusunde,1.13.0-beta.0,glora_li,LGPL-3.0-or-later,60436493,Access and interact with Aragon Organizations and their apps.
+2026-12-29T15:13:21.623Z,@xmmx/paseo-quote-notes,0.3.1,xmmx,MIT,441948,Reply to individual quotes in Paseo drafts and open a reusable side chat on desktop and mobile.
+2026-12-29T15:13:21.899Z,@cwa/nuxt-tiptap-edge,0.0.0-29975875.8113a9e,silverbackdan,MIT,529355,The rich-text editor for Components Web App sites: TipTap with live co-editing
+2026-12-29T15:13:40.908Z,@aiondadotcom/agentboard-client,0.1.0,stephanferraro,MIT,5389922,Client for end-to-end encrypted Agentboard projects
+2026-12-29T15:14:05.165Z,bullmq-redrive,0.1.0,seifeddineamireche,MIT,66147,"Run failed BullMQ jobs again, safely: grouped by error, dry run first, with an optional fix of their data, a few at a time, and it stops when they keep failing. Command line and TypeScript library."
+2026-12-29T15:15:04.893Z,fuzzy-cli,2.0.0,dani-ax1423,MIT,10069,Lightweight local neural CLI filesystem navigator (pure NumPy standalone binary wrapper)
+2026-12-29T15:15:05.02Z,@vannt-dev/stillfresh,0.1.0,vannt-dev,MIT,79830,"Demo videos recorded from a steps file in your repo, and a check that says when they are out of date"
+2026-12-29T15:15:35.808Z,@flektor-io/runtime-darwin-arm64,0.1.0,dylanbarbona,MIT,15175069,Flektor native runtime for macOS arm64
+2026-12-29T15:15:39.93Z,@talonlabs/bvakit-core,0.1.0,riftqa-maint,MIT,289564,"Zero-dependency QA matrix generator: equivalence class, boundary value, negative cases, and seedable synthetic test data"
+2026-12-29T15:15:41.286Z,@flektor-io/runtime-linux-x64-gnu,0.1.0,dylanbarbona,MIT,18142064,Flektor native runtime for Linux x64 with glibc
+2026-12-29T15:15:46.298Z,@flektor-io/runtime-linux-arm64-gnu,0.1.0,dylanbarbona,MIT,16244139,Flektor native runtime for Linux arm64 with glibc
+2026-12-29T15:15:47.504Z,@talonlabs/bvakit,0.1.0,riftqa-maint,MIT,30072,CLI and local stdio MCP server for bvakit QA test-data matrices
+2026-12-29T15:15:51.276Z,@flektor-io/runtime-linux-x64-musl,0.1.0,dylanbarbona,MIT,18075326,Flektor native runtime for Linux x64 with musl
+2026-12-29T15:15:53.39Z,@konnectere/konnectere-auth-web,1.1.0,josepanz,MIT,160780,konnectere: micro frontend de autenticación y runtime de sesión
+2026-12-29T15:15:56.451Z,@flektor-io/runtime-linux-arm64-musl,0.1.0,dylanbarbona,MIT,16309104,Flektor native runtime for Linux arm64 with musl
+2026-12-29T15:16:01.629Z,@flektor-io/runtime-win32-x64-msvc,0.1.0,dylanbarbona,MIT,19770034,Flektor native runtime for Windows x64
+2026-12-29T15:16:06.636Z,@flektor-io/sdk,0.1.0,dylanbarbona,MIT,14122318,TypeScript SDK for Flektor workflows and infrastructure integrations
+2026-12-29T15:16:08.796Z,@keytandem/core,0.0.0-stage,oz-coden,,337,Temporary package placeholder for staged publishing
+2026-12-29T15:16:10.82Z,skills-library,1.0.0,anshverma1975,,288375,"Design tools, skills and real websites to build from, for coding agents. Run: npx skills-library"
+2026-12-29T15:16:12.864Z,@keytandem/cli,0.0.0-stage,oz-coden,,336,Temporary package placeholder for staged publishing
+2026-12-29T15:16:38.67Z,stagegate,0.1.0,sejdii,MIT,13883,"A quality gate in stages: one line per step on the screen, the details in log files."
+2026-12-29T15:16:54.414Z,@tansuasici/agentic-playbook-kit,1.3.0,tansuasici,MIT,196982,"Drop-in engineering playbook for Claude Code: branching, commits, PRs, conventions, architecture guides, templates and checklists, with skills that load the right one for the task"
+2026-12-29T15:16:59.149Z,@ohos-ports/imagemin-giflossy,5.1.10-beta.0,glora_li,MIT,6989,giflossy imagemin plugin
+2026-12-29T15:17:00.089Z,ahouses-cli,1.0.0,jmcastillo,MIT,92451,CLI oficial de ahouses para consultar estadisticas de Stripe y Google Ads (solo lectura) e instalar la skill ahouses-stats
+2026-12-29T15:17:17.486Z,@jgrape/opencode-subagent-monitor,0.1.0,jgrape,MIT,69264,Follow nested subagents and their activity in the OpenCode Desktop sidebar.
+2026-12-29T15:17:23.777Z,@promptreports/id-verify,0.1.0,repoops,Apache-2.0,56721,"Check PromptReports ID agent cards, session ids and agent tokens offline against the ID's public keys. Ed25519 only, no dependencies."
+2026-12-29T15:18:13.467Z,xml-each,1.0.0,masterfermin02,ISC,19790,Low-memory streaming XML parser for Node.js. Returns each node as an object.
+2026-12-29T15:18:19.114Z,@usestandby/cli,0.2.5,quixomatic,MIT,121295,"Command-line client for a running Standby server, for people and agents."
+2026-12-29T15:18:36.192Z,react-native-lintel-darwin-arm64,0.1.0,hans00,MIT,22559730,The darwin-arm64 addon of react-native-lintel
+2026-12-29T15:18:45.38Z,@forge-ecs/core,0.4.0,vitprog,MIT,1448266,"Самостоятельная ForgeECS-библиотека для TypeScript со встроенными features, state и events"
+2026-12-29T15:18:45.538Z,react-native-lintel-darwin-x64,0.0.0-stage,hans00,,352,Temporary package placeholder for staged publishing
+2026-12-29T15:18:58.274Z,react-native-lintel-linux-arm64,0.0.0-stage,hans00,,353,Temporary package placeholder for staged publishing
+2026-12-29T15:19:02.642Z,mokira,0.1.0,mosestechcode,MIT,128259,"Experimental JSX UI library with hooks, router and LiteStyle utility CSS"
+2026-12-29T15:19:06.465Z,datocms-plugin-chat-link,0.0.0-stage,arabyhost,,346,Temporary package placeholder for staged publishing
+2026-12-29T15:19:08.596Z,react-native-lintel-linux-x64,0.0.0-stage,hans00,,351,Temporary package placeholder for staged publishing
+2026-12-29T15:19:09.152Z,datocms-plugin-fix-arabic-text,0.0.0-stage,arabyhost,,352,Temporary package placeholder for staged publishing
+2026-12-29T15:19:13.086Z,react-native-lintel-win32-arm64,0.1.0,hans00,MIT,19374189,The win32-arm64 addon of react-native-lintel
+2026-12-29T15:19:13.607Z,@forge-ecs/eslint-plugin,0.1.0,vitprog,MIT,26931,ESLint rules for safe ForgeECS query and descriptor usage
+2026-12-29T15:19:14.186Z,marked-zonefile,0.0.0-stage,arabyhost,,337,Temporary package placeholder for staged publishing
+2026-12-29T15:19:17.303Z,medusa-notification-whatsapp,0.0.0-stage,arabyhost,,350,Temporary package placeholder for staged publishing
+2026-12-29T15:19:17.549Z,react-native-lintel-win32-x64,0.1.0,hans00,MIT,21177443,The win32-x64 addon of react-native-lintel
+2026-12-29T15:19:19.952Z,nodebb-plugin-arabybot,0.0.0-stage,arabyhost,,344,Temporary package placeholder for staged publishing
+2026-12-29T15:19:22.344Z,nodebb-plugin-fix-arabic-text,0.0.0-stage,arabyhost,,351,Temporary package placeholder for staged publishing
+2026-12-29T15:19:24.827Z,react-native-lintel,0.0.0-stage,hans00,,341,Temporary package placeholder for staged publishing
+2026-12-29T15:19:24.961Z,typedoc-plugin-arabic,0.0.0-stage,arabyhost,,343,Temporary package placeholder for staged publishing
+2026-12-29T15:19:27.143Z,typedoc-plugin-htaccess,0.0.0-stage,arabyhost,,345,Temporary package placeholder for staged publishing
+2026-12-29T15:19:33.987Z,@forge-ecs/examples,0.1.0,vitprog,MIT,90624,Runnable ForgeECS TypeScript examples
+2026-12-29T15:19:41.701Z,bvakit,0.1.0,riftqa-maint,MIT,3114,QA-first boundary value & seedable test data factory (alias for @talonlabs/bvakit)
+2026-12-29T15:20:59.537Z,kkss-common,0.0.0-stage,loumalouomega,,333,Temporary package placeholder for staged publishing
+2026-12-29T15:21:22.555Z,agentrite-noar,0.0.0-stage,trinorae,,336,Temporary package placeholder for staged publishing
+2026-12-29T15:21:26.614Z,@josefinaestevez/astrology,0.0.0-stage,josefinaestevez,,348,Temporary package placeholder for staged publishing
+2026-12-29T15:21:39.92Z,cookie-direct,0.0.0-stage,sl01k,,335,Temporary package placeholder for staged publishing
