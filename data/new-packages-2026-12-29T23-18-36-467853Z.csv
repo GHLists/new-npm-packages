@@ -1,0 +1,174 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-29T22:14:32.618Z,@pixxl-tools/candiagram,0.4.0,gtktsc,Apache-2.0,743447,"Diagrams on canvas: shape sets, automatic layout, Mermaid, DOT and draw.io import, and React components."
+2026-12-29T22:14:55.306Z,@rasalghul25/m0603,1.0.0,rasalghul25,,714,
+2026-12-29T22:15:53Z,@accesskit-js/audit-kysely,0.1.1,tomoakikawada,MIT,31629,"AccessKit audit outbox on PostgreSQL through Kysely (I3-04c, ADR-057, ADR-055 P3): the outbox table, its rules and privileges, the start-up check, the write of an audit event in the host's business t…"
+2026-12-29T22:17:00.786Z,@happyview/mcp,1.0.0,trezy,MIT,2637439,An MCP server that administers a HappyView instance
+2026-12-29T22:17:14.673Z,@brainshow/projects,0.4.0,galgas,MIT,801995,"Projects of the MATLAB toolboxes in BIDS datasets, for the server and the apps of @brainshow/bids"
+2026-12-29T22:17:17.495Z,@accesskit-js/plan-kysely,0.1.1,tomoakikawada,MIT,75087,"AccessKit list-plan adapter for PostgreSQL through Kysely (I3-01a, ADR-037): turns a QueryPlan of @accesskit-js/core into a Kysely expression whose rows are exactly those the per-row authorize allows…"
+2026-12-29T22:18:10.458Z,@acrasie/forgix-hold-rehearsal,0.0.0,acrasie,,421,Synthetic private package for the Forgix release hold rehearsal
+2026-12-29T22:18:22.858Z,@chukaofili/eve-sandbox-substrate,1.0.0,chukaofili,Apache-2.0,92709,"Sandbox provider for eve, Vercel's open-source agent framework. Runs each chat in its own Agent Substrate (gVisor) sandbox on Kubernetes."
+2026-12-29T22:18:54.728Z,@qodalis/server-abstractions,3.1.0,nicolae.lupei,MIT,1630507,Shared interfaces and base classes for plugins and command processors of the Qodalis server for Node.js: zero framework dependencies
+2026-12-29T22:18:56.414Z,@qodalis/server-plugin-filesystem,3.1.0,nicolae.lupei,MIT,533979,Pluggable file storage plugin for Qodalis server — provides in-memory and OS filesystem providers
+2026-12-29T22:18:58Z,@qodalis/server-plugin-filesystem-json,3.1.0,nicolae.lupei,MIT,110561,JSON file-backed storage provider for Qodalis server filesystem plugin
+2026-12-29T22:18:59.67Z,@qodalis/server-plugin-filesystem-sqlite,3.1.0,nicolae.lupei,MIT,130894,SQLite-backed storage provider for Qodalis server filesystem plugin
+2026-12-29T22:19:01.25Z,@qodalis/server-plugin-filesystem-s3,3.1.0,nicolae.lupei,MIT,218853,Amazon S3 storage provider for Qodalis server filesystem plugin
+2026-12-29T22:19:02.996Z,@qodalis/server-plugin-weather,3.1.0,nicolae.lupei,MIT,472142,"Weather information plugin for Qodalis server — current weather and forecast commands, a REST API and a Qodalis Console page"
+2026-12-29T22:19:04.994Z,@qodalis/server-plugin-jobs,3.1.0,nicolae.lupei,MIT,2051198,"Background job scheduler plugin for Qodalis server — provides job scheduling, execution history, and REST API"
+2026-12-29T22:19:06.958Z,@qodalis/server-plugin-audit,3.1.0,nicolae.lupei,MIT,535402,"Audit log plugin for Qodalis server — the audit log, its in-memory store and REST API"
+2026-12-29T22:19:08.998Z,@qodalis/server-plugin-users,3.1.0,nicolae.lupei,MIT,1637106,"User management plugin for Qodalis server — authentication, sessions, groups and API tokens; records its events in the audit plugin"
+2026-12-29T22:19:11.041Z,@qodalis/server-plugin-databases,3.1.0,nicolae.lupei,MIT,960567,"Databases for the Qodalis server: size, load and largest tables of PostgreSQL, MySQL, SQL Server and SQLite databases, and their migrations, applied under a lock, tracked and run from the Console, th…"
+2026-12-29T22:19:13.257Z,@qodalis/server-plugin-content,3.1.0,nicolae.lupei,MIT,1421124,"Content for the Qodalis server: articles and news links, categories, tags and taxonomies, feed importers (RSS, Atom), comments with moderation, a public read API with feeds and a sitemap, managed fro…"
+2026-12-29T22:19:15.401Z,@qodalis/server-plugin-reports,3.1.0,nicolae.lupei,MIT,2750718,"Reports for the Qodalis server: define a report once (datasets from the data explorer or code, parameters, stats, tables and charts), view it in the Console, export it (CSV, JSON, HTML, SVG, and XLSX…"
+2026-12-29T22:19:16.99Z,@qodalis/server-plugin-reports-xlsx,3.1.0,nicolae.lupei,MIT,116330,"Excel (XLSX) export for the Qodalis server reports plugin: a Summary sheet and a sheet per dataset with typed cells, number formats, a frozen header and an autofilter (exceljs)"
+2026-12-29T22:19:18.576Z,@qodalis/server-plugin-reports-pdf,3.1.0,nicolae.lupei,MIT,114677,"PDF and PNG export for the Qodalis server reports plugin: the HTML export printed by headless Chromium (playwright-core), and a chart block as a PNG"
+2026-12-29T22:19:18.94Z,ml-dsa,0.5.0,peterbartha,Apache-2.0,179769,"An independent WebAssembly build of mldsa-native, maintained by inkryptapp. This package is neither published nor endorsed by NIST or pq-code-package."
+2026-12-29T22:19:20.672Z,@qodalis/server-plugin-messaging,3.1.0,nicolae.lupei,MIT,1211303,"Messaging for the Qodalis server: send email, SMS, push and chat through provider plugins with queued, retried delivery, failover, templates, a delivery log, suppressions and webhooks, managed from t…"
+2026-12-29T22:19:22.261Z,@qodalis/server-plugin-messaging-smtp,3.1.0,nicolae.lupei,MIT,103232,SMTP email for the Qodalis server messaging plugin (nodemailer)
+2026-12-29T22:19:24.267Z,@qodalis/server-plugin-messaging-resend,3.1.0,nicolae.lupei,MIT,101122,Resend email (API and delivery webhooks) for the Qodalis server messaging plugin
+2026-12-29T22:19:25.771Z,@qodalis/server-plugin-messaging-fcm,3.1.0,nicolae.lupei,MIT,100210,Firebase Cloud Messaging push (HTTP v1) for the Qodalis server messaging plugin
+2026-12-29T22:19:27.283Z,@qodalis/server-plugin-messaging-telegram,3.1.0,nicolae.lupei,MIT,93260,Telegram bot chat messages for the Qodalis server messaging plugin
+2026-12-29T22:19:29.472Z,@qodalis/server-plugin-flows,3.1.0,nicolae.lupei,MIT,3918332,"Flows for the Qodalis server: automations of triggers, commands, HTTP calls, events and notifications, built in the Console, written as YAML or kept in files, run durably with retries and history"
+2026-12-29T22:19:31.461Z,@qodalis/server-plugin-tasks,3.1.0,nicolae.lupei,MIT,1993239,"Tasks for the Qodalis server: projects with a board and a list, tasks with a workflow, people, comments and a history, and My work, one inbox per person"
+2026-12-29T22:19:33.038Z,@qodalis/server-plugin-events-database,3.1.0,nicolae.lupei,MIT,227444,"Events over a database for the Qodalis server: broadcast between copies and delivery groups with retries and dead letters, on the databases plugin's SQLite, PostgreSQL, MySQL or SQL Server database"
+2026-12-29T22:19:34.69Z,@qodalis/server-plugin-events-rabbitmq,3.1.0,nicolae.lupei,MIT,217410,"Events over RabbitMQ for the Qodalis server: broadcast between copies and delivery groups with retry queues and dead letters, messages signed CloudEvents"
+2026-12-29T22:19:36.755Z,@qodalis/server-plugin-docker,3.1.0,nicolae.lupei,MIT,2442302,"Docker for the Qodalis server: containers, images, compose stacks, volumes and networks through the Docker Engine API, from the Console, the terminal, MCP and a REST API, with an interactive exec soc…"
+2026-12-29T22:19:38.347Z,@qodalis/server-plugin-users-postgres,3.1.0,nicolae.lupei,MIT,188399,"PostgreSQL stores for the Qodalis server users plugin: users, groups, passwords, sessions, API tokens and the audit log survive restarts; the schema is versioned with the migrations plugin"
+2026-12-29T22:19:40.113Z,@qodalis/server-plugin-identity,3.1.0,nicolae.lupei,MIT,283504,"Sign in to the Qodalis server with external providers (GitHub, ...): sign-in, sign-up and linked accounts on top of the users plugin; every provider is its own plugin"
+2026-12-29T22:19:41.711Z,@qodalis/server-plugin-identity-github,3.1.0,nicolae.lupei,MIT,106425,"GitHub sign-in (OAuth with PKCE) for the Qodalis server identity plugin: Continue with GitHub, optional organization allow-list"
+2026-12-29T22:19:43.596Z,@qodalis/server-plugin-config-redis,3.1.0,nicolae.lupei,MIT,130106,"Redis config store for Qodalis server config providers: a provider's writable settings in Redis, one hash per provider section, versioned writes checked atomically"
+2026-12-29T22:19:45.146Z,@qodalis/server-plugin-cache-redis,3.1.0,nicolae.lupei,MIT,169371,"Redis cache store for the Qodalis server: every copy of the server shares one cache, in Redis alone or with a small memory in front kept in step by the event cache:invalidated"
+2026-12-29T22:19:46.675Z,@qodalis/server-plugin-secrets-hashicorp,3.1.0,nicolae.lupei,MIT,122943,"HashiCorp Vault (KV v2 and v1) as an external backend of the Qodalis server's secrets vault: mount a Vault folder and its secrets appear in the vault, read through an in-memory cache"
+2026-12-29T22:19:48.27Z,@qodalis/server-plugin-secrets-azure,3.1.0,nicolae.lupei,MIT,115100,"Azure Key Vault as an external backend of the Qodalis server's secrets vault: mount a vault and its secrets appear in the vault, read with an app registration (no SDK)"
+2026-12-29T22:19:49.949Z,@qodalis/server-plugin-secrets-aws,3.1.0,nicolae.lupei,MIT,118373,"AWS Secrets Manager as an external backend of the Qodalis server's secrets vault: mount a region and its secrets appear in the vault, signed with SigV4 (no SDK)"
+2026-12-29T22:19:52.436Z,@qodalis/server-plugin-admin,3.1.0,nicolae.lupei,MIT,7553606,"Admin plugin for Qodalis server — serves the Qodalis Console (the admin UI) and its endpoints: auth, status, plugins, config, logs, and WebSocket client management"
+2026-12-29T22:19:54.192Z,@qodalis/server-plugin-public-api,3.1.0,nicolae.lupei,MIT,215993,"Public API plugin for Qodalis server — host-token guard with per-account quotas and usage, the host's public OpenAPI document and Swagger UI"
+2026-12-29T22:19:55.835Z,@qodalis/server-plugin-docs,3.1.0,nicolae.lupei,MIT,135348,"Docs plugin for Qodalis server — markdown guides from folders or code, with front matter and variables, served as JSON"
+2026-12-29T22:19:57.711Z,@qodalis/server-plugin-portal,3.1.0,nicolae.lupei,MIT,871907,"Portal plugin for Qodalis server — the prebuilt documentation portal (guides and API reference) at one mount, with portal.json"
+2026-12-29T22:19:59.855Z,@qodalis/server-plugin-data-explorer,3.1.0,nicolae.lupei,MIT,3434939,Data explorer plugin for Qodalis server — query and browse data sources
+2026-12-29T22:20:01.621Z,@qodalis/server-plugin-data-explorer-sql,3.1.0,nicolae.lupei,MIT,207988,SQLite data explorer provider plugin for Qodalis server
+2026-12-29T22:20:03.281Z,@qodalis/server-plugin-data-explorer-postgres,3.1.0,nicolae.lupei,MIT,242531,PostgreSQL data explorer provider plugin for Qodalis server
+2026-12-29T22:20:05.157Z,@qodalis/server-plugin-data-explorer-mysql,3.1.0,nicolae.lupei,MIT,256808,MySQL data explorer provider plugin for Qodalis server
+2026-12-29T22:20:07.015Z,@qodalis/server-plugin-data-explorer-mssql,3.1.0,nicolae.lupei,MIT,272806,MS SQL Server data explorer provider plugin for Qodalis server
+2026-12-29T22:20:08.749Z,@qodalis/server-plugin-data-explorer-mongo,3.1.0,nicolae.lupei,MIT,197249,MongoDB data explorer provider plugin for Qodalis server
+2026-12-29T22:20:10.493Z,@qodalis/server-plugin-data-explorer-redis,3.1.0,nicolae.lupei,MIT,241897,Redis data explorer provider plugin for Qodalis server
+2026-12-29T22:20:12.142Z,@qodalis/server-plugin-data-explorer-elasticsearch,3.1.0,nicolae.lupei,MIT,272033,Elasticsearch data explorer provider plugin for Qodalis server
+2026-12-29T22:20:12.852Z,@happyproto/mcp,1.0.0,trezy,MIT,2537840,An MCP server for your HappyProto account and the projects in it
+2026-12-29T22:20:13.867Z,@qodalis/server-plugin-aws,3.1.0,nicolae.lupei,MIT,258887,AWS cloud resource management plugin for Qodalis server
+2026-12-29T22:20:16.522Z,@notifylk/sdk,1.0.0-beta.2,praboda,Apache-2.0,530296,Official Node.js / TypeScript SDK for the Notify.lk API v2
+2026-12-29T22:20:16.555Z,@qodalis/server-node,3.1.0,nicolae.lupei,MIT,3628427,"Qodalis server for Node.js: Express, plugins, an HTTP and WebSocket API. Use it as a library in an existing Express app or run it standalone"
+2026-12-29T22:21:06.841Z,@wiredown/core,0.1.0,jamesdigioia,MIT,190209,"Wiredown's parser, variant resolution, layout and text metrics: text wireframes turned into positioned draw operations, with no DOM."
+2026-12-29T22:21:08.451Z,@wiredown/excalidraw,0.1.0,jamesdigioia,MIT,174483,"Turns Wiredown screens into Excalidraw elements and flow drawings, with headless SVG and PNG export for Node."
+2026-12-29T22:21:10.261Z,@wiredown/cli,0.1.0,jamesdigioia,MIT,159478,"The wiredown CLI: check and render text wireframes to SVG or PNG, build user-flow drawings, and lint both in CI."
+2026-12-29T22:23:58.311Z,agent-graphkit,0.1.0,benvdbergh,MIT,1716187,"GraphKit, the platform for agentic memory apps: the graph engine graphkitd, ingestion, connectors, the CLI and the MCP server."
+2026-12-29T22:24:13.164Z,@andrewconnell/agentic-rollcall,0.4.0,andrewconnell,MIT,2163704,Rollcall for Agent Readiness: one report from three agent-readiness scanners.
+2026-12-29T22:24:16.656Z,lastwill,0.0.0-draft.0,ivoputzer,MIT,1833,crash-resilient process teardown and out-of-process dead-man's-switch sentinel
+2026-12-29T22:24:59.353Z,@ohos-ports/jsreport-browser-client,3.1.2-beta.1,glora_li,MIT,103675,jsreport browser client standalone distribution
+2026-12-29T22:25:40.368Z,receita-br-core,0.1.0,kallebyx,Apache-2.0,52423,"Offline builder + validator for Brazilian prescriptions as HL7 FHIR R4 resources (SNCR-ready checklist). Not compliance, not RNDS/SNCR integration. | Construtor + validador offline de prescrições bra…"
+2026-12-29T22:25:42.742Z,@formic.id/compiler,0.0.1,pcarrier,ISC,153125,"Compile Form programs to WebAssembly in JavaScript, with STORK and the STORM runtime."
+2026-12-29T22:27:02.036Z,pg-mcp-events,0.1.0,shmalii,MIT,57952,"MCP Events from PostgreSQL. Write an event in the same transaction as your data; an agent that subscribed gets it, even when a slow transaction commits late."
+2026-12-29T22:27:07.949Z,twigor-x-utils,0.1.0,twigor,MIT,43312,"X (Twitter) helpers with no dependencies: post ID to date, weighted character count, thread splitting, link parsing and share links."
+2026-12-29T22:27:11.608Z,astro-click-to-tweet,0.1.0,twigor,MIT,6098,"A click-to-tweet quote box for Astro. No client JavaScript, no tracking, easy to style."
+2026-12-29T22:27:15.041Z,eleventy-plugin-click-to-tweet,0.1.0,twigor,MIT,6489,"A click-to-tweet shortcode for Eleventy (11ty). No client JavaScript, no tracking."
+2026-12-29T22:27:29.226Z,@accesskit-js/enforcement,0.1.1,tomoakikawada,MIT,74552,"AccessKit enforcement (E1, ADR-028): composes authorization, projection, protection and the host's read or guarded command in a fixed order, and delivers only sealed bytes; optional input and output…"
+2026-12-29T22:27:32.185Z,@pickle-ui/core,1.0.0-beta.12,ugogo,MIT,119925,Placeholder. Install @pickle-ui/react or @pickle-ui/react-native instead.
+2026-12-29T22:28:54.192Z,@tedhost/baileys,0.2.0,ted_dev,MIT,19824,"Biblioteca de WhatsApp da TedHost, com botões, lista e carrossel em português. Feita em cima do Baileys oficial."
+2026-12-29T22:28:56.844Z,@ohos-ports/ronomon-crypto-async,5.0.1-beta.1,glora_li,MIT,100040,"Fast, reliable cipher, hash and hmac methods executed in Node's threadpool for multi-core throughput."
+2026-12-29T22:29:06.176Z,@miorin/dsh-workspace-commands,0.1.0,lighghteeloo,MIT,989834,"Find project commands in the session header or sidebar, pin favorites and run them on your machine."
+2026-12-29T22:29:09.768Z,@accesskit-js/gateway,0.1.1,tomoakikawada,MIT,150517,"AccessKit HTTP gateway with Bearer authentication, bounded requests and responses, strict JSON and registered upstreams. The ./facade entry composes enforcement stages into routes. Route registration…"
+2026-12-29T22:30:01.207Z,@ohos-ports/shelljs-plugin-authors,2.0.162-beta.0,glora_li,MIT,6627,A ShellJS plugin for generating a nicely formatted list of authors.
+2026-12-29T22:30:35.046Z,@statcounter/react,0.1.0,statcounter-admin,MIT,22986,Official Statcounter integration for React applications with automatic SPA pageview tracking and optional cookie consent management. No router dependency required.
+2026-12-29T22:30:39.265Z,@protobase/types,0.0.1,mderijcke,Apache-2.0,11927,"The types of a Protobase app's imports and the tsconfig.json the app's own extends, with no code that runs."
+2026-12-29T22:31:44.411Z,categoria,0.0.1,om4r345,MIT,162,Category-based record store engine for Node.js
+2026-12-29T22:31:47.143Z,onetimesecret-mcp,0.1.1,alvincrave,MIT,50734,"Local, no-account stdio MCP server wrapping OneTimeSecret Guest API v2 without putting secret plaintext in LLM transcripts."
+2026-12-29T22:32:12.9Z,lorica,0.0.1,om4r345,MIT,138,Error handler for Node.js
+2026-12-29T22:32:24.465Z,jotwhen,1.2.0,jotwhen,MIT,23590624,"Local-first notes with instant capture, plain-language reminders and optional AI."
+2026-12-29T22:33:07.611Z,@dev-creations/baoan-linux-x64,0.17.0,evayly,MIT,7866319,Prebuilt Baoan CLI binary for linux (x64)
+2026-12-29T22:33:11.935Z,@dev-creations/baoan-linux-arm64,0.17.0,evayly,MIT,7276505,Prebuilt Baoan CLI binary for linux (arm64)
+2026-12-29T22:33:16.703Z,@dev-creations/baoan-darwin-x64,0.17.0,evayly,MIT,8033076,Prebuilt Baoan CLI binary for darwin (x64)
+2026-12-29T22:33:21.214Z,@dev-creations/baoan-darwin-arm64,0.17.0,evayly,MIT,7422192,Prebuilt Baoan CLI binary for darwin (arm64)
+2026-12-29T22:33:25.751Z,@dev-creations/baoan-win32-x64,0.17.0,evayly,MIT,8160559,Prebuilt Baoan CLI binary for win32 (x64)
+2026-12-29T22:33:30.232Z,@dev-creations/baoan-win32-arm64,0.17.0,evayly,MIT,7388985,Prebuilt Baoan CLI binary for win32 (arm64)
+2026-12-29T22:33:34.069Z,@dev-creations/baoan,0.17.0,evayly,MIT,10108,"CLI for Baoan (baoan.io) — self-hosted open-source secret management, unlimited syncs, Agent Vault proxy, and secret scanning"
+2026-12-29T22:34:36.192Z,asksuite-redact,0.0.0-stage,asksuite-dev,,337,Temporary package placeholder for staged publishing
+2026-12-29T22:34:43.983Z,@gluecksradonline/wheel-picker,1.0.0,gluecksradonline,MIT,13119,"A small, dependency-free wheel picker for fair random choices, weighted entries and classroom or giveaway draws. From Glücksrad Online, Berlin."
+2026-12-29T22:34:55.838Z,skillref,0.0.1,jagreehal,MIT,103,Name placeholder
+2026-12-29T22:36:41.057Z,@formic.id/storm,0.0.1,pcarrier,ISC,87755,Run Form source and saved WebAssembly programs with the STORM virtual machine and STORK standard library.
+2026-12-29T22:37:17.458Z,@forge-ecs/spatial,0.1.0,vitprog,MIT,43869,Typed 2D spatial hash index for ForgeECS worlds
+2026-12-29T22:37:17.697Z,@forge-ecs/ik,0.1.0,vitprog,MIT,65909,A small constraint-aware 2D FABRIK inverse kinematics library
+2026-12-29T22:37:23.853Z,period-kit,0.1.0,yaroslav3991,MIT,21776,"Reporting periods, fiscal quarters and month ranges with an optional browser picker. Zero dependencies."
+2026-12-29T22:37:27.019Z,@messaginghub/piece-messaginghub,0.1.0,messaginghub,MIT,878089,"MessagingHub for Activepieces: send SMS, WhatsApp and email, answer incoming messages and save contacts."
+2026-12-29T22:37:29.323Z,@mirage-cli/localseo-cli,0.1.0,alexbruf,MIT,110573,"LocalSEO.to CLI: Google Maps geo-grid rankings, local SEO audits and citation coverage over its MCP server. Paid runs print a price first and need --confirm."
+2026-12-29T22:37:31.346Z,@mirage-cli/localseo,0.1.0,alexbruf,MIT,6770,"LocalSEO.to CLI (geo-grid rankings, audits, citations) as an importable Mirage and Cloudflare Worker command."
+2026-12-29T22:38:23.945Z,@okeanperps/sdk,0.1.0,okeanperps,MIT,3542872,"TypeScript SDK for Okean Perps on Robinhood Chain and Elysium: chain definitions, contract addresses and ABIs, reads, transaction builders and typed contract errors, on viem."
+2026-12-29T22:38:45.253Z,lilact-doc,0.1.0,arash.kazemi,BSD-2-Clause,369457,"Documentation sites from your code and Markdown files, without any configuration. With templates in JSX, live examples, formulas, and a search that works on phones."
+2026-12-29T22:38:49.9Z,@ohos-ports/xmtp-frames-validator,2.0.1-beta.1,glora_li,MIT,52660728,A validator for XMTP frames requests
+2026-12-29T22:39:13.215Z,seam-cms-sdk,0.1.0,dev_titan,MIT,9462,Fetch published content from the Seam CMS API
+2026-12-29T22:39:18.113Z,@asamgx/foilpack-playground,0.9.1,asamgx,MIT,379411,"The foilpack playground: design a foil card pack and its cards in the browser, then copy the settings as code."
+2026-12-29T22:39:45.182Z,three-sdf,0.1.0,ravinullframe,(MIT OR Apache-2.0),346922,"Solid shapes you can cut, blend and morph live inside a three.js scene."
+2026-12-29T22:39:47.687Z,@bloodparse/linux-x64,0.1.0,dandrademv,Apache-2.0,28138436,The program of the package bloodparse for linux-x64
+2026-12-29T22:40:09.32Z,@bloodparse/darwin-arm64,0.1.0,dandrademv,Apache-2.0,23986231,The program of the package bloodparse for darwin-arm64
+2026-12-29T22:40:12.113Z,bloodparse,0.1.0,dandrademv,Apache-2.0,280149,"Text, layout, tables and Markdown from PDF and Office files, with the interface of LiteParse"
+2026-12-29T22:41:01.003Z,recap-memory,0.1.0,mattlutz,MIT,43202,"One memory for the AI agents on your computer. Connects Claude Code, Codex, Cursor, VS Code, Gemini CLI and your own Ollama scripts to Recap Memory."
+2026-12-29T22:41:08.051Z,domveil,0.1.1,abanmi,MIT,61880,Deterministic firewall for AI browser agents: strips hidden prompt injections and blocks data exfiltration around @playwright/mcp.
+2026-12-29T22:42:10.77Z,@gbianeck/anyagent-sdk,1.1.0,gbianeck,MIT,31212,"TypeScript Worker SDK for AnyAgent Protocol v3 (mutual Ed25519, zero inbound ports)"
+2026-12-29T22:42:51.672Z,@andrewconnell/heft-webpack-config-dump-plugin,0.1.0,andrewconnell,MIT,46749,Writes the final webpack config of a SharePoint Framework build to a JSON file.
+2026-12-29T22:43:17.733Z,@ohos-ports/malagu-authing,2.55.4-beta.1,glora_li,MIT,71177,
+2026-12-29T22:44:10.322Z,openkey-mcp,0.1.0,asimawdah,MIT,52426,OpenKey MCP server — store AI secrets in the local vault without returning stored values
+2026-12-29T22:48:17.512Z,@devsimsek/paperloop,0.1.0,devsimsek,MIT,5108573,Offline interactive worksheets for humans and AI agents
+2026-12-29T22:48:26.329Z,pokemon-sprites,1.0.0,koenigderluegner,,61342373,A collection of Pokémon menu sprites and a prebuilt spritesheet.
+2026-12-29T22:48:47.089Z,@codwen/continuity-sdk,0.1.0,dragoscatalin,UNLICENSED,1331343,"Typed, read-only TypeScript client for the Continuity Center controller API."
+2026-12-29T22:48:50.597Z,@codwen/continuity-cli,0.1.0,dragoscatalin,UNLICENSED,381835,"Versioned command-line interface for Continuity Center: list, inspect, simulate, export, verify and offline recovery."
+2026-12-29T22:50:28.933Z,@ohos-ports/exodus-bitcoin-plugin,3.2.2-beta.1,glora_li,MIT,24402549,Bitcoin plugin for Exodus SDK powered wallets
+2026-12-29T22:51:38.653Z,@automatio-ai/ai-sdk,0.1.0,automatio-apps,MIT,14794,"Automatio tools for the AI SDK: hand web research to a separate agent, search the web, read pages, take screenshots"
+2026-12-29T22:51:42.536Z,@automatio-ai/piece-automatio,0.1.0,automatio-apps,MIT,863034,"Activepieces piece for Automatio, an AI agent platform: run AI agent tasks, search the web, read pages and take screenshots"
+2026-12-29T22:51:46.827Z,@automatio-ai/node-red-contrib-automatio,0.1.0,automatio-apps,MIT,32692,"Node-RED nodes for Automatio, an AI agent platform: run AI agent tasks, search the web, read pages and take screenshots"
+2026-12-29T22:52:11.618Z,@automatio-ai/n8n-nodes-automatio,0.1.0,automatio-apps,MIT,147261,"n8n node for Automatio: run AI agent tasks, search the web, read pages and take screenshots"
+2026-12-29T22:52:18.063Z,@memberjunction/artifacts-core,0.0.0,ct_bc,,2083,OIDC trusted publishing setup package for @memberjunction/artifacts-core
+2026-12-29T22:52:52.138Z,@pienter/contract,0.2.0,korneel.eeckhout,MIT,75652,"The Pienter Backend Contract in TypeScript: list queries, slugs, wire types, Effect schemas and the JSON Schema, without Vue."
+2026-12-29T22:53:09.564Z,@verdictan.com/javascript,0.0.0-stage,helloverdictan,,347,Temporary package placeholder for staged publishing
+2026-12-29T22:53:11.65Z,@verdictan.com/client,0.0.0-stage,helloverdictan,,343,Temporary package placeholder for staged publishing
+2026-12-29T22:53:13.827Z,@verdictan.com/coffeescript,0.0.0-stage,helloverdictan,,349,Temporary package placeholder for staged publishing
+2026-12-29T22:53:15.869Z,@verdictan.com/livescript,0.0.0-stage,helloverdictan,,347,Temporary package placeholder for staged publishing
+2026-12-29T22:53:18.262Z,@verdictan.com/clojurescript,0.0.0-stage,helloverdictan,,350,Temporary package placeholder for staged publishing
+2026-12-29T22:53:20.576Z,@verdictan.com/rescript,0.0.0-stage,helloverdictan,,345,Temporary package placeholder for staged publishing
+2026-12-29T22:54:47.972Z,@ohos-ports/blocksuite-blocks,0.19.5-beta.1,glora_li,MPL-2.0,12451696,Default BlockSuite editable blocks.
+2026-12-29T22:55:02.654Z,@cmoniq/cmoniq-map,0.1.0,cmon2,Apache-2.0,282563,"Shared interface map format, Cmoniq tool connections, strict public-list validator, and layered renderer"
+2026-12-29T22:55:29.638Z,@zyphe-sdk/cli-darwin-arm64,3.21.2,zyphe,MIT,9011645,Prebuilt zyphe binary for darwin-arm64. Install @zyphe-sdk/cli instead.
+2026-12-29T22:55:56.864Z,@zyphe-sdk/cli-darwin-x64,3.21.2,zyphe,MIT,10089346,Prebuilt zyphe binary for darwin-x64. Install @zyphe-sdk/cli instead.
+2026-12-29T22:56:02.517Z,@memberjunction/connected-accounts-core,0.0.0,ct_bc,,2119,OIDC trusted publishing setup package for @memberjunction/connected-accounts-core
+2026-12-29T22:56:04.001Z,@zyphe-sdk/cli-linux-arm64,3.21.2,zyphe,MIT,8788638,Prebuilt zyphe binary for linux-arm64. Install @zyphe-sdk/cli instead.
+2026-12-29T22:56:10.924Z,@zyphe-sdk/cli-linux-x64,3.21.2,zyphe,MIT,11451571,Prebuilt zyphe binary for linux-x64. Install @zyphe-sdk/cli instead.
+2026-12-29T22:56:14.549Z,@zyphe-sdk/cli,3.21.2,zyphe,MIT,15721,"Command-line interface for the Zyphe API, with a bundled operating guide for AI agents"
+2026-12-29T22:56:19.407Z,@slopq/gui,0.0.1,deathbeam,MIT,166551,Browser GUI for viewing and steering sessions
+2026-12-29T22:56:37.259Z,@ohos-ports/trackunit-filters-asset-filter-definitions,6.1.36-beta.1,glora_li,SEE LICENSE IN LICENSE.txt,1519524,The `@trackunit/filters-asset-filter-definitions` package is the home of our implementation of a set of hooks for adding asset relevant filters to the FilterBar component.
+2026-12-29T22:56:56.138Z,better-beads-ui,1.1.0,beyabay,MIT,1747297,"A local web board for Beads (bd) that fits desktop, tablet and phone. Made from beads-ui."
+2026-12-29T22:58:11.836Z,@pienter/records,0.1.0,korneel.eeckhout,MIT,242515,"Pienter lists, trees, filters and record forms with their data layer, for any app with a backend, built on @pienter/ui and @pienter/contract."
+2026-12-29T22:59:05.068Z,@moodleai/mcp,1.0.1,hashamahmad,MIT,2942080,Open-source Model Context Protocol (MCP) server for Moodle 4.1 LTS-5.2+ via native REST web services.
+2026-12-29T23:00:20.905Z,@pienter/cms,0.1.0,korneel.eeckhout,MIT,270613,"Pienter CMS features: the media library, links, rich text and content blocks, built on @pienter/records and @pienter/ui."
+2026-12-29T23:02:45.313Z,@etl-sql/cli-win-x64,0.24.0,octocolee,Apache-2.0,327525101,ETL-SQL command line tools for win-x64. Install etl-sql instead.
+2026-12-29T23:03:51.656Z,@memberjunction/connected-accounts-react,0.0.0,ct_bc,,2123,OIDC trusted publishing setup package for @memberjunction/connected-accounts-react
+2026-12-29T23:04:22.441Z,@dass-blood/apheresis,0.0.0-stage,jaceromri,,343,Temporary package placeholder for staged publishing
+2026-12-29T23:04:24.14Z,@etl-sql/cli-linux-x64,0.24.0,octocolee,Apache-2.0,385285021,ETL-SQL command line tools for linux-x64. Install etl-sql instead.
+2026-12-29T23:05:23.328Z,player-name-filter,0.0.0,garlicbred,MIT,11729,"Keeps offensive display names out of a game, by asking Jev how likely a name is to offend."
+2026-12-29T23:05:40.076Z,@mayotray/diagram,0.0.0-stage,seedspec-dev,,339,Temporary package placeholder for staged publishing
+2026-12-29T23:05:49.8Z,go-fast-docs-win32-x64,0.0.1-security,npm,,154,security holding package
+2026-12-29T23:05:53.589Z,@mayotray/pdf,0.0.0-stage,seedspec-dev,,335,Temporary package placeholder for staged publishing
+2026-12-29T23:05:55.034Z,@etl-sql/cli-darwin-x64,0.24.0,octocolee,Apache-2.0,331697313,ETL-SQL command line tools for osx-x64. Install etl-sql instead.
+2026-12-29T23:06:07.175Z,@mayotray/sql,0.0.0-stage,seedspec-dev,,335,Temporary package placeholder for staged publishing
+2026-12-29T23:06:11.475Z,@mayotray/video,0.0.0-stage,seedspec-dev,,337,Temporary package placeholder for staged publishing
+2026-12-29T23:07:19.142Z,simscuit,0.0.0-stage,simscuit,,330,Temporary package placeholder for staged publishing
+2026-12-29T23:07:25.215Z,@etl-sql/cli-darwin-arm64,0.24.0,octocolee,Apache-2.0,360646094,ETL-SQL command line tools for osx-arm64. Install etl-sql instead.
+2026-12-29T23:07:33.498Z,ai-thread-stitch,1.0.0,apexhive.hq,MIT,198755,"Local-first unified search, A->B->C->A topic chaptering & stitching, and zero-leak stdio MCP server across AI chats, coding agents, and multiple accounts."
+2026-12-29T23:07:36.58Z,@benvdbergh/corpdex,0.4.0,benvdbergh,MIT,24122,"Corpdex, a corporate second brain: a local knowledge graph and second brain for knowledge workers, shared by you and your AI agents over MCP. Ships the graphkitd engine, the corpdex CLI and the corpd…"
+2026-12-29T23:10:12.084Z,n8n-nodes-erechnung-office,0.1.0,commanderbs,MIT,26137,"n8n node for eRechnung Office: create, check and convert German e-invoices (ZUGFeRD, XRechnung)"
+2026-12-29T23:10:39.307Z,@benvargas/pi-roam-synthetic-provider,0.1.0,benvargas,MIT,62579,"Synthetic (synthetic.new) as a model provider in Pi Roam: sign in with an API key, with a live, refreshable list of its models."
+2026-12-29T23:12:00.034Z,@limitwell/express,0.0.0-stage,gamote,,340,Temporary package placeholder for staged publishing
+2026-12-29T23:12:02.415Z,@limitwell/nestjs,0.0.0-stage,gamote,,339,Temporary package placeholder for staged publishing
+2026-12-29T23:12:04.785Z,@limitwell/hono,0.0.0-stage,gamote,,337,Temporary package placeholder for staged publishing
+2026-12-29T23:12:07.182Z,@limitwell/nextjs,0.0.0-stage,gamote,,339,Temporary package placeholder for staged publishing
+2026-12-29T23:12:58.093Z,@lint-suite/eslint-spec-beside-module,0.0.0-placeholder,f0rty-tw0,MIT,336,Placeholder that reserves the name. Use 1.0.0 or later.
+2026-12-29T23:13:00.597Z,@lint-suite/eslint-named-callback,0.0.0-placeholder,f0rty-tw0,MIT,332,Placeholder that reserves the name. Use 1.0.0 or later.
+2026-12-29T23:14:12.942Z,@liamegan1/penup,0.0.0,liamegan1,MIT,73255,"Get lines ready for a pen plotter: cut them to the page, remove doubled ink, join and order them, estimate the time, and write an SVG with a layer for each pen."
+2026-12-29T23:15:29.725Z,pi-roam-continue,0.0.0,posvdm,AGPL-3.0-or-later,50890,回答中断后，点「继续」让模型接着回答，无需发送新消息。
+2026-12-29T23:16:19.714Z,arduino-compiler-wasm,0.0.0-stage,danish9661,,343,Temporary package placeholder for staged publishing
+2026-12-29T23:17:56.075Z,ufo-lenses,0.0.0-stage,mesq,,332,Temporary package placeholder for staged publishing
