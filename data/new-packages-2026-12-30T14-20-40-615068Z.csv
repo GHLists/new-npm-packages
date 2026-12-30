@@ -1,0 +1,345 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-30T13:15:01.036Z,@testrig/not-installed,0.1.4,ezzabuzaid,MIT,10800,"Makes npm packages look not installed in a child process of a test: a preload for the --import flag of Node, for code that works without an optional peer."
+2026-12-30T13:15:01.082Z,@testrig/typescript,0.1.4,ezzabuzaid,MIT,18397,"Type-checks code against the built types of a package, as a consumer that installed it does, in memory with the API of TypeScript 7."
+2026-12-30T13:15:05.515Z,@testrig/streams,0.1.4,ezzabuzaid,MIT,12496,"A controlled producer and a disposable reader for tests of web streams: a test decides when a chunk, the end or an error comes, and reads with no read-ahead."
+2026-12-30T13:15:05.916Z,@testrig/containers,0.1.4,ezzabuzaid,MIT,125766,"Docker containers for a test: start one, wait until it is ready, reach it on this machine or on another one, and have it go with its disposal, also after a SIGKILL. Servers can be shared between test…"
+2026-12-30T13:15:06.283Z,@testrig/clock,0.1.4,ezzabuzaid,MIT,35728,"A clock that a test moves by hand: timers fire when the test steps it, the attached work settles before each move, and a wait that nothing can end fails with what it waits for."
+2026-12-30T13:15:10.675Z,@testrig/sqlserver,0.1.4,ezzabuzaid,MIT,66472,"A throwaway SQL Server database for a test: one server in a container for every test process that asks for the same one, an empty database of its own for each test, and logins that have no permission."
+2026-12-30T13:15:10.766Z,@testrig/duckdb,0.1.4,ezzabuzaid,MIT,5820,"A throwaway DuckDB database for a test, in memory, that closes its connection and its instance with its disposal."
+2026-12-30T13:15:10.918Z,@testrig/sqlite,0.1.4,ezzabuzaid,MIT,12402,"A throwaway SQLite database for a test, in a file of its own that goes with its disposal, open to this process and to others."
+2026-12-30T13:15:11.138Z,@testrig/msw,0.1.4,ezzabuzaid,MIT,56912,"Intercepts the HTTP requests of a test with the handlers of msw: a request that no handler answers fails, each request is recorded, a connection to another machine is refused, and a child process can…"
+2026-12-30T13:15:15.731Z,@testrig/mysql,0.1.4,ezzabuzaid,MIT,48683,"A throwaway MySQL or MariaDB database for a test: one server in a container for every test process that asks for the same one, and an empty database of its own for each test."
+2026-12-30T13:15:15.777Z,@testrig/postgres,0.1.4,ezzabuzaid,MIT,52076,"A throwaway Postgres database for a test: one server in a container for every test process that asks for the same one, an empty database of its own for each test, and templates that a test clones."
+2026-12-30T13:15:16.193Z,@testrig/promptfoo,0.1.4,ezzabuzaid,MIT,19927,"A temporary folder in which a test runs the promptfoo CLI of its own project, with its config, cache and database apart from those of the machine."
+2026-12-30T13:15:16.413Z,@testrig/clickhouse,0.1.4,ezzabuzaid,MIT,11352,"A ClickHouse server in a container for a test, ready to answer, that goes with its disposal."
+2026-12-30T13:15:19.777Z,@mark1russell7/structures,0.2.0,mark1russell7,MIT,794999,"Plain interfaces of semigroup, monoid, group, order, lattice, functor and monad, with standard instances, helpers and law checks. The catalog has the structures as data with their constructions."
+2026-12-30T13:15:20.168Z,@testrig/oidc,0.1.4,ezzabuzaid,MIT,92665,"A test OAuth 2.1 and OpenID Connect issuer in a container: it signs a user in with the claims that the test gives, with no login page, and a browser or a client such as the MCP SDK uses it as a real…"
+2026-12-30T13:15:20.259Z,@testrig/bigquery,0.1.4,ezzabuzaid,MIT,8191,"A throwaway BigQuery dataset for a test, in the cloud project that you name, deleted with its tables at its disposal."
+2026-12-30T13:15:31.009Z,@harbor-mint/react,0.1.0,thaberkern,MIT,43306,React components for the Harbor Mint admin theme.
+2026-12-30T13:15:39.451Z,@harbor-mint/vue,0.1.0,thaberkern,MIT,86254,Vue 3 components for the Harbor Mint admin theme.
+2026-12-30T13:16:12.474Z,@railu/cli,0.3.3,asser31,Apache-2.0,60813,"The Railu CLI: run your account and sandbox agents (mandate, deals, serve test, receipts, any /v1 operation) and build apps: sign in, list your apps, relay your app's sandbox events to localhost with…"
+2026-12-30T13:16:16.148Z,@tuoyi0303/4a-video-ad-script-generator,1.0.0,tuoyi0303,MIT,199444,"Adds the Video Ad Script Generator skill to DeepSeek Harness: a 4A-style workflow from brief to creative direction, asset reference images, storyboard and shot-by-shot AI video prompts."
+2026-12-30T13:16:36.91Z,@aistack-guide/jp-prompt-masker,1.0.0,ushiro-pocke,MIT,12071,"Zero-dependency Japanese PII & company-name masking and automatic restoration utility for LLM prompts (ChatGPT, Claude, Gemini)."
+2026-12-30T13:16:37.631Z,@log-stock/sleep-climate-utils,1.0.0,ushiro-pocke,MIT,13669,"Zero-dependency utilities for sleep climate (discomfort index, absolute humidity, dew point), caffeine half-life decay, and ergonomic desk height calculation."
+2026-12-30T13:17:19.986Z,@madreir/react-native-headless-ui-mcp,2.0.0,madreir,MIT,287319,Local React Native Headless UI component reference and recipes for MCP clients
+2026-12-30T13:17:55.259Z,@madreir/react-native-headless-ui-liquid-glass,2.0.0,madreir,MIT,18857,Native iOS tab navigation for React Native Headless UI
+2026-12-30T13:18:05.582Z,@itrocks/time-format,0.0.1,baptistepillot,ISC,19111,Property decorators display dates and durations in the reader's language
+2026-12-30T13:18:22.846Z,@jehanpatel/free-tier-cascade,0.2.0,jehanpatel,MIT,153605,Zero-runtime-dependency TypeScript SDK for cascading across free-tier OpenAI-compatible LLM APIs.
+2026-12-30T13:18:31.448Z,@nol8/control-sdk-nodejs,0.2.0,maksym.korsun,MIT,265396,"Node.js SDK for nol8 Chronos control-plane APIs (policies, sites, API keys, deployments) via client credentials"
+2026-12-30T13:18:56.778Z,deepfocus,0.3.0,deepfocuspro,SEE LICENSE IN LICENSE,14100300,"A local web app for working with Claude Code, Codex and Antigravity side by side."
+2026-12-30T13:19:48.353Z,@wix/sending-domains-rest-api,1.0.0,wix-ci-publisher,MIT,94076,
+2026-12-30T13:19:48.689Z,@wix/b2btransfer-rest-api,1.0.0,wix-ci-publisher,MIT,24403,
+2026-12-30T13:19:48.899Z,@wix/email-design-themes-rest-api,1.0.0,wix-ci-publisher,MIT,180386,
+2026-12-30T13:20:14.346Z,dmittru-autoharness,0.2.0,dmitru,MIT,91031,Local project rules and review planning for AI-assisted development. Requires Python 3.9+.
+2026-12-30T13:20:17.222Z,next-auditor-cli,0.1.0,bit-han,MIT,37022,A metadata and SEO completeness audit CLI for Next.js projects.
+2026-12-30T13:21:05.359Z,typeglass,0.1.1,silverfish2525,MIT,524986,"Data structures and algorithms TypeScript solves as you type: exact types for stacks, queues, lists, maps, heaps, graphs and more. Immutable and mutable, no dependencies."
+2026-12-30T13:22:51.906Z,dsh-async-compact,0.5.0,heguidai,MIT,10618,Run `/compact` asynchronously in DeepSeek Harness.
+2026-12-30T13:22:51.926Z,@auwla/events,0.1.5,amiheretheophilus,,49724,Tree-shakeable event modifier runtime for auwla
+2026-12-30T13:23:16.478Z,@doesrest/doesrest,0.1.0,doesrest,MIT,9873,Start goals and work on tasks in DoesRest
+2026-12-30T13:23:19.123Z,@doesrest/hum,0.1.0,doesrest,MIT,7970,"Rooms, handovers and signs for AI agents that work together"
+2026-12-30T13:23:20.799Z,airpress,2.1.1,whitemordred,MIT,10770134,"CMS par blocs, multilingue, extensible par plugins et thèmes, pilotable par des agents (MCP)"
+2026-12-30T13:23:21.787Z,@doesrest/memo,0.1.0,doesrest,MIT,6612,One memory for every AI agent you use
+2026-12-30T13:23:24.71Z,@doesrest/proof,0.1.0,doesrest,MIT,7402,Check what AI agents claim against your own sources
+2026-12-30T13:23:27.697Z,@doesrest/nod,0.1.0,doesrest,MIT,8103,"Permissions, budgets and approvals for AI agents"
+2026-12-30T13:23:30.474Z,@doesrest/echo,0.1.0,doesrest,MIT,9273,"Record, replay and test what AI agents do"
+2026-12-30T13:23:45.426Z,@auwla/universal,0.0.1,amiheretheophilus,,4427627,"One Auwla app for the browser, a desktop window and a phone, through Lynx"
+2026-12-30T13:24:43.491Z,usersmap,0.1.0,usersmap,MIT,93340,"Official UsersMap SDK for JavaScript and TypeScript. Enrich customers, sync orders and verify webhooks."
+2026-12-30T13:24:59.748Z,pi-chronicler,0.1.0,ellnix,MIT,179628,"A pi extension that gives agents tools and skills to log the work they have done, in an SQLite database with an assets folder beside it."
+2026-12-30T13:25:52.951Z,dsh-huawei-cloud-space,0.1.0,miner7891666,MIT,88481,DeepSeek Harness 插件：通过浏览器登录华为云空间，用 hwcloud_space 工具浏览、搜索、上传、下载和整理云盘文件。
+2026-12-30T13:26:07.115Z,dsh-sidebar-mermaid,0.1.0,lixxcn,,2639923,Render Mermaid diagrams in the DSH sidebar Markdown preview
+2026-12-30T13:26:28.701Z,@polarityio/pi-integration-data-selector,1.0.1,spline3d,MIT,23238,Checkbox list for choosing which integrations' data to include in an action
+2026-12-30T13:26:32.366Z,thinrule,0.3.7,thinrule,MIT,3773952,"Thinrule Free: inspect live UI across all screens, drop DOM pins, edit copy inline, run 4 deterministic layout/text checks, and hand off tasks to any coding agent over 3-tool MCP."
+2026-12-30T13:26:46.912Z,casyopea,0.1.0,jaoangeloni,MIT,2125444,A neofetch-like tool that draws your Claude Code or Codex setup as an animated solar system in the terminal
+2026-12-30T13:27:01.646Z,iobroker.volvo-cars,0.2.2,superflip1,MIT,265095,Volvo Cars API integration for ioBroker (Keycloak OAuth2 + PKCE)
+2026-12-30T13:27:51.736Z,@notation/blueprints-aws-accessanalyzer,0.1.0,djgrant,MIT,164838,
+2026-12-30T13:27:55.031Z,@notation/blueprints-aws-appfabric,0.1.0,djgrant,MIT,285512,
+2026-12-30T13:27:55.09Z,@notation/blueprints-aws-account,0.1.0,djgrant,MIT,207572,
+2026-12-30T13:27:55.149Z,@notation/blueprints-aws-appflow,0.1.0,djgrant,MIT,869727,
+2026-12-30T13:27:55.252Z,@notation/blueprints-aws-amplify,0.1.0,djgrant,MIT,398436,
+2026-12-30T13:27:55.276Z,@notation/blueprints-aws-application-insights,0.1.0,djgrant,MIT,234775,
+2026-12-30T13:27:55.464Z,@notation/blueprints-aws-apprunner,0.1.0,djgrant,MIT,485877,
+2026-12-30T13:27:55.97Z,@notation/blueprints-aws-api-gateway,0.1.0,djgrant,MIT,1054198,
+2026-12-30T13:27:58.606Z,@notation/blueprints-aws-appstream,0.1.0,djgrant,MIT,1039498,
+2026-12-30T13:27:58.987Z,@notation/blueprints-aws-athena,0.1.0,djgrant,MIT,446047,
+2026-12-30T13:27:59.017Z,@notation/blueprints-aws-appsync,0.1.0,djgrant,MIT,829502,
+2026-12-30T13:27:59.13Z,@notation/blueprints-aws-auditmanager,0.1.0,djgrant,MIT,524651,
+2026-12-30T13:27:59.148Z,@notation/blueprints-aws-auto-scaling,0.1.0,djgrant,MIT,762558,
+2026-12-30T13:27:59.247Z,@notation/blueprints-aws-batch,0.1.0,djgrant,MIT,873989,
+2026-12-30T13:27:59.6Z,@notation/blueprints-aws-bedrock,0.1.0,djgrant,MIT,1254905,
+2026-12-30T13:28:02.641Z,@notation/blueprints-aws-chatbot,0.1.0,djgrant,MIT,337603,
+2026-12-30T13:28:02.937Z,rotalacss,0.1.0,daiyanze,MIT,226886,"A design system in plain CSS: shapes for components, themes that only set variables, light and dark. No JavaScript, no build step."
+2026-12-30T13:28:02.94Z,@notation/blueprints-aws-cleanrooms,0.1.0,djgrant,MIT,1421416,
+2026-12-30T13:28:03.04Z,@notation/blueprints-aws-bedrock-agentcore-control,0.1.0,djgrant,MIT,4655481,
+2026-12-30T13:28:03.083Z,@notation/blueprints-aws-cloudhsm-v2,0.1.0,djgrant,MIT,234724,
+2026-12-30T13:28:03.117Z,@notation/blueprints-aws-cloudwatch,0.1.1,djgrant,MIT,552383,
+2026-12-30T13:28:37.094Z,easykol-agent,0.0.0-stage,a562536151,,335,Temporary package placeholder for staged publishing
+2026-12-30T13:28:49.252Z,cs_script-extended,1.0.0,peterclark1996,MIT,1503950,An extension of cs_script for Counter-Strike 2 mapping.
+2026-12-30T13:29:04.028Z,@itsaorg/kavacha-pqc,0.1.0,astitvsingh,Apache-2.0,145980,"Misuse-resistant post-quantum cryptography for Cloudflare Workers, Node.js and browsers: ML-KEM, ML-DSA, SLH-DSA, SHA-3, AES-256-GCM and Argon2id."
+2026-12-30T13:29:19.716Z,@skwinnik/agent-gateway-daemon,0.1.0,skwinnik,,320055,
+2026-12-30T13:29:38.94Z,@notation/blueprints-aws-budgets,0.1.0,djgrant,MIT,482098,
+2026-12-30T13:29:41.392Z,@notation/blueprints-aws-codeartifact,0.1.0,djgrant,MIT,362018,
+2026-12-30T13:29:44.308Z,@notation/blueprints-aws-cognito-identity,0.1.0,djgrant,MIT,155596,
+2026-12-30T13:29:44.602Z,@notation/blueprints-aws-codedeploy,0.1.0,djgrant,MIT,399515,
+2026-12-30T13:29:44.645Z,@notation/blueprints-aws-codecommit,0.1.0,djgrant,MIT,355579,
+2026-12-30T13:29:44.66Z,@notation/blueprints-aws-comprehend,0.1.0,djgrant,MIT,510348,
+2026-12-30T13:29:44.716Z,@notation/blueprints-aws-codepipeline,0.1.0,djgrant,MIT,583024,
+2026-12-30T13:29:44.71Z,@notation/blueprints-aws-codeconnections,0.1.0,djgrant,MIT,248913,
+2026-12-30T13:29:44.802Z,@notation/blueprints-aws-cognito-identity-provider,0.1.0,djgrant,MIT,1111655,
+2026-12-30T13:29:46.575Z,@notation/blueprints-aws-connect,0.1.0,djgrant,MIT,5763682,
+2026-12-30T13:29:46.704Z,@notation/blueprints-aws-controltower,0.1.0,djgrant,MIT,245252,
+2026-12-30T13:29:47.669Z,@notation/blueprints-aws-datasync,0.1.0,djgrant,MIT,753914,
+2026-12-30T13:29:47.692Z,@notation/blueprints-aws-detective,0.1.0,djgrant,MIT,211352,
+2026-12-30T13:29:47.796Z,@notation/blueprints-aws-cost-explorer,0.1.0,djgrant,MIT,285343,
+2026-12-30T13:29:47.914Z,@notation/blueprints-aws-dax,0.1.0,djgrant,MIT,263044,
+2026-12-30T13:29:48.286Z,@notation/blueprints-aws-database-migration-service,0.1.0,djgrant,MIT,1373583,
+2026-12-30T13:29:48.576Z,@notation/blueprints-aws-datazone,0.1.0,djgrant,MIT,2616300,
+2026-12-30T13:29:49.157Z,@notation/blueprints-aws-directory-service,0.1.0,djgrant,MIT,900405,
+2026-12-30T13:29:49.212Z,@notation/blueprints-aws-direct-connect,0.1.0,djgrant,MIT,860259,
+2026-12-30T13:29:50.021Z,@notation/blueprints-aws-dlm,0.1.0,djgrant,MIT,259947,
+2026-12-30T13:29:50.341Z,@notation/blueprints-aws-docdb-elastic,0.1.0,djgrant,MIT,235397,
+2026-12-30T13:29:50.366Z,@notation/blueprints-aws-dsql,0.1.0,djgrant,MIT,222774,
+2026-12-30T13:29:51.181Z,@notation/blueprints-aws-ecr,0.1.0,djgrant,MIT,368140,
+2026-12-30T13:29:53.674Z,@notation/blueprints-aws-ecr-public,0.1.0,djgrant,MIT,298762,
+2026-12-30T13:29:53.825Z,@notation/blueprints-aws-elastic-load-balancing,0.1.0,djgrant,MIT,302901,
+2026-12-30T13:29:53.964Z,@notation/blueprints-aws-ec2,0.2.0,djgrant,MIT,12343943,
+2026-12-30T13:29:54.04Z,@notation/blueprints-aws-ecs,0.1.0,djgrant,MIT,1521166,
+2026-12-30T13:29:54.144Z,@notation/blueprints-aws-efs,0.1.0,djgrant,MIT,347987,
+2026-12-30T13:29:54.21Z,@notation/blueprints-aws-eks,0.1.1,djgrant,MIT,956210,
+2026-12-30T13:29:54.556Z,@notation/blueprints-aws-elasticache,0.1.0,djgrant,MIT,1100055,
+2026-12-30T13:29:54.602Z,@notation/blueprints-aws-elastic-load-balancing-v2,0.1.0,djgrant,MIT,735212,
+2026-12-30T13:29:56.29Z,@notation/blueprints-aws-emr-serverless,0.1.0,djgrant,MIT,201999,
+2026-12-30T13:29:56.314Z,@notation/blueprints-aws-emr-containers,0.1.0,djgrant,MIT,317224,
+2026-12-30T13:29:57.365Z,@notation/blueprints-aws-firehose,0.1.0,djgrant,MIT,939282,
+2026-12-30T13:29:57.381Z,@notation/blueprints-aws-gamelift,0.1.0,djgrant,MIT,1252651,
+2026-12-30T13:29:57.555Z,@notation/blueprints-aws-grafana,0.1.0,djgrant,MIT,324821,
+2026-12-30T13:29:57.63Z,@notation/blueprints-aws-global-accelerator,0.1.0,djgrant,MIT,536364,
+2026-12-30T13:29:57.799Z,@notation/blueprints-aws-fsx,0.1.0,djgrant,MIT,2473423,
+2026-12-30T13:29:58.709Z,@notation/blueprints-aws-glue,0.1.0,djgrant,MIT,5180968,
+2026-12-30T13:29:58.942Z,@notation/blueprints-aws-guardduty,0.1.0,djgrant,MIT,665893,
+2026-12-30T13:30:00.533Z,@notation/blueprints-aws-imagebuilder,0.1.0,djgrant,MIT,1169356,
+2026-12-30T13:30:00.552Z,@notation/blueprints-aws-ivs,0.1.0,djgrant,MIT,374605,
+2026-12-30T13:30:00.555Z,@notation/blueprints-aws-inspector2,0.1.0,djgrant,MIT,1116155,
+2026-12-30T13:30:01.108Z,@notation/blueprints-aws-iot,0.1.0,djgrant,MIT,2376890,
+2026-12-30T13:30:01.171Z,@notation/blueprints-aws-ivschat,0.1.0,djgrant,MIT,141369,
+2026-12-30T13:30:01.297Z,onepeek-mcp,1.2.7,yuzhe0318,SEE LICENSE IN README.md,8283,"Cross-platform offline MCP server with instant local file search for CAD (STEP/IGES/DWG/DXF), 3D (STL/GLB/FBX), PSD/CDR/AI, DICOM/NIfTI CT, CAJ/PDF, Office & archives."
+2026-12-30T13:30:06.283Z,@notation/blueprints-aws-identitystore,0.1.0,djgrant,MIT,264769,
+2026-12-30T13:30:09.518Z,@notation/blueprints-aws-kafka,0.1.0,djgrant,MIT,934279,
+2026-12-30T13:30:14.421Z,@notation/blueprints-aws-kafkaconnect,0.1.0,djgrant,MIT,283718,
+2026-12-30T13:30:14.484Z,@notation/blueprints-aws-kinesis,0.1.0,djgrant,MIT,469785,
+2026-12-30T13:30:14.544Z,@notation/blueprints-aws-lakeformation,0.1.0,djgrant,MIT,864299,
+2026-12-30T13:30:14.603Z,@notation/blueprints-aws-kms,0.1.1,djgrant,MIT,395087,
+2026-12-30T13:30:14.635Z,@notation/blueprints-aws-keyspaces,0.1.0,djgrant,MIT,333455,
+2026-12-30T13:30:14.682Z,@notation/blueprints-aws-kinesis-analytics-v2,0.1.0,djgrant,MIT,612631,
+2026-12-30T13:30:14.763Z,@notation/blueprints-aws-kendra,0.1.0,djgrant,MIT,1545580,
+2026-12-30T13:30:17.596Z,@notation/blueprints-aws-license-manager,0.1.0,djgrant,MIT,691377,
+2026-12-30T13:30:17.621Z,@notation/blueprints-aws-location,0.1.0,djgrant,MIT,429189,
+2026-12-30T13:30:18.476Z,@notation/blueprints-aws-mq,0.1.1,djgrant,MIT,277362,
+2026-12-30T13:30:18.52Z,@notation/blueprints-aws-mwaa,0.1.0,djgrant,MIT,176878,
+2026-12-30T13:30:18.539Z,@notation/blueprints-aws-macie2,0.1.0,djgrant,MIT,665775,
+2026-12-30T13:30:18.625Z,@notation/blueprints-aws-lex-models-v2,0.1.0,djgrant,MIT,8084616,
+2026-12-30T13:30:18.708Z,@notation/blueprints-aws-lightsail,0.1.0,djgrant,MIT,1822347,
+2026-12-30T13:30:19.427Z,@notation/blueprints-aws-medialive,0.1.0,djgrant,MIT,4451399,
+2026-12-30T13:30:20.202Z,@notation/blueprints-aws-neptune-graph,0.1.0,djgrant,MIT,245752,
+2026-12-30T13:30:20.885Z,@notation/blueprints-aws-neptune,0.1.0,djgrant,MIT,1378245,
+2026-12-30T13:30:20.965Z,@notation/blueprints-aws-networkflowmonitor,0.1.0,djgrant,MIT,200754,
+2026-12-30T13:30:21.159Z,@notation/blueprints-aws-networkmonitor,0.1.0,djgrant,MIT,154367,
+2026-12-30T13:30:21.371Z,@notation/blueprints-aws-notifications,0.1.0,djgrant,MIT,280157,
+2026-12-30T13:30:21.437Z,@notation/blueprints-aws-observabilityadmin,0.1.0,djgrant,MIT,802600,
+2026-12-30T13:30:21.967Z,@notation/blueprints-aws-networkmanager,0.1.0,djgrant,MIT,1576090,
+2026-12-30T13:30:22.47Z,@notation/blueprints-aws-opensearch,0.1.0,djgrant,MIT,1397829,
+2026-12-30T13:30:22.794Z,@notation/blueprints-aws-opensearchserverless,0.1.0,djgrant,MIT,505795,
+2026-12-30T13:30:23.302Z,@notation/blueprints-aws-osis,0.1.0,djgrant,MIT,228704,
+2026-12-30T13:30:23.773Z,@notation/blueprints-aws-pipes,0.1.0,djgrant,MIT,380210,
+2026-12-30T13:30:23.831Z,@notation/blueprints-aws-pinpoint-sms-voice-v2,0.1.0,djgrant,MIT,1030127,
+2026-12-30T13:30:24.076Z,@notation/blueprints-aws-ram,0.1.0,djgrant,MIT,438573,
+2026-12-30T13:30:25.164Z,@notation/blueprints-aws-rbin,0.1.0,djgrant,MIT,125234,
+2026-12-30T13:30:25.52Z,@notation/blueprints-aws-quicksight,0.1.0,djgrant,MIT,8019866,
+2026-12-30T13:30:25.763Z,@notation/blueprints-aws-rekognition,0.1.0,djgrant,MIT,415984,
+2026-12-30T13:30:25.99Z,@notation/blueprints-aws-redshift-serverless,0.1.1,djgrant,MIT,662696,
+2026-12-30T13:30:26.582Z,@notation/blueprints-aws-rolesanywhere,0.1.0,djgrant,MIT,336395,
+2026-12-30T13:30:26.958Z,@notation/blueprints-aws-route53-recovery-control-config,0.1.0,djgrant,MIT,235476,
+2026-12-30T13:30:27.523Z,@notation/blueprints-aws-route53-recovery-readiness,0.1.0,djgrant,MIT,217493,
+2026-12-30T13:31:01.632Z,@notation/blueprints-aws-resiliencehub,0.1.0,djgrant,MIT,466804,
+2026-12-30T13:31:05.401Z,@notation/blueprints-aws-route53profiles,0.1.0,djgrant,MIT,207126,
+2026-12-30T13:31:10.432Z,@notation/blueprints-aws-schemas,0.1.0,djgrant,MIT,199427,
+2026-12-30T13:31:10.537Z,@notation/blueprints-aws-rum,0.1.0,djgrant,MIT,204723,
+2026-12-30T13:31:10.614Z,@notation/blueprints-aws-scheduler,0.1.0,djgrant,MIT,355837,
+2026-12-30T13:31:10.966Z,@notation/blueprints-aws-s3tables,0.1.0,djgrant,MIT,727485,
+2026-12-30T13:31:11.37Z,@notation/blueprints-aws-route53resolver,0.1.0,djgrant,MIT,860538,
+2026-12-30T13:31:12.98Z,@harshitshrivastv/outside-cli,0.1.2,harshitshrivastv,AGPL-3.0-only,1012769,"Football tracking, evidence-linked match reports and isolated Virtax jobs"
+2026-12-30T13:31:12.997Z,@notation/blueprints-aws-sagemaker,0.1.0,djgrant,MIT,8485128,
+2026-12-30T13:31:13.416Z,@notation/blueprints-aws-secrets-manager,0.1.0,djgrant,MIT,304135,
+2026-12-30T13:31:14.087Z,@notation/blueprints-aws-securityhub,0.1.0,djgrant,MIT,1828932,
+2026-12-30T13:31:14.105Z,@notation/blueprints-aws-servicediscovery,0.1.0,djgrant,MIT,308503,
+2026-12-30T13:31:14.283Z,@notation/blueprints-aws-securitylake,0.1.0,djgrant,MIT,392526,
+2026-12-30T13:31:14.303Z,@notation/blueprints-aws-service-catalog,0.1.0,djgrant,MIT,705521,
+2026-12-30T13:31:14.671Z,@notation/blueprints-aws-shield,0.1.0,djgrant,MIT,278154,
+2026-12-30T13:31:14.805Z,@notation/blueprints-aws-sesv2,0.1.1,djgrant,MIT,844387,
+2026-12-30T13:31:15.357Z,@notation/blueprints-aws-signer,0.1.0,djgrant,MIT,125411,
+2026-12-30T13:31:16.077Z,@softstone/tokens,0.1.0,arkln,Apache-2.0,1195575,"The values of the softstone design system: color, type, space, shape, elevation and motion, for css, Tailwind, TypeScript and design tools."
+2026-12-30T13:31:17.347Z,@notation/blueprints-aws-ssm-contacts,0.1.0,djgrant,MIT,299757,
+2026-12-30T13:31:17.476Z,@notation/blueprints-aws-ssm-incidents,0.1.1,djgrant,MIT,221397,
+2026-12-30T13:31:17.715Z,@notation/blueprints-aws-sso-admin,0.1.0,djgrant,MIT,765627,
+2026-12-30T13:31:17.816Z,@notation/blueprints-aws-storage-gateway,0.1.0,djgrant,MIT,733941,
+2026-12-30T13:31:17.85Z,@notation/blueprints-aws-ssm,0.1.0,djgrant,MIT,792272,
+2026-12-30T13:31:18.062Z,@notation/blueprints-aws-timestream-write,0.1.0,djgrant,MIT,194740,
+2026-12-30T13:31:18.403Z,@notation/blueprints-aws-timestream-influxdb,0.1.0,djgrant,MIT,721763,
+2026-12-30T13:31:18.742Z,@notation/blueprints-aws-transcribe,0.1.0,djgrant,MIT,451060,
+2026-12-30T13:31:20.719Z,@notation/blueprints-aws-transfer,0.1.1,djgrant,MIT,784775,
+2026-12-30T13:31:20.938Z,@notation/blueprints-aws-verifiedpermissions,0.1.0,djgrant,MIT,358362,
+2026-12-30T13:31:21.338Z,@notation/blueprints-aws-vpc-lattice,0.1.0,djgrant,MIT,834409,
+2026-12-30T13:31:21.52Z,@notation/blueprints-aws-workspaces-web,0.1.0,djgrant,MIT,761004,
+2026-12-30T13:31:22.297Z,@notation/blueprints-aws-workspaces,0.1.0,djgrant,MIT,1257374,
+2026-12-30T13:31:22.322Z,@notation/blueprints-aws-xray,0.1.0,djgrant,MIT,208952,
+2026-12-30T13:31:22.505Z,@notation/blueprints-aws-wafv2,0.1.0,djgrant,MIT,6170006,
+2026-12-30T13:31:49.207Z,@micdrop/tinyasr,1.0.0,godefroy,MIT,1887346,Local TinyASR speech to text for @micdrop/server
+2026-12-30T13:32:00.395Z,@keeval/resolvebench-linux-x64,3.1.0,keeval,MIT,9081342,Prebuilt resolvebench binary for linux x64
+2026-12-30T13:32:07.314Z,@keeval/resolvebench-linux-arm64,3.1.0,keeval,MIT,8389124,Prebuilt resolvebench binary for linux arm64
+2026-12-30T13:32:14.379Z,@keeval/resolvebench-darwin-x64,3.1.0,keeval,MIT,9230945,Prebuilt resolvebench binary for darwin x64
+2026-12-30T13:32:21.149Z,@keeval/resolvebench-darwin-arm64,3.1.0,keeval,MIT,8555545,Prebuilt resolvebench binary for darwin arm64
+2026-12-30T13:32:27.726Z,@keeval/resolvebench-win32-x64,3.1.0,keeval,MIT,9391970,Prebuilt resolvebench binary for win32 x64
+2026-12-30T13:32:34.51Z,@keeval/resolvebench-win32-arm64,3.1.0,keeval,MIT,8535400,Prebuilt resolvebench binary for win32 arm64
+2026-12-30T13:32:58.232Z,@softstone/icons,0.1.0,arkln,Apache-2.0,6754384,"The icons of the softstone design system: 1500 icons, outlined and filled, as React components and svg files."
+2026-12-30T13:33:00.936Z,@softstone/fonts,0.1.0,arkln,OFL-1.1,821055,"The fonts of the softstone design system, self-hosted: softstone display, Inter and JetBrains Mono, as woff2 with the css that loads them."
+2026-12-30T13:33:03.836Z,@softstone/ui,0.1.0,arkln,Apache-2.0,3397535,"React components of the softstone design system: dense, warm and keyboard first, for tools and dashboards, on desktop and phone."
+2026-12-30T13:33:42.227Z,@vhslabs/ui-kit,0.2.0,pbraam,,243974,VHS Labs UI components for React 19 with TypeScript declarations and CSS.
+2026-12-30T13:34:33.355Z,@winai/mde,1.0.0,winai543,MIT,598536,Interactive Markdown Web Components for the browser
+2026-12-30T13:35:11.603Z,@pinpointjs/build-plugin,0.1.0,thedarkvoid2000,MIT,1671794,"Pinpoint's build plugin for Next.js: marks each part of your app with the file and line that drew it, so a comment left on the running app lands on the right line of code."
+2026-12-30T13:35:28.225Z,@ohos-ports/cordisjs-plugin-server,0.2.9-beta.1,glora_li,MIT,33352,Server plugin for cordis
+2026-12-30T13:35:28.24Z,@zelyro/gantt,0.4.0,zelyro,MIT,187774,"An accessible, framework-agnostic Gantt scheduling core for modern web applications."
+2026-12-30T13:35:30.998Z,@vaic/lisa-sdk,0.0.1,vadymhaidai,MIT,508387,"Build an app for LISA: Actions, cards, the signature check, events and sign-in on your own server."
+2026-12-30T13:35:32.047Z,@pinpointjs/loader,0.1.0,thedarkvoid2000,MIT,45332,"Pinpoint's loader: adds the comment button to your Next.js app, only where you turn it on (development or a review deployment)."
+2026-12-30T13:35:47.327Z,@pinpointjs/cli,0.1.0,thedarkvoid2000,MIT,333028,"The pinpoint command: reads comments left on your app as briefs for you or your coding agent, with the file and line, and replies or marks them fixed."
+2026-12-30T13:35:57.888Z,@pinpointjs/mcp,0.1.0,thedarkvoid2000,MIT,323768,"Pinpoint's MCP server: gives a coding agent the comments left on your running app, each with its file, line, pictures and page."
+2026-12-30T13:35:58.914Z,@vaic/lisa-cli,0.0.1,vadymhaidai,MIT,2200304,"The lisa command: start an app for LISA, see its cards on your machine, check it and send it."
+2026-12-30T13:36:04.503Z,@ohos-ports/koishijs-plugin-server,3.2.9-beta.1,glora_li,MIT,1803,Server service for Koishi
+2026-12-30T13:36:17.262Z,@ohos-ports/tsed-tailwind-formio,3.0.2-beta.1,glora_li,,1977828,Tailwind templates for form.io forms.
+2026-12-30T13:36:21.062Z,@pinpointjs/server,0.1.0,thedarkvoid2000,MIT,3879847,"Pinpoint's server: keeps the comments and pictures, signs people in, and serves the inbox and the comment button. SQLite, PostgreSQL, MySQL, SQL Server or MongoDB."
+2026-12-30T13:36:55.966Z,xgblood,0.1.0,yahiabakour,Apache-2.0,15235,Run the XGBlood Python CLI to verify and benchmark XGBoost predictions
+2026-12-30T13:37:13.122Z,paseo-by-voice,0.1.0-beta.6,tomgrin10,MIT,2493323,"Talk with one of your Paseo agents in the ChatGPT or Claude app, when your hands are busy."
+2026-12-30T13:37:24.179Z,paseo-edit-messages,0.1.0-beta.1,tomgrin10,MIT,1299338,Edit and delete messages you already sent. The agent gets a short correction; the conversation is not rolled back.
+2026-12-30T13:37:24.538Z,@ohos-ports/designbasekorea-ui,0.16.1-beta.0,glora_li,,13390664,Designbase UI 컴포넌트 라이브러리 - 피그마 플러그인에 최적화된 React 컴포넌트
+2026-12-30T13:37:52.16Z,@ohos-ports/moonlight-tarot,1.3.1-beta.0,glora_li,,21276,a small game for testing npm
+2026-12-30T13:38:01.489Z,tabby-primary-selection,1.0.0,yurenchen,GPL-2.0-or-later,30062,"X11/GNOME-style PRIMARY selection for Tabby: mouse-select into an internal buffer and middle-click to paste, independent of the system clipboard used by Ctrl+C/Ctrl+V. -------------------- NOTE: whil…"
+2026-12-30T13:39:22.483Z,n8n-nodes-korpi,0.0.0-stage,reksely,,337,Temporary package placeholder for staged publishing
+2026-12-30T13:39:25.197Z,@ohos-ports/grapecity-spread-sheets-tablesheet,18.2.5-beta.0,glora_li,Commercial,481660,SpreadJS TableSheet plugin
+2026-12-30T13:39:40.147Z,sidegate,1.0.0,ryan_eloy,MIT,1358778,"Webhook inspector, API mock server and realtime test harness on your own computer, with an MCP server for AI agents."
+2026-12-30T13:39:41.344Z,@vanaheimr/mmr,0.1.0,ahzf,Apache-2.0,1251785,"Append-only Merkle Mountain Range (MMR) library and CLI for tamper-evident logs with crash recovery, segment rotation, ECDSA/EdDSA/PQC snapshot signing, RFC 3161 timestamping, and RFC 4998 Evidence R…"
+2026-12-30T13:40:15.533Z,@gamepark/cubirds,0.0.2,sulfan,ISC,96434,The rules of CuBirds adapted for Game Park
+2026-12-30T13:40:40.341Z,@bull-family/sdk,0.1.0,tomtmtjj3,MIT,1765,Compatibility package: re-exports @timotheia/sdk. The old name keeps working.
+2026-12-30T13:41:19.565Z,@bull-family/langchain,0.1.0,tomtmtjj3,MIT,1819,Compatibility package: re-exports @timotheia/langchain. The old name keeps working.
+2026-12-30T13:41:20.07Z,jsonglide,0.1.1,keyframery-labs,MIT,1796190,Beta. Opens a JSON file as a map in your browser. Made for large files. The file stays on your computer.
+2026-12-30T13:41:37.382Z,@cristicretu/split-morph,0.1.0,cristicretu,MIT,110257,"Bidirectional sidebar-row to live-split-pane drag physics, zero-remount LRU tab groups, and resizable split panels for TypeScript and React."
+2026-12-30T13:41:41.902Z,@artur-wojtowicz/regpick-linux-x64-gnu,0.100.0,artur-wojtowicz,MIT,16635175,Native Regpick engine for x86_64-unknown-linux-gnu
+2026-12-30T13:42:05.204Z,@bull-family/vercel-ai-sdk,0.1.0,tomtmtjj3,MIT,1855,Compatibility package: re-exports @timotheia/vercel-ai-sdk. The old name keeps working.
+2026-12-30T13:42:21.743Z,bull-sim,0.1.0,tomtmtjj3,MIT,1735,Compatibility package: re-exports timotheia-sim. The old name keeps working.
+2026-12-30T13:42:21.801Z,@brainpilot/dsh-lab,0.2.0,haoxuanlithucai,SEE LICENSE IN NOTICE.md,7282452,BrainPilot Lab · BrainPilot 研究台 — a community plugin for DeepSeek Harness for public brain-map research and local neuroscience data previews
+2026-12-30T13:42:48.956Z,@wix/agents-rest-api,1.0.0,wix-ci-publisher,MIT,115822,
+2026-12-30T13:42:48.96Z,@wix/components-reflector-rest-api,1.0.0,wix-ci-publisher,MIT,29957,
+2026-12-30T13:42:49.08Z,@wix/consent-policy-rest-api,1.0.0,wix-ci-publisher,MIT,297142,
+2026-12-30T13:42:49.711Z,@wix/devpreview-rest-api,1.0.0,wix-ci-publisher,MIT,132262,
+2026-12-30T13:42:49.772Z,@wix/real-estate-rest-api,1.0.0,wix-ci-publisher,MIT,451334,
+2026-12-30T13:43:28.567Z,@ohos-ports/adhese-ui,7.0.0-beta.1,glora_li,MIT,351106,"This is the @adhese/ui component library. It is an implementation of the Gambit Design System. The design system is a collection of reusable components, guided by clear standards, that can be assembl…"
+2026-12-30T13:44:04.654Z,@anywhere-x/device-win32-arm64,0.3.1,qianbuliang,MIT,7886096,Rust Device executor for this platform (DV-33)
+2026-12-30T13:44:19.271Z,@swiftus/obsidian-cli-mcp,1.0.0,swiftus,ISC,110076,Model Context Protocol (MCP) server wrapping the official Obsidian CLI for AI assistants
+2026-12-30T13:44:25.094Z,typeglint-sdk,0.1.1,abdulazeezoj,,2030,Domain-agnostic browser text prediction SDK contract; runtime implementation pending
+2026-12-30T13:44:49.527Z,meet-tomorrow-ai,0.2.4,meettomorrowai,MIT,35084,遇见明天AI (Meet Tomorrow AI) — Compare public ChatGPT Plus/Pro prices by payment method with a read-only AI pricing CLI and MCP server.
+2026-12-30T13:45:10.465Z,@wuzhenqing/dsh-forge-gitcode,0.1.0,wuzhenqing,MIT,89459,"GitCode change request provider for DeepSeek Harness Code Review, backed by the GitCode CLI."
+2026-12-30T13:45:30.774Z,bittone,0.6.2,logger.one,MIT,282105,"Color templates, sizes, an MUI theme and React components for apps, with common UI words in 20 languages."
+2026-12-30T13:45:32.589Z,dsh-cost-bridge,1.2.1,scales-l,MIT,172501,"Bridges Codex App Server native token usage into dsh-cost-meter's external usage snapshot (external_usage.json), adds a per-conversation Codex usage tab, and registers an optional dsh-pet balance pro…"
+2026-12-30T13:45:34.854Z,shopfoil-mcp,0.1.0,yatsuiii,MIT,237347,"Plan-first Shopify Admin MCP server with dry-run diffs, deterministic guardrails, independent GraphQL read-back verification, and signed Ed25519 receipts."
+2026-12-30T13:45:52.714Z,@logggy/shared,0.1.0,jebbs-dev,MIT,227656,Types and helpers shared by the Logggy SDK packages.
+2026-12-30T13:46:49.123Z,@ohos-ports/gauravrathod674-super-customizable-chatbot,1.18.6-beta.0,glora_li,MIT,122065,"A highly customizable React chatbot component with support for Gemini, OpenAI, Anthropic, and Groq APIs."
+2026-12-30T13:47:25.089Z,@pancakemd/linux-x64-gnu,0.0.2,marten-mrfc,MIT AND MPL-2.0,28303417,pancakemd engine binary for linux-x64-gnu
+2026-12-30T13:47:30.617Z,@pancakemd/linux-arm64-gnu,0.0.2,marten-mrfc,MIT AND MPL-2.0,27193071,pancakemd engine binary for linux-arm64-gnu
+2026-12-30T13:47:36.572Z,@pancakemd/linux-x64-musl,0.0.2,marten-mrfc,MIT AND MPL-2.0,28868634,pancakemd engine binary for linux-x64-musl
+2026-12-30T13:47:41.17Z,@logggy/sdk,0.1.0,jebbs-dev,MIT,57862,Record each request or job as one structured event in Logggy.
+2026-12-30T13:47:42.14Z,@pancakemd/linux-arm64-musl,0.0.2,marten-mrfc,MIT AND MPL-2.0,27709088,pancakemd engine binary for linux-arm64-musl
+2026-12-30T13:47:47.853Z,@pancakemd/darwin-x64,0.0.2,marten-mrfc,MIT AND MPL-2.0,16665825,pancakemd engine binary for darwin-x64
+2026-12-30T13:47:49.911Z,@skwinnik/agent-gateway,0.1.0,skwinnik,,306893,
+2026-12-30T13:47:50.787Z,delivery-lens,0.3.1,andrelrs,MIT,1146616,"Visual, provider-agnostic delivery report for a branch: offline HTML plus Excalidraw sequence, flowchart and architecture diagrams."
+2026-12-30T13:47:57.63Z,@pancakemd/darwin-arm64,0.0.2,marten-mrfc,MIT AND MPL-2.0,26039313,pancakemd engine binary for darwin-arm64
+2026-12-30T13:48:02.185Z,shine-software-factory,0.4.0,andrelrs,MIT,966462,"Agent-agnostic software factory on Orca orchestration: a card or bug report becomes a draft PR, with a gate from the base branch, cross-model reviewers and human decisions."
+2026-12-30T13:48:04.747Z,@logggy/nest,0.1.0,jebbs-dev,MIT,16721,Record every NestJS request as one structured event in Logggy.
+2026-12-30T13:48:05.081Z,@pancakemd/win32-x64-msvc,0.0.2,marten-mrfc,MIT AND MPL-2.0,28973831,pancakemd engine binary for win32-x64-msvc
+2026-12-30T13:48:11.976Z,pancakemd,0.0.2,marten-mrfc,MIT,6330063,"A fast docs framework: Rust engine, TSX components, Markdown with directives."
+2026-12-30T13:48:25.392Z,@logggy/next,0.1.0,jebbs-dev,MIT,9790,Record Next.js route handlers as structured events in Logggy.
+2026-12-30T13:48:34.706Z,@artur-wojtowicz/regpick-linux-arm64-gnu,0.100.0,artur-wojtowicz,MIT,15087212,Native Regpick engine for aarch64-unknown-linux-gnu
+2026-12-30T13:48:41.296Z,@anywhere-x/device-win32-x64,0.3.1,qianbuliang,MIT,9148682,Rust Device executor for this platform (DV-33)
+2026-12-30T13:48:52.169Z,@logggy/tanstack-start,0.1.0,jebbs-dev,MIT,8644,Record TanStack Start requests as structured events in Logggy.
+2026-12-30T13:49:46.271Z,@costnative/sdk,0.0.0-stage,altoak,,337,Temporary package placeholder for staged publishing
+2026-12-30T13:50:57.591Z,@firstpick/pi-roam-message-actions,0.1.0,firstpick,MIT,528008,"Fork a session from any of the agent's answers, or go back to one of your messages and edit it, with your files put back if you like. Runs an answer's shell commands in a terminal."
+2026-12-30T13:51:34.468Z,tapewing,0.3.0,tapewing,MIT,57482,"Publish short videos to YouTube Shorts, Instagram Reels and TikTok from a terminal, a script or an AI agent"
+2026-12-30T13:51:47.825Z,@ohos-ports/gisce-react-ooui,2.126.1-beta.0,glora_li,,3277716,The component library for OpenObject & OpenERP objects based on [ant-design](https://github.com/ant-design/ant-design) and built with TypeScript.
+2026-12-30T13:52:32.482Z,@oomfware/polyglot,0.1.0,externdefs,0BSD,79729,yet another localization library
+2026-12-30T13:53:09.192Z,@lyrakit/plugin-format-painter,1.0.0,stella.jeffrey,SEE LICENSE IN LICENSE,89230,"Format painter for Lyra: pick up the formatting at the selection and paint it over other text, with one press for one use and a double press for many."
+2026-12-30T13:53:26.074Z,keldstone-client,1.1.0,nerfedjabolo,MIT OR Apache-2.0,96975,Fetch runtime and TypeScript client generator for Keldstone contract manifests
+2026-12-30T13:53:26.697Z,@lyrakit/plugin-formatting-marks,1.0.0,stella.jeffrey,SEE LICENSE IN LICENSE,94854,"Show blocks and formatting marks for Lyra: outline every block and name its type, and paint the spaces, no-break spaces and tabs a reader cannot see."
+2026-12-30T13:53:28.776Z,@corsair-dev/scrapingrabbit,0.1.0,corsair.dev,Apache-2.0,74396,ScrapingRabbit plugin for Corsair
+2026-12-30T13:53:29.488Z,heralog,0.1.1,kuhcokrow,MIT,342438,"A debugging dashboard for Node.js web apps: requests, queries, logs, exceptions, and cache"
+2026-12-30T13:53:33.387Z,@slopkit/roast-toolbar,0.1.0,albitos,EUPL-1.2,54748,"Comments on a live page, sent to SlopKit Roast with a picture of the page"
+2026-12-30T13:53:43.873Z,@lyrakit/plugin-fullscreen,1.0.0,stella.jeffrey,SEE LICENSE IN LICENSE,40974,Fullscreen for Lyra: a toolbar button and a keystroke that insert a text.
+2026-12-30T13:53:54.457Z,@anywhere-x/engine-win32-arm64,0.3.1,qianbuliang,MIT,61320475,Rust anywhere engine executable for this platform (RT-02)
+2026-12-30T13:54:18.608Z,@xzzpig/pi-roam-web-access,0.1.0,xzzpig,SEE LICENSE IN LICENSE,5554281,"Search, verify sources and read public pages in Pi Roam."
+2026-12-30T13:54:26.047Z,@anupha/approval-bridge,2.0.0,anupha,MIT,274452,Approve and follow the coding agents running in your Mac terminals from your iPhone. Companion for the iPhone app.
+2026-12-30T13:54:30.01Z,@artur-wojtowicz/regpick-darwin-x64,0.100.0,artur-wojtowicz,MIT,15437593,Native Regpick engine for x86_64-apple-darwin
+2026-12-30T13:55:57.167Z,@wix/wixly-rest-api,1.0.0,wix-ci-publisher,MIT,34994,
+2026-12-30T13:55:57.383Z,@wix/enterprise-site-management-rest-api,1.0.0,wix-ci-publisher,MIT,54468,
+2026-12-30T13:55:58.213Z,@wix/token-creator-rest-api,1.0.0,wix-ci-publisher,MIT,17339,
+2026-12-30T13:55:58.346Z,@wix/migration-triggers-rest-api,1.0.0,wix-ci-publisher,MIT,25872,
+2026-12-30T13:55:58.414Z,@wix/analytics-data-rest-api,1.0.0,wix-ci-publisher,MIT,35972,
+2026-12-30T13:55:58.623Z,@wix/revshare-materialized-invoices-rest-api,1.0.0,wix-ci-publisher,MIT,75376,
+2026-12-30T13:56:24.358Z,massivetokens-smoke-test,0.0.2,williamsharp5102,,124,smoke test package
+2026-12-30T13:56:35.621Z,geopulse-audit,1.0.0,aaradhy1999,MIT,24686,"CLI & MCP server to audit ChatGPT, Perplexity, and Google AI Search citations and generate /llms.txt + Schema.org JSON-LD."
+2026-12-30T13:56:49.105Z,lovablood,0.1.0,adirbenyosef,MIT,5975,"Install and drive Lovablood, the open-source AI app builder that runs on your own computer."
+2026-12-30T13:56:56.251Z,@guardfrog/sdk,0.0.0-stage,bartdudzic,,336,Temporary package placeholder for staged publishing
+2026-12-30T13:56:58.818Z,filecommander-mcp,1.12.0,lukisch,MIT,1871301,"A comprehensive MCP server providing 51 tools for filesystem operations, bounded inline file preview, multi-file content search, default-app path opening, process management, interactive sessions, as…"
+2026-12-30T13:57:34.926Z,@lsnnmp/satapi,1.1.0,lsnnmp,MIT,27476,Simple App to API - REST API with SQLite backend and Markdown checklist importer
+2026-12-30T13:57:45.882Z,cvss-score,0.0.0-stage,a1221,,332,Temporary package placeholder for staged publishing
+2026-12-30T13:57:52.496Z,redos-check,0.0.0-stage,a1221,,333,Temporary package placeholder for staged publishing
+2026-12-30T13:57:57.541Z,rfc9535-jsonpath,0.0.0-stage,a1221,,338,Temporary package placeholder for staged publishing
+2026-12-30T13:58:01.601Z,jwks-lint,0.0.0-stage,a1221,,331,Temporary package placeholder for staged publishing
+2026-12-30T13:58:53.198Z,@anywhere-x/engine-win32-x64,0.3.1,qianbuliang,MIT,76390677,Rust anywhere engine executable for this platform (RT-02)
+2026-12-30T13:58:59.65Z,@massivetokens/smoke,0.0.1,williamsharp5102,,120,smoke test package
+2026-12-30T13:59:06.384Z,@pirulug/svgpe,0.1.0,pirulug,MIT,1657746,"Librería de íconos vectoriales SVG de marcas, bancos, entidades estatales, ministerios y municipalidades del Perú, preservando colores oficiales y degradados."
+2026-12-30T13:59:31.62Z,@hpke/shake,0.0.1,dajiaji,MIT,31120,A Hybrid Public Key Encryption (HPKE) module extension for the SHAKE and TurboSHAKE one-stage KDFs
+2026-12-30T14:00:01.787Z,@shagerai/n8n-nodes-shager,0.1.2,yanivpresler,MIT,196280,"n8n nodes for Shager, the social media manager: schedule social media posts to many accounts and start workflows when they are published"
+2026-12-30T14:00:31.039Z,@artur-wojtowicz/regpick-darwin-arm64,0.100.0,artur-wojtowicz,MIT,14847638,Native Regpick engine for aarch64-apple-darwin
+2026-12-30T14:00:37.748Z,schemabr,0.2.0,nanernunes,MIT,11052,SDK oficial das APIs da Schema: CNPJ (Receita Federal) e CEP (com código IBGE e coordenadas).
+2026-12-30T14:00:58.044Z,kc-react-modal,1.0.0,kanyka,MIT,10169,Accessible and customizable modal dialog component for React
+2026-12-30T14:01:40.022Z,dsh-unfinished-inbox,0.5.0,ivy0423,MIT,1179850,从历史对话里找出还没拍板、还没落实或没有下文的事，整理成可搜索、可筛选、默认收起低优先杂务的紧凑待办收件箱。
+2026-12-30T14:01:56.596Z,cancel-contract,0.1.0,itsmessc,MIT,143349,Test real HTTP request cancellation and independently observed downstream resource release.
+2026-12-30T14:02:19.46Z,@accounty/hostfact,0.1.0,tripss,MIT,1356786,"<img src=""https://cdn.jsdelivr.net/npm/@accounty/hostfact/banner.png"" alt=""Accounty — Many providers. One interface."" />"
+2026-12-30T14:02:32.752Z,@massivetokens/claude-mcp,1.0.0,williamsharp5102,MIT,3293,"Read-only MCP server for massivetokens.com(https://massivetokens.com/signup?ref=SXD3F81SHQ&utm_source=npm). Exposes live token pricing from /api/pricing, TTFT endpoint probing, and"
+2026-12-30T14:03:24.818Z,@modelpure-agent/cli,0.2.0,modelpure,MIT,294152,"Connect AI clients to Modelpure, inspect local setup, and restore previous settings."
+2026-12-30T14:04:04.808Z,@artur-wojtowicz/regpick-win32-x64-msvc,0.100.0,artur-wojtowicz,MIT,17782957,Native Regpick engine for x86_64-pc-windows-msvc
+2026-12-30T14:04:40.976Z,@lucko/spark2json,1.0.0,lucko,MIT,15679,Convert raw spark data to JSON
+2026-12-30T14:05:43.589Z,hyper-0x-ade,0.1.0,hyper0x,Apache-2.0,5374,Installs Hyper-0x ADE with its official installer
+2026-12-30T14:06:00.715Z,designflow-mcp,1.0.0,cabinzhao,MIT,136981,DesignFlowMCP — Instant Design (js.design) bidirectional read/slice/authoring MCP server + Node SDK (port 19527).
+2026-12-30T14:06:13.592Z,dsh-local-tts,1.0.0,yimoit,MIT,148208,Local open-source TTS read-aloud for DeepSeek Harness (sherpa-onnx Kokoro/VITS/Piper) with switchable DeepSeek cloud engine.
+2026-12-30T14:06:17.294Z,@evidecz/sdk,0.2.0,evidecz,MIT,680049,TypeScript / Node SDK of the Evide API
+2026-12-30T14:06:24.357Z,fwdtoai-mcp,0.1.0,grorapid-labs,MIT,23442,"MCP server for FwdToAI. Lets Claude, Cursor and other AI apps search and read the emails you forwarded, from your own private repo. Read only."
+2026-12-30T14:06:35.9Z,@peisar/types,1.6.0,phothinmaung,,24600,Types for Peisar
+2026-12-30T14:06:36.884Z,bare-bluetooth-win32,0.0.0,mafintosh,,49,
+2026-12-30T14:06:41.237Z,@ahling_dev/agent-ui-react,0.15.0,markusa41,Apache-2.0,444294,"Typed React components for every Agent UI Kit catalog element, generated from the catalog."
+2026-12-30T14:06:52.108Z,react-native-text-extractor,0.1.0,mahesh-antroliya,MIT,114377,"Select, copy and tap the text inside any image, or read it with one function call. On-device, for iOS and Android, no Expo needed."
+2026-12-30T14:07:13.203Z,@eskaladev/desk,1.0.0,codigoconelmer,MIT,241078,"CLI for Eskala Desk resources, notes, and Dev Board against Supabase"
+2026-12-30T14:07:38.244Z,opalauth,0.0.0,ylly,MIT,196,Temporary
+2026-12-30T14:07:57.596Z,@neuricapp/widget,0.1.0,hak5t0n,MIT,24946,"The Neuric chat widget for web apps: typed methods, React components and identity tokens"
+2026-12-30T14:08:58.164Z,@npv12/opencode-btw,0.1.0,npv12,MIT,38143,Parallel /btw side conversation for the OpenCode V2 TUI with follow-ups and sidebar access
+2026-12-30T14:10:36.647Z,usepilot-motion-blur,0.1.0,se.guerriero,FSL-1.1-MIT,32087,"Motion blur, driven by CSS: any element whose CSS sets --motion-blur is blurred along one direction, at any angle. One file, no dependencies."
+2026-12-30T14:10:44.797Z,@icone-dev/icons,0.1.0,bnistor4,MIT,401318,Original MIT-licensed Italian-themed SVG icons for developers
+2026-12-30T14:10:47.876Z,@icone-dev/brands,0.1.0,bnistor4,SEE LICENSE IN NOTICE.md,15766729,SVG and official PNG brand logos. Logos are trademarks of their owners.
+2026-12-30T14:10:50.444Z,@icone-dev/maps,0.1.0,bnistor4,SEE LICENSE IN NOTICE.md,6328452,"SVG maps of the Italian regions, provinces and municipalities"
+2026-12-30T14:10:52.487Z,@icone-dev/mcp,0.1.0,bnistor4,MIT,36288,"MCP server that gives AI agents the Italia SVG icons, brand logos and region maps"
+2026-12-30T14:11:33.876Z,ghostsend-mcp,0.1.1,ghostsend,Apache-2.0,39884,"Local MCP server (preview) for GhostSend.io: lets AI apps check files, hash them and verify share links without uploading them."
+2026-12-30T14:12:02.077Z,pi-glasser,0.1.1,adrianwen,MIT,39832,"Glasser for Pi: search, price and run 2,700+ paid data APIs (people, companies, SEO, web, social, markets) through one account. Sign in from Pi; pay per call."
+2026-12-30T14:12:05.97Z,@ghostsend/sdk,0.1.1,ghostsend,Apache-2.0,50230,"TypeScript SDK (preview) for GhostSend.io: create and check end-to-end encrypted share links, encrypt data and hash files."
+2026-12-30T14:13:39.727Z,create-frontend-kit-cli,1.0.0,pranay6392,MIT,33754,Interactive frontend project generator for React and Next.js
+2026-12-30T14:13:54.693Z,@softvice/agentbrain-skills,0.1.0,softvice,Apache-2.0,552210,"AgentBrain skills for requirements, ontology design and knowledge network creation."
+2026-12-30T14:14:31.458Z,continente-siga-mcp,1.0.0,supertx2,MIT,21988,"Unofficial MCP server for Continente Siga shopping lists, in-store prices, Produtos frequentes, Minhas oportunidades, and Cartão Continente coupons."
+2026-12-30T14:16:04.911Z,@apono-io/mcp-eks,0.1.0,omertal_apono,ISC,27499,Apono MCP server for Amazon EKS: Kubernetes tools from an AWS session
+2026-12-30T14:16:24.653Z,@amer994/dsh-next-prompt,0.1.5,amer994,MIT,211151,下一句建议：空输入框的安全后续草稿，Tab 填入但不发送。
+2026-12-30T14:19:03.144Z,@quantum-infra/qi-guard,0.0.0-stage,quantuminfra,,345,Temporary package placeholder for staged publishing
+2026-12-30T14:19:58.696Z,qr-expiry-domains,0.0.0-stage,frankqr,,339,Temporary package placeholder for staged publishing
+2026-12-30T14:20:39.445Z,extrato-parser-br,0.0.0-stage,ismaelstrey,,339,Temporary package placeholder for staged publishing
