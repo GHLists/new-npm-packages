@@ -1,0 +1,134 @@
+created_at,package,version,publisher,license,unpacked_size,description
+2026-12-31T20:17:36.107Z,@ohos-ports/seasketch-geoprocessing,7.0.1-beta.0,glora_li,BSD-3-Clause,29150406,Geoprocessing and reporting framework for SeaSketch 2.0
+2026-12-31T20:19:36.85Z,@harrytwright/api-di,3.0.0-beta.4,harrytwright,ISC,109096,Framework-agnostic dependency injection for @harrytwright/api
+2026-12-31T20:19:39.576Z,@harrytwright/api-testing,3.0.0-beta.4,harrytwright,ISC,6029,Testing helpers for services built on @harrytwright/api
+2026-12-31T20:19:40.311Z,@n1index/mcp,0.1.0,subjectbit,MIT,29257,"Zero-dependency Model Context Protocol (MCP) server for N1 Index deterministic calculators, evidence grades, resets, and plain-English guides."
+2026-12-31T20:20:05.849Z,@ncotb/obj-import,0.6.0,vona,AGPL-3.0-only,117285,"(alpha) Wavefront OBJ importer, with MTL materials, to the cad-scene model, read from the bytes in one pass"
+2026-12-31T20:20:17.625Z,@ncotb/stl-import,0.6.0,vona,AGPL-3.0-only,75066,"(alpha) STL importer, binary and ASCII, to the cad-scene model, read from the bytes in one pass"
+2026-12-31T20:20:19.944Z,@ncotb/importers,0.6.0,vona,AGPL-3.0-only,67145,"(alpha) Every kerne importer behind one format table: a file's format by its extension, the files it names, its scene"
+2026-12-31T20:20:29.204Z,@ncotb/kerne-session,0.6.0,vona,AGPL-3.0-only,189231,"(alpha) A shared CAD session without I/O: its state, the commands that change it, the events every client applies in one order, undo and redo, and what a joining client is sent"
+2026-12-31T20:20:34.622Z,@ncotb/kerne-workers,0.6.0,vona,AGPL-3.0-only,253828,"(alpha) Runs a kerne tessellation backend in a pool of workers (worker_threads in Node, Web Workers in browsers), with a timeout and instance recycling"
+2026-12-31T20:20:36.816Z,@ncotb/obj-export,0.6.0,vona,AGPL-3.0-only,77102,(alpha) Wavefront OBJ exporter with its MTL: a cad-scene export view as an object per placed part in world coordinates
+2026-12-31T20:20:41.5Z,@ncotb/stl-export,0.6.0,vona,AGPL-3.0-only,60766,"(alpha) STL exporter, binary or ASCII: a cad-scene export view as one triangle soup in world coordinates"
+2026-12-31T20:20:46.702Z,@ncotb/kerne-pipeline,0.6.0,vona,AGPL-3.0-only,577259,"(alpha) A model's work for any host: imported, healed and meshed as a stream of events, meshed again, its mesh edges found, exported; and a session's pipeline over it, saying what grows with a part a…"
+2026-12-31T20:20:57.606Z,@ncotb/kerne-gui-build,0.6.0,vona,AGPL-3.0-only,19354648,"(alpha) kerne's viewer, built: the static files kerne-cli serve serves to its clients"
+2026-12-31T20:21:27.472Z,muller-upload,0.2.0,coder-muller,MIT,106840,"Envie arquivos para o Müller Upload pelo servidor, pelo React ou pelo terminal."
+2026-12-31T20:21:28.99Z,@authflux/cli,0.1.1,authflux,,66552,Integra o login do AuthFlux ao seu projeto pelo terminal.
+2026-12-31T20:21:44.136Z,@hivdb/asiface,0.5.0,hivdb-admin,(MIT AND Apache-2.0),649618,Editor of drug resistance interpretation algorithms in the ASI XML format
+2026-12-31T20:22:15.496Z,@hivdb/bio,0.5.0,hivdb-admin,MIT,40342,"Reads FASTA and sequence-reads files, translates codons and handles mutations"
+2026-12-31T20:22:50.395Z,@hivdb/cms,0.5.0,hivdb-admin,MIT,10738,Loads pages and files from the CMS of the HIVDB and CoV-RDB websites
+2026-12-31T20:23:38.188Z,gatepass-mcp,0.1.1,swap-neil-spec,MIT,542037,Drop-in MCP approval gate that signs a Decision Record for the exact arguments.
+2026-12-31T20:23:46.639Z,@hivdb/colors,0.5.0,hivdb-admin,MIT,5161,Color palettes for charts and viewers
+2026-12-31T20:23:52.488Z,@lipikit/core,0.1.0,almamun2b,MIT,1001167,"Headless core of the Lipikit rich text editor: plugins, tools, commands and content rules on TipTap."
+2026-12-31T20:23:54.106Z,@lipikit/themes,0.1.0,almamun2b,MIT,136545,Design tokens and stylesheets of the Lipikit rich text editor and of the content it writes.
+2026-12-31T20:24:08.93Z,designspan,0.1.0,richjava,MIT,1639857,Designspan: more design control over a real Next.js application
+2026-12-31T20:24:29.782Z,@hivdb/csv,0.5.0,hivdb-admin,MIT,8928,"Reads and writes CSV and TSV tables, safe to open in spreadsheet programs"
+2026-12-31T20:24:30.684Z,@lipikit/plugin-ai,0.1.0,almamun2b,MIT,32429,"AI writing assistant for the Lipikit rich text editor, with your own model."
+2026-12-31T20:24:32.272Z,@lipikit/plugin-collaboration,0.1.0,almamun2b,MIT,33952,Real-time collaboration with Yjs for the Lipikit rich text editor.
+2026-12-31T20:24:33.957Z,@lipikit/plugin-markdown,0.1.0,almamun2b,MIT,44143,Markdown import and export for the Lipikit rich text editor.
+2026-12-31T20:24:36.024Z,@lipikit/react,0.1.0,almamun2b,MIT,518549,"Lipikit rich text editor for React: a complete, customisable and accessible WYSIWYG component built on TipTap."
+2026-12-31T20:24:37.75Z,@lipikit/server,0.1.0,almamun2b,MIT,53792,Server side of the Lipikit rich text editor: sanitize editor HTML and prepare it for published pages.
+2026-12-31T20:24:39.755Z,@lipikit/element,0.1.0,almamun2b,MIT,1381396,"Lipikit rich text editor as a web component, for Vue, Angular, Svelte, PHP and plain HTML."
+2026-12-31T20:24:41.47Z,@lipikit/plugin-comments,0.1.0,almamun2b,MIT,58250,Comments and review threads for the Lipikit rich text editor.
+2026-12-31T20:24:43.334Z,@lipikit/plugin-math,0.1.0,almamun2b,MIT,19298,"Math formulas (LaTeX, KaTeX) for the Lipikit rich text editor."
+2026-12-31T20:24:44.961Z,@lipikit/plugin-pages,0.1.0,almamun2b,MIT,34724,"Page view, page breaks, printing and PDF for the Lipikit rich text editor."
+2026-12-31T20:24:46.602Z,@lipikit/plugin-track-changes,0.1.0,almamun2b,MIT,48054,Track changes (suggestion mode) for the Lipikit rich text editor.
+2026-12-31T20:24:47.868Z,@hivdb/files,0.5.0,hivdb-admin,MIT,17188,"Reads files that a user selected, offers files for download and makes zip archives"
+2026-12-31T20:24:48.189Z,lipikit,0.1.0,almamun2b,MIT,137724,"Lipikit – a free, open-source rich text editor (WYSIWYG) for React and any website, built on TipTap."
+2026-12-31T20:24:50.152Z,@lipikit/plugin-docx,0.1.0,almamun2b,MIT,78309,Word (.docx) import and export for the Lipikit rich text editor.
+2026-12-31T20:24:57.412Z,job-hunting-mcp,2.0.0,oxygen_npm,,225288,Local stdio and Streamable HTTP MCP server for job search with an optional dedicated browser
+2026-12-31T20:25:06.135Z,@hivdb/forms,0.5.0,hivdb-admin,MIT,47415,"Labelled form fields with messages, for new records and for saved ones that can be edited"
+2026-12-31T20:25:27.3Z,@hivdb/genome-viewer,0.5.0,hivdb-admin,MIT,12299,"Routes of a genome viewer with presets, with footnotes and coverage"
+2026-12-31T20:25:31.811Z,@terreno/mcp-gateway,58.5.0,servercobra,MIT,628908,Scoped read/write MCP proxy for TerrenoApp
+2026-12-31T20:25:45.698Z,@hivdb/hooks,0.5.0,hivdb-admin,MIT,33156,"React hooks for saved settings, large data, scrolling and messages"
+2026-12-31T20:25:55.576Z,@rojson-org/rojson,0.5.0,rojson-npm,MIT,63150,"Stores and transports data in .rojson files. Each field name is written once, and you can open only the fields you need"
+2026-12-31T20:26:04.103Z,@hivdb/markdown,0.5.0,hivdb-admin,MIT,118229,"React component that renders Markdown with tables, genome maps, references and other macros"
+2026-12-31T20:26:05.408Z,cosmofront,0.0.1,cosmofront,MIT,2362,"The name of Cosmofront's command line, which is not released yet. A site's code uses @cosmofront/platform."
+2026-12-31T20:26:22.408Z,@hivdb/mut-annot-viewer,0.5.0,hivdb-admin,MIT,159239,Routes of a viewer for mutation annotations on a protein sequence
+2026-12-31T20:26:40.717Z,@hivdb/ngs2codfreq,0.5.0,hivdb-admin,MIT,167664,Form that uploads FASTQ files and converts them to codon frequencies (CodFreq)
+2026-12-31T20:27:01.824Z,@hivdb/protein-viewer,0.5.0,hivdb-admin,MIT,35763,"React component that shows a protein structure with highlighted residues, based on NGL"
+2026-12-31T20:27:13.291Z,@honkio/app-kit,0.1.0,jeffcaldwellca,MIT,486500,"What a HonkIO app on your own hosting needs besides its own idea: connecting, sign-in, texts out and in, branding and a status page. For Next.js and Postgres."
+2026-12-31T20:27:23.058Z,@hivdb/sheet,0.5.0,hivdb-admin,MIT,4821,"Writes tables as Excel, CSV or TSV files"
+2026-12-31T20:27:41.922Z,react-native-testrix,1.0.0,rohit687,MIT,251523,"End-to-end testing CLI for React Native iOS and Android apps using testIDs, with code review, test generation, and conversion into Testrix JSON cases"
+2026-12-31T20:27:45.74Z,@hivdb/sierra-ui,0.5.0,hivdb-admin,MIT,520070,"Input forms, queries and reports of the HIVDB sequence analysis programs"
+2026-12-31T20:28:07.425Z,@hivdb/sierra-views,0.5.0,hivdb-admin,MIT,555306,"Programs that analyze sequences, sequence reads and mutations of HIV, HBV, HCV, EBV and SARS-CoV-2"
+2026-12-31T20:28:29.186Z,@hivdb/simple-table,0.5.0,hivdb-admin,MIT,69194,React component of a sortable table that can be copied and downloaded
+2026-12-31T20:28:47.706Z,@hivdb/sqlite,0.5.0,hivdb-admin,MIT,17395,React hook that queries an SQLite database in a web worker
+2026-12-31T20:29:08.897Z,@hivdb/styles,0.5.0,hivdb-admin,MIT,47030,"Sass variables, mixins and global styles of the HIVDB websites"
+2026-12-31T20:29:13.958Z,@ohos-ports/p5-wrapper-next,3.0.2-beta.0,glora_li,MIT,9109,A NextJS specific library for the @P5-Wrapper/react project.
+2026-12-31T20:29:27.148Z,@hivdb/ui,0.5.0,hivdb-admin,MIT,220535,React components shared by the HIVDB websites
+2026-12-31T20:29:46.577Z,@pawabase/functions,0.1.0,mrnexios,MIT,279711,"Types, checked input, routes and a test kit for Pawabase functions."
+2026-12-31T20:29:58.461Z,savenowx-mcp,0.1.0,savenowx,MIT,9384,"MCP server that gets download links for the video in a public X (Twitter) post, using the free SaveNowX service."
+2026-12-31T20:30:19.683Z,n8n-nodes-donutbrowser,0.1.1,zhom,MIT,112368,"n8n nodes for Donut Browser, an open source anti-detect browser: launch profiles that are signed in to your sites, give them tasks, and start a workflow when a routine ends"
+2026-12-31T20:30:44.063Z,trainformer,0.1.0,sour4bh,MIT,5329,JavaScript/TypeScript companion package for trainformer — experiment config provenance (xp_sig) and CLI bridge
+2026-12-31T20:31:21.221Z,@omnizapi/n8n-nodes-omni,1.0.1,felipesabadini,MIT,353384,n8n community node for the Z-API Omni API.
+2026-12-31T20:31:40.539Z,@stacksjs/ts-game-engine,0.1.1,chrisbreuer,MIT,3115072,"A deterministic settlement strategy game engine in TypeScript: simulation, AI, rendering, audio, saves, replays and multiplayer views."
+2026-12-31T20:31:41.993Z,strapi-tenanted,0.1.0,link2twenty,MIT,461110,"Serve many customers from one Strapi app, each with their own database"
+2026-12-31T20:33:10.822Z,@node-ts/bus-nats,2.5.0,adenhertog,MIT,218603,Reliable events and sagas between TypeScript services on NATS: the JetStream transport for @node-ts/bus.
+2026-12-31T20:33:13.649Z,@node-ts/bus-google-pubsub,2.5.0,adenhertog,MIT,254588,Reliable events and sagas between TypeScript services on Google Cloud Pub/Sub: the Pub/Sub transport for @node-ts/bus.
+2026-12-31T20:33:50.515Z,@automater-ai/recall-win32-x64,0.0.0-init,webrulon,MIT,560,Reserved official package for Automater (@automater-ai/recall-win32-x64) — OIDC bootstrap placeholder.
+2026-12-31T20:33:52.53Z,@automater-ai/recall-darwin-arm64,0.0.0-init,webrulon,MIT,569,Reserved official package for Automater (@automater-ai/recall-darwin-arm64) — OIDC bootstrap placeholder.
+2026-12-31T20:33:54.483Z,@automater-ai/recall-darwin-x64,0.0.0-init,webrulon,MIT,563,Reserved official package for Automater (@automater-ai/recall-darwin-x64) — OIDC bootstrap placeholder.
+2026-12-31T20:33:56.602Z,@automater-ai/recall-linux-x64,0.0.0-init,webrulon,MIT,560,Reserved official package for Automater (@automater-ai/recall-linux-x64) — OIDC bootstrap placeholder.
+2026-12-31T20:33:58.818Z,@automater-ai/recall-linux-arm64,0.0.0-init,webrulon,MIT,566,Reserved official package for Automater (@automater-ai/recall-linux-arm64) — OIDC bootstrap placeholder.
+2026-12-31T20:34:01.294Z,@automater-ai/recall,0.0.0-init,webrulon,MIT,530,Reserved official package for Automater (@automater-ai/recall) — OIDC bootstrap placeholder.
+2026-12-31T20:36:01.135Z,@ohos-ports/tesm-node,1.4.0-beta.0,glora_li,MIT,10877,TypeScript execution for ESM that just works.
+2026-12-31T20:36:23.887Z,@progablab/code-budget,0.0.1,superbee76,MIT,19360,"Commit gate: a commit may not add net canonical code units (; and { after Oxc canonicalization, outside strings/templates/comments)."
+2026-12-31T20:36:29.096Z,dsh-session-gardener,0.6.2,jiabaiyang,MIT,175167,DSH 0.4 会话整理：通过官方 deleteSession 事务永久删除会话及子代理/侧对话后代，同步工作区、归档与置顶引用；提供按工作区 ID 分组的整理面板、未登记日志扫描、批量清理，并接入官方插件页的版本信息与更新。
+2026-12-31T20:36:43.849Z,@maschwenk/hermesc-linux-arm64,260318099.0.5-owner.1,maschwenk,MIT,4227861,"Meta's Hermes compiler (hermesc) built for arm64 Linux. Built for Owner, unsupported."
+2026-12-31T20:36:48.293Z,pln-readme-tst7,1.0.0,xwise777bynny,MIT,147,A tiny test package
+2026-12-31T20:36:56.019Z,ext-models-verify,0.1.0,klockmt,MIT,11390618,OpenCode TUI command /models-verify: tests models with a 1-token hi request and opens a picker with a green/red status dot.
+2026-12-31T20:37:46.189Z,keldstone-node,0.3.0-experimental.0,nerfedjabolo,MIT OR Apache-2.0,718915,Node.js adapter for Keldstone
+2026-12-31T20:39:33.436Z,@robonen/vue-verify,0.1.0,robonen,Apache-2.0,130759,"Formal logic model-checker, invariant law library, and reactivity verification framework for Vue 3.5+ and Vue 3.6 Vapor"
+2026-12-31T20:40:54.708Z,@puls3_org/mcp,0.1.0,cisn3ronauta,Apache-2.0,73691,"A stdio MCP server for puls3, on @puls3_org/sdk. Its tools read and prepare; none signs, funds or submits a transaction."
+2026-12-31T20:41:09.468Z,@openagt/computer-resources,0.69.217,brillout,MIT,127623,"How much of the computer your agents use: its CPU, memory, GPU and disk now, which sessions use the most, and whether the computer was powerful enough over the last 30 days. A card on the dashboard's…"
+2026-12-31T20:41:28.509Z,@ohos-ports/panenco-ui,16.1.1-beta.0,glora_li,MIT,2084032,Panenco UI
+2026-12-31T20:42:20.021Z,@sajjadtaghilou/skill-guard,0.1.0,sajjadtaghilou,MIT,26564,"Audit an agent skill before installing it: hidden instructions, credential harvesting, remote-code execution, provenance. Fail closed, evidence first."
+2026-12-31T20:45:30.994Z,pi-diff-view,0.1.0,jnols,MIT,75340,"Native in-TUI git diff viewer for pi with live split overlay, drag-to-resize, and syntax highlighting"
+2026-12-31T20:46:02.577Z,supaeo-blog,0.1.0,supaeo,MIT,9626,Adds a blog to a Next.js site that reads published articles from SupaEO.
+2026-12-31T20:46:07.927Z,tensoredge,1.0.0,nzm0,Apache-2.0,4899780,On-device inference and training with WebGPU. An independent TensorFlow.js fork.
+2026-12-31T20:46:26.484Z,agentsnap-mcp,1.2.0,muyga,MPL-2.0,102845,Local MCP server and bridge for the AgentSnap browser extension: visual QA issues from your browser to your coding agent.
+2026-12-31T20:47:31.6Z,le-pli,0.1.0,leechy,MIT,793253,"Realistic page turning for the web: <le-pli>, a book of HTML pages that bend like paper (WebGL)."
+2026-12-31T20:47:52.978Z,@tjcages/toss,0.1.0,tjcages,MIT,16311,"Throw a floating panel and it glides, then snaps to the edges of the window."
+2026-12-31T20:48:51.526Z,@mbalawi/mcpless,0.2.0,mbalawi,MIT,196350,"Let AI assistants call tools in your app, with no server to run."
+2026-12-31T20:50:11.114Z,@druxt/client,2.0.0-dev.20261231204712,druxtjs,MIT,567958,"The Druxt JSON:API client, with no Vue or Nuxt dependency."
+2026-12-31T20:50:14.053Z,@druxt/devtools,2.0.0-dev.20261231204712,druxtjs,MIT,267872,"The Druxt development tools: a framework-free model, console summary and <druxt-devtools> element that Nuxt DevTools, Vue DevTools or any host can embed."
+2026-12-31T20:50:18.275Z,@druxt/core,2.0.0-dev.20261231204712,druxtjs,MIT,1903391,"The Druxt core Nuxt module: the JSON:API client, the Pinia store, useDruxtModule() and the wrapper resolution."
+2026-12-31T20:51:24.648Z,chronovis-react-kit,1.0.0,isampedro,MIT,249595,React toolkit for comparative historical and editorial timelines
+2026-12-31T20:51:43.957Z,@cradgear/insta360-stitch-web,0.0.0,cradgear,MIT OR Apache-2.0,362,Stitches and shows Insta360 dual-fisheye photos in a browser
+2026-12-31T20:53:29.395Z,guion-darwin-arm64,0.18.0,rmichaelthomas,MIT,33974362,The guion binary and standard library for darwin arm64
+2026-12-31T20:53:57.74Z,guion-darwin-x64,0.18.0,rmichaelthomas,MIT,42147716,The guion binary and standard library for darwin x64
+2026-12-31T20:53:58.078Z,@slop-factory/cli,2.0.0-next.0,dsmp,MIT,1260102,"The Slop Factory agent CLI, `slop`"
+2026-12-31T20:54:06.606Z,guion-linux-arm64,0.18.0,rmichaelthomas,MIT,35577038,The guion binary and standard library for linux arm64
+2026-12-31T20:54:18.172Z,guion-linux-x64,0.18.0,rmichaelthomas,MIT,39645049,The guion binary and standard library for linux x64
+2026-12-31T20:54:27.194Z,guion-win32-x64,0.18.0,rmichaelthomas,MIT,44317209,The guion binary and standard library for win32 x64
+2026-12-31T20:54:46.554Z,@usebila/mcp,1.0.0,devdraft,Apache-2.0,1846367,Connect your AI assistant to Bila to add mobile money payments in Zambia. Sandbox only.
+2026-12-31T20:55:09.028Z,@chamois/react-native,0.7.0,tsapeta,MIT,37051641,Chamois as the JavaScript engine of React Native and Expo apps for iOS (experimental)
+2026-12-31T20:55:12.774Z,gnm-web,0.0.0,radames,,496,Dense face landmarks in the browser on WebGPU. Placeholder release; the library is in development.
+2026-12-31T20:56:48.969Z,@happyvertical/smrt-macos,0.82.0,wllgrffn,MIT,59913,Package a standalone smrt application for macOS
+2026-12-31T20:56:49.076Z,@happyvertical/smrt-linux,0.82.0,wllgrffn,MIT,58889,Package a standalone smrt application for Linux
+2026-12-31T20:57:44.728Z,@happyvertical/smrt-windows,0.82.0,wllgrffn,MIT,59542,Package a standalone smrt application for Windows
+2026-12-31T20:58:01.639Z,n8n-nodes-mpdata,0.1.0,dioksidde,MIT,292938,"Prices, stock, and reviews from the Russian marketplaces Ozon and Wildberries for your service or AI agent"
+2026-12-31T20:58:07.841Z,@chonksxyz/merkletreejs,0.7.5,backseats,MIT,335276,Construct Merkle Trees and verify proofs
+2026-12-31T20:59:08.756Z,guion-lang,0.18.0,rmichaelthomas,MIT,21283,"The Guion programming language: compiler, runtime and tools"
+2026-12-31T21:01:31.376Z,@jiglink/mcp,0.4.0,jiglink,MIT,650312,"An MCP server over the Jiglink API: every /v1 call as a tool, made from the route table, for the calls the key can make"
+2026-12-31T21:01:33.885Z,@jiglink/react-native,0.1.0,jiglink,MIT,132543,"Deep links that survive the install, for React Native and Expo."
+2026-12-31T21:01:36.451Z,@jiglink/sdk,0.4.0,jiglink,MIT,601598,REST client for the Jiglink API
+2026-12-31T21:02:35.245Z,@fexer/mcp,0.2.0,asendar1,SEE LICENSE IN LICENSE.txt,43525766,"Local MCP server for image and video compression, PDF creation, text match cuts, screen recording, file sharing and FEXER Jobs"
+2026-12-31T21:05:32.455Z,game-ui-database-mcp,0.1.1,guikaua12,MIT,242922,Unofficial MCP server for gameuidatabase.com.
+2026-12-31T21:06:01.566Z,maintainkit,0.1.0,sanketkokate,MIT,394344,"Skills, safety modes and shared memory that help AI coding tools contribute to projects properly."
+2026-12-31T21:06:58.287Z,@caelaralabs/market-sim,0.1.1,caelaralabs,MIT,107128,"Check launch claims against your own docs, stress-test the text on adversarial skeptics, and get a signed scorecard. CLI, MCP server and GitHub Action."
+2026-12-31T21:08:15.898Z,@adventds/analytics,0.1.0,adventds,UNLICENSED,7055,A small Fathom Analytics integration for Advent Digital Solutions client sites built with the Next.js App Router.
+2026-12-31T21:09:01.331Z,@ohos-ports/service,0.1.4-beta.0,glora_li,,3721,Make init.d scripts for node apps
+2026-12-31T21:10:06.372Z,tr-adres,0.1.0,gabibtw,MIT,773160,"Türkiye il, ilçe, mahalle ve posta kodları. Küçük, bağımlılıksız, tarayıcıda çalışır. / Turkish provinces, districts, neighbourhoods and postal codes."
+2026-12-31T21:10:34.853Z,@toolora/image-browser,1.0.0,vincken,MIT,6078887,"Local, quality-aware image compression before upload. Rust, WebAssembly and Web Workers."
+2026-12-31T21:11:47.958Z,@ohos-ports/nrwl-aws-lambda,17.2.3-beta.0,glora_li,,5587,"The Nx Plugin for AWS Lambda functions (OpenHarmony port of @nrwl/aws-lambda@17.2.3, forwarding shell of @nx/aws-lambda with nx dependency rewired to @ohos-ports/nx)"
+2026-12-31T21:12:00.596Z,@ohos-ports/rollup-plugin-copy-glob,0.4.1-beta.1,glora_li,MIT,6046,Rollup plugin to easily copy files and folders. Glob supported
+2026-12-31T21:12:02.074Z,prompt-receipt,1.0.0,mohak-bajaj,MIT,33836,A receipt of what you typed to your coding agents. Runs on your computer.
+2026-12-31T21:12:44.711Z,session-foundry-supabase,0.0.0,session-foundry,ISC,260,
+2026-12-31T21:13:00.751Z,paseo-changes-plus,0.1.0,hichamboushaba,MIT,1129604,"The Changes tab, upgraded with a folder sidebar, multi-line selection, commit-safe anchors, and inline AI threads."
+2026-12-31T21:13:12.625Z,session-foundry-local,0.0.0,session-foundry,ISC,257,
+2026-12-31T21:14:22.914Z,@ohos-ports/next-navigation,1.0.6-beta.1,glora_li,ISC,11286,next-navigation (HarmonyOS port: declare ghost dependency babel-runtime)
+2026-12-31T21:17:05.595Z,tuya-local-dehumidifier,1.0.0,ajbyrne,Apache-2.0,327275,"Shared base of Homebridge plugins for Tuya WiFi dehumidifiers: local protocol, verified commands and HomeKit services. Not a plugin itself."
+2026-12-31T21:17:17.704Z,session-foundry-provider-supabase,0.0.0-stage,session-foundry,,355,Temporary package placeholder for staged publishing
+2026-12-31T21:17:24.249Z,session-foundry-provider-local,0.0.0,session-foundry,ISC,266,
