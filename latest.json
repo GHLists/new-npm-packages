@@ -1,168 +1,33 @@
 {
   "list": {
-    "count": 104,
-    "from": "2027-01-02T07:20:25.200879Z",
-    "path": "data/new-packages-2027-01-02T08-18-33-377511Z.csv",
-    "to": "2027-01-02T08:18:33.377511Z"
+    "count": 276,
+    "from": "2027-01-02T08:18:33.377511Z",
+    "path": "data/new-packages-2027-01-02T09-18-17-692281Z.csv",
+    "to": "2027-01-02T09:18:17.692281Z"
   },
   "pending": [
     {
       "attempts": 1,
-      "package": "@fongflow/app-react",
-      "since": "2027-01-02T07:20:25.200879Z"
+      "package": "@tetrapod/azure",
+      "since": "2027-01-02T08:18:33.377511Z"
     },
     {
       "attempts": 1,
-      "package": "@fongflow/app-sdk",
-      "since": "2027-01-02T07:20:25.200879Z"
+      "package": "@trueengage/web",
+      "since": "2027-01-02T08:18:33.377511Z"
     },
     {
       "attempts": 1,
-      "package": "@fongflow/app-server",
-      "since": "2027-01-02T07:20:25.200879Z"
+      "package": "@wludy/rolithax-schema-skill",
+      "since": "2027-01-02T08:18:33.377511Z"
     },
     {
       "attempts": 1,
-      "package": "@fongflow/app-ui",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@fongflow/vite-plugin-app",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs-darwin-arm64",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs-darwin-x64",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs-linux-arm64-gnu",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs-linux-x64-gnu",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs-win32-arm64-msvc",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@mdrs/mdrs-win32-x64-msvc",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pelers/pelers-darwin-arm64",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pelers/pelers-darwin-x64",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pelers/pelers-linux-arm64-gnu",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pelers/pelers-linux-x64-gnu",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pelers/pelers-win32-arm64-msvc",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@pelers/pelers-win32-x64-msvc",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-cli",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-client",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-express",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-hono",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-mcp",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-react",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-react-native",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-server",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-solid",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-svelte",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@supersolutions/super-sso-vue",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@tinyfizz/fizzjs-map",
-      "since": "2027-01-02T07:20:25.200879Z"
-    },
-    {
-      "attempts": 1,
-      "package": "@tinyfizz/fizzjs-navigation",
-      "since": "2027-01-02T07:20:25.200879Z"
+      "package": "seedance-2.6-api",
+      "since": "2027-01-02T08:18:33.377511Z"
     }
   ],
-  "seq": 157330739,
+  "seq": 157339464,
   "source_truncated": false,
-  "window": "2027-01-02T08:18:33.377511Z"
+  "window": "2027-01-02T09:18:17.692281Z"
 }
